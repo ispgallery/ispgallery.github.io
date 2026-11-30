@@ -689,6 +689,76 @@
         });
       });
 
+      /* Verified variant codes per E-GSM diagram id. E-GSM photos with no
+         verified variant (and all local photos) keep the plain model title. */
+      var VARIANTS = {
+        "1314": "FNE-NX9", "1215": "FNE-NX9", "1323": "REA-NX9",
+        "1212": "REA-AN00 / REA-NX9", "1217": "NTH-NX9", "1207": "CMA-LX1 / CMA-LX3",
+        "1138": "TFY-LX1 / TFY-LX2 / TFY-LX3", "1102": "HMA-L29 / EVR-TL00", "1163": "TAS-AN00",
+        "1071": "FOA-LX9", "1012": "JEF-AN20", "1077": "ELE-L29 / ELE-AL00 / ELE-L09",
+        "1086": "ANA-NX9", "1142": "ABR-LX9", "957": "DUB-LX1",
+        "1123": "DUB-LX1 / DUB-LX3", "1081": "JKM-LX1 / JKM-LX3", "1414": "X6525",
+        "606": "XT2345-3", "569": "XT2239-6", "523": "XT2235",
+        "500": "XT2221-1", "526": "XT2347-1", "516": "XT2347-2",
+        "1244": "TA-1533", "1239": "TA-1581", "1395": "NE2210 / NE2211 / NE2213 / NE2215 / NE2217",
+        "1399": "CPH2449", "1394": "CPH2581", "1403": "LE2113",
+        "637": "CPH2239", "658": "RMX3511", "620": "RMX3760",
+        "662": "RMX3710", "21": "SM-A055F", "35": "SM-A055F",
+        "200": "SM-A055M", "27": "SM-A125F / SM-A125U / SM-A127F / SM-A127M / SM-S127DL", "102": "SM-A135F / SM-A135M / SM-A135N / SM-A135U / SM-A135U1",
+        "419": "SM-A137F", "203": "SM-A136U", "103": "SM-A135F",
+        "120": "SM-A146P", "205": "SM-A146B", "206": "SM-A146M",
+        "207": "SM-A146U", "208": "SM-A156U / SM-A156B / SM-A156M / SM-A156E", "42": "SM-A526B",
+        "41": "SM-A525F", "39": "SM-A525M", "68": "SCG09 / SM-G991U / SM-G991U1 / SM-G991W",
+        "267": "SM-G991B / SM-G991N", "101": "SM-S901B", "175": "SM-S901E",
+        "273": "SM-S9010 / SM-S901U / SM-S901U1", "97": "SM-S911B / SM-S911U / SM-S911U1", "96": "SM-S921U",
+        "278": "SM-S921B / SM-S921N", "1434": "KJ5", "734": "V2250",
+        "696": "V2183A", "917": "V2029", "737": "2036 / PD2280F",
+        "702": "V2247 / PD2280F", "927": "V2247 / PD2280F", "841": "2201123G / 2201123C",
+        "383": "2201123G / 2201123C", "836": "22071212AG", "881": "2211133G / 2211133C",
+        "831": "2211133G / 2211133C", "834": "23116PN5BC", "839": "21081111RG",
+        "357": "21081111RG", "422": "2201117TG / 2201117TI / 2201117TL / 2201117TY", "119": "SCG08",
+        "133": "SM-A326U / SM-A326W", "217": "SM-A326B / SM-A326K", "156": "SM-A325N",
+        "121": "SM-A3460 / SM-A346B / SM-A346E / SM-A346M / SM-A346N", "325": "23106RN0DA / 2311DRN14I / 23100RN82L / 23108RN04Y", "417": "M2101K7AG / M2101K7AI",
+        "363": "23053RN02A / 23053RN02I / 23053RN02L / 23053RN02Y", "364": "23129RN51X / 23129RN51H / 2312CRNCCL", "313": "23021RAAEG / 23021RAAEI / 23028RA60L",
+        "477": "23021RAAEG / 23027RAD4I / 23028RA60L / 23021RAA2Y", "134": "SM-A166B / SM-A166E / SM-A166M / SM-A166U", "150": "SM-A165F / SM-A165M / SM-A165N",
+        "160": "SM-A166P / SM-M166P / SM-E166P", "443": "23028RN4DG / 23028RN4DH / 23028RN4DI / 23026RN54G", "138": "SM-A065F / SM-A065M",
+        "451": "23129RAA4G / 23129RA5FL", "218": "SM-A3360 / SM-A336B / SM-A336E / SM-A336M", "219": "SM-A3360",
+        "151": "SM-A566B / SM-A566E", "224": "SC-53C / SCG15 / SM-A5360 / SM-A536B / SM-A536E / SM-A536N / SM-A536U / SM-A536U1 / SM-A536V / SM-A536W / SM-S536DL", "225": "SC-53C",
+        "226": "SM-A5460 / SM-A546B / SM-A546E / SM-A546S / SM-A546U / SM-A546U1 / SM-A546V / SM-A546W / SM-S546VL", "227": "SM-A5560 / SM-A556B / SM-A556E / SM-A556S", "237": "SM-M136B",
+        "238": "SM-M135F / SM-M135M / SM-M135FU", "246": "SM-M336B / SM-M336BU / SM-M336K", "250": "SM-M536B",
+        "253": "SM-N970F", "256": "SM-N981B", "257": "SM-N981U / SM-N981N",
+        "258": "SM-N980F", "289": "SM-F721B", "290": "SM-F7210",
+        "292": "SM-F936B", "1173": "ALI-NX1", "12": "SM-A015G",
+        "188": "SM-A015F", "189": "SM-A015M", "190": "SM-A022F / SM-A022G / SM-A022M",
+        "825": "SM-S124DL", "13": "SM-A025U", "14": "SM-A025A / SM-A025AZ",
+        "15": "SM-A025F", "16": "SM-A025M", "191": "SM-A025G",
+        "18": "SM-A035F", "19": "SM-A035G", "20": "SM-A035M",
+        "17": "SM-A032M / SM-A032F", "106": "SM-S134DL", "192": "SM-A037F",
+        "193": "SM-A037U", "194": "SM-A037W", "127": "SM-A037G",
+        "173": "SM-A037M", "197": "SM-A045F", "198": "SM-A042F",
+        "199": "SM-A042M", "48": "SM-A047F / SM-A047M", "22": "SM-A057M / SM-A057G / SM-A057F",
+        "183": "SM-A075F / SM-A075M", "172": "SM-A107F", "23": "SM-A115M",
+        "24": "SM-A115F", "25": "SM-A115W / SM-A115U / SM-A115A", "26": "SM-S115DL",
+        "111": "SM-A1760 / SM-A176B", "209": "SM-A205F", "210": "SM-A202F",
+        "28": "SM-A207F", "29": "SM-A207M", "104": "SM-A217F / SM-A217M / SM-A217N",
+        "30": "SM-A226L", "31": "SM-A226B / SM-A226BR", "211": "SM-A225F / SM-A225M",
+        "32": "SM-A236B / SM-A236E / SM-A236M / SM-A236U / SM-A236U1 / SM-A236V / SM-S237VL", "33": "SM-A235F / SM-A235M", "174": "SM-A235D",
+        "212": "SM-A245F", "294": "SM-A256B / SM-A256E / SM-A256N / SM-S256VL", "213": "SM-A305F / SM-A305FN / SM-A305G / SM-A305GN / SM-A305GT",
+        "216": "SM-A315F", "155": "SM-A315N", "122": "SM-A356B / SM-A356E / SM-A356U / SM-S356V",
+        "164": "SM-A366B", "1495": "SM-A405FN", "220": "SM-A415F",
+        "44": "SM-A426B", "45": "SM-A4260 / SM-A426U", "118": "SM-A5070 / 5070F",
+        "43": "SM-A516B", "222": "SM-A516V", "223": "SM-A515F",
+        "40": "SM-A526U / SM-A526U1 / SM-A526W / SM-A528B", "827": "SM-A576B", "125": "SM-A750G / SM-A750GN / SM-A750F / SM-A750FN",
+        "38": "SM-A705F", "37": "SM-A716V", "47": "SM-A7160 / SM-A716B / SM-A716S",
+        "46": "SM-A715F", "66": "SM-A725M", "65": "SM-A736B",
+        "62": "SM-A9080 / SM-A908B", "196": "SM-A3009"
+      };
+      function photoTitle(p, modelName, catName) {
+        var m = /^https:\/\/egsmtool\.com\/testpoints\/image\/(\d+)/.exec(p.src);
+        var v = m ? VARIANTS[m[1]] : "";
+        return v ? modelName + " (" + v + ") \u2014 " + catName : modelName + " \u2014 " + catName;
+      }
+
       /* ---------- lookups ---------- */
       function findBrand(id) { return CATALOG.filter(function (b) { return b.id === id; })[0] || null; }
       function findSeries(brand, id) { return brand.series.filter(function (s) { return s.id === id; })[0] || null; }
@@ -852,7 +922,7 @@
             '<div class="col"><button type="button" class="photo-card" data-lb="' + i + '">' +
             '<img class="photo-thumb" loading="lazy" decoding="async" src="' + p.src + '" alt="' +
             esc(model.name + " " + cat.name + " photo") + '">' +
-            '<span class="photo-name d-block">' + esc(model.name) + " — " + esc(cat.name) + "</span>" +
+            '<span class="photo-name d-block">' + esc(photoTitle(p, model.name, cat.name)) + "</span>" +
             '<span class="photo-source d-block">Source: ' + esc(p.source) + "</span>" +
             "</button></div>";
         });
@@ -885,7 +955,7 @@
         }
         lbImg.src = p.src;
         lbImg.alt = lbModelName + " " + lbCatName + " photo";
-        lbCaption.textContent = lbModelName + " — " + lbCatName;
+        lbCaption.textContent = photoTitle(p, lbModelName, lbCatName);
         lbSource.textContent = "Source: " + p.source;
         var multi = lbList.length > 1;
         lbPrev.classList.toggle("invisible", !multi);
