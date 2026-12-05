@@ -76,6 +76,35 @@
       .empty-state { text-align: center; padding: 4rem 1rem; color: var(--muted); }
       .empty-state .folder-icon { width: 110px; height: 87px; opacity: 0.45; }
 
+      /* Route layer: badges, best-route strip, filter chips */
+      .route-badge {
+        display: inline-block; margin-top: 0.35rem;
+        padding: 0.12rem 0.5rem; border-radius: 999px;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap;
+      }
+      .route-badge.tool { background: #d9f2e2; color: #0f6b3a; border: 1px solid #a3d9b8; }
+      .route-badge.isp { background: #fdeeda; color: #9a5200; border: 1px solid #f2cd96; }
+      .route-strip {
+        border-radius: 0.6rem; padding: 0.7rem 1rem;
+        font-weight: 600; margin-bottom: 1rem;
+      }
+      .route-strip.tool { background: #e7f7ec; border: 1px solid #a3d9b8; color: #0d5c31; }
+      .route-strip.isp { background: #fdf1de; border: 1px solid #f2cd96; color: #8a4b00; }
+      .route-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+      .route-chip {
+        border: 1px solid #ced4da; background: #fff; border-radius: 999px;
+        padding: 0.3rem 0.9rem; font-size: 0.9rem; font-weight: 600; color: #495057;
+      }
+      .route-chip:hover { background: #f1f3f5; }
+      .route-chip.active { background: #198754; border-color: #198754; color: #fff; }
+      .route-chip.chip-isp.active { background: #e07b00; border-color: #e07b00; }
+      .start-tag {
+        display: inline-block; margin-left: 0.5rem; padding: 0.1rem 0.45rem;
+        border-radius: 999px; background: #198754; color: #fff;
+        font-size: 0.72rem; font-weight: 700; vertical-align: middle; white-space: nowrap;
+      }
+      .filter-empty { color: var(--muted); padding: 0.5rem 0 2rem; }
+
       /* Search */
       .search-wrap { position: relative; max-width: 560px; }
       .search-results {
@@ -3793,6 +3822,10 @@
         "1502": "SM-T510 / SM-T515",
         "1503": "SM-M115F"
       });
+      /* Route layer: models a tool does by cable (no ISP soldering/drilling).
+         Key = model slug. r: "tool" | "isp". mode may be null. */
+      var ROUTES = {"galaxy-a04s":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a07":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a13":{"r":"tool","mode":"BROM Test Point","tool":"TSM PRO"},"galaxy-a15":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a17":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a17-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a24":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a27":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a36":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a51-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a54":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a55":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a57":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-f15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-s23-plus-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-s24-ultra":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-xcover-pro":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-xcover-7-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-z-flip-5-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-6-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-3-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a08":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a30s":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a37":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-tab-s6-lite":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-11":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c55":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c61":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c71":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c65":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-11-pro-plus":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-13-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-14c":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-15":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"vivo-y03":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"vivo-y300-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"honor-pad-x9":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"honor-x7b":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"honor-x7c":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"oppo-a79-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a18":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a58":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"itel-a100c":{"r":"tool","mode":null,"tool":"TSM PRO"}};
+
       function photoTitle(p, modelName, catName) {
         var m = /^https:\/\/egsmtool\.com\/testpoints\/image\/(\d+)/.exec(p.src);
         var v = m ? VARIANTS[m[1]] : "";
@@ -3815,6 +3848,53 @@
       }
       function brandModelCount(brand) {
         return brand.series.reduce(function (n, s) { return n + s.models.length; }, 0);
+      }
+
+      /* ---------- route helpers ---------- */
+      function routeOf(modelId) { return ROUTES[modelId] || null; }
+      function routeBadgeHtml(modelId) {
+        var r = routeOf(modelId);
+        if (!r) return "";
+        if (r.r === "tool") return '<span class="route-badge tool">⚡ TOOL ROUTE — NO ISP</span>';
+        if (r.r === "isp") return '<span class="route-badge isp">🔧 ISP ONLY</span>';
+        return "";
+      }
+      var routeFilter = "all";
+      function modelMatchesRoute(modelId) {
+        if (routeFilter === "all") return true;
+        var r = routeOf(modelId);
+        return !!r && r.r === routeFilter;
+      }
+      function seriesHasRoute(series) {
+        return series.models.some(function (m) { return modelMatchesRoute(m.id); });
+      }
+      function brandHasRoute(brand) {
+        return brand.series.some(function (s) { return seriesHasRoute(s); });
+      }
+      function routeChipsHtml() {
+        function chip(val, label, cls) {
+          return '<button type="button" class="route-chip ' + (cls || "") +
+            (routeFilter === val ? " active" : "") + '" data-route-filter="' + val + '">' +
+            label + "</button>";
+        }
+        return '<div class="route-chips" role="group" aria-label="Filter by route">' +
+          chip("all", "All") +
+          chip("tool", "⚡ Tool route") +
+          chip("isp", "🔧 ISP only", "chip-isp") +
+          "</div>";
+      }
+      function wireRouteChips() {
+        view.querySelectorAll("[data-route-filter]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            routeFilter = btn.getAttribute("data-route-filter");
+            route();
+          });
+        });
+      }
+      function routeFilterEmptyHtml() {
+        if (routeFilter === "isp") return '<p class="filter-empty">No ISP-only models classified yet.</p>';
+        if (routeFilter === "tool") return '<p class="filter-empty">No tool-route models in this list yet.</p>';
+        return '<p class="filter-empty">Nothing here yet.</p>';
       }
 
       /* ---------- folder icon (green folder, like the reference) ---------- */
@@ -3860,8 +3940,8 @@
           html +=
             '<div class="col"><a class="folder-tile" href="' + it.href + '">' +
             FOLDER_SVG +
-            '<span><span class="folder-name">' + esc(it.name) + '</span>' +
-            '<span class="folder-sub d-block">' + esc(it.sub) + "</span></span>" +
+            '<span><span class="folder-name">' + esc(it.name) + (it.tag || "") + '</span>' +
+            '<span class="folder-sub d-block">' + esc(it.sub) + "</span>" + (it.badge || "") + "</span>" +
             "</a></div>";
         });
         return html + "</div>";
@@ -3872,13 +3952,17 @@
         subtitleEl.textContent = "Test Point+ISP Pinout";
         searchWrap.classList.remove("d-none");
         setCrumbs([{ label: "Home" }]);
-        view.innerHTML = folderGrid(CATALOG.map(function (b) {
+        var brands = CATALOG.filter(function (b) {
+          return routeFilter === "all" || brandHasRoute(b);
+        });
+        view.innerHTML = routeChipsHtml() + (brands.length ? folderGrid(brands.map(function (b) {
           return {
             name: b.name,
             sub: b.series.length + (b.series.length === 1 ? " series · " : " series · ") + brandModelCount(b) + " models",
             href: hashFor("b", b.id)
           };
-        }));
+        })) : routeFilterEmptyHtml());
+        wireRouteChips();
       }
 
       function renderBrand(brand) {
@@ -3889,13 +3973,17 @@
           { label: "Home", href: "#/" },
           { label: brand.name }
         ]);
-        view.innerHTML = folderGrid(brand.series.map(function (s) {
+        var seriesList = brand.series.filter(function (s) {
+          return routeFilter === "all" || seriesHasRoute(s);
+        });
+        view.innerHTML = routeChipsHtml() + (seriesList.length ? folderGrid(seriesList.map(function (s) {
           return {
             name: s.name,
             sub: s.models.length + (s.models.length === 1 ? " model" : " models"),
             href: hashFor("b", brand.id, s.id)
           };
-        }));
+        })) : routeFilterEmptyHtml());
+        wireRouteChips();
       }
 
       function renderSeries(brand, series) {
@@ -3907,14 +3995,17 @@
           { label: brand.name, href: hashFor("b", brand.id) },
           { label: series.name }
         ]);
-        view.innerHTML = folderGrid(series.models.map(function (m) {
+        var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id); });
+        view.innerHTML = routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
           var n = modelPhotoCount(m.id);
           return {
             name: m.name,
             sub: n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout",
-            href: hashFor("b", brand.id, series.id, m.id)
+            href: hashFor("b", brand.id, series.id, m.id),
+            badge: routeBadgeHtml(m.id)
           };
-        }));
+        })) : routeFilterEmptyHtml());
+        wireRouteChips();
       }
 
       function renderModel(brand, series, model) {
@@ -3927,12 +4018,29 @@
           { label: series.name, href: hashFor("b", brand.id, series.id) },
           { label: model.name }
         ]);
-        view.innerHTML = folderGrid(CATEGORIES.map(function (c) {
+        var rt = routeOf(model.id);
+        var strip = "";
+        if (rt && rt.r === "tool") {
+          strip = '<div class="route-strip tool">⚡ Best route: ' +
+            (rt.mode ? esc(rt.mode) + " · " + esc(rt.tool) : "cable + " + esc(rt.tool)) +
+            " — no soldering, no drill</div>";
+        } else if (rt && rt.r === "isp") {
+          strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
+        }
+        var tpFirst = !!rt && !!rt.mode && rt.mode.indexOf("Test Point") !== -1;
+        var cats = CATEGORIES.slice();
+        if (tpFirst) {
+          cats.sort(function (a, b) {
+            return (a.id === "test-point" ? 0 : 1) - (b.id === "test-point" ? 0 : 1);
+          });
+        }
+        view.innerHTML = strip + folderGrid(cats.map(function (c) {
           var n = photosOf(model.id, c.id).length;
           return {
             name: c.name,
             sub: n > 0 ? n + (n === 1 ? " photo" : " photos") : c.name,
-            href: hashFor("b", brand.id, series.id, model.id, c.id)
+            href: hashFor("b", brand.id, series.id, model.id, c.id),
+            tag: (tpFirst && c.id === "test-point") ? '<span class="start-tag">★ Start here</span>' : ""
           };
         }));
       }
@@ -4069,15 +4177,16 @@
         var q = searchInput.value.trim().toLowerCase().replace(/\s+/g, "");
         if (q.length < 2) { closeSearch(); return; }
         var hits = ALL_MODELS.filter(function (e) {
-          return e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
-                 e.model.id.replace(/-/g, "").indexOf(q) !== -1;
+          return modelMatchesRoute(e.model.id) &&
+                 (e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
+                  e.model.id.replace(/-/g, "").indexOf(q) !== -1);
         }).slice(0, 8);
         if (!hits.length) {
           searchResults.innerHTML = '<div class="search-none">No model found</div>';
         } else {
           searchResults.innerHTML = hits.map(function (e, i) {
             return '<button type="button" data-hit="' + i + '"><span class="fw-semibold">' +
-              esc(e.model.name) + '</span><span class="sr-brand">' +
+              esc(e.model.name) + routeBadgeHtml(e.model.id) + '</span><span class="sr-brand">' +
               esc(e.brand.name + " · " + e.series.name) + "</span></button>";
           }).join("");
           searchResults.querySelectorAll("[data-hit]").forEach(function (btn, i) {
