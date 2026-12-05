@@ -90,6 +90,7 @@
       }
       .route-strip.tool { background: #e7f7ec; border: 1px solid #a3d9b8; color: #0d5c31; }
       .route-strip.isp { background: #fdf1de; border: 1px solid #f2cd96; color: #8a4b00; }
+      .route-only-note { color: var(--muted); font-size: 1rem; padding: 0.25rem 0 2rem; }
       .route-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
       .route-chip {
         border: 1px solid #ced4da; background: #fff; border-radius: 999px;
@@ -1568,6 +1569,129 @@
           ["zte","ZTE","other-series","Other Series","zte-prestige-2","ZTE Prestige 2"],
         ];
         ADD.forEach(function (r) { var b = ensureBrand(r[0], r[1]); var s = ensureSeries(b, r[2], r[3]); s.models.push(M(r[4], r[5])); });
+      })();
+
+      /* Route-only expansion (2026-12-05): models proven done by cable + TSM PRO
+         that need no pinout photo, so they get a folder and a ROUTES entry but no
+         photos. Galaxy A06 / Galaxy A06 5G from the same list already have folders
+         (with photos), so they only gain ROUTES entries below. */
+      (function () {
+        function ensureBrand2(id, name) { var b = null; CATALOG.forEach(function (x) { if (x.id === id) b = x; }); if (!b) { b = B(id, name, []); CATALOG.push(b); } return b; }
+        function ensureSeries2(brand, id, name) { var s = null; brand.series.forEach(function (x) { if (x.id === id) s = x; }); if (!s) { s = S(id, name, []); brand.series.push(s); } return s; }
+        var ADD2 = [
+          ["samsung","Samsung","z-series","Z Series","galaxy-z-flip-8","Galaxy Z Flip 8"],
+          ["samsung","Samsung","s-series","S Series","galaxy-s25-fe","Galaxy S25 FE"],
+          ["samsung","Samsung","s-series","S Series","galaxy-s26-plus","Galaxy S26+"],
+          ["samsung","Samsung","m-series","M Series","galaxy-m17e","Galaxy M17e"],
+          ["samsung","Samsung","m-series","M Series","galaxy-m16","Galaxy M16"],
+          ["samsung","Samsung","tab-series","Tab Series","galaxy-tab-s10-fe-plus","Galaxy Tab S10 FE+"],
+          ["samsung","Samsung","tab-series","Tab Series","galaxy-tab-s12-ultra-5g","Galaxy Tab S12 Ultra 5G"],
+          ["samsung","Samsung","tab-series","Tab Series","galaxy-tab-s11-ultra","Galaxy Tab S11 Ultra"],
+          ["samsung","Samsung","tab-series","Tab Series","galaxy-tab-s11","Galaxy Tab S11"],
+          ["samsung","Samsung","tab-series","Tab Series","galaxy-tab-s10-lite","Galaxy Tab S10 Lite"],
+          ["samsung","Samsung","z-series","Z Series","galaxy-z-flip7-fe","Galaxy Z Flip7 FE"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6x-5g","Oppo A6X 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a3x-5g","Oppo A3X 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a3x","Oppo A3X"],
+          ["oppo","Oppo","a-series","A Series","oppo-a60-5g","Oppo A60 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6-pro-5g","Oppo A6 Pro 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6-pro-4g","Oppo A6 Pro 4G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a5-5g","Oppo A5 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a5-pro-5g","Oppo A5 Pro 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6t-5g","Oppo A6t 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6x-4g","Oppo A6x 4G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a40","Oppo A40"],
+          ["oppo","Oppo","a-series","A Series","oppo-a78-4g","Oppo A78 4G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-12f-5g","Oppo Reno 12F 5G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-12f-4g","Oppo Reno 12F 4G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-12-5g","Oppo Reno 12 5G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-13f-4g","Oppo Reno 13F 4G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-12-pro-5g","Oppo Reno 12 Pro 5G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-14f-5g","Oppo Reno 14F 5G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno9-a","Oppo Reno9 A"],
+          ["oppo","Oppo","f-series","F Series","oppo-f29-pro-5g","Oppo F29 Pro 5G"],
+          ["realme","Realme","p-series","P Series","realme-p4-power-5g","Realme P4 Power 5G"],
+          ["realme","Realme","number-series","Number Series","realme-12x-5g","Realme 12X 5G"],
+          ["realme","Realme","gt-series","GT Series","realme-gt-7-5g","Realme GT 7 5G"],
+          ["realme","Realme","number-series","Number Series","realme-14-pro-5g","Realme 14 Pro 5G"],
+          ["realme","Realme","number-series","Number Series","realme-14t-5g","Realme 14T 5G"],
+          ["realme","Realme","number-series","Number Series","realme-15t","Realme 15T"],
+          ["realme","Realme","number-series","Number Series","realme-15-5g","Realme 15 5G"],
+          ["realme","Realme","number-series","Number Series","realme-16-pro-5g","Realme 16 Pro 5G"],
+          ["realme","Realme","p-series","P Series","realme-p3x-5g","Realme P3x 5G"],
+          ["realme","Realme","c-series","C Series","realme-c75-5g","Realme C75 5G"],
+          ["realme","Realme","c-series","C Series","realme-c75x","Realme C75x"],
+          ["realme","Realme","c-series","C Series","realme-c85-4g","Realme C85 4G"],
+          ["realme","Realme","c-series","C Series","realme-c100i","Realme C100i"],
+          ["realme","Realme","c-series","C Series","realme-c65-5g","Realme C65 5G"],
+          ["realme","Realme","narzo-series","Narzo Series","realme-narzo-70x-5g","Realme Narzo 70x 5G"],
+          ["realme","Realme","narzo-series","Narzo Series","realme-narzo-n55","Realme Narzo N55"],
+          ["redmi","Redmi","number-series","Number Series","redmi-15c","Redmi 15C"],
+          ["redmi","Redmi","a-series","A Series","redmi-a7-pro","Redmi A7 Pro"],
+          ["redmi","Redmi","number-series","Number Series","redmi-17","Redmi 17"],
+          ["redmi","Redmi","number-series","Number Series","redmi-13x","Redmi 13X"],
+          ["xiaomi","Xiaomi","poco-series","Poco Series","xiaomi-poco-c85","Poco C85"],
+          ["xiaomi","Xiaomi","poco-series","Poco Series","xiaomi-poco-c75","Poco C75"],
+          ["xiaomi","Xiaomi","poco-series","Poco Series","xiaomi-poco-x8-pro","Poco X8 Pro"],
+          ["xiaomi","Xiaomi","poco-series","Poco Series","xiaomi-poco-x7-pro","Poco X7 Pro"],
+          ["vivo","Vivo","v-series","V Series","vivo-v60-lite","Vivo V60 Lite"],
+          ["vivo","Vivo","v-series","V Series","vivo-v50-lite","Vivo V50 Lite"],
+          ["vivo","Vivo","v-series","V Series","vivo-v30-se","Vivo V30 SE"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y31d","Vivo Y31d"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y38-5g","Vivo Y38 5G"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y27","Vivo Y27"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y28-4g","Vivo Y28 4G"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y19s","Vivo Y19s"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y19-5g","Vivo Y19 5G"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y04","Vivo Y04"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y17s","Vivo Y17s"],
+          ["vivo","Vivo","y-series","Y Series","vivo-y29-4g","Vivo Y29 4G"],
+          ["vivo","Vivo","iqoo-series","iQOO Series","vivo-iqoo-z9x-5g","Vivo iQOO Z9x 5G"],
+          ["tecno","Tecno","camon-series","Camon Series","tecno-camon-ultra","Tecno Camon Ultra"],
+          ["tecno","Tecno","pova-series","Pova Series","tecno-pova-7-ultra-5g","Tecno Pova 7 Ultra 5G"],
+          ["tecno","Tecno","spark-series","Spark Series","tecno-spark-go-3","Tecno Spark Go 3"],
+          ["tecno","Tecno","spark-series","Spark Series","tecno-spark-50","Tecno Spark 50"],
+          ["infinix","Infinix","smart-series","Smart Series","infinix-smart-20","Infinix Smart 20"],
+          ["zte","ZTE","blade-series","Blade Series","zte-blade-v70-design","ZTE Blade V70 Design"],
+          ["zte","ZTE","blade-series","Blade Series","zte-blade-a55","ZTE Blade A55"],
+          ["zte","ZTE","blade-series","Blade Series","zte-blade-v50-design","ZTE Blade V50 Design"],
+          ["nubia","Nubia","nubia-series","Nubia Series","nubia-neo-5-5g","Nubia Neo 5 5G"],
+          ["nubia","Nubia","redmagic-series","RedMagic Series","nubia-redmagic-11s-pro","Nubia RedMagic 11S Pro"],
+          ["motorola","Motorola","g-series","G Series","moto-g-play-2026","Moto G Play (2026)"],
+          ["motorola","Motorola","g-series","G Series","moto-g15","Moto G15"],
+          ["asus","ASUS","rog-series","ROG Series","asus-rog-phone-8-pro","ASUS ROG Phone 8 Pro"],
+          ["hmd","HMD","hmd-series","HMD Series","hmd-vibe-2-5g","HMD Vibe 2 5G"],
+          ["nothing","Nothing","nothing-series","Nothing Series","nothing-phone-4b","Nothing Phone 4B"],
+          ["blu","BLU","blu-series","BLU Series","blu-g35","BLU G35"],
+          ["foxxd","FOXXD","all-models","All Models","foxxd-a67l","FOXXD A67L"],
+          ["agm","AGM","all-models","All Models","agm-note-1","AGM Note 1"],
+          ["inoi","INOI","all-models","All Models","inoi-note-15","INOI Note 15"],
+          ["hotwav","Hotwav","all-models","All Models","hotwav-a17-pro-max","Hotwav A17 Pro Max"],
+          ["cubot","Cubot","all-models","All Models","cubot-kingkong-es","Cubot KingKong ES"],
+          ["lava","Lava","all-models","All Models","lava-shark-4g","Lava Shark 4G"],
+          ["lava","Lava","all-models","All Models","lava-bold-n2","Lava Bold N2"],
+          ["lt-mobile","LT Mobile","all-models","All Models","lt-mobile-m70-5g","LT Mobile M70 5G"],
+          ["stylo","Stylo","all-models","All Models","stylo-dash","Stylo Dash"],
+          ["stylo","Stylo","all-models","All Models","stylo-mesa","Stylo Mesa"],
+          ["blackview","Blackview","all-models","All Models","blackview-wave-10","Blackview Wave 10"],
+          ["doogee","Doogee","all-models","All Models","doogee-note27-lite","Doogee Note27 Lite"],
+          ["etel","Etel","all-models","All Models","etel-e68","Etel E68"],
+          ["villaon","Villaon","all-models","All Models","villaon-v50s","Villaon V50s"],
+          ["revvl","Revvl","all-models","All Models","revvl-7-5g","Revvl 7 5G"],
+          ["oppo","Oppo","reno-series","Reno Series","oppo-reno-8t-4g","Oppo Reno 8T 4G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a3-5g","Oppo A3 5G"],
+          ["oppo","Oppo","a-series","A Series","oppo-a6s-pro","Oppo A6s Pro"],
+          ["oppo","Oppo","pad-series","Pad Series","oppo-pad-se","Oppo Pad SE"],
+          ["oppo","Oppo","pad-series","Pad Series","oppo-pad-neo","Oppo Pad Neo"],
+          ["realme","Realme","number-series","Number Series","realme-12-5g","Realme 12 5G"],
+          ["samsung","Samsung","f-series","F Series","galaxy-f07","Galaxy F07"],
+          ["samsung","Samsung","m-series","M Series","galaxy-m07","Galaxy M07"],
+          ["samsung","Samsung","m-series","M Series","galaxy-m06","Galaxy M06"],
+          ["redmi","Redmi","a-series","A Series","redmi-a3-pro","Redmi A3 Pro"],
+          ["redmi","Redmi","pad-series","Pad Series","redmi-pad-se-8-7","Redmi Pad SE 8.7"],
+          ["xiaomi","Xiaomi","poco-c-series","Poco C Series","xiaomi-poco-c95-pro","Poco C95 Pro"],
+        ];
+        ADD2.forEach(function (r) { var b = ensureBrand2(r[0], r[1]); var s = ensureSeries2(b, r[2], r[3]); s.models.push(M(r[4], r[5])); });
       })();
 
       /* Real photos, credited to the site each one came from. */
@@ -3824,7 +3948,7 @@
       });
       /* Route layer: models a tool does by cable (no ISP soldering/drilling).
          Key = model slug. r: "tool" | "isp". mode may be null. */
-      var ROUTES = {"galaxy-a04s":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a07":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a13":{"r":"tool","mode":"BROM Test Point","tool":"TSM PRO"},"galaxy-a15":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a17":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a17-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a24":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a27":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a36":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a51-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a54":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a55":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a57":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-f15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-s23-plus-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-s24-ultra":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-xcover-pro":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-xcover-7-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-z-flip-5-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-6-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-3-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a08":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a30s":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a37":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-tab-s6-lite":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-11":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c55":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c61":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c71":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c65":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-11-pro-plus":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-13-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-14c":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-15":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"vivo-y03":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"vivo-y300-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"honor-pad-x9":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"honor-x7b":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"honor-x7c":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"oppo-a79-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a18":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a58":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"itel-a100c":{"r":"tool","mode":null,"tool":"TSM PRO"}};
+      var ROUTES = {"galaxy-a04s":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a07":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a13":{"r":"tool","mode":"BROM Test Point","tool":"TSM PRO"},"galaxy-a15":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a16-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a17":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a17-5g":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a24":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a27":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a36":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a51-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a54":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a55":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a57":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-f15-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-s23-plus-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-s24-ultra":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-xcover-pro":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-xcover-7-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-z-flip-5-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-6-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-z-fold-3-5g":{"r":"tool","mode":"EDL","tool":"TSM PRO"},"galaxy-a08":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-a30s":{"r":"tool","mode":"Download Mode","tool":"TSM PRO"},"galaxy-a37":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-tab-s6-lite":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-11":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c55":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-c61":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c71":{"r":"tool","mode":null,"tool":"TSM PRO"},"realme-c65":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"realme-11-pro-plus":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-13-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-14c":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"redmi-15":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"vivo-y03":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"vivo-y300-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO"},"honor-pad-x9":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"honor-x7b":{"r":"tool","mode":"Test Point","tool":"TSM PRO"},"honor-x7c":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO"},"oppo-a79-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a18":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"oppo-a58":{"r":"tool","mode":"Preloader","tool":"TSM PRO"},"itel-a100c":{"r":"tool","mode":null,"tool":"TSM PRO"},"galaxy-z-flip-8":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"galaxy-s25-fe":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-s26-plus":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"galaxy-m17e":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-m16":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-tab-s10-fe-plus":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-tab-s12-ultra-5g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"galaxy-tab-s11-ultra":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-tab-s11":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-tab-s10-lite":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-z-flip7-fe":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"oppo-a6x-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a3x-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a3x":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-a60-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a6-pro-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a6-pro-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a5-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a5-pro-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a6t-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a6x-4g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-a40":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-a78-4g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-reno-12f-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-reno-12f-4g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-reno-12-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-reno-13f-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-reno-12-pro-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-reno-14f-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-reno9-a":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"oppo-f29-pro-5g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"realme-p4-power-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-12x-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-gt-7-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-14-pro-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-14t-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-15t":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-15-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-16-pro-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-p3x-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-c75-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-c75x":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-c85-4g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"realme-c100i":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"realme-c65-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-narzo-70x-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"realme-narzo-n55":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"redmi-15c":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"redmi-a7-pro":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"redmi-17":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"redmi-13x":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"xiaomi-poco-c85":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"xiaomi-poco-c75":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"xiaomi-poco-x8-pro":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"xiaomi-poco-x7-pro":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-v60-lite":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-v50-lite":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-v30-se":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y31d":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y38-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y27":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y28-4g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y19s":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y19-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y04":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y17s":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-y29-4g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"vivo-iqoo-z9x-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"tecno-camon-ultra":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"tecno-pova-7-ultra-5g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"tecno-spark-go-3":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"tecno-spark-50":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"infinix-smart-20":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"zte-blade-v70-design":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"zte-blade-a55":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"zte-blade-v50-design":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"nubia-neo-5-5g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"nubia-redmagic-11s-pro":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"moto-g-play-2026":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"moto-g15":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"asus-rog-phone-8-pro":{"r":"tool","mode":"EDL Test Point","tool":"TSM PRO","routeOnly":true},"hmd-vibe-2-5g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"nothing-phone-4b":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"blu-g35":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"foxxd-a67l":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"agm-note-1":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"inoi-note-15":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"hotwav-a17-pro-max":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"cubot-kingkong-es":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"lava-shark-4g":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"lava-bold-n2":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"lt-mobile-m70-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"stylo-dash":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"stylo-mesa":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"blackview-wave-10":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"doogee-note27-lite":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"etel-e68":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"villaon-v50s":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"revvl-7-5g":{"r":"tool","mode":"Temp Root","tool":"TSM PRO","routeOnly":true},"oppo-reno-8t-4g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a3-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"oppo-a6s-pro":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"oppo-pad-se":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"oppo-pad-neo":{"r":"tool","mode":null,"tool":"TSM PRO","routeOnly":true},"realme-12-5g":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"galaxy-a06":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-a06-5g":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-f07":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-m07":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"galaxy-m06":{"r":"tool","mode":"Download Mode","tool":"TSM PRO","routeOnly":true},"redmi-a3-pro":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"redmi-pad-se-8-7":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true},"xiaomi-poco-c95-pro":{"r":"tool","mode":"Preloader","tool":"TSM PRO","routeOnly":true}};
 
       function photoTitle(p, modelName, catName) {
         var m = /^https:\/\/egsmtool\.com\/testpoints\/image\/(\d+)/.exec(p.src);
@@ -3998,9 +4122,13 @@
         var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id); });
         view.innerHTML = routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
           var n = modelPhotoCount(m.id);
+          var rt = routeOf(m.id);
+          var routeOnly = !!rt && !!rt.routeOnly && n === 0;
           return {
             name: m.name,
-            sub: n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout",
+            sub: routeOnly
+              ? (rt.mode ? rt.mode + " · " + rt.tool : "Cable route · " + rt.tool)
+              : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout"),
             href: hashFor("b", brand.id, series.id, m.id),
             badge: routeBadgeHtml(m.id)
           };
@@ -4026,6 +4154,14 @@
             " — no soldering, no drill</div>";
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
+        }
+        /* Route-only models with no photos: the strip is the whole page — the
+           category folders stay hidden until a photo exists for the model. */
+        if (rt && rt.routeOnly && modelPhotoCount(model.id) === 0) {
+          view.innerHTML = strip +
+            '<p class="route-only-note">No pinout photos — none needed for this model. ' +
+            "If an ISP fallback photo is ever published, it will appear here.</p>";
+          return;
         }
         var tpFirst = !!rt && !!rt.mode && rt.mode.indexOf("Test Point") !== -1;
         var cats = CATEGORIES.slice();
