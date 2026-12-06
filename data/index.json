@@ -460,7 +460,7 @@
    "id": "micromax",
    "name": "Micromax",
    "series": 1,
-   "models": 21,
+   "models": 30,
    "hasTool": true,
    "hasIsp": false
   },
@@ -540,7 +540,7 @@
    "id": "philips",
    "name": "Philips",
    "series": 1,
-   "models": 3,
+   "models": 12,
    "hasTool": true,
    "hasIsp": false
   },
@@ -51097,6 +51097,150 @@
    "sn": "All Models",
    "m": "aquos-c10",
    "mn": "Aquos C10"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "essence-12",
+   "mn": "Essence 12"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "essence-11",
+   "mn": "Essence 11"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s6310",
+   "mn": "S6310"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "essence-30",
+   "mn": "Essence 30"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s6210",
+   "mn": "S6210"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "essence-21",
+   "mn": "Essence 21"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "omnitab-1",
+   "mn": "Omnitab 1"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s8320",
+   "mn": "S8320"
+  },
+  {
+   "b": "philips",
+   "bn": "Philips",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t7305",
+   "mn": "T7305"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-1b",
+   "mn": "IN 1B"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-2b",
+   "mn": "IN 2B"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-note-2",
+   "mn": "IN Note 2"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-2c",
+   "mn": "IN 2C"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "canvas-infinity",
+   "mn": "Canvas Infinity"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "kicka-6",
+   "mn": "Kicka 6"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinity-n12",
+   "mn": "Infinity N12"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-note-1",
+   "mn": "IN Note 1"
+  },
+  {
+   "b": "micromax",
+   "bn": "Micromax",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "in-1",
+   "mn": "IN 1"
   }
  ],
  "routes": {
@@ -120595,6 +120739,186 @@
     }
    ],
    "routeOnly": true
+  },
+  "essence-12": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "essence-11": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s6310": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "essence-30": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s6210": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "essence-21": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "omnitab-1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s8320": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t7305": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-1b": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-2b": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-note-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-2c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "canvas-infinity": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "kicka-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinity-n12": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-note-1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "in-1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -138737,6 +139061,61 @@
   ],
   "h60-smart": [
    "hisense h60 smart"
+  ],
+  "essence-12": [
+   "S6210T"
+  ],
+  "essence-11": [
+   "S6211"
+  ],
+  "s6310": [
+   "S6310"
+  ],
+  "essence-30": [
+   "S6320T"
+  ],
+  "s6210": [
+   "S6210"
+  ],
+  "essence-21": [
+   "S6311"
+  ],
+  "omnitab-1": [
+   "T8010"
+  ],
+  "s8320": [
+   "S8320"
+  ],
+  "t7305": [
+   "T7305"
+  ],
+  "in-1b": [
+   "E6523",
+   "E7533"
+  ],
+  "in-2b": [
+   "IN_2B"
+  ],
+  "in-note-2": [
+   "E7446"
+  ],
+  "in-2c": [
+   "IN_2C"
+  ],
+  "canvas-infinity": [
+   "HS2"
+  ],
+  "kicka-6": [
+   "N4120"
+  ],
+  "infinity-n12": [
+   "N8301"
+  ],
+  "in-note-1": [
+   "IN_NOTE1"
+  ],
+  "in-1": [
+   "IN1"
   ]
  },
  "vsplit": {
@@ -243223,6 +243602,194 @@
      "frp": true,
      "modes": [
       "UNISOC"
+     ]
+    }
+   }
+  },
+  "essence-12": {
+   "S6210T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "essence-11": {
+   "S6211": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "s6310": {
+   "S6310": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "essence-30": {
+   "S6320T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "s6210": {
+   "S6210": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "essence-21": {
+   "S6311": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "omnitab-1": {
+   "T8010": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "s8320": {
+   "S8320": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "t7305": {
+   "T7305": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "in-1b": {
+   "E6523": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "E7533": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "in-2b": {
+   "IN_2B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "in-note-2": {
+   "E7446": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "in-2c": {
+   "IN_2C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "canvas-infinity": {
+   "HS2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "kicka-6": {
+   "N4120": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "infinity-n12": {
+   "N8301": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "in-note-1": {
+   "IN_NOTE1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "in-1": {
+   "IN1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    }
