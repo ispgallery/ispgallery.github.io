@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 540,
+   "models": 542,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36353,6 +36353,22 @@
    "sn": "Tab Series",
    "m": "galaxy-tab-s2-8-0-demo-unit",
    "mn": "Galaxy Tab S2 8.0 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-on7",
+   "mn": "Galaxy On7"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "f-series",
+   "sn": "F Series",
+   "m": "galaxy-f08",
+   "mn": "Galaxy F08"
   }
  ],
  "routes": {
@@ -36678,7 +36694,11 @@
     },
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
     }
    ]
   },
@@ -36697,7 +36717,12 @@
     },
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      3,
+      4
+     ],
+     "bit": 4
     }
    ]
   },
@@ -37126,6 +37151,10 @@
      "bits": [
       1
      ]
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -37479,6 +37508,10 @@
      "bits": [
       2
      ]
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39724,6 +39757,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -84651,9 +84688,10 @@
      "tool": "Chimera",
      "bits": [
       1,
-      2
+      2,
+      3
      ],
-     "bit": 2
+     "bit": 3
     }
    ],
    "routeOnly": true
@@ -85084,7 +85122,11 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
     }
    ],
    "routeOnly": true
@@ -86728,6 +86770,26 @@
    "alts": [
     {
      "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-on7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-f08": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / ODIN",
      "tool": "Chimera"
     }
    ],
@@ -88741,10 +88803,13 @@
    "LON-TL10"
   ],
   "huawei-mate-s": [
+   "CRR-CL00",
    "CRR-CL10",
+   "CRR-CL20",
    "CRR-CL20A",
    "CRR-J01",
    "CRR-L09",
+   "CRR-TL00",
    "CRR-TL10",
    "CRR-UL00",
    "CRR-UL10",
@@ -89099,8 +89164,13 @@
    "mna-al00"
   ],
   "huawei-p8": [
+   "GRA-CL00",
+   "GRA-CL10",
+   "GRA-L03",
    "GRA-L09",
+   "GRA-L13",
    "GRA-TL00",
+   "GRA-TL10",
    "GRA-UL00",
    "GRA-UL10"
   ],
@@ -91475,12 +91545,15 @@
   ],
   "huawei-p8-lite": [
    "503HW",
+   "ALE-L01",
    "ALE-L02",
+   "ALE-L03",
    "ALE-L21",
    "ALE-L22",
    "ALE-L23",
    "ALE-L32",
    "ALE-L34",
+   "ALE-L52",
    "ALE-L53",
    "ALE-L62",
    "ALE-TL00",
@@ -91808,13 +91881,20 @@
   "huawei-mate-8": [
    "NXT-AL01",
    "NXT-AL10",
+   "NXT-AL10A",
+   "NXT-AL10B",
+   "NXT-AL10C",
    "NXT-C00",
    "NXT-CL00",
+   "NXT-CL00A",
+   "NXT-CL00B",
    "NXT-DL00",
+   "NXT-DL00A",
+   "NXT-DL00B",
    "NXT-L09",
-   "NXT-L29",
-   "NXT-TL00",
-   "eH880"
+   "NXT-L09A",
+   "NXT-L09B",
+   "NXT-L29"
   ],
   "huawei-ascend-p7": [
    "P7-L05",
@@ -95502,6 +95582,7 @@
    "CHE-TL00",
    "CHE-TL00H",
    "CHE2-TL00H",
+   "Che2-TL00",
    "Che2-TL00M",
    "CherryPlus-L03",
    "CherryPlus-L11",
@@ -96202,7 +96283,21 @@
   ],
   "huawei-p8-lite": [
    {
+    "code": "ALE-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ALE-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L03",
     "frp": true,
     "modes": [
      "MODEM"
@@ -96238,6 +96333,13 @@
    },
    {
     "code": "ALE-L34",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L52",
     "frp": true,
     "modes": [
      "MODEM"
@@ -105806,7 +105908,23 @@
      "modes": []
     }
    },
+   "ALE-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ALE-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L03": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -105847,6 +105965,14 @@
     }
    },
    "ALE-L34": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L52": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -110406,6 +110532,30 @@
    }
   },
   "huawei-p8": {
+   "GRA-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "GRA-CL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "GRA-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "GRA-L09": {
     "chimera": {
      "frp": true,
@@ -110414,7 +110564,23 @@
      ]
     }
    },
+   "GRA-L13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "GRA-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "GRA-TL10": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -111825,6 +111991,30 @@
      ]
     }
    },
+   "NXT-AL10A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-AL10B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-AL10C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "NXT-C00": {
     "chimera": {
      "frp": true,
@@ -111841,7 +112031,39 @@
      ]
     }
    },
+   "NXT-CL00A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-CL00B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "NXT-DL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-DL00A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-DL00B": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -111857,6 +112079,22 @@
      ]
     }
    },
+   "NXT-L09A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-L09B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "NXT-L29": {
     "chimera": {
      "frp": true,
@@ -111865,7 +112103,39 @@
      ]
     }
    },
+   "NXT-L29A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-L29B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "NXT-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-TL00A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NXT-TL00B": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -112463,7 +112733,23 @@
    }
   },
   "huawei-mate-s": {
+   "CRR-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CRR-CL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CRR-CL20": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -112488,6 +112774,14 @@
     }
    },
    "CRR-L09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CRR-TL00": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -137840,6 +138134,14 @@
     }
    },
    "CHE2-TL00H": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Che2-TL00": {
     "chimera": {
      "frp": true,
      "modes": [
