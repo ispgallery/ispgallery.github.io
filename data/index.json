@@ -180,7 +180,7 @@
    "id": "lenovo",
    "name": "Lenovo",
    "series": 5,
-   "models": 206,
+   "models": 214,
    "hasTool": true,
    "hasIsp": false
   },
@@ -196,7 +196,7 @@
    "id": "meizu",
    "name": "Meizu",
    "series": 2,
-   "models": 56,
+   "models": 63,
    "hasTool": true,
    "hasIsp": false
   },
@@ -50057,6 +50057,126 @@
    "sn": "All Models",
    "m": "tab-m8-3rd-gen",
    "mn": "Tab M8 3rd Gen"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "phab2-pro",
+   "mn": "Phab2 Pro"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "legion-y70",
+   "mn": "Legion Y70"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-p12-pro",
+   "mn": "Tab P12 Pro"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-k11-pro",
+   "mn": "Tab K11 Pro"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-m8-2nd-gen",
+   "mn": "Tab M8 2nd Gen"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p1",
+   "mn": "P1"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "k9",
+   "mn": "K9"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "legion-phone-duel-2",
+   "mn": "Legion Phone Duel 2"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u20",
+   "mn": "U20"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-9",
+   "mn": "Note 9"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-22",
+   "mn": "Note 22"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v8-pro",
+   "mn": "V8 Pro"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m2",
+   "mn": "M2"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m3e",
+   "mn": "M3E"
+  },
+  {
+   "b": "meizu",
+   "bn": "Meizu",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "15",
+   "mn": "15"
   }
  ],
  "routes": {
@@ -110200,7 +110320,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "UNISOC",
+     "mode": "MTK",
      "tool": "Chimera"
     }
    ],
@@ -110430,7 +110550,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "UNISOC",
+     "mode": "EDL",
      "tool": "Chimera"
     }
    ],
@@ -112740,7 +112860,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "MTK",
+     "mode": "EDL",
      "tool": "Chimera"
     }
    ],
@@ -118305,6 +118425,126 @@
     }
    ],
    "routeOnly": true
+  },
+  "phab2-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "legion-y70": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-p12-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-k11-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-m8-2nd-gen": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "k9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "legion-phone-duel-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "u20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v8-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m3e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "15": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -120213,7 +120453,8 @@
    "Z2121"
   ],
   "meizu-note-8": [
-   "M1822"
+   "M1822",
+   "NOTE8"
   ],
   "meizu-note-9": [
    "M1923"
@@ -132069,7 +132310,8 @@
    "GN8003",
    "M6",
    "_M6",
-   "m0030tt"
+   "m0030tt",
+   "m1711"
   ],
   "vivo-xi": [
    "VIVO XI"
@@ -133286,7 +133528,8 @@
    "KINGKONG X PRO"
   ],
   "note-9": [
-   "NOTE 9"
+   "NOTE 9",
+   "NOTE9"
   ],
   "j10": [
    "J10"
@@ -134140,6 +134383,7 @@
   ],
   "p1": [
    "P1",
+   "P1A42",
    "p1t"
   ],
   "p2": [
@@ -135287,6 +135531,7 @@
    "tb360zu"
   ],
   "tab-m8": [
+   "TB-8705X",
    "tb-8505f",
    "tb-8505fs",
    "tb-8505x",
@@ -135294,6 +135539,7 @@
   ],
   "tab-m10-hd": [
    "tb-x306f",
+   "tb-x306fa",
    "tb-x306xa",
    "tb-x505f"
   ],
@@ -135304,7 +135550,8 @@
   ],
   "tab-m10-plus": [
    "tb-x606f",
-   "tb-x606fa"
+   "tb-x606fa",
+   "tb-x606xa"
   ],
   "tab-m9": [
    "tb310fu",
@@ -135517,7 +135764,9 @@
   ],
   "tab-e10": [
    "X104F",
-   "X104L"
+   "X104F1",
+   "X104L",
+   "X104X"
   ],
   "tab-4-8-plus": [
    "TB-8704V"
@@ -135605,6 +135854,7 @@
    "tb301xu"
   ],
   "yoga-tab-3-8": [
+   "YT3-850L",
    "yt3-850f",
    "yt3-850m"
   ],
@@ -135735,16 +135985,20 @@
    "MBLU 21"
   ],
   "m5-note": [
-   "M5 NOTE"
+   "M5 NOTE",
+   "m1621"
   ],
   "m3-note": [
    "M3 NOTE",
-   "M3NOTE"
+   "M3NOTE",
+   "M681C",
+   "m91"
   ],
   "m6-note": [
    "M6NOTE"
   ],
   "m6t": [
+   "6T",
    "M6T"
   ],
   "pro-7": [
@@ -135755,7 +136009,8 @@
    "NOTE21"
   ],
   "x8": [
-   "X8"
+   "X8",
+   "m1852"
   ],
   "m1-e": [
    "M1 E"
@@ -135779,7 +136034,8 @@
    "MBLU 22 PRO"
   ],
   "m8": [
-   "M8"
+   "M8",
+   "m1813"
   ],
   "usa": [
    "M10"
@@ -135851,21 +136107,27 @@
    "PB1-770M"
   ],
   "tab-p10": [
-   "tb-x705f"
+   "X705F",
+   "X705L",
+   "tb-x705f",
+   "tb-x705l"
   ],
   "z5": [
    "JD2018"
   ],
   "tab4-8-rel": [
+   "TB-8604F",
    "TB-8X04F"
   ],
   "yoga-tab-13": [
    "yt-k606f"
   ],
   "tab-k11-plus": [
-   "tb352fu"
+   "tb352fu",
+   "tb352xu"
   ],
   "moto-tab": [
+   "TB-X704A",
    "X704A"
   ],
   "tab-m8-3rd-gen": [
@@ -135927,6 +136189,51 @@
   ],
   "e50i": [
    "E50I"
+  ],
+  "u20": [
+   "U20"
+  ],
+  "meizu-pro-7-plus": [
+   "PRO 7 PLUS"
+  ],
+  "v8-pro": [
+   "m1813"
+  ],
+  "m2": [
+   "m2555"
+  ],
+  "m3e": [
+   "ma02"
+  ],
+  "15": [
+   "my15"
+  ],
+  "lenovo-tab-v7": [
+   "PB-6505M"
+  ],
+  "phab2-pro": [
+   "PB2PRO"
+  ],
+  "legion-y70": [
+   "L71091"
+  ],
+  "tab-p12-pro": [
+   "tb-q706f"
+  ],
+  "tab-k11-pro": [
+   "TB-J607F"
+  ],
+  "tab-m8-2nd-gen": [
+   "tb-8705f"
+  ],
+  "k9": [
+   "l38043"
+  ],
+  "legion-phone-duel-2": [
+   "L70081"
+  ],
+  "lenovo-idea-tab-plus": [
+   "TB361FU"
   ]
  },
  "vsplit": {
@@ -151260,6 +151567,13 @@
     ]
    },
    {
+    "code": "m1711",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
     "code": "m0030tt",
     "frp": false,
     "modes": []
@@ -151797,6 +152111,16 @@
     ]
    }
   ],
+  "note-22": [
+   {
+    "code": "NOTE 22",
+    "frp": true,
+    "modes": [
+     "UNISOC",
+     "MTK"
+    ]
+   }
+  ],
   "power-5s": [
    {
     "code": "MP02",
@@ -151810,6 +152134,22 @@
     "frp": true,
     "modes": [
      "MTK"
+    ]
+   }
+  ],
+  "note-9": [
+   {
+    "code": "NOTE 9",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "NOTE9",
+    "frp": true,
+    "modes": [
+     "EDL"
     ]
    }
   ],
@@ -152040,6 +152380,13 @@
     ]
    },
    {
+    "code": "P1A42",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "p1t",
     "frp": true,
     "modes": [
@@ -152253,6 +152600,13 @@
     ]
    },
    {
+    "code": "tb-x306fa",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
     "code": "tb-x306xa",
     "frp": true,
     "modes": [
@@ -152351,6 +152705,62 @@
    },
    {
     "code": "L5503",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "m3-note": [
+   {
+    "code": "M3 NOTE",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "M3NOTE",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "m91",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "M681C",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "m6t": [
+   {
+    "code": "M6T",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "6T",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "moto-tab": [
+   {
+    "code": "X704A",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "TB-X704A",
     "frp": false,
     "modes": []
    }
@@ -223113,6 +223523,14 @@
      "frp": false,
      "modes": []
     }
+   },
+   "m1711": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "vivo-xi": {
@@ -227716,7 +228134,8 @@
     "chimera": {
      "frp": true,
      "modes": [
-      "UNISOC"
+      "UNISOC",
+      "MTK"
      ]
     }
    }
@@ -227934,10 +228353,12 @@
     "chimera": {
      "frp": true,
      "modes": [
-      "UNISOC"
+      "UNISOC",
+      "EDL"
      ]
     }
-   }
+   },
+   "NOTE9": {}
   },
   "j10": {
    "J10": {
@@ -230980,6 +231401,14 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   },
+   "P1A42": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
      ]
     }
    },
@@ -235192,6 +235621,14 @@
    }
   },
   "tab-m8": {
+   "TB-8705X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "tb-8505f": {
     "chimera": {
      "frp": true,
@@ -235227,6 +235664,14 @@
   },
   "tab-m10-hd": {
    "tb-x306f": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "tb-x306fa": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -235287,6 +235732,14 @@
     }
    },
    "tb-x606fa": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "tb-x606xa": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -236118,7 +236571,23 @@
      ]
     }
    },
+   "X104F1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "X104L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "X104X": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -236438,6 +236907,14 @@
    }
   },
   "yoga-tab-3-8": {
+   "YT3-850L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "yt3-850f": {
     "chimera": {
      "frp": true,
@@ -236948,6 +237425,14 @@
       "MTK"
      ]
     }
+   },
+   "m1621": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "m3-note": {
@@ -236959,7 +237444,21 @@
      ]
     }
    },
-   "M3NOTE": {}
+   "M3NOTE": {},
+   "M681C": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "m91": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
   },
   "m6-note": {
    "M6NOTE": {
@@ -236972,6 +237471,12 @@
    }
   },
   "m6t": {
+   "6T": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "M6T": {
     "chimera": {
      "frp": true,
@@ -237011,6 +237516,14 @@
   },
   "x8": {
    "X8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "m1852": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -237091,6 +237604,14 @@
   },
   "m8": {
    "M8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "m1813": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -237342,7 +237863,31 @@
    }
   },
   "tab-p10": {
+   "X705F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "X705L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "tb-x705f": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "tb-x705l": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -237362,6 +237907,14 @@
    }
   },
   "tab4-8-rel": {
+   "TB-8604F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "TB-8X04F": {
     "chimera": {
      "frp": true,
@@ -237389,9 +237942,23 @@
       "EDL"
      ]
     }
+   },
+   "tb352xu": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "moto-tab": {
+   "TB-X704A": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "X704A": {
     "chimera": {
      "frp": true,
@@ -237598,6 +238165,159 @@
      "modes": [
       "MTK"
      ]
+    }
+   }
+  },
+  "meizu-note-8": {
+   "M1822": {},
+   "NOTE8": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "u20": {
+   "U20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "meizu-pro-7-plus": {
+   "PRO 7 PLUS": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "v8-pro": {
+   "m1813": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m2": {
+   "m2555": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m3e": {
+   "ma02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "15": {
+   "my15": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "lenovo-tab-v7": {
+   "PB-6505M": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "phab2-pro": {
+   "PB2PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "legion-y70": {
+   "L71091": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "tab-p12-pro": {
+   "tb-q706f": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "tab-k11-pro": {
+   "TB-J607F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "tab-m8-2nd-gen": {
+   "tb-8705f": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "k9": {
+   "l38043": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "legion-phone-duel-2": {
+   "L70081": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "lenovo-idea-tab-plus": {
+   "TB361FU": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -238299,9 +239019,6 @@
   },
   "lenovo-zuk-z2-pro": {
    "Z2121": {}
-  },
-  "meizu-note-8": {
-   "M1822": {}
   },
   "meizu-note-9": {
    "M1923": {}
