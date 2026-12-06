@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 526,
+   "models": 530,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 362,
+   "models": 364,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36225,6 +36225,54 @@
    "sn": "Number Series",
    "m": "honor-4c",
    "mn": "Honor 4C"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s6-edge-demo-unit",
+   "mn": "Galaxy S6 Edge+ Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s10-ultra-wifi",
+   "mn": "Galaxy Tab S10 Ultra WiFi"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s12-plus-5g",
+   "mn": "Galaxy Tab S12 Plus 5G"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s12-plus-wi-fi",
+   "mn": "Galaxy Tab S12 Plus Wi-Fi"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "other-series",
+   "sn": "Other Series",
+   "m": "huawei-u9700l",
+   "mn": "Huawei U9700L"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "other-series",
+   "sn": "Other Series",
+   "m": "huawei-stream-s-302hw",
+   "mn": "Huawei Stream S 302HW"
   }
  ],
  "routes": {
@@ -37511,6 +37559,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -37526,6 +37578,10 @@
      "bits": [
       5
      ]
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70019,6 +70075,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -86364,6 +86424,66 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-s6-edge-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s10-ultra-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s12-plus-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s12-plus-wi-fi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-u9700l": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-stream-s-302hw": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -88767,6 +88887,10 @@
   "huawei-p9-lite": [
    "VNS-AL00",
    "VNS-DL00",
+   "VNS-L01",
+   "VNS-L02",
+   "VNS-L03",
+   "VNS-L11",
    "VNS-L21",
    "VNS-L22",
    "VNS-L22J",
@@ -91095,8 +91219,14 @@
    "503HW",
    "ALE-L02",
    "ALE-L21",
+   "ALE-L22",
    "ALE-L23",
+   "ALE-L32",
+   "ALE-L34",
+   "ALE-L53",
+   "ALE-L62",
    "ALE-TL00",
+   "ALE-UL00",
    "HWALE-Q"
   ],
   "huawei-mediapad-m3": [
@@ -91150,6 +91280,7 @@
    "JKM-TL00"
   ],
   "honor-5a": [
+   "CAM-L03E",
    "CAM-L22"
   ],
   "huawei-y3-2017": [
@@ -91754,7 +91885,8 @@
    "LYO-L21"
   ],
   "huawei-g-play-mini": [
-   "CHC-U01"
+   "CHC-U01",
+   "CHC-U23"
   ],
   "xiaomi-mi-max-prime": [
    "helium"
@@ -91818,6 +91950,10 @@
    "stg-al00"
   ],
   "huawei-p8-max": [
+   "DAV-701L",
+   "DAV-702L",
+   "DAV-703L",
+   "DAV-713L",
    "P8max"
   ],
   "huawei-p40-lite-e": [
@@ -95182,10 +95318,17 @@
    "G730-U00"
   ],
   "honor-4c": [
+   "CHM-TL00",
    "CHM-TL10",
    "CHM-TL10H",
    "CHM-UL00",
    "CHM-UL10"
+  ],
+  "huawei-u9700l": [
+   "U9700L"
+  ],
+  "huawei-stream-s-302hw": [
+   "P6S-L04"
   ]
  },
  "vsplit": {
@@ -95798,6 +95941,13 @@
     ]
    },
    {
+    "code": "ALE-L22",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ALE-L23",
     "frp": true,
     "modes": [
@@ -95805,7 +95955,42 @@
     ]
    },
    {
+    "code": "ALE-L32",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L34",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L53",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L62",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ALE-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-UL00",
     "frp": true,
     "modes": [
      "MODEM"
@@ -104801,6 +104986,38 @@
      ]
     }
    },
+   "VNS-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "VNS-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "VNS-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "VNS-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "VNS-L21": {
     "chimera": {
      "frp": true,
@@ -105175,6 +105392,14 @@
      ]
     }
    },
+   "ALE-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ALE-L23": {
     "chimera": {
      "frp": true,
@@ -105183,7 +105408,47 @@
      ]
     }
    },
+   "ALE-L32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L34": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L53": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L62": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ALE-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-UL00": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -105910,6 +106175,14 @@
    }
   },
   "honor-5a": {
+   "CAM-L03E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CAM-L22": {
     "chimera": {
      "frp": true,
@@ -115845,6 +116118,14 @@
       "MODEM"
      ]
     }
+   },
+   "CHC-U23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "huawei-nova-7i": {
@@ -117149,6 +117430,38 @@
    }
   },
   "huawei-p8-max": {
+   "DAV-701L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "DAV-702L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "DAV-703L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "DAV-713L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "P8max": {
     "chimera": {
      "frp": true,
@@ -137550,6 +137863,14 @@
    }
   },
   "honor-4c": {
+   "CHM-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CHM-TL10": {
     "chimera": {
      "frp": true,
@@ -137575,6 +137896,26 @@
     }
    },
    "CHM-UL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-u9700l": {
+   "U9700L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-stream-s-302hw": {
+   "P6S-L04": {
     "chimera": {
      "frp": true,
      "modes": [
