@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 554,
+   "models": 563,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36577,6 +36577,78 @@
    "sn": "A Series",
    "m": "galaxy-a70-demo-unit",
    "mn": "Galaxy A70 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a7-2016-duos",
+   "mn": "Galaxy A7 2016 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "galaxy-z-trifold",
+   "mn": "Galaxy Z TriFold"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-e5",
+   "mn": "Galaxy E5"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j5-2016-duos",
+   "mn": "Galaxy J5 2016 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-active-neo",
+   "mn": "Galaxy Active Neo"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s2-9-7-demo-unit",
+   "mn": "Galaxy Tab S2 9.7 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-active5-pro-wifi",
+   "mn": "Galaxy Tab Active5 Pro WiFi"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a80-2019-demo-unit",
+   "mn": "Galaxy A80 2019 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a71-demo-unit",
+   "mn": "Galaxy A71 Demo Unit"
   }
  ],
  "routes": {
@@ -49124,7 +49196,11 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      2
+     ],
+     "bit": 2
     },
     {
      "mode": "Download Mode",
@@ -85222,9 +85298,10 @@
      "tool": "Chimera",
      "bits": [
       1,
-      2
+      2,
+      6
      ],
-     "bit": 2
+     "bit": 6
     }
    ],
    "routeOnly": true
@@ -85412,7 +85489,11 @@
    "alts": [
     {
      "mode": "ODIN",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
     }
    ],
    "routeOnly": true
@@ -86678,9 +86759,10 @@
      "mode": "ODIN",
      "tool": "Chimera",
      "bits": [
-      1
+      1,
+      2
      ],
-     "bit": 1
+     "bit": 2
     }
    ],
    "routeOnly": true
@@ -87449,6 +87531,104 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-a7-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-z-trifold": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-e5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j5-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-active-neo": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s2-9-7-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-active5-pro-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a80-2019-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a71-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -87532,8 +87712,11 @@
    "H30-L01",
    "H30-L01M",
    "H30-L02",
+   "H30-T00",
    "H30-T10",
    "H30-U10",
+   "Hol-T00",
+   "Hol-U10",
    "Hol-U19"
   ],
   "honor-50-lite": [
@@ -93332,6 +93515,7 @@
   ],
   "huawei-enjoy-5s": [
    "TAG-AL00",
+   "TAG-CL00",
    "TAG-TL00"
   ],
   "huawei-mediapad-m2-8-0": [
@@ -94994,6 +95178,7 @@
    "G610-T00",
    "G610-T11",
    "G610-U00",
+   "G610-U15",
    "G610-U20"
   ],
   "huawei-y5-2017-maya": [
@@ -96384,7 +96569,10 @@
   ],
   "huawei-ascend-g730": [
    "G730-T00",
-   "G730-U00"
+   "G730-U00",
+   "G730-U10",
+   "G730-U251",
+   "G730-U27"
   ],
   "honor-4c": [
    "CHM-TL00",
@@ -96469,6 +96657,7 @@
    "Y330-U05"
   ],
   "huawei-enjoy-5": [
+   "TIT-CL00",
    "TIT-CL10"
   ],
   "huawei-enjoy5": [
@@ -96482,6 +96671,9 @@
   ],
   "huawei-enjoy-6": [
    "NCE-TL10"
+  ],
+  "huawei-ascend-g6": [
+   "G6-T00"
   ]
  },
  "vsplit": {
@@ -99484,7 +99676,22 @@
     ]
    },
    {
+    "code": "H30-T00",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "H30-U10",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Hol-T00",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Hol-U10",
     "frp": false,
     "modes": []
    },
@@ -100043,6 +100250,11 @@
     "modes": [
      "MODEM"
     ]
+   },
+   {
+    "code": "TAG-CL00",
+    "frp": false,
+    "modes": []
    },
    {
     "code": "TAG-TL00",
@@ -101886,6 +102098,11 @@
     "modes": []
    },
    {
+    "code": "G610-U15",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "G610-U20",
     "frp": false,
     "modes": []
@@ -102449,6 +102666,37 @@
     ]
    }
   ],
+  "huawei-ascend-g730": [
+   {
+    "code": "G730-T00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G730-U00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G730-U10",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "G730-U251",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "G730-U27",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-s26-ultra": [
    {
     "code": "SM-S948U",
@@ -102459,6 +102707,21 @@
    },
    {
     "code": "SM-S948B",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-enjoy-5": [
+   {
+    "code": "TIT-CL10",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "MTK"
+    ]
+   },
+   {
+    "code": "TIT-CL00",
     "frp": false,
     "modes": []
    }
@@ -120057,6 +120320,12 @@
      ]
     }
    },
+   "H30-T00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "H30-T10": {
     "chimera": {
      "frp": true,
@@ -120066,6 +120335,18 @@
     }
    },
    "H30-U10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Hol-T00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Hol-U10": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -122750,6 +123031,12 @@
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "TAG-CL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "TAG-TL00": {
@@ -132306,6 +132593,12 @@
      "modes": []
     }
    },
+   "G610-U15": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "G610-U20": {
     "chimera": {
      "frp": false,
@@ -140987,6 +141280,24 @@
       "MODEM"
      ]
     }
+   },
+   "G730-U10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "G730-U251": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "G730-U27": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "honor-4c": {
@@ -141432,6 +141743,12 @@
    }
   },
   "huawei-enjoy-5": {
+   "TIT-CL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "TIT-CL10": {
     "chimera": {
      "frp": true,
@@ -141525,6 +141842,14 @@
   },
   "huawei-enjoy-6": {
    "NCE-TL10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "huawei-ascend-g6": {
+   "G6-T00": {
     "chimera": {
      "frp": false,
      "modes": []
