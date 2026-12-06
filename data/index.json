@@ -34331,6 +34331,10 @@
     {
      "mode": "EDL / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -52595,6 +52599,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -53975,6 +53983,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54055,6 +54067,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54235,6 +54251,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54305,6 +54325,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54465,6 +54489,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54805,6 +54833,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54845,6 +54877,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -55125,6 +55161,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -55225,6 +55265,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -55605,6 +55649,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -55685,6 +55733,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -55945,6 +55997,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -56745,6 +56801,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -56755,6 +56815,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -56765,6 +56829,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -57165,6 +57233,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -57545,6 +57617,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -57715,6 +57791,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58015,6 +58095,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58025,6 +58109,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58245,6 +58333,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58275,6 +58367,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58375,6 +58471,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58595,6 +58695,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58635,6 +58739,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58705,6 +58813,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58715,6 +58827,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58805,6 +58921,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58815,6 +58935,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -58905,6 +59029,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -59015,6 +59143,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -59035,6 +59167,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -59055,6 +59191,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -59095,6 +59235,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -60345,6 +60489,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -64345,6 +64493,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -65625,6 +65777,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ]
   },
