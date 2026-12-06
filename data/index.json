@@ -58914,7 +58914,14 @@
     },
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "bit": 4
     }
    ]
   },
@@ -75059,7 +75066,16 @@
     },
     {
      "mode": "Modem / EDL",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "bit": 6
     }
    ]
   },
@@ -143733,6 +143749,19 @@
    "SM-J500G",
    "SM-J500H"
   ],
+  "galaxy-s26-plus": [
+   "SC-52G",
+   "SCG38",
+   "SM-S9470",
+   "SM-S947B",
+   "SM-S947C",
+   "SM-S947N",
+   "SM-S947Q",
+   "SM-S947U",
+   "SM-S947U1",
+   "SM-S947W",
+   "SM-S947Z"
+  ],
   "galaxy-j5-2016": [
    "SM-J510F",
    "SM-J510FN",
@@ -145052,6 +145081,9 @@
   ],
   "galaxy-m17-5g": [
    "SM-M176B"
+  ],
+  "galaxy-tab-s9": [
+   "SM-X710"
   ],
   "galaxy-tab-s7-fe-5g": [
    "SM-T736B",
@@ -165230,6 +165262,65 @@
    },
    {
     "code": "PLT120",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-s26-plus": [
+   {
+    "code": "SM-S947U",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SC-52G",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SCG38",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S9470",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947B",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947C",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947N",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947Q",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947U1",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947W",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-S947Z",
     "frp": false,
     "modes": []
    }
@@ -221225,6 +221316,82 @@
     }
    }
   },
+  "galaxy-s26-plus": {
+   "SC-52G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SCG38": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S9470": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947B": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947C": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947N": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947Q": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "SM-S947U1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947W": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-S947Z": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
   "galaxy-j5-2016": {
    "SM-J510F": {
     "chimera": {
@@ -230790,6 +230957,25 @@
      "mode": "Download Mode",
      "patch": "2026-07-05",
      "bit": 1
+    }
+   }
+  },
+  "galaxy-tab-s9": {
+   "SM-X710": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
     }
    }
   },
