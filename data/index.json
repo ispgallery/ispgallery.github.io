@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 376,
+   "models": 379,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 291,
+   "models": 313,
    "hasTool": true,
    "hasIsp": false
   },
@@ -20,7 +20,7 @@
    "id": "honor",
    "name": "Honor",
    "series": 9,
-   "models": 158,
+   "models": 164,
    "hasTool": true,
    "hasIsp": false
   },
@@ -28,7 +28,7 @@
    "id": "vivo",
    "name": "Vivo",
    "series": 11,
-   "models": 325,
+   "models": 358,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36,7 +36,7 @@
    "id": "oppo",
    "name": "Oppo",
    "series": 7,
-   "models": 311,
+   "models": 328,
    "hasTool": true,
    "hasIsp": false
   },
@@ -44,7 +44,7 @@
    "id": "realme",
    "name": "Realme",
    "series": 9,
-   "models": 219,
+   "models": 220,
    "hasTool": true,
    "hasIsp": false
   },
@@ -76,7 +76,7 @@
    "id": "infinix",
    "name": "Infinix",
    "series": 4,
-   "models": 133,
+   "models": 156,
    "hasTool": true,
    "hasIsp": false
   },
@@ -108,7 +108,7 @@
    "id": "oneplus",
    "name": "OnePlus",
    "series": 3,
-   "models": 68,
+   "models": 75,
    "hasTool": true,
    "hasIsp": false
   },
@@ -32369,6 +32369,902 @@
    "sn": "Note Series",
    "m": "redmi-note-9",
    "mn": "Redmi Note 9"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j2-core-2020",
+   "mn": "Galaxy J2 Core 2020"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "m-series",
+   "sn": "M Series",
+   "m": "galaxy-m30s",
+   "mn": "Galaxy M30s"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-m5-8-4",
+   "mn": "Huawei MediaPad M5 8.4"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-60s",
+   "mn": "Huawei Enjoy 60S"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-5s",
+   "mn": "Huawei Enjoy 5S"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-m2-8-0",
+   "mn": "Huawei MediaPad M2 8.0"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y560-l03",
+   "mn": "Huawei Y560-L03"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "ascend-series",
+   "sn": "Ascend Series",
+   "m": "huawei-ascend-p6",
+   "mn": "Huawei Ascend P6"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "g-series",
+   "sn": "G Series",
+   "m": "huawei-g10",
+   "mn": "Huawei G10"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "mate-series",
+   "sn": "Mate Series",
+   "m": "huawei-mate-7",
+   "mn": "Huawei Mate 7"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-30-youth",
+   "mn": "Honor 30 Youth"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-t5-wifi",
+   "mn": "Huawei MediaPad T5 WiFi"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y6-2018-dual",
+   "mn": "Huawei Y6 2018 Dual"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-6c-pro-dual",
+   "mn": "Honor 6C Pro Dual"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y3ii",
+   "mn": "Huawei Y3II"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-6-dual-sim",
+   "mn": "Huawei Enjoy 6 DUAL SIM"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-t2-10-0-pro-4g",
+   "mn": "Huawei MediaPad T2 10.0 Pro 4g"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-m6-8-4",
+   "mn": "Huawei MediaPad M6 8.4"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-note-8",
+   "mn": "Honor NOTE 8"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y6-elite",
+   "mn": "Huawei Y6 Elite"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y5ii",
+   "mn": "Huawei Y5II"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "g-series",
+   "sn": "G Series",
+   "m": "huawei-g-play",
+   "mn": "Huawei G Play"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-6-plus",
+   "mn": "Honor 6 Plus"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-m2-8-0-premium-edition-wifi",
+   "mn": "Huawei MediaPad M2 8.0 Premium Edition WiFi"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "p-series",
+   "sn": "P Series",
+   "m": "huawei-p40-pro-plus-5g",
+   "mn": "Huawei P40 Pro Plus 5G"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "g-series",
+   "sn": "G Series",
+   "m": "huawei-g-power",
+   "mn": "Huawei G Power"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-8s-2019",
+   "mn": "Honor 8S (2019)"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "mate-series",
+   "sn": "Mate Series",
+   "m": "huawei-ascend-mate",
+   "mn": "Huawei Ascend Mate"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "t-series",
+   "sn": "T Series",
+   "m": "vivo-t3-ultra",
+   "mn": "Vivo T3 Ultra"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "iqoo-series",
+   "sn": "iQOO Series",
+   "m": "vivo-iqoo-neo-7",
+   "mn": "iQOO Neo 7"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "vivo-s18-pro",
+   "mn": "Vivo S18 Pro"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "vivo-s17e",
+   "mn": "Vivo S17e"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y76-5g",
+   "mn": "Vivo Y76 5G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "x-series",
+   "sn": "X Series",
+   "m": "vivo-x90-pro",
+   "mn": "Vivo X90 Pro"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y100",
+   "mn": "Vivo Y100"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "v-series",
+   "sn": "V Series",
+   "m": "vivo-v5s",
+   "mn": "Vivo V5s"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y71i",
+   "mn": "Vivo Y71i"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-b2017g",
+   "mn": "Vivo B2017G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "vivo-s18e",
+   "mn": "Vivo S18e"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "t-series",
+   "sn": "T Series",
+   "m": "vivo-t3-lite-5g",
+   "mn": "Vivo T3 Lite 5G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "v-series",
+   "sn": "V Series",
+   "m": "vivo-v11i",
+   "mn": "Vivo V11i"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "vivo-s17t",
+   "mn": "Vivo S17t"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-stc-2020",
+   "mn": "Stc_2020"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "v-series",
+   "sn": "V Series",
+   "m": "vivo-v3max-a",
+   "mn": "V3Max A"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y83a",
+   "mn": "Y83a"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y53t",
+   "mn": "Y53t"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y7s",
+   "mn": "Y7s"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "vivo-s12-5g",
+   "mn": "S12 5G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "v-series",
+   "sn": "V Series",
+   "m": "vivo-v5-lite",
+   "mn": "V5 Lite"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "x-series",
+   "sn": "X Series",
+   "m": "vivo-x9-plus",
+   "mn": "X9 Plus"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y36s",
+   "mn": "Y36s"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-pd2057",
+   "mn": "Pd2057"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "iqoo-series",
+   "sn": "iQOO Series",
+   "m": "vivo-iqoo-z7-5g",
+   "mn": "iQOO Z7 5G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y35m",
+   "mn": "Y35m+"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-a55-5g",
+   "mn": "A55 5G"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "x-series",
+   "sn": "X Series",
+   "m": "vivo-x6s",
+   "mn": "X6S"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "vivo-z1",
+   "mn": "Z1"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "v-series",
+   "sn": "V Series",
+   "m": "vivo-v2050",
+   "mn": "V2050"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-y5s",
+   "mn": "Y5S"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "vivo-z3is",
+   "mn": "Z3is"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "vivo-pd1806",
+   "mn": "Pd1806"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a32",
+   "mn": "Oppo A32"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a2x",
+   "mn": "Oppo A2x"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a59s",
+   "mn": "Oppo A59s"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "find-series",
+   "sn": "Find Series",
+   "m": "oppo-find-x7",
+   "mn": "Oppo Find X7"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "reno-series",
+   "sn": "Reno Series",
+   "m": "oppo-reno-11-5g",
+   "mn": "Oppo Reno 11 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a83js",
+   "mn": "Oppo A83JS"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "r-series",
+   "sn": "R Series",
+   "m": "oppo-r9plustma",
+   "mn": "Oppo R9plustma"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a59m",
+   "mn": "Oppo A59M"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-2",
+   "mn": "Realme 2"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a1x-5g",
+   "mn": "Oppo A1x 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a58x-5g",
+   "mn": "Oppo A58x 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a11",
+   "mn": "Oppo A11"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a36-2022-standard-edition-dual-sim-td-lte-cn-128gb",
+   "mn": "Oppo A36 2022 Standard Edition Dual Sim Td-Lte Cn 128gb"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-opg02-jp-kdi",
+   "mn": "Oppo Opg02_Jp_Kdi"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "reno-series",
+   "sn": "Reno Series",
+   "m": "oppo-reno-3",
+   "mn": "Oppo Reno 3"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "f-series",
+   "sn": "F Series",
+   "m": "oppo-f3",
+   "mn": "Oppo F3"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "reno-series",
+   "sn": "Reno Series",
+   "m": "oppo-reno-4",
+   "mn": "Oppo Reno 4"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "oppo-a7-ax7",
+   "mn": "Oppo A7 AX7"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "nord-series",
+   "sn": "Nord Series",
+   "m": "oneplus-nord-n100",
+   "mn": "OnePlus Nord N100"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-ace-2",
+   "mn": "OnePlus Ace 2"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-7-pro",
+   "mn": "OnePlus 7 Pro"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "nord-series",
+   "sn": "Nord Series",
+   "m": "oneplus-nord-ce4-lite-5g",
+   "mn": "OnePlus Nord CE4 Lite 5G"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "nord-series",
+   "sn": "Nord Series",
+   "m": "oneplus-nord-5",
+   "mn": "OnePlus Nord 5"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "oneplus-10t",
+   "mn": "OnePlus 10T"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-ace-pro-5g",
+   "mn": "OnePlus Ace Pro 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-10-lite",
+   "mn": "Infinix Hot 10 Lite"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-s11-plus",
+   "mn": "Infinix S11 Plus"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart-hd-2021",
+   "mn": "Infinix Smart HD 2021"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart-4c",
+   "mn": "Infinix Smart 4C"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart-20-hd",
+   "mn": "Infinix Smart 20 HD"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-12",
+   "mn": "Infinix Hot 12"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-30-play",
+   "mn": "Infinix Hot 30 Play"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "infinix-note-7-lite",
+   "mn": "Infinix Note 7 Lite"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart3-plus",
+   "mn": "Infinix Smart3 Plus"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-zero-x-neo",
+   "mn": "Infinix Zero X Neo"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-12-pro",
+   "mn": "Infinix Hot 12 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart-10-hd",
+   "mn": "Infinix Smart 10 Hd"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "infinix-note-12-2023",
+   "mn": "Infinix Note 12 (2023)"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-zero-20",
+   "mn": "Infinix Zero 20"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "infinix-note-40x-5g",
+   "mn": "Infinix Note 40X 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "smart-series",
+   "sn": "Smart Series",
+   "m": "infinix-smart-10-plus",
+   "mn": "Infinix Smart 10 Plus"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-magnum",
+   "mn": "Infinix Magnum"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-20s",
+   "mn": "Infinix Hot 20S"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-zero-ultra",
+   "mn": "Infinix Zero Ultra"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-60-5g",
+   "mn": "Infinix Hot 60 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "infinix-note-12i-2022",
+   "mn": "Infinix Note 12i 2022"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "hot-series",
+   "sn": "Hot Series",
+   "m": "infinix-hot-10s-nfc",
+   "mn": "Infinix Hot 10s NFC"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j3-2017",
+   "mn": "Galaxy J3 2017"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-x2",
+   "mn": "Huawei MediaPad X2"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-8-youth-edition",
+   "mn": "Honor 8 Youth Edition"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-zero-5g-2023",
+   "mn": "Infinix ZERO 5G (2023)"
   }
  ],
  "routes": {
@@ -32679,6 +33575,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -32899,7 +33799,25 @@
     },
     {
      "mode": "Modem / EUB",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17
+     ],
+     "bit": 17
     }
    ]
   },
@@ -32936,6 +33854,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL / Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33249,6 +34171,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33263,6 +34189,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33273,6 +34203,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-09-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33453,6 +34387,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33467,6 +34405,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33492,6 +34434,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33536,6 +34482,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33551,6 +34501,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33584,6 +34538,10 @@
      "mode": "Temp Root",
      "tool": "TSM PRO",
      "patch": "2026-10-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -33649,6 +34607,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -34118,6 +35080,10 @@
      "mode": "Temp Root",
      "tool": "TSM PRO",
      "patch": "2026-04-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -34499,6 +35465,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK / EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -35726,6 +36696,10 @@
      "bits": [
       8
      ]
+    },
+    {
+     "mode": "ODIN / MTK / Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -36068,6 +37042,10 @@
      "bits": [
       10
      ]
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -36097,6 +37075,10 @@
       14
      ],
      "bit": 14
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -36125,6 +37107,17 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem / ODIN / MTK",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "bit": 4
     }
    ]
   },
@@ -36579,8 +37572,9 @@
     {
      "mode": "ODIN / Modem / EUB",
      "tool": "Chimera",
-     "bit": 24,
+     "bit": 25,
      "bits": [
+      0,
       1,
       2,
       3,
@@ -36604,7 +37598,8 @@
       21,
       22,
       23,
-      24
+      24,
+      25
      ]
     },
     {
@@ -36689,6 +37684,35 @@
       12,
       23
      ]
+    },
+    {
+     "mode": "ODIN / Modem / EUB",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "bit": 24
     }
    ]
   },
@@ -36861,6 +37885,31 @@
       5,
       9
      ]
+    },
+    {
+     "mode": "ODIN / Modem / EUB",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "bit": 19
     }
    ]
   },
@@ -37062,6 +38111,32 @@
      "bits": [
       10
      ]
+    },
+    {
+     "mode": "EDL / Modem",
+     "tool": "Chimera",
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "bit": 18
     }
    ]
   },
@@ -37132,6 +38207,25 @@
       8,
       10
      ]
+    },
+    {
+     "mode": "EDL / Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "bit": 12
     }
    ]
   },
@@ -37550,6 +38644,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -37650,6 +38748,10 @@
     {
      "mode": "Fastboot",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38187,6 +39289,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38244,6 +39350,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38253,6 +39363,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38267,6 +39381,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2023-08-01"
+    },
+    {
+     "mode": "UNISOC / MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38276,6 +39394,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38285,6 +39407,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38299,6 +39425,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2025-05-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39253,6 +40383,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39262,6 +40396,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39271,6 +40409,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39280,6 +40422,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39298,6 +40444,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39307,6 +40457,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39316,6 +40470,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39325,6 +40483,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39334,6 +40496,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39361,6 +40527,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39370,6 +40540,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39384,6 +40558,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2025-03-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39398,6 +40576,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-02-05"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39407,6 +40589,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39421,6 +40607,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2024-02-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39444,6 +40634,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-02-05"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39453,6 +40647,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39471,6 +40669,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39484,6 +40686,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39520,6 +40726,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39534,6 +40744,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-04-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -39557,6 +40771,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-04-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40854,6 +42072,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40863,6 +42085,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40894,6 +42120,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40921,6 +42151,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40930,6 +42164,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -40957,6 +42195,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -41143,6 +42385,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -41152,6 +42398,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -41502,6 +42752,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -41577,6 +42831,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -42670,6 +43928,10 @@
     {
      "mode": "Fastboot",
      "tool": "DC-Unlocker"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -43572,6 +44834,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-10-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -43894,6 +45160,10 @@
     {
      "mode": "EDL",
      "tool": "UMT QcFire"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -44140,7 +45410,20 @@
    "alts": [
     {
      "mode": "EUB / ODIN / Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "bit": 12
     },
     {
      "mode": "EDL",
@@ -44183,7 +45466,17 @@
    "alts": [
     {
      "mode": "EUB / Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "bit": 7
     }
    ]
   },
@@ -45693,7 +46986,23 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "bit": 14
     }
    ]
   },
@@ -46616,6 +47925,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2024-06-01"
+    },
+    {
+     "mode": "ODIN / MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46919,6 +48232,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46928,6 +48245,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46955,6 +48276,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46978,6 +48303,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-03-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46996,6 +48325,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47239,6 +48572,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47248,6 +48585,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47257,6 +48598,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47271,6 +48616,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2024-06-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47284,6 +48633,10 @@
     {
      "mode": "Meta",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47393,6 +48746,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -50568,6 +51925,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51148,6 +52509,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51158,6 +52523,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51168,6 +52537,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51178,6 +52551,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC / MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51188,6 +52565,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51198,6 +52579,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51208,6 +52593,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51228,6 +52617,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51238,6 +52631,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51258,6 +52655,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51268,6 +52669,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51278,6 +52683,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51373,6 +52782,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2025-10-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51388,6 +52801,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2025-08-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51403,6 +52820,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-08-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51418,6 +52839,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-01-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51443,6 +52868,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-03-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51463,6 +52892,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51483,6 +52916,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51493,6 +52930,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51513,6 +52954,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51523,6 +52968,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51533,6 +52982,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51553,6 +53006,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51563,6 +53020,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51573,6 +53034,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51583,6 +53048,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51603,6 +53072,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51613,6 +53086,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51643,6 +53120,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51663,6 +53144,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51683,6 +53168,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51693,6 +53182,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51703,6 +53196,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51718,6 +53215,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-01-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51728,6 +53229,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51748,6 +53253,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51758,6 +53267,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51768,6 +53281,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51778,6 +53295,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51788,6 +53309,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51798,6 +53323,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51808,6 +53337,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51818,6 +53351,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51828,6 +53365,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51853,6 +53394,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51873,6 +53418,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51883,6 +53432,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51903,6 +53456,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51913,6 +53470,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51923,6 +53484,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51943,6 +53508,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK / UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51953,6 +53522,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51963,6 +53536,10 @@
     {
      "mode": null,
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51978,6 +53555,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2024-12-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51988,6 +53569,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52003,6 +53588,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2025-10-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52033,6 +53622,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52043,6 +53636,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52053,6 +53650,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52063,6 +53664,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52083,6 +53688,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52103,6 +53712,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52113,6 +53726,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52123,6 +53740,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -52143,6 +53764,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56864,6 +58489,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56879,6 +58508,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-10-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56894,6 +58527,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-10-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56904,6 +58541,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56914,6 +58555,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56924,6 +58569,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56934,6 +58583,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56944,6 +58597,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56954,6 +58611,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56964,6 +58625,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56974,6 +58639,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56984,6 +58653,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -56998,6 +58671,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57008,6 +58685,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57028,6 +58709,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57038,6 +58723,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57048,6 +58737,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57058,6 +58751,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57068,6 +58765,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57078,6 +58779,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57088,6 +58793,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57098,6 +58807,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57138,6 +58851,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57148,6 +58865,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57163,6 +58884,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-02-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57178,6 +58903,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-11-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57203,6 +58932,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-11-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57228,6 +58961,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-03-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57243,6 +58980,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2024-04-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57253,6 +58994,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57268,6 +59013,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-01-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57278,6 +59027,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57288,6 +59041,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57348,6 +59105,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57378,6 +59139,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57458,6 +59223,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57488,6 +59257,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57502,6 +59275,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57516,6 +59293,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57526,6 +59307,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57600,6 +59385,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57610,6 +59399,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57684,6 +59477,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57694,6 +59491,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57764,6 +59565,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57774,6 +59579,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57784,6 +59593,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57926,6 +59739,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57936,6 +59753,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57970,6 +59791,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -57990,6 +59815,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58119,6 +59948,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58139,6 +59972,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK / EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58169,6 +60006,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58179,6 +60020,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58203,6 +60048,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58223,6 +60072,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58322,6 +60175,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58332,6 +60189,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58342,6 +60203,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58362,6 +60227,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58382,6 +60251,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58422,6 +60295,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58600,6 +60477,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58804,6 +60685,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL / MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -58814,6 +60699,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59003,6 +60892,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59153,6 +61046,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59163,6 +61060,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59223,6 +61124,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59258,6 +61163,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2024-05-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59342,6 +61251,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59352,6 +61265,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59436,6 +61353,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -59501,6 +61422,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2025-05-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66080,6 +68005,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66260,6 +68189,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66294,6 +68227,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66304,6 +68241,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66404,6 +68345,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66464,6 +68409,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66494,6 +68443,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66514,6 +68467,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66544,6 +68501,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66578,6 +68539,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66763,6 +68728,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66803,6 +68772,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66823,6 +68796,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66918,6 +68895,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2021-04-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66958,6 +68939,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -67008,6 +68993,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70374,6 +72363,10 @@
      "bits": [
       6
      ]
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70604,6 +72597,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2024-01-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70626,6 +72623,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-09-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70681,6 +72682,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2025-01-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70692,6 +72697,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-07-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70736,6 +72745,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-02-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70769,6 +72782,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-08-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -70780,6 +72797,10 @@
      "mode": "Meta",
      "tool": "TSM PRO",
      "patch": "2026-08-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71032,6 +73053,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-12-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71043,6 +73068,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2021-10-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71054,6 +73083,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-06-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71076,6 +73109,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2022-09-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71152,6 +73189,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71163,6 +73204,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-09-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71465,6 +73510,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2023-03-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71475,6 +73524,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71716,6 +73769,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-03-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71798,6 +73855,10 @@
      "tool": "TSM PRO",
      "patch": "2024-06-01",
      "bit": 8
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71809,6 +73870,10 @@
      "mode": null,
      "tool": "TSM PRO",
      "patch": "2025-07-01"
+    },
+    {
+     "mode": "EUB / Modem",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -71903,6 +73968,1351 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j2-core-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a7-2018": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EUB / Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "galaxy-m30s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EUB / Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-m5-8-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-60s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-5s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-m2-8-0": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-p-smart-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-nova-3i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-matepad-se-10-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-y560-l03": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-p6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-7x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-g10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mate-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-30-youth": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-t5-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-y6-2018-dual": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-6c-pro-dual": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-y3ii": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-6-dual-sim": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-t2-10-0-pro-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-mediapad-m6-8-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-note-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-y6-elite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-y5ii": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-g-play": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-6-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-m2-8-0-premium-edition-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-p40-pro-plus-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-g-power": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-8s-2019": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-mate": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-t3-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-iqoo-neo-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-s18-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-s17e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y76-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-x90-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y100": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v5s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y71i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-b2017g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-s18e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-t3-lite-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v11i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-s17t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-stc-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v3max-a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y83a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y53t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y7s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-s12-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y31a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "vivo-v5-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-x9-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y36s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-pd2057": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v21e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "vivo-iqoo-z7-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y35m": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-a55-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-x6s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-z1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v2050": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y5s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-z3is": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-pd1806": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a57": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oppo-a32": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a2x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a37": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oppo-a59s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a77": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oppo-find-x7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno-11-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a83js": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-r9plustma": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a59m": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a1x-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a58x-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-f9-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oppo-a11": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a36-2022-standard-edition-dual-sim-td-lte-cn-128gb": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-opg02-jp-kdi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-f3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a7-ax7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-nord-n100": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-ace-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-nord-ce-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oneplus-7-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-9r": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oneplus-nord-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oneplus-nord-ce4-lite-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-nord-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oneplus-nord-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-10t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-nord-ce-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "oneplus-ace-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-10-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-s11-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-hd-2021": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-4c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-20-hd": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-12": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK / UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-30-play": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-7-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart3-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-zero-x-neo": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-12-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-10-hd": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-8-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "infinix-note-12-2023": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-zero-20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-40x-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-10-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-magnum": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-20s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-zero-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-60-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-12i-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-10s-nfc": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-a-10-1-2019": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / EUB",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "bit": 8
+    }
+   ]
+  },
+  "galaxy-j3-2017": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "bit": 4
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-m10s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / EUB",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "bit": 5
+    }
+   ]
+  },
+  "galaxy-tab-a7-10-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "bit": 7
+    }
+   ]
+  },
+  "huawei-mediapad-x2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-8-youth-edition": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-zero-5g-2023": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -72023,7 +75433,8 @@
   "honor-8s": [
    "KSA-AL00",
    "KSA-LX9",
-   "KSA-TL00"
+   "KSA-TL00",
+   "ksa-al10"
   ],
   "honor-8x": [
    "JSN-L23"
@@ -72200,6 +75611,8 @@
    "V2250"
   ],
   "vivo-x80": [
+   "PD2183",
+   "V2144",
    "V2183A"
   ],
   "vivo-iqoo-11": [
@@ -72259,7 +75672,8 @@
   "vivo-s1-pro": [
    "1920",
    "1920V",
-   "PD1945F"
+   "PD1945F",
+   "PD1945F_EX"
   ],
   "vivo-s15": [
    "V2203A"
@@ -72315,6 +75729,7 @@
    "PD1931F"
   ],
   "vivo-v19": [
+   "1919",
    "PD1969F"
   ],
   "vivo-v20": [
@@ -72338,13 +75753,20 @@
    "PD2323F"
   ],
   "vivo-v30-lite": [
+   "V2314",
+   "V2317",
    "V2342"
   ],
   "vivo-v40": [
-   "PD2E63BF"
+   "PD2E63BF",
+   "V2348"
   ],
   "vivo-v40-lite": [
-   "PD2358F"
+   "PD2358F",
+   "V2339",
+   "V2342",
+   "V2418",
+   "V2424"
   ],
   "vivo-v40-se-5g": [
    "PD2341",
@@ -72355,7 +75777,8 @@
    "PD1624"
   ],
   "vivo-v50": [
-   "PD2437BF"
+   "PD2437BF",
+   "V2427"
   ],
   "vivo-v7-plus": [
    "1716",
@@ -72432,6 +75855,7 @@
    "V2332"
   ],
   "vivo-y100a": [
+   "V2222",
    "V2239"
   ],
   "vivo-y11": [
@@ -72464,7 +75888,8 @@
    "Y19"
   ],
   "vivo-y200-5g": [
-   "PD2326F"
+   "PD2326F",
+   "V2307"
   ],
   "vivo-y200e-5g": [
    "PD2341F",
@@ -72485,7 +75910,8 @@
    "V2032"
   ],
   "vivo-y20s": [
-   "PD2034AM"
+   "PD2034AM",
+   "Y20S"
   ],
   "vivo-y20t-2021": [
    "PD2034",
@@ -72497,10 +75923,13 @@
   "vivo-y30": [
    "1938",
    "1938N",
-   "PD1987F"
+   "1938V",
+   "PD1987F",
+   "V2160"
   ],
   "vivo-y300-5g": [
-   "PD2880F"
+   "PD2880F",
+   "V2416"
   ],
   "vivo-y31": [
    "PD2050",
@@ -72530,14 +75959,18 @@
    "V2248"
   ],
   "vivo-y39-5g": [
-   "PD2444GF"
+   "PD2444GF",
+   "V2436"
   ],
   "vivo-y50": [
+   "1935",
    "1935N",
    "PD1965"
   ],
   "vivo-y51": [
-   "V2030"
+   "V2030",
+   "V2035",
+   "Y51"
   ],
   "vivo-y51a": [
    "PD1510",
@@ -72560,10 +75993,12 @@
    "PD1613F_EX"
   ],
   "vivo-y55a": [
-   "PD1613"
+   "PD1613",
+   "Y55A"
   ],
   "vivo-y58-5g": [
-   "PD2354"
+   "PD2354",
+   "V2355"
   ],
   "vivo-y66": [
    "PD1621",
@@ -72582,6 +76017,7 @@
   ],
   "vivo-y83": [
    "1802",
+   "PD1803",
    "Y83"
   ],
   "vivo-y85": [
@@ -72597,6 +76033,8 @@
   ],
   "vivo-y93": [
    "1814",
+   "1815",
+   "PD1818B",
    "PD1818CF",
    "PD1818F",
    "Y93",
@@ -72604,7 +76042,8 @@
    "v1818ct"
   ],
   "vivo-y95": [
-   "1807"
+   "1807",
+   "Y95"
   ],
   "vivo-z1-pro": [
    "PD1911F"
@@ -72616,14 +76055,16 @@
    "PD1921"
   ],
   "vivo-z3i": [
-   "PD1813C"
+   "PD1813C",
+   "V1813T"
   ],
   "vivo-z6-5g": [
    "PD1933",
    "V1963A"
   ],
   "oppo-a54": [
-   "CPH2239"
+   "CPH2239",
+   "cph2195"
   ],
   "oppo-a11-2019": [
    "PCHM10"
@@ -72636,6 +76077,7 @@
   ],
   "oppo-a52": [
    "CPH2061",
+   "cph2069",
    "pdam10"
   ],
   "oppo-a53": [
@@ -72652,7 +76094,8 @@
    "CPH2263"
   ],
   "oppo-a78-5g": [
-   "CPH2495"
+   "CPH2495",
+   "cph2483"
   ],
   "oppo-a79-5g": [
    "CPH2557"
@@ -72662,7 +76105,8 @@
    "CPH1827"
   ],
   "oppo-a9-2020": [
-   "CPH1941"
+   "CPH1941",
+   "cph1937"
   ],
   "oppo-f5": [
    "CPH1723"
@@ -72833,10 +76277,12 @@
   ],
   "infinix-hot-11": [
    "X662",
-   "X689F"
+   "X689F",
+   "x662b"
   ],
   "infinix-hot-11s": [
-   "X6812"
+   "X6812",
+   "x6812b"
   ],
   "infinix-hot-30i": [
    "BL49NX",
@@ -72912,13 +76358,20 @@
   ],
   "oneplus-11": [
    "CPH2449",
-   "PHB110"
+   "PHB110",
+   "cph2447",
+   "cph2451"
   ],
   "oneplus-12": [
-   "CPH2581"
+   "CPH2581",
+   "cph2573",
+   "cph2583",
+   "pjd110"
   ],
   "oneplus-9": [
+   "LE2111",
    "LE2113",
+   "LE2115",
    "LE2117",
    "le2110"
   ],
@@ -72928,21 +76381,31 @@
    "A6003"
   ],
   "oneplus-8": [
+   "8",
+   "CT0818",
+   "IN2010",
    "IN2013",
    "IN2017"
   ],
   "oneplus-8-5g": [
-   "ONEPLUS8VZW"
+   "IN2015",
+   "ONEPLUS8VZW",
+   "in2011"
   ],
   "oneplus-8t": [
+   "8T",
    "KB2000",
    "KB2001",
    "KB2003",
-   "KB2005"
+   "KB2005",
+   "KB2007"
   ],
   "oneplus-9-pro": [
    "LE2120",
-   "LE2123"
+   "LE2123",
+   "LE2125",
+   "LE2127",
+   "le2121"
   ],
   "oneplus-9rt": [
    "MT2110",
@@ -72965,7 +76428,10 @@
    "NORDCE"
   ],
   "oneplus-nord-n10-5g": [
+   "BE2025",
+   "BE2026",
    "BE2028",
+   "BE2029",
    "N10",
    "N10METRO",
    "N10TMO",
@@ -73445,9 +76911,11 @@
    "ELE-L29"
   ],
   "huawei-nova-7": [
-   "JEF-AN20"
+   "JEF-AN20",
+   "JEF-NX9"
   ],
   "huawei-p40": [
+   "ANA-LX4",
    "ANA-NX9"
   ],
   "huawei-y7": [
@@ -73460,6 +76928,7 @@
   ],
   "huawei-mate-20": [
    "EVR-TL00",
+   "HMA-L09",
    "HMA-L29",
    "SNE-LX1"
   ],
@@ -73491,7 +76960,8 @@
   ],
   "huawei-enjoy-20-pro": [
    "DVC-AN00",
-   "DVC-AN20"
+   "DVC-AN20",
+   "dvc-tn20"
   ],
   "huawei-enjoy-50-plus": [
    "VP005"
@@ -73543,6 +77013,7 @@
    "BLA-L29"
   ],
   "huawei-mate-20-lite": [
+   "SNE",
    "SNE-AL00",
    "SNE-LX1",
    "SNE-LX2",
@@ -73555,6 +77026,7 @@
   ],
   "huawei-mate-20-x": [
    "EVR-AL00",
+   "EVR-AN00",
    "EVR-L29",
    "EVR-N29"
   ],
@@ -73592,7 +77064,8 @@
   ],
   "huawei-mate-s": [
    "CRR-L09",
-   "CRR-UL00"
+   "CRR-UL00",
+   "CRR-UL20"
   ],
   "huawei-mate-x": [
    "TAH-AN00"
@@ -73680,6 +77153,7 @@
    "BAC-L22"
   ],
   "huawei-nova-2i": [
+   "RNE-L03",
    "RNE-L21",
    "RNE-L22",
    "RNE-L23"
@@ -73756,6 +77230,7 @@
   "huawei-nova-plus": [
    "HWMLA",
    "MLA-L01",
+   "MLA-L11",
    "NOVA PLUS"
   ],
   "huawei-nova-y60": [
@@ -73833,10 +77308,13 @@
    "ANE-L01",
    "ANE-LX1",
    "ANE-LX2",
-   "ANE-LX2J"
+   "ANE-LX2J",
+   "HWV32"
   ],
   "huawei-p20-pro": [
+   "CLT-AL00",
    "CLT-AL01",
+   "CLT-L04",
    "CLT-L09",
    "CLT-L29",
    "HW-01K"
@@ -73844,6 +77322,7 @@
   "huawei-p30-lite": [
    "HWV33",
    "MAR-LX1A",
+   "MAR-LX1B",
    "MAR-LX1M",
    "MAR-LX2",
    "MAR-LX2J",
@@ -73851,6 +77330,7 @@
   ],
   "huawei-p30-pro": [
    "HW-02L",
+   "VOG-AL00",
    "VOG-L04",
    "VOG-L09",
    "VOG-L29"
@@ -73869,17 +77349,21 @@
    "ELS-NX9"
   ],
   "huawei-p40-pro-plus": [
+   "ELS-AN00",
    "ELS-AN10",
+   "ELS-N04",
    "ELS-NX9"
   ],
   "huawei-p50-pocket": [
    "BAL-L49"
   ],
   "huawei-p50-pro": [
-   "JAD-LX9"
+   "JAD-LX9",
+   "jad-al00"
   ],
   "huawei-p60-pro": [
-   "MNA-LX9"
+   "MNA-LX9",
+   "mna-al00"
   ],
   "huawei-p8": [
    "GRA-L09",
@@ -73894,9 +77378,11 @@
   "huawei-p9": [
    "EVA-AL00",
    "EVA-AL10",
+   "EVA-DL00",
    "EVA-L09",
    "EVA-L19",
-   "EVA-L29"
+   "EVA-L29",
+   "EVA-TL00"
   ],
   "huawei-p9-lite": [
    "VNS-AL00",
@@ -73909,7 +77395,8 @@
   ],
   "huawei-p9-lite-mini": [
    "HWSLA-Q",
-   "SLA-L22"
+   "SLA-L22",
+   "SLA-L23"
   ],
   "huawei-p9-lite-smart": [
    "DIG-L03",
@@ -73976,6 +77463,7 @@
    "MRD-LX3"
   ],
   "huawei-y6-pro-2019": [
+   "HWMRD-M1",
    "MRD-LX2"
   ],
   "huawei-y625": [
@@ -73993,6 +77481,7 @@
    "CAM-L21"
   ],
   "huawei-y6p": [
+   "MED-L49",
    "MED-LX2",
    "MED-LX9"
   ],
@@ -74003,6 +77492,7 @@
    "TRT-LX3"
   ],
   "huawei-y7-prime": [
+   "MSM8953_64",
    "TRT-L21A"
   ],
   "huawei-y7-pro-2019": [
@@ -74830,7 +78320,8 @@
    "SM-A156W"
   ],
   "galaxy-a52-5g": [
-   "SM-A526B"
+   "SM-A526B",
+   "SM-A526U"
   ],
   "galaxy-s23": [
    "SM-S911B",
@@ -74972,6 +78463,7 @@
   ],
   "galaxy-a20": [
    "SM-A205F",
+   "SM-A205FN",
    "SM-A205G",
    "SM-A205U"
   ],
@@ -75029,7 +78521,8 @@
    "SM-A305FN",
    "SM-A305G",
    "SM-A305GN",
-   "SM-A305GT"
+   "SM-A305GT",
+   "SM-A305N"
   ],
   "galaxy-a31": [
    "SM-A315F",
@@ -75170,7 +78663,8 @@
    "SM-G532M"
   ],
   "galaxy-j4": [
-   "SM-J400F"
+   "SM-J400F",
+   "SM-J400M"
   ],
   "galaxy-m02": [
    "SM-M022F",
@@ -75263,6 +78757,7 @@
   ],
   "galaxy-s10-plus": [
    "SM-G973F",
+   "SM-G973U",
    "SM-G975F",
    "SM-G975U"
   ],
@@ -75307,6 +78802,7 @@
    "SM-G990B",
    "SM-G990B2",
    "SM-G990E",
+   "SM-G990U",
    "SM-G990U1",
    "SM-G990U2",
    "SM-G990W",
@@ -75470,6 +78966,8 @@
   ],
   "galaxy-z-flip-3-5g": [
    "SM-F711B",
+   "SM-F711N",
+   "SM-F711U",
    "SM-F711U1"
   ],
   "galaxy-z-flip-5-5g": [
@@ -76140,13 +79638,16 @@
    "503HW",
    "ALE-L02",
    "ALE-L21",
-   "ALE-L23"
+   "ALE-L23",
+   "ALE-TL00",
+   "HWALE-Q"
   ],
   "huawei-mediapad-m3": [
    "BTV-DL09"
   ],
   "huawei-gr5": [
    "BLL-L21",
+   "BLL-L22",
    "HWKII-Q"
   ],
   "huawei-nova-2-wimax": [
@@ -76248,6 +79749,7 @@
   ],
   "galaxy-s9-plus": [
    "SM-G960F",
+   "SM-G960U",
    "SM-G965F"
   ],
   "galaxy-note-8": [
@@ -76273,15 +79775,18 @@
    "lm-q910"
   ],
   "huawei-nova-9": [
+   "nam-al00",
    "nam-lx9"
   ],
   "huawei-mediapad-t3-10": [
    "AGS-L03",
    "AGS-L09",
-   "AGS-W09"
+   "AGS-W09",
+   "HWAGS-Q"
   ],
   "galaxy-s21-ultra-5g": [
    "SM-G998B",
+   "SM-G998N",
    "SM-G998U",
    "SM-G998U1"
   ],
@@ -76290,7 +79795,8 @@
    "SM-G610M"
   ],
   "galaxy-m21": [
-   "SM-M215F"
+   "SM-M215F",
+   "SM-M215G"
   ],
   "galaxy-a17": [
    "SM-A175F"
@@ -76351,6 +79857,10 @@
   ],
   "huawei-p40-lite": [
    "JNY-LX1"
+  ],
+  "huawei-mediapad-m5-8-4": [
+   "SHT",
+   "SHT-AL09"
   ],
   "galaxy-j7-2017": [
    "SM-J730F"
@@ -76447,6 +79957,7 @@
    "K69V1_64"
   ],
   "huawei-y3-2018": [
+   "CAG-L02",
    "CAG-L03",
    "CAG-L22"
   ],
@@ -76464,8 +79975,7 @@
    "M2-A01W"
   ],
   "galaxy-j2-core": [
-   "SM-J260F",
-   "SM-J260MU"
+   "SM-J260F"
   ],
   "galaxy-s7-edge": [
    "SM-G935F"
@@ -76513,7 +80023,8 @@
    "Y560-L03"
   ],
   "huawei-eco": [
-   "LUA-L03"
+   "LUA-L03",
+   "LUA-U03"
   ],
   "galaxy-a5-2017": [
    "SM-A520F"
@@ -76533,6 +80044,7 @@
    "SM-G532M"
   ],
   "vivo-y17": [
+   "1902D",
    "Y17"
   ],
   "vivo-y71": [
@@ -76540,9 +80052,11 @@
    "PD1731"
   ],
   "vivo-v67": [
-   "Y67"
+   "Y67",
+   "Y67L"
   ],
   "vivo-y21": [
+   "2111",
    "v2111"
   ],
   "vivo-y75a": [
@@ -76561,6 +80075,7 @@
    "1601"
   ],
   "vivo-y97": [
+   "PD1813",
    "Y97",
    "v1813a"
   ],
@@ -76628,6 +80143,7 @@
    "v2310"
   ],
   "vivo-y33s": [
+   "2109",
    "v2109"
   ],
   "vivo-y81s": [
@@ -76654,6 +80170,7 @@
    "v2130"
   ],
   "vivo-y53s": [
+   "2058",
    "v2058"
   ],
   "galaxy-m05": [
@@ -76674,7 +80191,8 @@
    "SM-A266M"
   ],
   "huawei-y6ii-compact": [
-   "LYO-L01"
+   "LYO-L01",
+   "LYO-L21"
   ],
   "huawei-g-play-mini": [
    "CHC-U01"
@@ -76729,7 +80247,10 @@
    "SM-G398FN"
   ],
   "huawei-gr3": [
-   "TAG-L21"
+   "TAG-L01",
+   "TAG-L03",
+   "TAG-L21",
+   "TAG-L23"
   ],
   "huawei-enjoy-60x": [
    "stg-al00"
@@ -76763,6 +80284,7 @@
    "1808"
   ],
   "vivo-v7": [
+   "1718",
    "PD1718"
   ],
   "vivo-v15": [
@@ -76778,7 +80300,11 @@
    "V1938CT"
   ],
   "oppo-a57": [
-   "a57"
+   "a57",
+   "cph1701"
+  ],
+  "oppo-a32": [
+   "pdvm00"
   ],
   "oppo-reno12-5g": [
    "cph2625"
@@ -76790,6 +80316,7 @@
    "cph1969"
   ],
   "oppo-a3x-5g": [
+   "cph2681",
    "pkd130"
   ],
   "oppo-a31": [
@@ -76797,6 +80324,10 @@
   ],
   "oppo-f15": [
    "cph2001"
+  ],
+  "oppo-a2x": [
+   "pjs110",
+   "pju110"
   ],
   "oppo-a12": [
    "cph2083"
@@ -76818,10 +80349,15 @@
    "PMC110"
   ],
   "oppo-a15": [
+   "6765",
    "op4f2f"
   ],
   "oppo-a58": [
-   "cph2577"
+   "cph2577",
+   "phj110"
+  ],
+  "oppo-a59s": [
+   "A59S"
   ],
   "oppo-f11": [
    "cph1911"
@@ -76845,13 +80381,19 @@
    "x657b",
    "x657c"
   ],
+  "infinix-hot-10-lite": [
+   "x657b"
+  ],
   "infinix-smart-6": [
+   "X657",
+   "x6511",
    "x6511b",
    "x6511e",
    "x657b"
   ],
   "infinix-hot-10-play": [
-   "x688b"
+   "x688b",
+   "x688c"
   ],
   "infinix-hot-60-pro": [
    "x6885",
@@ -76867,6 +80409,7 @@
    "x6855"
   ],
   "infinix-note-30": [
+   "X6716B",
    "x6833b"
   ],
   "infinix-smart-7-plus": [
@@ -76876,23 +80419,42 @@
    "x6831"
   ],
   "infinix-hot-50": [
+   "X6720",
+   "X6882B",
+   "x6720b",
    "x6882"
   ],
   "infinix-hot-9-play": [
+   "X680C",
    "x680",
-   "x680b"
+   "x680b",
+   "x680f"
   ],
   "infinix-zero-30": [
+   "x6731",
    "x6731b"
   ],
   "oneplus-nord-n200-5g": [
+   "DE2117",
    "DE2118",
+   "N200",
    "N200TMO"
   ],
+  "oneplus-nord-n100": [
+   "BE2011",
+   "BE2012",
+   "BE2015",
+   "N100",
+   "N100METRO",
+   "N100TMO",
+   "be2013"
+  ],
   "oneplus-nord-ce-3-lite": [
+   "cph2465",
    "cph2467"
   ],
   "oneplus-nord-n20-5g": [
+   "OP515AL1",
    "gn2200"
   ],
   "oneplus-nord-ce4": [
@@ -76903,11 +80465,18 @@
    "A6013"
   ],
   "oneplus-ace-5": [
-   "pkg110"
+   "pkg110",
+   "plf110"
   ],
   "oneplus-7t": [
    "7T",
-   "HD1901"
+   "7TTMO",
+   "HD1901",
+   "HD1905",
+   "HD1907"
+  ],
+  "oneplus-ace-2": [
+   "phk110"
   ],
   "oneplus-5t": [
    "5T"
@@ -76916,28 +80485,51 @@
    "pje110"
   ],
   "oneplus-12r": [
-   "CPH2585"
+   "CPH2585",
+   "cph2609",
+   "cph2611"
   ],
   "oneplus-nord-n20-se": [
    "cph2469"
   ],
   "vivo-v25e": [
+   "V2242",
    "v2201"
   ],
+  "vivo-t3-ultra": [
+   "V2347"
+  ],
   "vivo-y21a": [
+   "2149",
    "v2149"
   ],
   "vivo-x7-plus": [
-   "PD1603"
+   "PD1603",
+   "X7PLUS"
   ],
   "vivo-y10": [
    "V2168A"
   ],
+  "vivo-iqoo-neo-7": [
+   "v2231a"
+  ],
   "vivo-y81i": [
    "1812"
   ],
+  "vivo-s18-pro": [
+   "V2344A"
+  ],
   "vivo-y69": [
    "1714"
+  ],
+  "vivo-s17e": [
+   "V2285A"
+  ],
+  "vivo-y76-5g": [
+   "V2124"
+  ],
+  "galaxy-j2-core-2020": [
+   "SM-J260MU"
   ],
   "galaxy-tab-active-3": [
    "SM-T575"
@@ -76949,14 +80541,30 @@
    "SM-T500",
    "SM-T505"
   ],
+  "huawei-enjoy-60s": [
+   "gar-an60"
+  ],
+  "huawei-enjoy-5s": [
+   "TAG-AL00"
+  ],
+  "huawei-mediapad-m2-8-0": [
+   "M2-802L"
+  ],
   "huawei-p-smart-2020": [
    "POT-LX1A"
   ],
   "huawei-nova-3i": [
-   "INE-LX2"
+   "INE-LX2",
+   "INE-LX2r"
   ],
   "huawei-matepad-se-10-4": [
    "ags5-w09"
+  ],
+  "huawei-y560-l03": [
+   "HWY560-L"
+  ],
+  "huawei-ascend-p6": [
+   "P6-U06"
   ],
   "vivo-v25-pro": [
    "v2158"
@@ -76964,11 +80572,36 @@
   "vivo-y19s-pro": [
    "V2419"
   ],
+  "vivo-x90-pro": [
+   "V2219",
+   "V2242A"
+  ],
+  "vivo-y100": [
+   "v2239"
+  ],
+  "vivo-v5s": [
+   "1713",
+   "pd1612"
+  ],
   "vivo-y55s": [
-   "PD1613BF_EX"
+   "1610",
+   "PD1613BF_EX",
+   "V2164A"
+  ],
+  "vivo-y71i": [
+   "1801"
+  ],
+  "vivo-b2017g": [
+   "MSM8952_64"
+  ],
+  "vivo-s18e": [
+   "v2334a"
   ],
   "vivo-s1": [
-   "v1831a"
+   "PD1831",
+   "S1",
+   "v1831a",
+   "v1913a"
   ],
   "vivo-y19e": [
    "V2430"
@@ -76977,6 +80610,7 @@
    "v2147"
   ],
   "infinix-note-40": [
+   "x6852",
    "x6853"
   ],
   "infinix-smart-9": [
@@ -76985,11 +80619,17 @@
   "infinix-smart-6-hd": [
    "x6512"
   ],
+  "infinix-s11-plus": [
+   "TSSI"
+  ],
   "infinix-note-11": [
-   "x663"
+   "x663",
+   "x663b"
   ],
   "infinix-hot-10i": [
+   "X659",
    "pr652b",
+   "x658e",
    "x659b"
   ],
   "infinix-hot-10": [
@@ -76997,40 +80637,57 @@
    "x682c"
   ],
   "infinix-hot-12-play": [
+   "x6816",
    "x6816c"
   ],
   "infinix-hot-50i": [
+   "X6531B",
    "x6531"
   ],
   "infinix-note-30-pro": [
    "x678b"
   ],
   "infinix-hot-8": [
-   "x650c"
+   "X650",
+   "x650b",
+   "x650c",
+   "x650d"
   ],
   "infinix-note-10": [
    "x693"
   ],
   "infinix-hot-12i": [
+   "x665",
    "x665b"
   ],
   "infinix-smart-6-plus": [
-   "x6823"
+   "x6511g",
+   "x6823",
+   "x6823c"
+  ],
+  "infinix-smart-hd-2021": [
+   "x612b"
   ],
   "infinix-hot-60i": [
-   "X6728"
+   "X6728",
+   "X6730B",
+   "x6728b"
   ],
   "infinix-note-8": [
    "x692"
   ],
   "infinix-note-40-pro-5g": [
-   "x6851"
+   "x6851",
+   "x6851b"
   ],
   "infinix-smart-4": [
    "x653"
   ],
   "infinix-smart-9-hd": [
    "x6532c"
+  ],
+  "galaxy-m30s": [
+   "SM-M307F"
   ],
   "galaxy-a21": [
    "SM-A215U"
@@ -77039,18 +80696,29 @@
    "plq110"
   ],
   "oneplus-nord-n30": [
+   "cph2513",
    "cph2515"
   ],
   "oneplus-11r": [
    "cph2487"
   ],
+  "oneplus-7-pro": [
+   "7PRO",
+   "7PROTMO",
+   "GM1910",
+   "GM1915",
+   "GM1917",
+   "GM1925"
+  ],
   "oneplus-nord-ce-2-lite": [
+   "CPH2409",
    "cph2381"
   ],
   "oneplus-ace-3-pro": [
    "pjx110"
   ],
   "oneplus-13": [
+   "CPH2649",
    "cph2653",
    "pjz110"
   ],
@@ -77062,10 +80730,12 @@
   ],
   "oneplus-9r": [
    "9R",
+   "LE2100",
    "LE2101"
   ],
   "oneplus-5": [
-   "5"
+   "5",
+   "A5000"
   ],
   "oneplus-ace-2v": [
    "php110"
@@ -77077,6 +80747,7 @@
    "cph2579"
   ],
   "oppo-a3-pro": [
+   "CPH2665",
    "cph2639"
   ],
   "oppo-a18": [
@@ -77095,16 +80766,20 @@
    "pll110"
   ],
   "oppo-a5": [
+   "cph1933",
+   "cph2727",
    "pbam00"
   ],
   "oppo-reno12-f": [
-   "cph2637"
+   "cph2637",
+   "cph2687"
   ],
   "oppo-reno-z": [
    "cph1979"
   ],
   "oppo-reno2-z": [
-   "cph1945"
+   "cph1945",
+   "cph1951"
   ],
   "oppo-a17k": [
    "cph2471"
@@ -77113,7 +80788,8 @@
    "cph2271"
   ],
   "oppo-a93": [
-   "cph2121"
+   "cph2121",
+   "pehm00"
   ],
   "oppo-a91": [
    "cph2021"
@@ -77136,8 +80812,23 @@
   "oppo-a1-pro": [
    "phq110"
   ],
+  "oppo-find-x7": [
+   "phz110"
+  ],
   "honor-7x": [
    "BND-L21"
+  ],
+  "huawei-g10": [
+   "RNE-AL00"
+  ],
+  "huawei-mate-7": [
+   "JAZZ"
+  ],
+  "honor-30-youth": [
+   "mxw-an00"
+  ],
+  "huawei-mediapad-t5-wifi": [
+   "AGS2-W09"
   ],
   "infinix-smart-8-pro": [
    "x6525b"
@@ -77146,10 +80837,690 @@
    "x6858"
   ],
   "infinix-hot-20i": [
+   "X665C",
    "x665e"
+  ],
+  "infinix-hot-9": [
+   "X655D",
+   "x655",
+   "x655c"
+  ],
+  "infinix-smart-4c": [
+   "x653c"
+  ],
+  "infinix-note-8i": [
+   "X683B",
+   "x683"
+  ],
+  "infinix-note-7": [
+   "x690",
+   "x690b"
+  ],
+  "infinix-note-11-pro": [
+   "x697"
+  ],
+  "infinix-smart-20-hd": [
+   "X6725"
+  ],
+  "infinix-gt-20-pro": [
+   "X6871"
+  ],
+  "infinix-hot-10t": [
+   "x689c"
+  ],
+  "infinix-hot-11-2022": [
+   "x675"
+  ],
+  "infinix-hot-12": [
+   "x6817",
+   "x6817b"
+  ],
+  "infinix-hot-30-play": [
+   "X6835",
+   "X6835B"
+  ],
+  "infinix-note-10-pro": [
+   "X695C",
+   "X695D",
+   "x695"
+  ],
+  "infinix-note-7-lite": [
+   "x656"
+  ],
+  "vivo-t3-lite-5g": [
+   "v2346"
+  ],
+  "vivo-v11i": [
+   "1806"
   ],
   "vivo-y3": [
    "v1901a"
+  ],
+  "vivo-s17t": [
+   "V2282A"
+  ],
+  "vivo-stc-2020": [
+   "2020"
+  ],
+  "vivo-v3max-a": [
+   "PD1523"
+  ],
+  "vivo-y83a": [
+   "Y83A"
+  ],
+  "vivo-y53t": [
+   "V2230A"
+  ],
+  "vivo-y7s": [
+   "v1913a"
+  ],
+  "vivo-s12-5g": [
+   "v2162a"
+  ],
+  "oppo-a5x-5g": [
+   "CPH2733",
+   "pkw110"
+  ],
+  "oppo-f1s": [
+   "F1S",
+   "a1601"
+  ],
+  "oppo-reno10-5g": [
+   "cph2531"
+  ],
+  "oppo-a9": [
+   "cph1941",
+   "pcam10"
+  ],
+  "oppo-a53s-5g": [
+   "cph2321"
+  ],
+  "oppo-a16k": [
+   "cph2349"
+  ],
+  "oppo-reno-11-5g": [
+   "cph2599"
+  ],
+  "oppo-a83js": [
+   "a83js"
+  ],
+  "oppo-a54s": [
+   "cph2273"
+  ],
+  "oppo-k12x-5g": [
+   "CPH2667",
+   "pjt110"
+  ],
+  "oppo-r9plustma": [
+   "R9PLUSA"
+  ],
+  "oppo-a5x": [
+   "cph2725"
+  ],
+  "oppo-a92": [
+   "cph2059"
+  ],
+  "oppo-reno-12-pro-5g": [
+   "cph2629"
+  ],
+  "oppo-r9s": [
+   "cph1611",
+   "r9s"
+  ],
+  "oppo-a59m": [
+   "a59m"
+  ],
+  "oppo-a3-5g": [
+   "cph2693",
+   "pka110",
+   "pkd110"
+  ],
+  "oneplus-13r": [
+   "CPH2691",
+   "cph2645",
+   "cph2647"
+  ],
+  "oneplus-nord-3-5g": [
+   "cph2491",
+   "cph2493"
+  ],
+  "oneplus-3t": [
+   "3T"
+  ],
+  "oneplus-nord-ce4-lite-5g": [
+   "CPH2619"
+  ],
+  "oneplus-7t-pro": [
+   "7TPRO",
+   "7TPRONR",
+   "HD1911",
+   "HD1925"
+  ],
+  "oneplus-8-pro": [
+   "8PRO",
+   "IN2020",
+   "IN2025",
+   "in2021",
+   "in2023"
+  ],
+  "oneplus-3": [
+   "3"
+  ],
+  "oneplus-nord-ce-2-5g": [
+   "iv2201"
+  ],
+  "oneplus-7": [
+   "7",
+   "GM1905"
+  ],
+  "huawei-y6-2018-dual": [
+   "ATU-L31"
+  ],
+  "huawei-mate-x3": [
+   "alt-l29"
+  ],
+  "honor-6c-pro-dual": [
+   "JMM-L22"
+  ],
+  "huawei-y3ii": [
+   "LUA-L01",
+   "LUA-L02"
+  ],
+  "huawei-enjoy-6-dual-sim": [
+   "NCE-AL00"
+  ],
+  "huawei-mediapad-t2-10-0-pro-4g": [
+   "FDR-A01L"
+  ],
+  "honor-play-9a": [
+   "moa-al00"
+  ],
+  "honor-6": [
+   "H60-L04"
+  ],
+  "huawei-mediapad-m6-8-4": [
+   "VRD-AL09"
+  ],
+  "honor-note-8": [
+   "EDI-AL10"
+  ],
+  "huawei-nova-10-pro": [
+   "gla-lx1"
+  ],
+  "vivo-v5-lite": [
+   "1609"
+  ],
+  "vivo-x9-plus": [
+   "PD1619"
+  ],
+  "vivo-y90": [
+   "1823",
+   "1908"
+  ],
+  "vivo-y36s": [
+   "PD2318",
+   "v2318a"
+  ],
+  "vivo-pd2057": [
+   "PD2057"
+  ],
+  "vivo-y67a": [
+   "Y67A"
+  ],
+  "infinix-smart3-plus": [
+   "x627"
+  ],
+  "infinix-zero-x-neo": [
+   "x6810"
+  ],
+  "infinix-hot-10s": [
+   "x689",
+   "x689b"
+  ],
+  "infinix-hot-12-pro": [
+   "x668",
+   "x668c"
+  ],
+  "infinix-hot-40": [
+   "X6836"
+  ],
+  "infinix-hot-20-play": [
+   "x6825"
+  ],
+  "infinix-note-30-vip": [
+   "X6710"
+  ],
+  "infinix-hot-7-pro": [
+   "X625B",
+   "x625c"
+  ],
+  "infinix-hot-12-play-nfc": [
+   "x6816d"
+  ],
+  "infinix-s4": [
+   "x626",
+   "x626b"
+  ],
+  "infinix-s5": [
+   "x652",
+   "x652a"
+  ],
+  "infinix-smart-20": [
+   "X6840"
+  ],
+  "infinix-zero-x-pro": [
+   "x6811",
+   "x6811b"
+  ],
+  "oppo-a94": [
+   "cph2203"
+  ],
+  "oppo-a1x-5g": [
+   "phj110"
+  ],
+  "oppo-a58x-5g": [
+   "phj110"
+  ],
+  "oppo-f9-pro": [
+   "cph1823"
+  ],
+  "oppo-a73-5g": [
+   "cph2161"
+  ],
+  "oppo-a40": [
+   "cph2669"
+  ],
+  "oppo-a11": [
+   "OP4A4D",
+   "pchm10"
+  ],
+  "oppo-reno4-lite": [
+   "cph2125"
+  ],
+  "oppo-a7": [
+   "cph1901"
+  ],
+  "oppo-a80-5g": [
+   "OP4B80"
+  ],
+  "oppo-f17-pro": [
+   "cph2119"
+  ],
+  "oneplus-nord-2-5g": [
+   "DN2101",
+   "dn2103"
+  ],
+  "oneplus-nord-4": [
+   "cph2661",
+   "cph2663"
+  ],
+  "oneplus-nord-5": [
+   "CPH2707",
+   "cph2709"
+  ],
+  "oneplus-ace-5-pro": [
+   "pkr110"
+  ],
+  "oneplus-13t": [
+   "pkx110"
+  ],
+  "oneplus-10t": [
+   "cph2413",
+   "cph2415",
+   "cph2419"
+  ],
+  "oneplus-nord-ce-3": [
+   "CPH2569"
+  ],
+  "oneplus-ace-racing": [
+   "pgz110"
+  ],
+  "oneplus-10r": [
+   "cph2423"
+  ],
+  "oneplus-nord-n300-5g": [
+   "cph2389"
+  ],
+  "huawei-y6-elite": [
+   "LYO-L02"
+  ],
+  "huawei-y-max": [
+   "ARS-L22"
+  ],
+  "huawei-y5ii": [
+   "CUN-L33"
+  ],
+  "vivo-v50-lite": [
+   "V2440"
+  ],
+  "vivo-v21e-5g": [
+   "v2055"
+  ],
+  "vivo-v60-lite": [
+   "V2441"
+  ],
+  "vivo-iqoo-z7-5g": [
+   "I2207"
+  ],
+  "vivo-y35m": [
+   "V2279A"
+  ],
+  "vivo-y21e": [
+   "v2520"
+  ],
+  "infinix-smart-10-hd": [
+   "x6525d"
+  ],
+  "infinix-zero-8": [
+   "x687"
+  ],
+  "infinix-note-50s": [
+   "X6870"
+  ],
+  "infinix-note-11s": [
+   "x698"
+  ],
+  "infinix-s5-lite": [
+   "x652b",
+   "x652c"
+  ],
+  "infinix-note-30i": [
+   "x6716"
+  ],
+  "infinix-gt-10-pro": [
+   "x6739"
+  ],
+  "infinix-s5-pro": [
+   "X660",
+   "X660B",
+   "X660C"
+  ],
+  "infinix-smart-8-plus": [
+   "X6526"
+  ],
+  "infinix-note-12": [
+   "X663C",
+   "X663D",
+   "X670"
+  ],
+  "infinix-smart-4-plus": [
+   "X680D"
+  ],
+  "infinix-note-30-5g": [
+   "X6711"
+  ],
+  "infinix-hot-20-5g": [
+   "x666",
+   "x666b"
+  ],
+  "infinix-zero-5": [
+   "x603"
+  ],
+  "infinix-note-12-2023": [
+   "x676c"
+  ],
+  "infinix-zero-8i": [
+   "x687b"
+  ],
+  "infinix-zero-5g": [
+   "X6815",
+   "x6815b"
+  ],
+  "infinix-note-12-pro": [
+   "X676B"
+  ],
+  "infinix-zero-20": [
+   "X6821"
+  ],
+  "infinix-note-40x-5g": [
+   "X6838"
+  ],
+  "infinix-note-40s": [
+   "X6850B"
+  ],
+  "infinix-note-12i": [
+   "X6819"
+  ],
+  "infinix-smart-10-plus": [
+   "X6725B"
+  ],
+  "infinix-hot-30-5g": [
+   "x6832"
+  ],
+  "infinix-smart-2": [
+   "X5515",
+   "X5515F"
+  ],
+  "infinix-smart-3": [
+   "X5516B"
+  ],
+  "infinix-note-60-pro": [
+   "x6878"
+  ],
+  "infinix-magnum": [
+   "X604"
+  ],
+  "oneplus-nord-n30-se": [
+   "cph2605"
+  ],
+  "oneplus-ace": [
+   "pgkm10"
+  ],
+  "oneplus-ace-3v": [
+   "pjf110"
+  ],
+  "oneplus-ace-pro-5g": [
+   "pgp110"
+  ],
+  "oneplus-pad-pro": [
+   "OPD2404"
+  ],
+  "huawei-g-play": [
+   "G735-L03"
+  ],
+  "honor-6-plus": [
+   "PE-TL10"
+  ],
+  "huawei-mediapad-m2-8-0-premium-edition-wifi": [
+   "M2-801W"
+  ],
+  "huawei-p60": [
+   "lna-al00",
+   "lna-lx9"
+  ],
+  "vivo-a55-5g": [
+   "A55 5G"
+  ],
+  "vivo-x6s": [
+   "PD1415BA"
+  ],
+  "vivo-z1": [
+   "pd1730c"
+  ],
+  "vivo-v2050": [
+   "V2066"
+  ],
+  "vivo-t3x-5g": [
+   "V2338"
+  ],
+  "vivo-y19-5g": [
+   "V2432"
+  ],
+  "vivo-y5s": [
+   "v1934a"
+  ],
+  "vivo-y38-5g": [
+   "V2343"
+  ],
+  "vivo-y01": [
+   "v2166"
+  ],
+  "oppo-a36-2022-standard-edition-dual-sim-td-lte-cn-128gb": [
+   "PESM10"
+  ],
+  "oppo-opg02-jp-kdi": [
+   "OP4F39L1"
+  ],
+  "oppo-a60-5g": [
+   "cph2683"
+  ],
+  "oppo-reno-3": [
+   "cph2043"
+  ],
+  "oppo-a3x": [
+   "cph2641"
+  ],
+  "oppo-reno11-f-5g": [
+   "cph2603"
+  ],
+  "oppo-a1-5g": [
+   "phs110"
+  ],
+  "oppo-f3": [
+   "cph1609"
+  ],
+  "oppo-reno-4": [
+   "cph2113"
+  ],
+  "oppo-find-n3-flip": [
+   "pht110"
+  ],
+  "oppo-a7-ax7": [
+   "cph1903"
+  ],
+  "infinix-hot-20s": [
+   "x6827"
+  ],
+  "infinix-zero-ultra": [
+   "X6820"
+  ],
+  "infinix-note-5-stylus": [
+   "X605"
+  ],
+  "infinix-hot-9-pro": [
+   "X655F"
+  ],
+  "infinix-hot-60-5g": [
+   "X6726",
+   "x6726b"
+  ],
+  "infinix-smart-2-pro": [
+   "X5514D"
+  ],
+  "infinix-note-12-pro-5g": [
+   "X671B"
+  ],
+  "infinix-xpad": [
+   "X1101",
+   "X1101B"
+  ],
+  "infinix-note-12i-2022": [
+   "X677"
+  ],
+  "infinix-hot-10s-nfc": [
+   "X689D"
+  ],
+  "infinix-zero-40-5g": [
+   "X6861"
+  ],
+  "infinix-note-12-5g": [
+   "x671"
+  ],
+  "huawei-p40-pro-plus-5g": [
+   "ELS-N39"
+  ],
+  "huawei-g-power": [
+   "TIT-U02"
+  ],
+  "honor-8s-2019": [
+   "ksa-lx3"
+  ],
+  "huawei-ascend-mate": [
+   "MT1-U06"
+  ],
+  "huawei-nexus-6p": [
+   "NEXUS 6P"
+  ],
+  "huawei-matepad-11-5": [
+   "btk-al09"
+  ],
+  "oneplus-13s": [
+   "CPH2723"
+  ],
+  "vivo-y31s-5g": [
+   "V2521"
+  ],
+  "vivo-v23-pro": [
+   "V2132"
+  ],
+  "vivo-z3is": [
+   "V1813T"
+  ],
+  "vivo-x20": [
+   "PD1709F_EX"
+  ],
+  "vivo-pd1806": [
+   "V11I"
+  ],
+  "vivo-v3": [
+   "V3"
+  ],
+  "galaxy-j3-2017": [
+   "SM-J330F"
+  ],
+  "galaxy-m10s": [
+   "SM-M107F"
+  ],
+  "galaxy-tab-a9-plus-5g": [
+   "SM-X218U"
+  ],
+  "galaxy-tab-a7-10-4": [
+   "SM-T505N"
+  ],
+  "infinix-hot-6x": [
+   "X623"
+  ],
+  "infinix-note-50-pro-5g": [
+   "X6856"
+  ],
+  "infinix-zero-5g-2023": [
+   "X6815D"
+  ],
+  "infinix-hot-70": [
+   "X6895"
+  ],
+  "infinix-hot-s3x": [
+   "X622"
+  ],
+  "infinix-note-60-5g": [
+   "X6879"
+  ],
+  "infinix-zero-6-pro": [
+   "X620"
+  ],
+  "infinix-note-6": [
+   "X610B"
+  ],
+  "infinix-smart-10": [
+   "X6725D"
+  ],
+  "infinix-zero-6": [
+   "X620B"
+  ],
+  "huawei-enjoy-20-5g": [
+   "WKG-AN00"
+  ],
+  "huawei-mediapad-x2": [
+   "GEM-701L"
+  ],
+  "huawei-mate-xs-2": [
+   "pal-lx9"
+  ],
+  "huawei-enjoy-z-5g": [
+   "dvc-an00"
+  ],
+  "honor-8-youth-edition": [
+   "PRA-AL00X"
   ]
  },
  "vsplit": {
@@ -77250,6 +81621,13 @@
     ]
    },
    {
+    "code": "SCL-U31",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "mrd-lx1",
     "frp": true,
     "modes": [
@@ -77293,6 +81671,13 @@
    },
    {
     "code": "ANE-LX2J",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWV32",
     "frp": true,
     "modes": [
      "MODEM"
@@ -77476,6 +81861,14 @@
     ]
    },
    {
+    "code": "SM-G973U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-G975F",
     "frp": true,
     "modes": [
@@ -77586,6 +81979,14 @@
     ]
    },
    {
+    "code": "MLA-L11",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
     "code": "NOVA PLUS",
     "frp": false,
     "modes": []
@@ -77624,6 +82025,11 @@
     "code": "ksa-al00",
     "frp": false,
     "modes": []
+   },
+   {
+    "code": "ksa-al10",
+    "frp": false,
+    "modes": []
    }
   ],
   "huawei-p8-lite": [
@@ -77649,7 +82055,19 @@
     ]
    },
    {
+    "code": "ALE-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "503HW",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "HWALE-Q",
     "frp": false,
     "modes": []
    }
@@ -77706,6 +82124,25 @@
    },
    {
     "code": "dco-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-p9-lite-mini": [
+   {
+    "code": "SLA-L22",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWSLA-Q",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SLA-L23",
     "frp": false,
     "modes": []
    }
@@ -77873,11 +82310,45 @@
     ]
    },
    {
+    "code": "SM-G990U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-G990U2",
     "frp": true,
     "modes": [
      "MODEM",
      "EDL"
+    ]
+   }
+  ],
+  "galaxy-s9-plus": [
+   {
+    "code": "SM-G960F",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-G960U",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G965F",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EUB"
     ]
    }
   ],
@@ -77980,6 +82451,20 @@
     "modes": []
    }
   ],
+  "huawei-nova-9": [
+   {
+    "code": "nam-lx9",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "nam-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-s21-ultra-5g": [
    {
     "code": "SM-G998B",
@@ -77988,6 +82473,14 @@
      "EUB",
      "ODIN",
      "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G998N",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB"
     ]
    },
    {
@@ -78230,6 +82723,20 @@
     "modes": []
    }
   ],
+  "huawei-mediapad-m5-8-4": [
+   {
+    "code": "SHT-AL09",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SHT",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-s22-5g": [
    {
     "code": "SM-S901B",
@@ -78313,12 +82820,33 @@
     ]
    },
    {
+    "code": "SM-N986N",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-N986U",
     "frp": true,
     "modes": [
      "MODEM",
      "EDL"
     ]
+   }
+  ],
+  "huawei-enjoy-20-pro": [
+   {
+    "code": "dvc-an20",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "dvc-tn20",
+    "frp": false,
+    "modes": []
    }
   ],
   "galaxy-s24": [
@@ -78361,6 +82889,41 @@
     "modes": []
    }
   ],
+  "vivo-y17": [
+   {
+    "code": "Y17",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "1902D",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-mate-20-lite": [
+   {
+    "code": "SNE-AL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SNE-LX3",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SNE",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "vivo-y65": [
    {
     "code": "PD1621BF_EX",
@@ -78375,6 +82938,22 @@
     "modes": []
    }
   ],
+  "vivo-y95": [
+   {
+    "code": "1807",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Y95",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
   "vivo-y51a": [
    {
     "code": "PD1510",
@@ -78387,6 +82966,71 @@
     "code": "Y51A",
     "frp": false,
     "modes": []
+   }
+  ],
+  "vivo-y91": [
+   {
+    "code": "1811",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "1816",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "Y91",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "PD1818",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-x80": [
+   {
+    "code": "V2144",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "v2183a",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "PD2183",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-v7": [
+   {
+    "code": "1718",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1718",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
    }
   ],
   "infinix-hot-30i": [
@@ -78414,6 +83058,13 @@
   ],
   "infinix-smart-6": [
    {
+    "code": "x6511",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
     "code": "x6511b",
     "frp": true,
     "modes": [
@@ -78433,6 +83084,86 @@
     "modes": [
      "MTK"
     ]
+   },
+   {
+    "code": "X657",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "infinix-hot-50": [
+   {
+    "code": "X6882B",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x6882",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "X6720",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "x6720b",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-6": [
+   {
+    "code": "6",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "A6003",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "A6000",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-ace-5": [
+   {
+    "code": "pkg110",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "plf110",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-x7-plus": [
+   {
+    "code": "PD1603",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "X7PLUS",
+    "frp": false,
+    "modes": []
    }
   ],
   "vivo-y85": [
@@ -78454,7 +83185,54 @@
     "modes": []
    }
   ],
+  "galaxy-a71-5g": [
+   {
+    "code": "SM-A716S",
+    "frp": true,
+    "modes": [
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-A716U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "vivo-y55s": [
+   {
+    "code": "1610",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1613BF_EX",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "V2164A",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
   "infinix-hot-10i": [
+   {
+    "code": "X659",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
    {
     "code": "pr652b",
     "frp": true,
@@ -78463,11 +83241,365 @@
     ]
    },
    {
+    "code": "x658e",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
     "code": "x659b",
     "frp": true,
     "modes": [
      "MTK"
     ]
+   }
+  ],
+  "infinix-hot-12-play": [
+   {
+    "code": "x6816",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x6816c",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   }
+  ],
+  "infinix-hot-8": [
+   {
+    "code": "x650b",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x650c",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x650d",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "X650",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "infinix-smart-6-plus": [
+   {
+    "code": "x6511g",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x6823",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "x6823c",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "oneplus-7-pro": [
+   {
+    "code": "7PRO",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "7PROTMO",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1915",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1917",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1925",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1910",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-8": [
+   {
+    "code": "8",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "CT0818",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "IN2013",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "IN2017",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "IN2010",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oppo-reno12-f": [
+   {
+    "code": "cph2637",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "cph2687",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "oppo-a93": [
+   {
+    "code": "cph2121",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "pehm00",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "infinix-hot-12": [
+   {
+    "code": "x6817",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x6817b",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   }
+  ],
+  "oppo-a9": [
+   {
+    "code": "cph1941",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "pcam10",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "oppo-k12x-5g": [
+   {
+    "code": "CPH2667",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "pjt110",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "oppo-a54": [
+   {
+    "code": "cph2195",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "cph2239",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "oppo-a3-5g": [
+   {
+    "code": "cph2693",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "pka110",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "pkd110",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "oneplus-10-pro": [
+   {
+    "code": "ne2211",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "ne2213",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "ne2215",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "ne2217",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "NE2210",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-y7-prime": [
+   {
+    "code": "TRT-L21A",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "MSM8953_64",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-y51": [
+   {
+    "code": "Y51",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "v2030",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "V2035",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-y36s": [
+   {
+    "code": "v2318a",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "PD2318",
+    "frp": false,
+    "modes": []
    }
   ]
  }
