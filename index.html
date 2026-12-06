@@ -666,6 +666,7 @@
           var bits = [];
           if (d.chimera) bits.push(d.chimera.frp ? "\u2713 Chimera FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + d.chimera.modes.join(" / ") : "") : "\u2717 Chimera no FRP");
           if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " \u00b7 patch " + d.tsm.patch.slice(0, 7) : ""));
+          if (d.isp) bits.push("\U0001F527 ISP only");
           var n = photosForCode(model.id, code).length;
           if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
           if (!bits.length) bits.push("open for details");
@@ -699,7 +700,10 @@
           var tAlt = { mode: d.tsm.mode || null, tool: "TSM PRO", patch: d.tsm.patch || null, bit: (d.tsm.bit === undefined ? null : d.tsm.bit) };
           html += '<div class="route-strip tool">\u2713 TSM PRO on this exact code: ' + routeLine(tAlt) + proofChips(tAlt) + "</div>";
         }
-        if (!d.chimera && !d.tsm) {
+        if (d.isp) {
+          html += '<div class="route-strip isp">\U0001F527 ISP ONLY on this exact code \u2014 no software FRP route proven in any tool' + (d.isp.tool ? ' \u00b7 ISP job proven by ' + esc(d.isp.tool) : '') + (d.isp.patch ? ' \u00b7 patch ' + d.isp.patch : '') + "</div>";
+        }
+        if (!d.chimera && !d.tsm && !d.isp) {
           html += '<p class="codes-line">No per-code tool result recorded for this code yet \u2014 the model-level routes below cover the family.</p>';
         }
         var rt = routeOf(model.id);
