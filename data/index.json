@@ -4,15 +4,15 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 364,
+   "models": 376,
    "hasTool": true,
    "hasIsp": false
   },
   {
    "id": "huawei",
    "name": "Huawei",
-   "series": 10,
-   "models": 289,
+   "series": 11,
+   "models": 291,
    "hasTool": true,
    "hasIsp": false
   },
@@ -20,7 +20,7 @@
    "id": "honor",
    "name": "Honor",
    "series": 9,
-   "models": 156,
+   "models": 158,
    "hasTool": true,
    "hasIsp": false
   },
@@ -28,7 +28,7 @@
    "id": "vivo",
    "name": "Vivo",
    "series": 11,
-   "models": 320,
+   "models": 325,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36,7 +36,7 @@
    "id": "oppo",
    "name": "Oppo",
    "series": 7,
-   "models": 298,
+   "models": 310,
    "hasTool": true,
    "hasIsp": false
   },
@@ -44,7 +44,7 @@
    "id": "realme",
    "name": "Realme",
    "series": 9,
-   "models": 216,
+   "models": 219,
    "hasTool": true,
    "hasIsp": false
   },
@@ -52,15 +52,15 @@
    "id": "xiaomi",
    "name": "Xiaomi",
    "series": 7,
-   "models": 216,
+   "models": 220,
    "hasTool": true,
    "hasIsp": false
   },
   {
    "id": "redmi",
    "name": "Redmi",
-   "series": 6,
-   "models": 120,
+   "series": 7,
+   "models": 123,
    "hasTool": true,
    "hasIsp": false
   },
@@ -68,7 +68,7 @@
    "id": "tecno",
    "name": "Tecno",
    "series": 5,
-   "models": 151,
+   "models": 165,
    "hasTool": true,
    "hasIsp": false
   },
@@ -76,7 +76,7 @@
    "id": "infinix",
    "name": "Infinix",
    "series": 4,
-   "models": 112,
+   "models": 133,
    "hasTool": true,
    "hasIsp": false
   },
@@ -84,15 +84,15 @@
    "id": "itel",
    "name": "itel",
    "series": 4,
-   "models": 126,
+   "models": 135,
    "hasTool": true,
    "hasIsp": false
   },
   {
    "id": "zte",
    "name": "ZTE",
-   "series": 4,
-   "models": 205,
+   "series": 5,
+   "models": 224,
    "hasTool": true,
    "hasIsp": false
   },
@@ -108,7 +108,7 @@
    "id": "oneplus",
    "name": "OnePlus",
    "series": 3,
-   "models": 65,
+   "models": 68,
    "hasTool": true,
    "hasIsp": false
   },
@@ -116,7 +116,7 @@
    "id": "motorola",
    "name": "Motorola",
    "series": 7,
-   "models": 116,
+   "models": 125,
    "hasTool": true,
    "hasIsp": false
   },
@@ -180,7 +180,7 @@
    "id": "lenovo",
    "name": "Lenovo",
    "series": 5,
-   "models": 118,
+   "models": 121,
    "hasTool": true,
    "hasIsp": false
   },
@@ -31385,6 +31385,974 @@
    "sn": "Other Series",
    "m": "zte-zpad-k90u",
    "mn": "ZTE Zpad K90U"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "honor-play-10",
+   "mn": "Honor Play 10"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "honor-play-20a",
+   "mn": "Honor Play 20A"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "huawei-mediapad-m3-lite-8",
+   "mn": "MediaPad M3 Lite 8"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "huawei-p30-lite-2022",
+   "mn": "P30 lite 2022"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-gt-20-pro",
+   "mn": "Infinix GT 20 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-gt-30-5g",
+   "mn": "Infinix GT 30 5G+"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-gt-30-pro-5g",
+   "mn": "Infinix GT 30 Pro 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-hot-12i",
+   "mn": "Infinix Hot 12i"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-hot-50",
+   "mn": "Infinix Hot 50"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-hot-60-pro",
+   "mn": "Infinix Hot 60 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-hot-60i",
+   "mn": "Infinix Hot 60i"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-hot-70",
+   "mn": "Infinix Hot 70"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-40-pro",
+   "mn": "Infinix Note 40 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-40-pro-5g",
+   "mn": "Infinix Note 40 Pro 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-50",
+   "mn": "Infinix Note 50"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-50-pro",
+   "mn": "Infinix Note 50 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-50-pro-5g",
+   "mn": "Infinix Note 50 Pro+ 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-50s",
+   "mn": "note 50s"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-60-5g",
+   "mn": "Infinix Note 60 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-60-pro",
+   "mn": "Infinix Note 60 Pro"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-60-pro-5g",
+   "mn": "Infinix Note 60 Pro 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-note-edge-5g",
+   "mn": "Infinix Note Edge 5G"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-smart-9",
+   "mn": "Infinix Smart 9"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-smart-9-hd",
+   "mn": "Infinix Smart 9 HD"
+  },
+  {
+   "b": "infinix",
+   "bn": "Infinix",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinix-zero-40-5g",
+   "mn": "Zero 40 5G"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-a06",
+   "mn": "A06"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-a50c",
+   "mn": "A50C"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-city-100",
+   "mn": "City 100"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-itel",
+   "mn": "Itel"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-p65c",
+   "mn": "P65C"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-s25-ultra",
+   "mn": "S25 Ultra"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-s26-ultra",
+   "mn": "Itel S26 Ultra"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-super-26-ultra",
+   "mn": "Itel Super 26 Ultra"
+  },
+  {
+   "b": "itel",
+   "bn": "itel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "itel-vistatab-10",
+   "mn": "Itel VistaTab 10"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "lenovo-idea-tab",
+   "mn": "Lenovo Idea Tab"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "lenovo-idea-tab-plus",
+   "mn": "Lenovo Idea Tab Plus"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "lenovo-tab-m10-hd-gen-2",
+   "mn": "Lenovo Tab M10 HD Gen 2"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-e22",
+   "mn": "Motorola E22"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-e32s",
+   "mn": "Motorola E32s"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-g-play-2026",
+   "mn": "Motorola G Play 2026"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-g15",
+   "mn": "Motorola G15"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-g17",
+   "mn": "Motorola G17"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-g22",
+   "mn": "Motorola G22"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-moto-edge-50-neo",
+   "mn": "Moto Edge 50 Neo"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-moto-g14",
+   "mn": "Moto G14"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-xt2433-4",
+   "mn": "Xt2433 4"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-11r",
+   "mn": "OnePlus 11R"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-8-5g-uw",
+   "mn": "OnePlus 8 5G UW"
+  },
+  {
+   "b": "oneplus",
+   "bn": "OnePlus",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oneplus-nord-ce4",
+   "mn": "OnePlus Nord Ce4"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-12-f-4g",
+   "mn": "Oppo 12 F 4G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a5-2020",
+   "mn": "Oppo A5 2020"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a55",
+   "mn": "Oppo A55"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a6c",
+   "mn": "Oppo A6C"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-a6x",
+   "mn": "Oppo A6x"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-f31-pro-plus-5g",
+   "mn": "Oppo F31 Pro Plus 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-oneplus-nord-ce4-lite-5g",
+   "mn": "OnePlus Nord Ce4 Lite 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-reno-5f",
+   "mn": "Oppo Reno 5F"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-reno12-5g",
+   "mn": "Oppo Reno12 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-reno12-pro-5g",
+   "mn": "Oppo Reno12 Pro 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-reno14-f-5g",
+   "mn": "Oppo Reno14 F 5G"
+  },
+  {
+   "b": "oppo",
+   "bn": "Oppo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oppo-reno6-lite",
+   "mn": "Oppo Reno6 Lite"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-c85-pro-4g",
+   "mn": "Realme C85 Pro 4G"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-note-70t",
+   "mn": "Note 70T"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-rmx3612",
+   "mn": "Rmx3612"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "redmi-11-prime-5g",
+   "mn": "Redmi 11 Prime 5G"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "redmi-a3-blue",
+   "mn": "Redmi A3 Blue"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "redmi-note-12s",
+   "mn": "Redmi note 12s"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-camon-40-pro",
+   "mn": "Tecno Camon 40 Pro"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-camon-40-pro-5g",
+   "mn": "Tecno Camon 40 Pro 5G"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-megapad",
+   "mn": "Tecno MEGAPad"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-megapad-se",
+   "mn": "Tecno MEGAPad SE"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pop-8",
+   "mn": "Tecno Pop 8"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pop8",
+   "mn": "Pop8"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pova-6-pro",
+   "mn": "Pova 6 Pro"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pova-curve-2-5g",
+   "mn": "Tecno Pova Curve 2 5G"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pova-curve-5g",
+   "mn": "Tecno Pova Curve 5G"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-pova-silm",
+   "mn": "Tecno Pova Silm"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-spark-40",
+   "mn": "Tecno Spark 40"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-spark-40-pro-plus",
+   "mn": "Tecno Spark 40 Pro Plus"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-spark-40c",
+   "mn": "Tecno Spark 40C"
+  },
+  {
+   "b": "tecno",
+   "bn": "Tecno",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tecno-spark-go-1s",
+   "mn": "Tecno Spark Go 1S"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vivo-60-lite",
+   "mn": "Vivo 60 Lite"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vivo-v25-pro",
+   "mn": "Vivo V25 Pro"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vivo-y19e",
+   "mn": "Vivo Y19e"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vivo-y19s-pro",
+   "mn": "Vivo Y19s Pro"
+  },
+  {
+   "b": "vivo",
+   "bn": "Vivo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vivo-y28",
+   "mn": "Vivo Y28"
+  },
+  {
+   "b": "xiaomi",
+   "bn": "Xiaomi",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "xiaomi-redmi-k30s-ultra-mi-10t-pro",
+   "mn": "Redmi K30S Ultra Mi 10T Pro"
+  },
+  {
+   "b": "xiaomi",
+   "bn": "Xiaomi",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "xiaomi-redmi-note-8t",
+   "mn": "Redmi Note 8T"
+  },
+  {
+   "b": "xiaomi",
+   "bn": "Xiaomi",
+   "s": "poco-series",
+   "sn": "Poco Series",
+   "m": "xiaomi-xiaomi-poco-c71",
+   "mn": "Xiaomi Poco C71"
+  },
+  {
+   "b": "xiaomi",
+   "bn": "Xiaomi",
+   "s": "poco-series",
+   "sn": "Poco Series",
+   "m": "xiaomi-xiaomi-poco-f7-ultra",
+   "mn": "Xiaomi Poco F7 Ultra"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a35",
+   "mn": "ZTE Blade A35"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a35e",
+   "mn": "ZTE Blade A35E"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a36",
+   "mn": "ZTE Blade A36"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a56-pro",
+   "mn": "ZTE blade A56 Pro"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a75-4g",
+   "mn": "ZTE Blade A75 4G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a76-4g",
+   "mn": "ZTE blade A76 4G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a76-5g",
+   "mn": "ZTE Blade A76 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-v70-max",
+   "mn": "ZTE Blade V70 Max"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia",
+   "mn": "Nubia"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-air",
+   "mn": "ZTE Nubia Air"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-air-5g",
+   "mn": "ZTE Nubia Air 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-music-2",
+   "mn": "ZTE Nubia Music 2"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-neo-3-5g",
+   "mn": "ZTE Nubia Neo 3 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-neo-3-gt-5g",
+   "mn": "ZTE Nubia Neo 3 GT 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-neo-5-5g",
+   "mn": "ZTE Nubia Neo 5 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v70-max",
+   "mn": "ZTE Nubia V70 Max"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v80-design",
+   "mn": "ZTE Nubia V80 Design"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v80-max",
+   "mn": "ZTE Nubia V80 Max"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v80-pro",
+   "mn": "ZTE Nubia V80 Pro"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "f-series",
+   "sn": "F Series",
+   "m": "galaxy-f06",
+   "mn": "Galaxy F06"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "f-series",
+   "sn": "F Series",
+   "m": "galaxy-f70e-5g",
+   "mn": "Galaxy F70e 5G"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "galaxy-quantum-2",
+   "mn": "Galaxy Quantum 2"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s26",
+   "mn": "Galaxy S26"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s26-fe",
+   "mn": "Galaxy S26 FE"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-a7",
+   "mn": "Galaxy Tab A7"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-active-3",
+   "mn": "Galaxy Tab Active 3"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-active-4-pro",
+   "mn": "Galaxy Tab Active 4 Pro"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s10-fe-plus-5g",
+   "mn": "Galaxy Tab S10 FE+ 5G"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s3",
+   "mn": "Galaxy Tab S3"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s6-lite-2024",
+   "mn": "Galaxy Tab S6 Lite 2024"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "galaxy-z-flip-7",
+   "mn": "Galaxy Z Flip 7"
   }
  ],
  "routes": {
@@ -32162,7 +33130,9 @@
    "alts": [
     {
      "mode": "Download Mode",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-11-05",
+     "bit": 1
     }
    ]
   },
@@ -32631,7 +33601,7 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO",
-     "patch": "2026-05-05"
+     "patch": "2026-08-01"
     }
    ]
   },
@@ -38432,6 +39402,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
     }
    ]
   },
@@ -44902,6 +45877,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -44966,6 +45945,11 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2024-09-05"
     }
    ]
   },
@@ -53915,6 +54899,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -54763,6 +55751,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
     }
    ]
   },
@@ -54773,6 +55766,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ]
   },
@@ -54793,6 +55791,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ]
   },
@@ -55873,6 +56876,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
     }
    ]
   },
@@ -56838,6 +57846,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-05-05"
     }
    ]
   },
@@ -61608,7 +62621,7 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO",
-     "patch": "2025-02-01"
+     "patch": "2025-03-01"
     }
    ]
   },
@@ -68052,6 +69065,1325 @@
      "tool": "TSM PRO"
     }
    ]
+  },
+  "honor-play-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-play-20a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-05-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-m3-lite-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-p30-lite-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-gt-20-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-05-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-gt-30-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-gt-30-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-12i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-01-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-50": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-60-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-04-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-60i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-09-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-hot-70": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-40-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-01-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-40-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-05-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-50": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-01-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-50-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-50-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-07-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-50s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-10-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-60-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-60-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-60-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-05-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-note-edge-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-smart-9-hd": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinix-zero-40-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-a06": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-05-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-a50c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-city-100": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-05-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-itel": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-p65c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-07-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-s25-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-s26-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-super-26-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "itel-vistatab-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-07-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lenovo-idea-tab": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lenovo-idea-tab-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lenovo-tab-m10-hd-gen-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2021-09-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-e22": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-11-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-e32s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-07-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-g-play-2026": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-g15": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-10-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-g17": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-g22": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-moto-edge-50-neo": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-moto-g14": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-xt2433-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-11r": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-12-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-8-5g-uw": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-10-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-nord-ce4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-06-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-12-f-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a5-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2022-09-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a55": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a6c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-03-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-a6x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-06-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-f31-pro-plus-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-oneplus-nord-ce4-lite-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno-5f": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-03-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno12-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno12-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-09-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno14-f-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-03-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oppo-reno6-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-c85-pro-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-note-70t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-rmx3612": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-11-prime-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-05-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-a3-blue": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-note-12s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-camon-40-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-camon-40-pro-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-megapad": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-05-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-megapad-se": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pop-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-01-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pop8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pova-6-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pova-curve-2-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pova-curve-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-pova-silm": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-spark-40": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-spark-40-pro-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-05-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-spark-40c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tecno-spark-go-1s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-60-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2025-12-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-v25-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y19e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-05-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y19s-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vivo-y28": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-06-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "xiaomi-redmi-k30s-ultra-mi-10t-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-03-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "xiaomi-redmi-note-8t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "xiaomi-xiaomi-poco-c71": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "xiaomi-xiaomi-poco-f7-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a35": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a35e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-03-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a36": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-09-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a56-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-07-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a75-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a76-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-07-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a76-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-v70-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-10-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-air": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-air-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-03-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-music-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-neo-3-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-neo-3-gt-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-neo-5-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v70-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v80-design": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-04-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v80-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v80-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-09-05"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oneplus-10-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-f06": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-04-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-f70e-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2026-09-05",
+     "bit": 4
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-quantum-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-11-05",
+     "bit": 6
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-s26": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05",
+     "bit": 4
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-s26-fe": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "bit": 2
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-a7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-06-01",
+     "bit": 8
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-active-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-active-4-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2024-05-01",
+     "bit": 6
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s10-fe-plus-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2025-02-05",
+     "bit": 7
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2020-03-01",
+     "bit": 3
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s6-lite-2024": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2024-11-05",
+     "bit": 5
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-z-flip-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05"
+    }
+   ],
+   "routeOnly": true
   }
  }
 }

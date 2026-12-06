@@ -634,6 +634,62 @@
      {
       "id": "tecno-wx4pro",
       "name": "Tecno WX4Pro"
+     },
+     {
+      "id": "tecno-camon-40-pro",
+      "name": "Tecno Camon 40 Pro"
+     },
+     {
+      "id": "tecno-camon-40-pro-5g",
+      "name": "Tecno Camon 40 Pro 5G"
+     },
+     {
+      "id": "tecno-megapad",
+      "name": "Tecno MEGAPad"
+     },
+     {
+      "id": "tecno-megapad-se",
+      "name": "Tecno MEGAPad SE"
+     },
+     {
+      "id": "tecno-pop-8",
+      "name": "Tecno Pop 8"
+     },
+     {
+      "id": "tecno-pop8",
+      "name": "Pop8"
+     },
+     {
+      "id": "tecno-pova-6-pro",
+      "name": "Pova 6 Pro"
+     },
+     {
+      "id": "tecno-pova-curve-2-5g",
+      "name": "Tecno Pova Curve 2 5G"
+     },
+     {
+      "id": "tecno-pova-curve-5g",
+      "name": "Tecno Pova Curve 5G"
+     },
+     {
+      "id": "tecno-pova-silm",
+      "name": "Tecno Pova Silm"
+     },
+     {
+      "id": "tecno-spark-40",
+      "name": "Tecno Spark 40"
+     },
+     {
+      "id": "tecno-spark-40-pro-plus",
+      "name": "Tecno Spark 40 Pro Plus"
+     },
+     {
+      "id": "tecno-spark-40c",
+      "name": "Tecno Spark 40C"
+     },
+     {
+      "id": "tecno-spark-go-1s",
+      "name": "Tecno Spark Go 1S"
      }
     ]
    }

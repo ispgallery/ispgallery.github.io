@@ -588,6 +588,14 @@
      {
       "id": "xiaomi-pocophone-c3",
       "name": "PocoPhone C3"
+     },
+     {
+      "id": "xiaomi-xiaomi-poco-c71",
+      "name": "Xiaomi Poco C71"
+     },
+     {
+      "id": "xiaomi-xiaomi-poco-f7-ultra",
+      "name": "Xiaomi Poco F7 Ultra"
      }
     ]
    },
@@ -906,6 +914,14 @@
      {
       "id": "xiaomi-redmi-y2",
       "name": "Xiaomi Redmi Y2"
+     },
+     {
+      "id": "xiaomi-redmi-k30s-ultra-mi-10t-pro",
+      "name": "Redmi K30S Ultra Mi 10T Pro"
+     },
+     {
+      "id": "xiaomi-redmi-note-8t",
+      "name": "Redmi Note 8T"
      }
     ]
    }

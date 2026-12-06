@@ -278,6 +278,18 @@
      {
       "id": "oneplus-x",
       "name": "OnePlus X"
+     },
+     {
+      "id": "oneplus-11r",
+      "name": "OnePlus 11R"
+     },
+     {
+      "id": "oneplus-8-5g-uw",
+      "name": "OnePlus 8 5G UW"
+     },
+     {
+      "id": "oneplus-nord-ce4",
+      "name": "OnePlus Nord Ce4"
      }
     ]
    }

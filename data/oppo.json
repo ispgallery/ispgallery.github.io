@@ -1234,6 +1234,54 @@
      {
       "id": "oppo-rx17-pro",
       "name": "Oppo RX17 Pro"
+     },
+     {
+      "id": "oppo-12-f-4g",
+      "name": "Oppo 12 F 4G"
+     },
+     {
+      "id": "oppo-a5-2020",
+      "name": "Oppo A5 2020"
+     },
+     {
+      "id": "oppo-a55",
+      "name": "Oppo A55"
+     },
+     {
+      "id": "oppo-a6c",
+      "name": "Oppo A6C"
+     },
+     {
+      "id": "oppo-a6x",
+      "name": "Oppo A6x"
+     },
+     {
+      "id": "oppo-f31-pro-plus-5g",
+      "name": "Oppo F31 Pro Plus 5G"
+     },
+     {
+      "id": "oppo-oneplus-nord-ce4-lite-5g",
+      "name": "OnePlus Nord Ce4 Lite 5G"
+     },
+     {
+      "id": "oppo-reno-5f",
+      "name": "Oppo Reno 5F"
+     },
+     {
+      "id": "oppo-reno12-5g",
+      "name": "Oppo Reno12 5G"
+     },
+     {
+      "id": "oppo-reno12-pro-5g",
+      "name": "Oppo Reno12 Pro 5G"
+     },
+     {
+      "id": "oppo-reno14-f-5g",
+      "name": "Oppo Reno14 F 5G"
+     },
+     {
+      "id": "oppo-reno6-lite",
+      "name": "Oppo Reno6 Lite"
      }
     ]
    }

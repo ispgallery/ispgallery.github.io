@@ -1218,6 +1218,20 @@
       "name": "Huawei Honor X9 4G"
      }
     ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "huawei-mediapad-m3-lite-8",
+      "name": "MediaPad M3 Lite 8"
+     },
+     {
+      "id": "huawei-p30-lite-2022",
+      "name": "P30 lite 2022"
+     }
+    ]
    }
   ]
  },

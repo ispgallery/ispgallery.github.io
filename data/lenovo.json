@@ -502,6 +502,18 @@
      {
       "id": "lenovo-zuk-z2",
       "name": "Lenovo Zuk Z2"
+     },
+     {
+      "id": "lenovo-idea-tab",
+      "name": "Lenovo Idea Tab"
+     },
+     {
+      "id": "lenovo-idea-tab-plus",
+      "name": "Lenovo Idea Tab Plus"
+     },
+     {
+      "id": "lenovo-tab-m10-hd-gen-2",
+      "name": "Lenovo Tab M10 HD Gen 2"
      }
     ]
    }

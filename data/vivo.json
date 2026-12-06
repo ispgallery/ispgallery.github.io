@@ -1346,6 +1346,26 @@
      {
       "id": "vivo-xplay6",
       "name": "Vivo XPlay6"
+     },
+     {
+      "id": "vivo-60-lite",
+      "name": "Vivo 60 Lite"
+     },
+     {
+      "id": "vivo-v25-pro",
+      "name": "Vivo V25 Pro"
+     },
+     {
+      "id": "vivo-y19e",
+      "name": "Vivo Y19e"
+     },
+     {
+      "id": "vivo-y19s-pro",
+      "name": "Vivo Y19s Pro"
+     },
+     {
+      "id": "vivo-y28",
+      "name": "Vivo Y28"
      }
     ]
    }

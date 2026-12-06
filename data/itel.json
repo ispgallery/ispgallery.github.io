@@ -528,6 +528,42 @@
      {
       "id": "itel-zeno-100",
       "name": "Itel Zeno 100"
+     },
+     {
+      "id": "itel-a06",
+      "name": "A06"
+     },
+     {
+      "id": "itel-a50c",
+      "name": "A50C"
+     },
+     {
+      "id": "itel-city-100",
+      "name": "City 100"
+     },
+     {
+      "id": "itel-itel",
+      "name": "Itel"
+     },
+     {
+      "id": "itel-p65c",
+      "name": "P65C"
+     },
+     {
+      "id": "itel-s25-ultra",
+      "name": "S25 Ultra"
+     },
+     {
+      "id": "itel-s26-ultra",
+      "name": "Itel S26 Ultra"
+     },
+     {
+      "id": "itel-super-26-ultra",
+      "name": "Itel Super 26 Ultra"
+     },
+     {
+      "id": "itel-vistatab-10",
+      "name": "Itel VistaTab 10"
      }
     ]
    }

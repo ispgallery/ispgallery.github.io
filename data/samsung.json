@@ -692,6 +692,14 @@
      {
       "id": "galaxy-s8-active",
       "name": "Galaxy S8 Active"
+     },
+     {
+      "id": "galaxy-s26",
+      "name": "Galaxy S26"
+     },
+     {
+      "id": "galaxy-s26-fe",
+      "name": "Galaxy S26 FE"
      }
     ]
    },
@@ -1034,6 +1042,10 @@
      {
       "id": "galaxy-z-fold6",
       "name": "Galaxy Z Fold6"
+     },
+     {
+      "id": "galaxy-z-flip-7",
+      "name": "Galaxy Z Flip 7"
      }
     ]
    },
@@ -1146,6 +1158,14 @@
      {
       "id": "galaxy-f23",
       "name": "Galaxy F23"
+     },
+     {
+      "id": "galaxy-f06",
+      "name": "Galaxy F06"
+     },
+     {
+      "id": "galaxy-f70e-5g",
+      "name": "Galaxy F70e 5G"
      }
     ]
    },
@@ -1454,6 +1474,30 @@
      {
       "id": "galaxy-tab-s9-wifi",
       "name": "Galaxy Tab S9 Wifi"
+     },
+     {
+      "id": "galaxy-tab-a7",
+      "name": "Galaxy Tab A7"
+     },
+     {
+      "id": "galaxy-tab-active-3",
+      "name": "Galaxy Tab Active 3"
+     },
+     {
+      "id": "galaxy-tab-active-4-pro",
+      "name": "Galaxy Tab Active 4 Pro"
+     },
+     {
+      "id": "galaxy-tab-s10-fe-plus-5g",
+      "name": "Galaxy Tab S10 FE+ 5G"
+     },
+     {
+      "id": "galaxy-tab-s3",
+      "name": "Galaxy Tab S3"
+     },
+     {
+      "id": "galaxy-tab-s6-lite-2024",
+      "name": "Galaxy Tab S6 Lite 2024"
      }
     ]
    },
@@ -1522,6 +1566,10 @@
      {
       "id": "galaxy-wide6",
       "name": "Galaxy Wide6"
+     },
+     {
+      "id": "galaxy-quantum-2",
+      "name": "Galaxy Quantum 2"
      }
     ]
    }

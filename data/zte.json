@@ -846,6 +846,88 @@
       "name": "ZTE Zpad K90U"
      }
     ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "zte-blade-a35",
+      "name": "ZTE Blade A35"
+     },
+     {
+      "id": "zte-blade-a35e",
+      "name": "ZTE Blade A35E"
+     },
+     {
+      "id": "zte-blade-a36",
+      "name": "ZTE Blade A36"
+     },
+     {
+      "id": "zte-blade-a56-pro",
+      "name": "ZTE blade A56 Pro"
+     },
+     {
+      "id": "zte-blade-a75-4g",
+      "name": "ZTE Blade A75 4G"
+     },
+     {
+      "id": "zte-blade-a76-4g",
+      "name": "ZTE blade A76 4G"
+     },
+     {
+      "id": "zte-blade-a76-5g",
+      "name": "ZTE Blade A76 5G"
+     },
+     {
+      "id": "zte-blade-v70-max",
+      "name": "ZTE Blade V70 Max"
+     },
+     {
+      "id": "zte-nubia",
+      "name": "Nubia"
+     },
+     {
+      "id": "zte-nubia-air",
+      "name": "ZTE Nubia Air"
+     },
+     {
+      "id": "zte-nubia-air-5g",
+      "name": "ZTE Nubia Air 5G"
+     },
+     {
+      "id": "zte-nubia-music-2",
+      "name": "ZTE Nubia Music 2"
+     },
+     {
+      "id": "zte-nubia-neo-3-5g",
+      "name": "ZTE Nubia Neo 3 5G"
+     },
+     {
+      "id": "zte-nubia-neo-3-gt-5g",
+      "name": "ZTE Nubia Neo 3 GT 5G"
+     },
+     {
+      "id": "zte-nubia-neo-5-5g",
+      "name": "ZTE Nubia Neo 5 5G"
+     },
+     {
+      "id": "zte-nubia-v70-max",
+      "name": "ZTE Nubia V70 Max"
+     },
+     {
+      "id": "zte-nubia-v80-design",
+      "name": "ZTE Nubia V80 Design"
+     },
+     {
+      "id": "zte-nubia-v80-max",
+      "name": "ZTE Nubia V80 Max"
+     },
+     {
+      "id": "zte-nubia-v80-pro",
+      "name": "ZTE Nubia V80 Pro"
+     }
+    ]
    }
   ]
  },

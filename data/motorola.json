@@ -506,6 +506,42 @@
      {
       "id": "motorola-thinkphone-25",
       "name": "Motorola ThinkPhone 25"
+     },
+     {
+      "id": "motorola-e22",
+      "name": "Motorola E22"
+     },
+     {
+      "id": "motorola-e32s",
+      "name": "Motorola E32s"
+     },
+     {
+      "id": "motorola-g-play-2026",
+      "name": "Motorola G Play 2026"
+     },
+     {
+      "id": "motorola-g15",
+      "name": "Motorola G15"
+     },
+     {
+      "id": "motorola-g17",
+      "name": "Motorola G17"
+     },
+     {
+      "id": "motorola-g22",
+      "name": "Motorola G22"
+     },
+     {
+      "id": "motorola-moto-edge-50-neo",
+      "name": "Moto Edge 50 Neo"
+     },
+     {
+      "id": "motorola-moto-g14",
+      "name": "Moto G14"
+     },
+     {
+      "id": "motorola-xt2433-4",
+      "name": "Xt2433 4"
      }
     ]
    }
