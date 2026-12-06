@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 380,
+   "models": 382,
    "hasTool": true,
    "hasIsp": false
   },
@@ -44,7 +44,7 @@
    "id": "realme",
    "name": "Realme",
    "series": 9,
-   "models": 226,
+   "models": 228,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36937,6 +36937,38 @@
    "sn": "All Models",
    "m": "realme-12-lite",
    "mn": "Realme 12 Lite"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "g-series",
+   "sn": "G Series",
+   "m": "huawei-gx1s",
+   "mn": "Huawei GX1s"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y538",
+   "mn": "Huawei Y538"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-gt7-pro",
+   "mn": "Realme GT7 Pro"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-14x",
+   "mn": "Realme 14x"
   }
  ],
  "routes": {
@@ -37834,6 +37866,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -37890,6 +37926,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38657,6 +38697,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38746,6 +38790,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-09-05"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -38756,6 +38804,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -45854,6 +45906,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -45867,6 +45923,10 @@
     {
      "mode": null,
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -45880,6 +45940,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -45924,6 +45988,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -45933,6 +46001,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46035,6 +46107,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2023-09-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46124,6 +46200,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -46160,6 +46240,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -54327,6 +54411,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -54831,6 +54919,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -68686,6 +68778,10 @@
     {
      "mode": "Preloader",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -68828,6 +68924,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -68916,6 +69016,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -68956,6 +69060,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69014,6 +69122,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69058,6 +69170,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69072,6 +69188,10 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69146,6 +69266,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69346,6 +69470,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69406,6 +69534,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69436,6 +69568,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69446,6 +69582,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69456,6 +69596,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69476,6 +69620,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69575,6 +69723,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2025-06-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80132,6 +80284,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -88626,6 +88782,55 @@
      "tool": "Chimera"
     }
    ]
+  },
+  "honor-7i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "huawei-gx1s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-y538": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-gt7-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-14x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -88728,7 +88933,9 @@
   "honor-5x": [
    "KIW-AL10G",
    "KIW-L21",
-   "KIW-L24"
+   "KIW-L24",
+   "KIW-TL00H",
+   "KIW-UL00"
   ],
   "honor-60-5g": [
    "LSA-AN00"
@@ -88750,6 +88957,8 @@
    "SDY-AN00"
   ],
   "honor-7i": [
+   "ATH-CL00",
+   "ATH-TL00",
    "ATH-UL00",
    "HWATH"
   ],
@@ -89651,11 +89860,13 @@
    "RMX3867"
   ],
   "realme-12-pro-plus": [
+   "RE5C82L1",
    "RMX3842",
    "rmx3840"
   ],
   "realme-13-5g": [
-   "RMX3951"
+   "RMX3951",
+   "rmx5000"
   ],
   "realme-3-pro": [
    "RMX1851"
@@ -89685,7 +89896,8 @@
    "RMX3265"
   ],
   "realme-c3": [
-   "RMX2020"
+   "RMX2020",
+   "rmx2027"
   ],
   "realme-c30": [
    "RMX3581"
@@ -91100,7 +91312,9 @@
   ],
   "huawei-shot-x": [
    "ATH-L01",
-   "ATH-UL01"
+   "ATH-UL01",
+   "ATH-UL11",
+   "ATH-UL16"
   ],
   "huawei-y5-2019": [
    "AMN-LX9",
@@ -91129,6 +91343,10 @@
    "HWSCC-Q",
    "HWSCLU-Q",
    "MRD-LX1F",
+   "SCC-U21",
+   "SCL-L01",
+   "SCL-L02",
+   "SCL-L03",
    "SCL-L04",
    "SCL-L05",
    "SCL-L21",
@@ -91137,9 +91355,7 @@
    "SCL-L52",
    "SCL-U23",
    "SCL-U31",
-   "SCU-U31",
-   "mrd-lx1",
-   "mrd-lx3"
+   "SCU-U31"
   ],
   "huawei-y6-2017": [
    "MYA-L41"
@@ -91165,8 +91381,11 @@
   ],
   "huawei-y625": [
    "HWY625-U",
+   "Y625-U03",
+   "Y625-U13",
    "Y625-U21",
    "Y625-U32",
+   "Y625-U43",
    "Y625-U51"
   ],
   "huawei-y635": [
@@ -93736,7 +93955,14 @@
    "BLL-L21",
    "BLL-L22",
    "HWKII-Q",
-   "KII-L23"
+   "KII-L02",
+   "KII-L03",
+   "KII-L05",
+   "KII-L21",
+   "KII-L22",
+   "KII-L23",
+   "KII-L32",
+   "KII-L33"
   ],
   "huawei-nova-2-wimax": [
    "PIC-LX9"
@@ -94035,7 +94261,8 @@
   "huawei-g7-plus": [
    "HWRIO",
    "HWRIO-AL00",
-   "RIO-TL00"
+   "RIO-TL00",
+   "RIO-UL00"
   ],
   "huawei-p40-lite": [
    "JNY-L01A",
@@ -94305,7 +94532,10 @@
    "Y560-L01",
    "Y560-L02",
    "Y560-L03",
-   "Y560-U02"
+   "Y560-L23",
+   "Y560-U02",
+   "Y560-U03",
+   "Y560-U23"
   ],
   "huawei-ascend-xt2": [
    "H1711",
@@ -99521,6 +99751,8 @@
   ],
   "huawei-g8": [
    "RIO-L01",
+   "RIO-L02",
+   "RIO-L03",
    "RIO-L11",
    "RIO-L12",
    "RIO-L13",
@@ -99583,13 +99815,110 @@
    "rmx3948"
   ],
   "realme-12x-5g": [
+   "RMX3998",
    "rmx3997"
   ],
   "realme-6i": [
+   "rmx2002",
    "rmx2040"
   ],
   "realme-12-lite": [
    "rmx3890"
+  ],
+  "realme-narzo-50i-prime": [
+   "rmx3506"
+  ],
+  "realme-c30s": [
+   "RMX3690"
+  ],
+  "realme-c65": [
+   "rmx3910"
+  ],
+  "realme-7": [
+   "rmx2151",
+   "rmx2155"
+  ],
+  "realme-narzo-50a": [
+   "rmx3430"
+  ],
+  "realme-c85": [
+   "RE645F"
+  ],
+  "realme-12-5g": [
+   "rmx3867",
+   "rmx3999"
+  ],
+  "realme-c25": [
+   "rmx3191"
+  ],
+  "realme-11-5g": [
+   "rmx3780"
+  ],
+  "realme-narzo-20": [
+   "RMX2191"
+  ],
+  "realme-narzo-50": [
+   "rmx3286"
+  ],
+  "realme-narzo-30a": [
+   "rmx3171"
+  ],
+  "realme-c20a": [
+   "rmx3063"
+  ],
+  "realme-14-pro-5g": [
+   "rmx5051",
+   "rmx5056"
+  ],
+  "realme-11x-5g": [
+   "rmx3785"
+  ],
+  "realme-gt7-pro": [
+   "rmx5010"
+  ],
+  "realme-c11": [
+   "rmx2185"
+  ],
+  "realme-8-5g": [
+   "rmx3241"
+  ],
+  "realme-14x": [
+   "RMX3940"
+  ],
+  "realme-note-50": [
+   "rmx3834"
+  ],
+  "realme-11-pro-plus": [
+   "rmx3741",
+   "rmx3771"
+  ],
+  "realme-9i": [
+   "RED8C1L1",
+   "rmx3491"
+  ],
+  "realme-10": [
+   "rmx3630"
+  ],
+  "realme-c75x": [
+   "rmx5020"
+  ],
+  "realme-narzo-50a-prime": [
+   "rmx3516"
+  ],
+  "realme-narzo-60x": [
+   "rmx3782"
+  ],
+  "realme-c73-5g": [
+   "RMX3945"
+  ],
+  "realme-11": [
+   "rmx3636"
+  ],
+  "huawei-gx1s": [
+   "SC-UL10"
+  ],
+  "huawei-y538": [
+   "Y538"
   ]
  },
  "vsplit": {
@@ -99943,6 +100272,34 @@
     ]
    },
    {
+    "code": "SCC-U21",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "SCL-L04",
     "frp": true,
     "modes": [
@@ -99954,6 +100311,14 @@
     "frp": true,
     "modes": [
      "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L21",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
     ]
    },
    {
@@ -102202,6 +102567,13 @@
     ]
    },
    {
+    "code": "RIO-UL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "HWRIO",
     "frp": false,
     "modes": []
@@ -103341,6 +103713,27 @@
     ]
    },
    {
+    "code": "Y560-L23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Y560-U03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Y560-U23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "Y560-U02",
     "frp": false,
     "modes": []
@@ -103989,6 +104382,34 @@
    },
    {
     "code": "SNE",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "honor-7i": [
+   {
+    "code": "ATH-CL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ATH-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ATH-UL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWATH",
     "frp": false,
     "modes": []
    }
@@ -112012,6 +112433,22 @@
     "frp": false,
     "modes": []
    }
+  ],
+  "realme-14-pro-5g": [
+   {
+    "code": "rmx5051",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "rmx5056",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
   ]
  },
  "vdetail": {
@@ -114813,6 +115250,38 @@
      ]
     }
    },
+   "SCC-U21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "SCL-L04": {
     "chimera": {
      "frp": true,
@@ -114829,7 +115298,15 @@
      ]
     }
    },
-   "SCL-L21": {},
+   "SCL-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ]
+    }
+   },
    "SCL-L32": {
     "chimera": {
      "frp": true,
@@ -118496,7 +118973,63 @@
      ]
     }
    },
+   "KII-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L05": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "KII-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KII-L33": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -123987,6 +124520,14 @@
       "MODEM"
      ]
     }
+   },
+   "RIO-UL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "huawei-p9-lite-smart": {
@@ -129297,6 +129838,22 @@
      ]
     }
    },
+   "Y625-U03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Y625-U13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "Y625-U21": {
     "chimera": {
      "frp": true,
@@ -129306,6 +129863,14 @@
     }
    },
    "Y625-U32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Y625-U43": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -129486,10 +130051,34 @@
      ]
     }
    },
+   "Y560-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "Y560-U02": {
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   },
+   "Y560-U03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Y560-U23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
     }
    }
   },
@@ -131352,7 +131941,30 @@
    }
   },
   "honor-7i": {
-   "ATH-UL00": {},
+   "ATH-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ATH-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ATH-UL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "HWATH": {
     "chimera": {
      "frp": false,
@@ -168585,7 +169197,30 @@
      ]
     }
    },
-   "KIW-L24": {}
+   "KIW-L24": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KIW-TL00H": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KIW-UL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
   },
   "honor-changwan-7a": {
    "AUM-AL20": {
@@ -168870,6 +169505,22 @@
      ]
     }
    },
+   "RIO-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "RIO-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "RIO-L11": {
     "chimera": {
      "frp": true,
@@ -169027,7 +169678,30 @@
      ]
     }
    },
-   "ATH-UL01": {}
+   "ATH-UL01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ATH-UL11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ATH-UL16": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
   },
   "galaxy-tab-s8-plus-wifi": {
    "SM-X700": {
@@ -169133,6 +169807,14 @@
   },
   "realme-c3": {
    "RMX2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "rmx2027": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -169251,7 +169933,14 @@
   },
   "realme-c31": {
    "RE549C": {},
-   "RMX3501": {},
+   "RMX3501": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "UMS9230_NICO_NATV_VF": {
     "chimera": {
      "frp": true,
@@ -169292,6 +169981,14 @@
    }
   },
   "realme-12x-5g": {
+   "RMX3998": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "rmx3997": {
     "chimera": {
      "frp": true,
@@ -169302,6 +169999,14 @@
    }
   },
   "realme-6i": {
+   "rmx2002": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "rmx2040": {
     "chimera": {
      "frp": true,
@@ -169322,12 +170027,429 @@
    }
   },
   "realme-12-pro-plus": {
+   "RE5C82L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "RMX3842": {},
    "rmx3840": {
     "chimera": {
      "frp": true,
      "modes": [
       "EDL"
+     ]
+    }
+   }
+  },
+  "realme-c2": {
+   "RMX1941": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-c15": {
+   "RMX2180": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "RMX2195": {}
+  },
+  "realme-narzo-50i-prime": {
+   "rmx3506": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-c30s": {
+   "RMX3690": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-c65": {
+   "rmx3910": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-7": {
+   "rmx2151": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "rmx2155": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-50a": {
+   "rmx3430": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-c85": {
+   "RE645F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "realme-12-5g": {
+   "rmx3867": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "rmx3999": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-c35": {
+   "RMX3511": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-c25": {
+   "rmx3191": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-11-5g": {
+   "rmx3780": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-x2-pro": {
+   "RMX1931": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "realme-13-5g": {
+   "RMX3951": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "rmx5000": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-20": {
+   "RMX2191": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-50": {
+   "rmx3286": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-30a": {
+   "rmx3171": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-50i": {
+   "RMX3235": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-c20a": {
+   "rmx3063": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-14-pro-5g": {
+   "rmx5051": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "rmx5056": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-11x-5g": {
+   "rmx3785": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-gt7-pro": {
+   "rmx5010": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "realme-c11": {
+   "rmx2185": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-8-5g": {
+   "rmx3241": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-14x": {
+   "RMX3940": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-note-50": {
+   "rmx3834": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-11-pro-plus": {
+   "rmx3741": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "rmx3771": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-9i": {
+   "RED8C1L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "rmx3491": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "realme-10": {
+   "rmx3630": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-c75x": {
+   "rmx5020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-50a-prime": {
+   "rmx3516": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-narzo-60x": {
+   "rmx3782": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-c73-5g": {
+   "RMX3945": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-11": {
+   "rmx3636": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "huawei-gx1s": {
+   "SC-UL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-y538": {
+   "Y538": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    }
@@ -169793,9 +170915,6 @@
   "oppo-reno-6-pro-plus": {
    "PENM00": {}
   },
-  "realme-c35": {
-   "RMX3511": {}
-  },
   "realme-10-pro-plus": {
    "RMX3686": {}
   },
@@ -169804,9 +170923,6 @@
   },
   "realme-12-plus": {
    "RMX3867": {}
-  },
-  "realme-13-5g": {
-   "RMX3951": {}
   },
   "realme-3-pro": {
    "RMX1851": {}
@@ -169818,13 +170934,6 @@
    "RE879EL1": {},
    "RMX3392": {},
    "RMX3393": {}
-  },
-  "realme-c15": {
-   "RMX2180": {},
-   "RMX2195": {}
-  },
-  "realme-c2": {
-   "RMX1941": {}
   },
   "realme-c25y": {
    "RMX3265": {}
@@ -169864,9 +170973,6 @@
    "RMX3371": {},
    "RMX3372": {}
   },
-  "realme-narzo-50i": {
-   "RMX3235": {}
-  },
   "realme-p1-pro": {
    "RMX3844": {}
   },
@@ -169875,9 +170981,6 @@
   },
   "realme-u1": {
    "RMX1833": {}
-  },
-  "realme-x2-pro": {
-   "RMX1931": {}
   },
   "tecno-spark-6-go-2021": {
    "KE5": {}
