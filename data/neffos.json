@@ -1,0 +1,72 @@
+{
+ "brand": {
+  "id": "neffos",
+  "name": "Neffos",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "neffos-c7",
+      "name": "Neffos C7"
+     },
+     {
+      "id": "neffos-c7-lite",
+      "name": "Neffos C7 Lite"
+     },
+     {
+      "id": "neffos-c9",
+      "name": "Neffos C9"
+     },
+     {
+      "id": "neffos-c9-max",
+      "name": "Neffos C9 Max"
+     },
+     {
+      "id": "neffos-c9a",
+      "name": "Neffos C9A"
+     },
+     {
+      "id": "neffos-c9s",
+      "name": "Neffos C9s"
+     },
+     {
+      "id": "neffos-n1",
+      "name": "Neffos N1"
+     },
+     {
+      "id": "neffos-p1",
+      "name": "Neffos P1"
+     },
+     {
+      "id": "neffos-x1",
+      "name": "Neffos X1"
+     },
+     {
+      "id": "neffos-x1-lite",
+      "name": "Neffos X1 Lite"
+     },
+     {
+      "id": "neffos-x1max",
+      "name": "Neffos X1Max"
+     },
+     {
+      "id": "neffos-x20",
+      "name": "Neffos X20"
+     },
+     {
+      "id": "neffos-x20-pro",
+      "name": "Neffos X20 Pro"
+     },
+     {
+      "id": "neffos-x9",
+      "name": "Neffos X9"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

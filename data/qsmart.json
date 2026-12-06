@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "qsmart",
+  "name": "QSmart",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "qsmart-rocket",
+      "name": "QSmart Rocket"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

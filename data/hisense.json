@@ -1,1 +1,215 @@
-{"brand":{"id":"hisense","name":"Hisense","series":[{"id":"hisense-series","name":"Hisense Series","models":[{"id":"hisense-a5","name":"Hisense A5"},{"id":"hisense-infinity-h11","name":"Hisense Infinity H11"},{"id":"hisense-l676","name":"Hisense L676"}]}]},"photos":{"hisense-l676":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1463?v=5","source":"E-GSM Tool"}]}},"variants":{}}
+{
+ "brand": {
+  "id": "hisense",
+  "name": "Hisense",
+  "series": [
+   {
+    "id": "hisense-series",
+    "name": "Hisense Series",
+    "models": [
+     {
+      "id": "hisense-a5",
+      "name": "Hisense A5"
+     },
+     {
+      "id": "hisense-infinity-h11",
+      "name": "Hisense Infinity H11"
+     },
+     {
+      "id": "hisense-l676",
+      "name": "Hisense L676"
+     }
+    ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "hisense-e32-lite",
+      "name": "Hisense E32 Lite"
+     },
+     {
+      "id": "hisense-e33",
+      "name": "Hisense E33"
+     },
+     {
+      "id": "hisense-e40",
+      "name": "Hisense E40"
+     },
+     {
+      "id": "hisense-e40-lite",
+      "name": "Hisense E40 Lite"
+     },
+     {
+      "id": "hisense-e50-lite",
+      "name": "Hisense E50 Lite"
+     },
+     {
+      "id": "hisense-e50i",
+      "name": "Hisense E50i"
+     },
+     {
+      "id": "hisense-e60",
+      "name": "Hisense E60"
+     },
+     {
+      "id": "hisense-e60-lite",
+      "name": "Hisense E60 Lite"
+     },
+     {
+      "id": "hisense-e71",
+      "name": "Hisense E71"
+     },
+     {
+      "id": "hisense-f102",
+      "name": "Hisense F102"
+     },
+     {
+      "id": "hisense-f23",
+      "name": "Hisense F23"
+     },
+     {
+      "id": "hisense-f23-plus",
+      "name": "Hisense F23 Plus"
+     },
+     {
+      "id": "hisense-f24",
+      "name": "Hisense F24"
+     },
+     {
+      "id": "hisense-f25",
+      "name": "Hisense F25"
+     },
+     {
+      "id": "hisense-f27",
+      "name": "Hisense F27"
+     },
+     {
+      "id": "hisense-f40",
+      "name": "Hisense F40"
+     },
+     {
+      "id": "hisense-h12-lite",
+      "name": "Hisense H12 Lite"
+     },
+     {
+      "id": "hisense-h30",
+      "name": "Hisense H30"
+     },
+     {
+      "id": "hisense-h30-lite",
+      "name": "Hisense H30 Lite"
+     },
+     {
+      "id": "hisense-h40",
+      "name": "Hisense H40"
+     },
+     {
+      "id": "hisense-h40-rock",
+      "name": "Hisense H40 Rock"
+     },
+     {
+      "id": "hisense-h50",
+      "name": "Hisense H50"
+     },
+     {
+      "id": "hisense-h50-zoom",
+      "name": "Hisense H50 Zoom"
+     },
+     {
+      "id": "hisense-infinity-h30-lite",
+      "name": "Hisense Infinity H30 Lite"
+     },
+     {
+      "id": "hisense-infinity-h40",
+      "name": "Hisense Infinity H40"
+     },
+     {
+      "id": "hisense-infinity-h40-lite",
+      "name": "Hisense Infinity H40 Lite"
+     },
+     {
+      "id": "hisense-kingkong-6",
+      "name": "Hisense KingKong 6"
+     },
+     {
+      "id": "hisense-kingkong-8000",
+      "name": "Hisense KingKong 8000"
+     },
+     {
+      "id": "hisense-l675-pro",
+      "name": "Hisense L675 Pro"
+     },
+     {
+      "id": "hisense-t5",
+      "name": "Hisense T5"
+     },
+     {
+      "id": "hisense-t5-plus",
+      "name": "Hisense T5 Plus"
+     },
+     {
+      "id": "hisense-u3",
+      "name": "Hisense U3"
+     },
+     {
+      "id": "hisense-u3-2021",
+      "name": "Hisense U3 2021"
+     },
+     {
+      "id": "hisense-u31",
+      "name": "Hisense U31"
+     },
+     {
+      "id": "hisense-u40-lite",
+      "name": "Hisense U40 Lite"
+     },
+     {
+      "id": "hisense-u50-lite",
+      "name": "Hisense U50 Lite"
+     },
+     {
+      "id": "hisense-u60",
+      "name": "Hisense U60"
+     },
+     {
+      "id": "hisense-u60-lite",
+      "name": "Hisense U60 Lite"
+     },
+     {
+      "id": "hisense-u70-pro",
+      "name": "Hisense U70 Pro"
+     },
+     {
+      "id": "hisense-u962",
+      "name": "Hisense U962"
+     },
+     {
+      "id": "hisense-u965",
+      "name": "Hisense U965"
+     },
+     {
+      "id": "hisense-u989",
+      "name": "Hisense U989"
+     },
+     {
+      "id": "hisense-v3",
+      "name": "Hisense V3"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {
+  "hisense-l676": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1463?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  }
+ },
+ "variants": {}
+}

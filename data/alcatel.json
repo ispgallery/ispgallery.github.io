@@ -1,1 +1,200 @@
-{"brand":{"id":"alcatel","name":"Alcatel","series":[{"id":"alcatel-series","name":"Alcatel Series","models":[{"id":"alcatel-1v-plus","name":"Alcatel 1V Plus"},{"id":"alcatel-a62","name":"Alcatel A62"},{"id":"alcatel-avalon-v","name":"Alcatel Avalon V"},{"id":"alcatel-idol-4","name":"Alcatel Idol 4"},{"id":"alcatel-myflip","name":"Alcatel Myflip"},{"id":"alcatel-onetouch-pixi-4","name":"Alcatel OneTouch Pixi 4"}]}]},"photos":{"alcatel-1v-plus":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1443?v=5","source":"E-GSM Tool"}]},"alcatel-a62":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1442?v=5","source":"E-GSM Tool"}]},"alcatel-avalon-v":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1446?v=5","source":"E-GSM Tool"}]},"alcatel-myflip":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1444?v=5","source":"E-GSM Tool"}]},"alcatel-onetouch-pixi-4":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1445?v=5","source":"E-GSM Tool"}]}},"variants":{"1444":"A405DL","1443":"5007","1446":"5059S","1445":"5010D"}}
+{
+ "brand": {
+  "id": "alcatel",
+  "name": "Alcatel",
+  "series": [
+   {
+    "id": "alcatel-series",
+    "name": "Alcatel Series",
+    "models": [
+     {
+      "id": "alcatel-1v-plus",
+      "name": "Alcatel 1V Plus"
+     },
+     {
+      "id": "alcatel-a62",
+      "name": "Alcatel A62"
+     },
+     {
+      "id": "alcatel-avalon-v",
+      "name": "Alcatel Avalon V"
+     },
+     {
+      "id": "alcatel-idol-4",
+      "name": "Alcatel Idol 4"
+     },
+     {
+      "id": "alcatel-myflip",
+      "name": "Alcatel Myflip"
+     },
+     {
+      "id": "alcatel-onetouch-pixi-4",
+      "name": "Alcatel OneTouch Pixi 4"
+     }
+    ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "tcl",
+      "name": "TCL"
+     },
+     {
+      "id": "alcatel-1-2021",
+      "name": "Alcatel 1 (2021)"
+     },
+     {
+      "id": "alcatel-1c",
+      "name": "Alcatel 1C"
+     },
+     {
+      "id": "alcatel-1l-2021",
+      "name": "Alcatel 1L (2021)"
+     },
+     {
+      "id": "alcatel-1l-pro-2021",
+      "name": "Alcatel 1L Pro (2021)"
+     },
+     {
+      "id": "alcatel-1s-2021",
+      "name": "Alcatel 1S (2021)"
+     },
+     {
+      "id": "alcatel-1t",
+      "name": "Alcatel 1T"
+     },
+     {
+      "id": "alcatel-1v-2020",
+      "name": "Alcatel 1V (2020)"
+     },
+     {
+      "id": "alcatel-1x",
+      "name": "Alcatel 1x"
+     },
+     {
+      "id": "alcatel-3",
+      "name": "Alcatel 3"
+     },
+     {
+      "id": "alcatel-3l-2021",
+      "name": "Alcatel 3L (2021)"
+     },
+     {
+      "id": "alcatel-3t-8",
+      "name": "Alcatel 3T 8"
+     },
+     {
+      "id": "alcatel-3v-2019",
+      "name": "Alcatel 3v (2019)"
+     },
+     {
+      "id": "alcatel-3x-2019",
+      "name": "Alcatel 3x (2019)"
+     },
+     {
+      "id": "alcatel-5",
+      "name": "Alcatel 5"
+     },
+     {
+      "id": "alcatel-5v",
+      "name": "Alcatel 5v"
+     },
+     {
+      "id": "alcatel-7",
+      "name": "Alcatel 7"
+     },
+     {
+      "id": "alcatel-a7",
+      "name": "Alcatel A7"
+     },
+     {
+      "id": "alcatel-a7-xl",
+      "name": "Alcatel A7 XL"
+     },
+     {
+      "id": "alcatel-axel",
+      "name": "Alcatel Axel"
+     },
+     {
+      "id": "alcatel-flash-plus-2",
+      "name": "Alcatel Flash Plus 2"
+     },
+     {
+      "id": "alcatel-idol-5s",
+      "name": "Alcatel Idol 5s"
+     },
+     {
+      "id": "alcatel-joy-tab-2",
+      "name": "Alcatel Joy Tab 2"
+     },
+     {
+      "id": "alcatel-tcl-lx",
+      "name": "Alcatel TCL LX"
+     },
+     {
+      "id": "alcatel-ot-v720",
+      "name": "Alcatel OT-V720"
+     },
+     {
+      "id": "alcatel-pop-4s",
+      "name": "Alcatel Pop 4S"
+     },
+     {
+      "id": "alcatel-tetra",
+      "name": "Alcatel Tetra"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {
+  "alcatel-1v-plus": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1443?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "alcatel-a62": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1442?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "alcatel-avalon-v": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1446?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "alcatel-myflip": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1444?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "alcatel-onetouch-pixi-4": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1445?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  }
+ },
+ "variants": {
+  "1444": "A405DL",
+  "1443": "5007",
+  "1446": "5059S",
+  "1445": "5010D"
+ }
+}

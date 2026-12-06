@@ -1,1 +1,116 @@
-{"brand":{"id":"cubot","name":"Cubot","series":[{"id":"all-models","name":"All Models","models":[{"id":"cubot-kingkong-es","name":"Cubot KingKong ES"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "cubot",
+  "name": "Cubot",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "cubot-kingkong-es",
+      "name": "Cubot KingKong ES"
+     },
+     {
+      "id": "cubot-c20",
+      "name": "Cubot C20"
+     },
+     {
+      "id": "cubot-c30",
+      "name": "Cubot C30"
+     },
+     {
+      "id": "cubot-j8",
+      "name": "Cubot J8"
+     },
+     {
+      "id": "cubot-j9",
+      "name": "Cubot J9"
+     },
+     {
+      "id": "cubot-kingkong-5",
+      "name": "Cubot KingKong 5"
+     },
+     {
+      "id": "cubot-kingkong-5-pro",
+      "name": "Cubot KingKong 5 Pro"
+     },
+     {
+      "id": "cubot-kingkong-6",
+      "name": "Cubot KingKong 6"
+     },
+     {
+      "id": "cubot-kingkong-7",
+      "name": "Cubot KingKong 7"
+     },
+     {
+      "id": "cubot-kingkong-mini-2",
+      "name": "Cubot KingKong Mini 2"
+     },
+     {
+      "id": "cubot-max-3",
+      "name": "Cubot Max 3"
+     },
+     {
+      "id": "cubot-note-20",
+      "name": "Cubot Note 20"
+     },
+     {
+      "id": "cubot-note-20-pro",
+      "name": "Cubot Note 20 Pro"
+     },
+     {
+      "id": "cubot-note-7",
+      "name": "Cubot Note 7"
+     },
+     {
+      "id": "cubot-note-9",
+      "name": "Cubot Note 9"
+     },
+     {
+      "id": "cubot-p30",
+      "name": "Cubot P30"
+     },
+     {
+      "id": "cubot-p40",
+      "name": "Cubot P40"
+     },
+     {
+      "id": "cubot-pocket",
+      "name": "Cubot Pocket"
+     },
+     {
+      "id": "cubot-quest",
+      "name": "Cubot Quest"
+     },
+     {
+      "id": "cubot-quest-lite",
+      "name": "Cubot Quest Lite"
+     },
+     {
+      "id": "cubot-x19",
+      "name": "Cubot X19"
+     },
+     {
+      "id": "cubot-x19s",
+      "name": "Cubot X19S"
+     },
+     {
+      "id": "cubot-x20-pro",
+      "name": "Cubot X20 Pro"
+     },
+     {
+      "id": "cubot-x30",
+      "name": "Cubot X30"
+     },
+     {
+      "id": "cubot-x50",
+      "name": "Cubot X50"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

@@ -1,1 +1,790 @@
-{"brand":{"id":"lg","name":"LG","series":[{"id":"lg-series","name":"LG Series","models":[{"id":"lg-g-flex-2","name":"LG G Flex 2"},{"id":"lg-g4","name":"LG G4"},{"id":"lg-g5","name":"LG G5"},{"id":"lg-g6","name":"LG G6"},{"id":"lg-g7-thinq","name":"LG G7 ThinQ"},{"id":"lg-g8-thinq","name":"LG G8 ThinQ"},{"id":"lg-g8s-thinq","name":"LG G8s ThinQ"},{"id":"lg-k22","name":"LG K22"},{"id":"lg-k40s","name":"LG K40s"},{"id":"lg-k41s","name":"LG K41s"},{"id":"lg-k42","name":"LG K42"},{"id":"lg-k50s","name":"LG K50s"},{"id":"lg-k51","name":"LG K51"},{"id":"lg-k51s","name":"LG K51s"},{"id":"lg-k52","name":"LG K52"},{"id":"lg-k61","name":"LG K61"},{"id":"lg-k92-5g","name":"LG K92 5G"},{"id":"lg-q52","name":"LG Q52"},{"id":"lg-q6","name":"LG Q6"},{"id":"lg-q61","name":"LG Q61"},{"id":"lg-q7","name":"LG Q7"},{"id":"lg-spirit","name":"LG Spirit"},{"id":"lg-stylo-6","name":"LG Stylo 6"},{"id":"lg-v20","name":"LG V20"},{"id":"lg-v30","name":"LG V30"},{"id":"lg-v30-plus","name":"LG V30+"},{"id":"lg-v35-thinq","name":"LG V35 ThinQ"},{"id":"lg-v40-thinq","name":"LG V40 ThinQ"},{"id":"lg-v50-thinq","name":"LG V50 ThinQ"},{"id":"lg-v50s-thinq-5g","name":"LG V50s ThinQ 5G"},{"id":"lg-v60-thinq-5g","name":"LG V60 ThinQ 5G"},{"id":"lg-velvet","name":"LG Velvet"},{"id":"lg-xpression-plus","name":"LG Xpression Plus"},{"id":"lg-zero","name":"LG Zero"},{"id":"lg-k10","name":"LG K10"},{"id":"lg-k50","name":"LG K50"},{"id":"lg-k20","name":"LG K20"},{"id":"lg-q60","name":"LG Q60"},{"id":"lg-q51","name":"LG Q51"},{"id":"lg-k8-2018","name":"LG K8 (2018)"},{"id":"lg-k10-2017","name":"LG K10 (2017)"},{"id":"lg-aristo-5","name":"LG Aristo 5"},{"id":"lg-k62","name":"LG K62"},{"id":"lg-x6","name":"LG X6"},{"id":"lg-q7-plus","name":"LG Q7 Plus"},{"id":"lg-stylo-4","name":"LG Stylo 4"},{"id":"lg-k31","name":"LG K31"},{"id":"lg-tribute-royal","name":"LG Tribute Royal"},{"id":"lg-l455dl","name":"LG L455dl"},{"id":"lg-style-3","name":"LG Style 3"},{"id":"lg-x6-2019","name":"LG X6 (2019)"},{"id":"lg-x4-2019","name":"LG X4 (2019)"},{"id":"lg-reflect","name":"LG Reflect"},{"id":"lg-g8x-thinq","name":"LG G8x ThinQ"},{"id":"lg-x5","name":"LG X5"},{"id":"lg-wing","name":"LG Wing"},{"id":"lg-stylus-3","name":"LG Stylus 3"},{"id":"lg-harmony-4","name":"LG Harmony 4"},{"id":"lg-tribute-empire","name":"LG Tribute Empire"},{"id":"lg-k10-lte","name":"LG K10 LTE"},{"id":"lg-k30","name":"LG K30"},{"id":"lg-g-pad-f2-8-0","name":"LG G Pad F2 8.0"},{"id":"lg-tribute-dynasty","name":"LG Tribute Dynasty"},{"id":"lg-q-stylo-4","name":"LG Q Stylo 4"},{"id":"lg-g7-one","name":"LG G7 One"},{"id":"lg-x-power","name":"LG X Power"},{"id":"lg-x-charge","name":"LG X charge"},{"id":"lg-g5-se","name":"LG G5 SE"},{"id":"lg-k10-power","name":"LG K10 Power"},{"id":"lg-w31","name":"LG W31"},{"id":"lg-g7-fit","name":"LG G7 Fit"},{"id":"lg-stylo-4-plus","name":"LG Stylo 4 Plus"},{"id":"lg-w30","name":"LG W30"},{"id":"lg-v20-pro","name":"LG V20 Pro"},{"id":"lg-g-pad-5","name":"LG G Pad 5"},{"id":"lg-g4-stylus","name":"LG G4 Stylus"},{"id":"lg-q31","name":"LG Q31"},{"id":"lg-q9-one","name":"LG Q9 One"}]}]},"photos":{"lg-g-flex-2":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1299?v=5","source":"E-GSM Tool"}]},"lg-g4":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1284?v=5","source":"E-GSM Tool"}]},"lg-g5":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1283?v=5","source":"E-GSM Tool"}]},"lg-g6":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1309?v=5","source":"E-GSM Tool"}]},"lg-g7-thinq":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1307?v=5","source":"E-GSM Tool"}]},"lg-g8-thinq":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1281?v=5","source":"E-GSM Tool"}]},"lg-g8s-thinq":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1304?v=5","source":"E-GSM Tool"}]},"lg-k22":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1291?v=5","source":"E-GSM Tool"}]},"lg-k41s":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1294?v=5","source":"E-GSM Tool"}]},"lg-k42":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1289?v=5","source":"E-GSM Tool"}]},"lg-k50s":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1280?v=5","source":"E-GSM Tool"}]},"lg-k51":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1298?v=5","source":"E-GSM Tool"}]},"lg-k51s":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1271?v=5","source":"E-GSM Tool"},{"src":"https://egsmtool.com/testpoints/image/1297?v=5","source":"E-GSM Tool"}]},"lg-k52":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1285?v=5","source":"E-GSM Tool"}]},"lg-k61":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1276?v=5","source":"E-GSM Tool"}]},"lg-k92-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1287?v=5","source":"E-GSM Tool"}]},"lg-q6":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1296?v=5","source":"E-GSM Tool"}]},"lg-q61":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1282?v=5","source":"E-GSM Tool"}]},"lg-q7":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1275?v=5","source":"E-GSM Tool"}]},"lg-spirit":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1292?v=5","source":"E-GSM Tool"}]},"lg-stylo-6":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1274?v=5","source":"E-GSM Tool"}]},"lg-v20":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1300?v=5","source":"E-GSM Tool"}]},"lg-v30":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1288?v=5","source":"E-GSM Tool"}]},"lg-v30-plus":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1301?v=5","source":"E-GSM Tool"}]},"lg-v35-thinq":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1279?v=5","source":"E-GSM Tool"}]},"lg-v50-thinq":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1303?v=5","source":"E-GSM Tool"}]},"lg-v50s-thinq-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1272?v=5","source":"E-GSM Tool"}]},"lg-v60-thinq-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1278?v=5","source":"E-GSM Tool"},{"src":"https://egsmtool.com/testpoints/image/1308?v=5","source":"E-GSM Tool"}]},"lg-velvet":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1273?v=5","source":"E-GSM Tool"},{"src":"https://egsmtool.com/testpoints/image/1295?v=5","source":"E-GSM Tool"}]},"lg-xpression-plus":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1286?v=5","source":"E-GSM Tool"}]},"lg-zero":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1293?v=5","source":"E-GSM Tool"}]}},"variants":{"1303":"LM-V500N","1284":"LG-AS811","1278":"LM-V600VM","1287":"LM-K920","1279":"LM-V350AWM","1282":"LM-Q630N","1288":"LG-H930","1298":"LM-K500MM / LM-K500QM / LM-K500QM5 / LM-K500QM6 / LM-K500QN / LM-K500UM","1276":"LM-Q630EAW","1304":"LM-G810EA","1281":"LM-G820TM","1271":"LM-K510HM","1293":"LG-H650AR","1291":"LM-K200ENW","1274":"LM-Q730MM / LM-Q730QM / LM-Q730QM5 / LM-Q730VM","1285":"LMK420BMW","1295":"LM-G900EM / LM-G900N / LM-G900UM","1297":"LM-K510","1294":"LM-K410ZMW","1301":"LG-H930DS","1273":"LM-G900TM","1307":"LM-G710","1292":"LG-H440AR","1300":"LG-F800K / LG-F800L / LG-F800S","1309":"LG-H870","1289":"LM-K420","1299":"LG-H955","1275":"LM-Q610","1308":"LM-V4059N","1272":"LM-V510N","1286":"LM-X410ASR","1296":"LG-M700","1283":"LG-H860","1280":"LM-X540HM"}}
+{
+ "brand": {
+  "id": "lg",
+  "name": "LG",
+  "series": [
+   {
+    "id": "lg-series",
+    "name": "LG Series",
+    "models": [
+     {
+      "id": "lg-g-flex-2",
+      "name": "LG G Flex 2"
+     },
+     {
+      "id": "lg-g4",
+      "name": "LG G4"
+     },
+     {
+      "id": "lg-g5",
+      "name": "LG G5"
+     },
+     {
+      "id": "lg-g6",
+      "name": "LG G6"
+     },
+     {
+      "id": "lg-g7-thinq",
+      "name": "LG G7 ThinQ"
+     },
+     {
+      "id": "lg-g8-thinq",
+      "name": "LG G8 ThinQ"
+     },
+     {
+      "id": "lg-g8s-thinq",
+      "name": "LG G8s ThinQ"
+     },
+     {
+      "id": "lg-k22",
+      "name": "LG K22"
+     },
+     {
+      "id": "lg-k40s",
+      "name": "LG K40s"
+     },
+     {
+      "id": "lg-k41s",
+      "name": "LG K41s"
+     },
+     {
+      "id": "lg-k42",
+      "name": "LG K42"
+     },
+     {
+      "id": "lg-k50s",
+      "name": "LG K50s"
+     },
+     {
+      "id": "lg-k51",
+      "name": "LG K51"
+     },
+     {
+      "id": "lg-k51s",
+      "name": "LG K51s"
+     },
+     {
+      "id": "lg-k52",
+      "name": "LG K52"
+     },
+     {
+      "id": "lg-k61",
+      "name": "LG K61"
+     },
+     {
+      "id": "lg-k92-5g",
+      "name": "LG K92 5G"
+     },
+     {
+      "id": "lg-q52",
+      "name": "LG Q52"
+     },
+     {
+      "id": "lg-q6",
+      "name": "LG Q6"
+     },
+     {
+      "id": "lg-q61",
+      "name": "LG Q61"
+     },
+     {
+      "id": "lg-q7",
+      "name": "LG Q7"
+     },
+     {
+      "id": "lg-spirit",
+      "name": "LG Spirit"
+     },
+     {
+      "id": "lg-stylo-6",
+      "name": "LG Stylo 6"
+     },
+     {
+      "id": "lg-v20",
+      "name": "LG V20"
+     },
+     {
+      "id": "lg-v30",
+      "name": "LG V30"
+     },
+     {
+      "id": "lg-v30-plus",
+      "name": "LG V30+"
+     },
+     {
+      "id": "lg-v35-thinq",
+      "name": "LG V35 ThinQ"
+     },
+     {
+      "id": "lg-v40-thinq",
+      "name": "LG V40 ThinQ"
+     },
+     {
+      "id": "lg-v50-thinq",
+      "name": "LG V50 ThinQ"
+     },
+     {
+      "id": "lg-v50s-thinq-5g",
+      "name": "LG V50s ThinQ 5G"
+     },
+     {
+      "id": "lg-v60-thinq-5g",
+      "name": "LG V60 ThinQ 5G"
+     },
+     {
+      "id": "lg-velvet",
+      "name": "LG Velvet"
+     },
+     {
+      "id": "lg-xpression-plus",
+      "name": "LG Xpression Plus"
+     },
+     {
+      "id": "lg-zero",
+      "name": "LG Zero"
+     },
+     {
+      "id": "lg-k10",
+      "name": "LG K10"
+     },
+     {
+      "id": "lg-k50",
+      "name": "LG K50"
+     },
+     {
+      "id": "lg-k20",
+      "name": "LG K20"
+     },
+     {
+      "id": "lg-q60",
+      "name": "LG Q60"
+     },
+     {
+      "id": "lg-q51",
+      "name": "LG Q51"
+     },
+     {
+      "id": "lg-k8-2018",
+      "name": "LG K8 (2018)"
+     },
+     {
+      "id": "lg-k10-2017",
+      "name": "LG K10 (2017)"
+     },
+     {
+      "id": "lg-aristo-5",
+      "name": "LG Aristo 5"
+     },
+     {
+      "id": "lg-k62",
+      "name": "LG K62"
+     },
+     {
+      "id": "lg-x6",
+      "name": "LG X6"
+     },
+     {
+      "id": "lg-q7-plus",
+      "name": "LG Q7 Plus"
+     },
+     {
+      "id": "lg-stylo-4",
+      "name": "LG Stylo 4"
+     },
+     {
+      "id": "lg-k31",
+      "name": "LG K31"
+     },
+     {
+      "id": "lg-tribute-royal",
+      "name": "LG Tribute Royal"
+     },
+     {
+      "id": "lg-l455dl",
+      "name": "LG L455dl"
+     },
+     {
+      "id": "lg-style-3",
+      "name": "LG Style 3"
+     },
+     {
+      "id": "lg-x6-2019",
+      "name": "LG X6 (2019)"
+     },
+     {
+      "id": "lg-x4-2019",
+      "name": "LG X4 (2019)"
+     },
+     {
+      "id": "lg-reflect",
+      "name": "LG Reflect"
+     },
+     {
+      "id": "lg-g8x-thinq",
+      "name": "LG G8x ThinQ"
+     },
+     {
+      "id": "lg-x5",
+      "name": "LG X5"
+     },
+     {
+      "id": "lg-wing",
+      "name": "LG Wing"
+     },
+     {
+      "id": "lg-stylus-3",
+      "name": "LG Stylus 3"
+     },
+     {
+      "id": "lg-harmony-4",
+      "name": "LG Harmony 4"
+     },
+     {
+      "id": "lg-tribute-empire",
+      "name": "LG Tribute Empire"
+     },
+     {
+      "id": "lg-k10-lte",
+      "name": "LG K10 LTE"
+     },
+     {
+      "id": "lg-k30",
+      "name": "LG K30"
+     },
+     {
+      "id": "lg-g-pad-f2-8-0",
+      "name": "LG G Pad F2 8.0"
+     },
+     {
+      "id": "lg-tribute-dynasty",
+      "name": "LG Tribute Dynasty"
+     },
+     {
+      "id": "lg-q-stylo-4",
+      "name": "LG Q Stylo 4"
+     },
+     {
+      "id": "lg-g7-one",
+      "name": "LG G7 One"
+     },
+     {
+      "id": "lg-x-power",
+      "name": "LG X Power"
+     },
+     {
+      "id": "lg-x-charge",
+      "name": "LG X charge"
+     },
+     {
+      "id": "lg-g5-se",
+      "name": "LG G5 SE"
+     },
+     {
+      "id": "lg-k10-power",
+      "name": "LG K10 Power"
+     },
+     {
+      "id": "lg-w31",
+      "name": "LG W31"
+     },
+     {
+      "id": "lg-g7-fit",
+      "name": "LG G7 Fit"
+     },
+     {
+      "id": "lg-stylo-4-plus",
+      "name": "LG Stylo 4 Plus"
+     },
+     {
+      "id": "lg-w30",
+      "name": "LG W30"
+     },
+     {
+      "id": "lg-v20-pro",
+      "name": "LG V20 Pro"
+     },
+     {
+      "id": "lg-g-pad-5",
+      "name": "LG G Pad 5"
+     },
+     {
+      "id": "lg-g4-stylus",
+      "name": "LG G4 Stylus"
+     },
+     {
+      "id": "lg-q31",
+      "name": "LG Q31"
+     },
+     {
+      "id": "lg-q9-one",
+      "name": "LG Q9 One"
+     }
+    ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "lg-fortune-3",
+      "name": "LG Fortune 3"
+     },
+     {
+      "id": "lg-g6-s",
+      "name": "LG G6 S"
+     },
+     {
+      "id": "lg-g900",
+      "name": "LG G900"
+     },
+     {
+      "id": "k",
+      "name": "K"
+     },
+     {
+      "id": "lg-k12-max",
+      "name": "LG K12 Max"
+     },
+     {
+      "id": "lg-k31s",
+      "name": "LG K31s"
+     },
+     {
+      "id": "lg-k33",
+      "name": "LG K33"
+     },
+     {
+      "id": "lg-k40",
+      "name": "LG K40"
+     },
+     {
+      "id": "lg-k71",
+      "name": "LG K71"
+     },
+     {
+      "id": "lg-k8-plus",
+      "name": "LG K8 Plus"
+     },
+     {
+      "id": "lg-k8x",
+      "name": "LG K8X"
+     },
+     {
+      "id": "l",
+      "name": "L"
+     },
+     {
+      "id": "lg-phoenix-5",
+      "name": "LG Phoenix 5"
+     },
+     {
+      "id": "lg-premiere-pro-plus",
+      "name": "LG Premiere Pro Plus"
+     },
+     {
+      "id": "lg-q43",
+      "name": "LG Q43"
+     },
+     {
+      "id": "lg-q63s",
+      "name": "LG Q63S"
+     },
+     {
+      "id": "lg-q7-prime-dual",
+      "name": "LG Q7 Prime Dual"
+     },
+     {
+      "id": "lg-q83",
+      "name": "LG Q83"
+     },
+     {
+      "id": "lg-q92",
+      "name": "LG Q92"
+     },
+     {
+      "id": "lg-risio-4",
+      "name": "LG Risio 4"
+     },
+     {
+      "id": "lg-stylo-7",
+      "name": "LG Stylo 7"
+     },
+     {
+      "id": "lg-tribute-monarch",
+      "name": "LG Tribute Monarch"
+     },
+     {
+      "id": "lg-v20-at-t",
+      "name": "LG V20 [AT&T]"
+     },
+     {
+      "id": "lg-v20-sprint",
+      "name": "LG V20 [Sprint]"
+     },
+     {
+      "id": "lg-v20-t-mobile",
+      "name": "LG V20 [T-Mobile]"
+     },
+     {
+      "id": "lg-v20-us-cellular",
+      "name": "LG V20 [US Cellular]"
+     },
+     {
+      "id": "lg-v20-verizon",
+      "name": "LG V20 [Verizon]"
+     },
+     {
+      "id": "lg-v35",
+      "name": "LG V35"
+     },
+     {
+      "id": "lg-v50s-thinq",
+      "name": "LG V50s ThinQ"
+     },
+     {
+      "id": "lg-v60-thinq",
+      "name": "LG V60 ThinQ"
+     },
+     {
+      "id": "lg-velvet-5g",
+      "name": "LG Velvet 5G"
+     },
+     {
+      "id": "lg-w10",
+      "name": "LG W10"
+     },
+     {
+      "id": "lg-w11",
+      "name": "LG W11"
+     },
+     {
+      "id": "lg-w41",
+      "name": "LG W41"
+     },
+     {
+      "id": "lg-w41-plus",
+      "name": "LG W41 Plus"
+     },
+     {
+      "id": "lg-w41-pro",
+      "name": "LG W41 Pro"
+     },
+     {
+      "id": "lg-winglm",
+      "name": "LG Winglm"
+     },
+     {
+      "id": "lg-x400",
+      "name": "LG X400"
+     },
+     {
+      "id": "lg-x5-2018",
+      "name": "LG X5 [2018]"
+     },
+     {
+      "id": "lg-x500",
+      "name": "LG X500"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {
+  "lg-g-flex-2": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1299?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g4": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1284?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g5": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1283?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g6": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1309?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g7-thinq": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1307?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g8-thinq": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1281?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-g8s-thinq": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1304?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k22": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1291?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k41s": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1294?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k42": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1289?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k50s": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1280?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k51": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1298?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k51s": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1271?v=5",
+     "source": "E-GSM Tool"
+    },
+    {
+     "src": "https://egsmtool.com/testpoints/image/1297?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k52": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1285?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k61": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1276?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-k92-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1287?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-q6": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1296?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-q61": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1282?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-q7": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1275?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-spirit": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1292?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-stylo-6": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1274?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v20": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1300?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v30": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1288?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v30-plus": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1301?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v35-thinq": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1279?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v50-thinq": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1303?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v50s-thinq-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1272?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-v60-thinq-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1278?v=5",
+     "source": "E-GSM Tool"
+    },
+    {
+     "src": "https://egsmtool.com/testpoints/image/1308?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-velvet": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1273?v=5",
+     "source": "E-GSM Tool"
+    },
+    {
+     "src": "https://egsmtool.com/testpoints/image/1295?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-xpression-plus": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1286?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "lg-zero": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1293?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  }
+ },
+ "variants": {
+  "1303": "LM-V500N",
+  "1284": "LG-AS811",
+  "1278": "LM-V600VM",
+  "1287": "LM-K920",
+  "1279": "LM-V350AWM",
+  "1282": "LM-Q630N",
+  "1288": "LG-H930",
+  "1298": "LM-K500MM / LM-K500QM / LM-K500QM5 / LM-K500QM6 / LM-K500QN / LM-K500UM",
+  "1276": "LM-Q630EAW",
+  "1304": "LM-G810EA",
+  "1281": "LM-G820TM",
+  "1271": "LM-K510HM",
+  "1293": "LG-H650AR",
+  "1291": "LM-K200ENW",
+  "1274": "LM-Q730MM / LM-Q730QM / LM-Q730QM5 / LM-Q730VM",
+  "1285": "LMK420BMW",
+  "1295": "LM-G900EM / LM-G900N / LM-G900UM",
+  "1297": "LM-K510",
+  "1294": "LM-K410ZMW",
+  "1301": "LG-H930DS",
+  "1273": "LM-G900TM",
+  "1307": "LM-G710",
+  "1292": "LG-H440AR",
+  "1300": "LG-F800K / LG-F800L / LG-F800S",
+  "1309": "LG-H870",
+  "1289": "LM-K420",
+  "1299": "LG-H955",
+  "1275": "LM-Q610",
+  "1308": "LM-V4059N",
+  "1272": "LM-V510N",
+  "1286": "LM-X410ASR",
+  "1296": "LG-M700",
+  "1283": "LG-H860",
+  "1280": "LM-X540HM"
+ }
+}

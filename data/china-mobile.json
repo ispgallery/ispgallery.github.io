@@ -1,0 +1,28 @@
+{
+ "brand": {
+  "id": "china-mobile",
+  "name": "China Mobile",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "china-mobile-a3s",
+      "name": "China Mobile A3S"
+     },
+     {
+      "id": "china-mobile-n3",
+      "name": "China Mobile N3"
+     },
+     {
+      "id": "china-mobile-n5",
+      "name": "China Mobile N5"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

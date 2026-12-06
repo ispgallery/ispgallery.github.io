@@ -1,0 +1,88 @@
+{
+ "brand": {
+  "id": "coolpad",
+  "name": "Coolpad",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "coolpad-cool-6",
+      "name": "CoolPad Cool 6"
+     },
+     {
+      "id": "coolpad-cool-play-7c",
+      "name": "CoolPad Cool play 7C"
+     },
+     {
+      "id": "coolpad-fancy-3",
+      "name": "CoolPad Fancy 3"
+     },
+     {
+      "id": "coolpad-fancy-pro",
+      "name": "CoolPad Fancy Pro"
+     },
+     {
+      "id": "coolpad-grand-view-y60-lite",
+      "name": "Coolpad Grand View Y60 Lite"
+     },
+     {
+      "id": "coolpad-max",
+      "name": "CoolPad Max"
+     },
+     {
+      "id": "coolpad-max-lite",
+      "name": "CoolPad Max Lite"
+     },
+     {
+      "id": "coolpad-mega-5",
+      "name": "CoolPad Mega 5"
+     },
+     {
+      "id": "coolpad-n5",
+      "name": "CoolPad N5"
+     },
+     {
+      "id": "coolpad-n5-lite",
+      "name": "CoolPad N5 lite"
+     },
+     {
+      "id": "coolpad-n5-mini",
+      "name": "CoolPad N5 mini"
+     },
+     {
+      "id": "coolpad-power",
+      "name": "CoolPad Power"
+     },
+     {
+      "id": "coolpad-roar",
+      "name": "CoolPad Roar"
+     },
+     {
+      "id": "coolpad-roar-3",
+      "name": "Coolpad Roar 3"
+     },
+     {
+      "id": "coolpad-roar-plus",
+      "name": "CoolPad Roar Plus"
+     },
+     {
+      "id": "coolpad-ski-mini",
+      "name": "CoolPad Ski Mini"
+     },
+     {
+      "id": "coolpad-sky",
+      "name": "CoolPad Sky"
+     },
+     {
+      "id": "coolpad-sky-3",
+      "name": "CoolPad Sky 3"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

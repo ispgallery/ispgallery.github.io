@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "otel",
+  "name": "Otel",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "otel-airpha-halo-4",
+      "name": "Otel Airpha Halo 4"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

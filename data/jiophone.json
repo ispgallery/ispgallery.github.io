@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "jiophone",
+  "name": "JioPhone",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "jiophone-next-4g",
+      "name": "JioPhone Next 4G"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

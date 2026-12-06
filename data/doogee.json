@@ -1,1 +1,48 @@
-{"brand":{"id":"doogee","name":"Doogee","series":[{"id":"all-models","name":"All Models","models":[{"id":"doogee-note27-lite","name":"Doogee Note27 Lite"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "doogee",
+  "name": "Doogee",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "doogee-note27-lite",
+      "name": "Doogee Note27 Lite"
+     },
+     {
+      "id": "doogee-n20-pro",
+      "name": "Doogee N20 Pro"
+     },
+     {
+      "id": "doogee-note-59",
+      "name": "Doogee Note 59"
+     },
+     {
+      "id": "doogee-note-59-pro",
+      "name": "Doogee Note 59 Pro"
+     },
+     {
+      "id": "doogee-s35t",
+      "name": "Doogee S35T"
+     },
+     {
+      "id": "doogee-s88-pro",
+      "name": "Doogee S88 Pro"
+     },
+     {
+      "id": "doogee-s95-pro",
+      "name": "Doogee S95 Pro"
+     },
+     {
+      "id": "doogee-y7-plus",
+      "name": "Doogee Y7 Plus"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

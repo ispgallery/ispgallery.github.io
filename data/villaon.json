@@ -1,1 +1,28 @@
-{"brand":{"id":"villaon","name":"Villaon","series":[{"id":"all-models","name":"All Models","models":[{"id":"villaon-v50s","name":"Villaon V50s"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "villaon",
+  "name": "Villaon",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "villaon-v50s",
+      "name": "Villaon V50s"
+     },
+     {
+      "id": "villaon-v30",
+      "name": "Villaon V30"
+     },
+     {
+      "id": "villaon-v501w",
+      "name": "Villaon V501W"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

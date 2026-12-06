@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "schok",
+  "name": "Schok",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "schok-volt-sv55",
+      "name": "Schok Volt SV55"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

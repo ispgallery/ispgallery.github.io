@@ -1,0 +1,24 @@
+{
+ "brand": {
+  "id": "sparx",
+  "name": "Sparx",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "sparx-neo-6",
+      "name": "Sparx Neo 6"
+     },
+     {
+      "id": "sparx-neo-7-ultra",
+      "name": "Sparx Neo 7 Ultra"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

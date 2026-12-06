@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "oscal",
+  "name": "Oscal",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "oscal-tiger-12",
+      "name": "Oscal Tiger 12"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

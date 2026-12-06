@@ -1,0 +1,24 @@
+{
+ "brand": {
+  "id": "viettel",
+  "name": "Viettel",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "viettel-v8001",
+      "name": "Viettel V8001"
+     },
+     {
+      "id": "viettel-v8802",
+      "name": "Viettel V8802"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

@@ -1,0 +1,36 @@
+{
+ "brand": {
+  "id": "invens",
+  "name": "Invens",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "invens-city-x1",
+      "name": "Invens City X1"
+     },
+     {
+      "id": "invens-city-x2",
+      "name": "Invens City X2"
+     },
+     {
+      "id": "invens-city-x3",
+      "name": "Invens City X3"
+     },
+     {
+      "id": "invens-knight-w818",
+      "name": "Invens Knight W818"
+     },
+     {
+      "id": "invens-tar-874",
+      "name": "Invens Tar 874"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

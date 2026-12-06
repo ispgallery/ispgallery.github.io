@@ -1,1 +1,72 @@
-{"brand":{"id":"lt-mobile","name":"LT Mobile","series":[{"id":"all-models","name":"All Models","models":[{"id":"lt-mobile-m70-5g","name":"LT Mobile M70 5G"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "lt-mobile",
+  "name": "LT Mobile",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "lt-mobile-m70-5g",
+      "name": "LT Mobile M70 5G"
+     },
+     {
+      "id": "lt-m6-plus",
+      "name": "LT M6 Plus"
+     },
+     {
+      "id": "lt-note-10m",
+      "name": "LT Note 10M"
+     },
+     {
+      "id": "lt-p10",
+      "name": "LT P10"
+     },
+     {
+      "id": "lt-p10i",
+      "name": "LT P10i"
+     },
+     {
+      "id": "lt-p20",
+      "name": "LT P20"
+     },
+     {
+      "id": "lt-p30",
+      "name": "LT P30"
+     },
+     {
+      "id": "lt-p40",
+      "name": "LT P40"
+     },
+     {
+      "id": "lt-p7s",
+      "name": "LT P7S"
+     },
+     {
+      "id": "lt-p8",
+      "name": "LT P8"
+     },
+     {
+      "id": "lt-p8i",
+      "name": "LT P8i"
+     },
+     {
+      "id": "lt-p9",
+      "name": "LT P9"
+     },
+     {
+      "id": "lt-w5",
+      "name": "LT W5"
+     },
+     {
+      "id": "lt-w7",
+      "name": "LT W7"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

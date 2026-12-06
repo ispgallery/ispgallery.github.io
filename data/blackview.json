@@ -1,1 +1,40 @@
-{"brand":{"id":"blackview","name":"Blackview","series":[{"id":"all-models","name":"All Models","models":[{"id":"blackview-wave-10","name":"Blackview Wave 10"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "blackview",
+  "name": "Blackview",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "blackview-wave-10",
+      "name": "Blackview Wave 10"
+     },
+     {
+      "id": "blackview-a50",
+      "name": "Blackview A50"
+     },
+     {
+      "id": "blackview-bv4800",
+      "name": "Blackview BV4800"
+     },
+     {
+      "id": "blackview-shark-9-5g",
+      "name": "Blackview Shark 9 5G"
+     },
+     {
+      "id": "blackview-tab-13-pro",
+      "name": "Blackview Tab 13 Pro"
+     },
+     {
+      "id": "blackview-wave-8c",
+      "name": "Blackview Wave 8C"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

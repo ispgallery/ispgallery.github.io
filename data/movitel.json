@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "movitel",
+  "name": "Movitel",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "movitel-m9116",
+      "name": "Movitel M9116"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

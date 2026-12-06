@@ -1,1 +1,1497 @@
-{"brand":{"id":"oppo","name":"Oppo","series":[{"id":"a-series","name":"A Series","models":[{"id":"oppo-a15","name":"Oppo A15"},{"id":"oppo-a54","name":"Oppo A54"},{"id":"oppo-a77","name":"Oppo A77"},{"id":"oppo-a11-2019","name":"Oppo A11 2019"},{"id":"oppo-a16","name":"Oppo A16"},{"id":"oppo-a17","name":"Oppo A17"},{"id":"oppo-a18","name":"Oppo A18"},{"id":"oppo-a3-pro-5g-a80-5g","name":"Oppo A3 Pro 5G A80 5G"},{"id":"oppo-a33m","name":"Oppo A33m"},{"id":"oppo-a37","name":"Oppo A37"},{"id":"oppo-a38","name":"Oppo A38"},{"id":"oppo-a52","name":"Oppo A52"},{"id":"oppo-a53","name":"Oppo A53"},{"id":"oppo-a53-5g","name":"Oppo A53 5G"},{"id":"oppo-a53s-2020","name":"Oppo A53s 2020"},{"id":"oppo-a57","name":"Oppo A57"},{"id":"oppo-a58","name":"Oppo A58"},{"id":"oppo-a71","name":"Oppo A71"},{"id":"oppo-a72","name":"Oppo A72"},{"id":"oppo-a73-5g","name":"Oppo A73 5G"},{"id":"oppo-a74-5g","name":"Oppo A74 5G"},{"id":"oppo-a78-5g","name":"Oppo A78 5G"},{"id":"oppo-a79-5g","name":"Oppo A79 5G"},{"id":"oppo-a83","name":"Oppo A83"},{"id":"oppo-a9-2020","name":"Oppo A9 2020"},{"id":"oppo-a6x-5g","name":"Oppo A6X 5G"},{"id":"oppo-a3x-5g","name":"Oppo A3X 5G"},{"id":"oppo-a3x","name":"Oppo A3X"},{"id":"oppo-a60-5g","name":"Oppo A60 5G"},{"id":"oppo-a6-pro-5g","name":"Oppo A6 Pro 5G"},{"id":"oppo-a6-pro-4g","name":"Oppo A6 Pro 4G"},{"id":"oppo-a5-5g","name":"Oppo A5 5G"},{"id":"oppo-a5-pro-5g","name":"Oppo A5 Pro 5G"},{"id":"oppo-a6t-5g","name":"Oppo A6t 5G"},{"id":"oppo-a6x-4g","name":"Oppo A6x 4G"},{"id":"oppo-a40","name":"Oppo A40"},{"id":"oppo-a78-4g","name":"Oppo A78 4G"},{"id":"oppo-a3-5g","name":"Oppo A3 5G"},{"id":"oppo-a6s-pro","name":"Oppo A6s Pro"}]},{"id":"reno-series","name":"Reno Series","models":[{"id":"oppo-reno-8","name":"Oppo Reno 8"},{"id":"oppo-reno-10","name":"Oppo Reno 10"},{"id":"oppo-reno-11-pro-5g","name":"Oppo Reno 11 Pro 5G"},{"id":"oppo-reno-4-z-5g","name":"Oppo Reno 4 Z 5G"},{"id":"oppo-reno-6","name":"Oppo Reno 6"},{"id":"oppo-reno-6-pro-plus","name":"Oppo Reno 6 Pro+"},{"id":"oppo-reno5-4g","name":"Oppo Reno5 4G"},{"id":"oppo-reno-12f-5g","name":"Oppo Reno 12F 5G"},{"id":"oppo-reno-12f-4g","name":"Oppo Reno 12F 4G"},{"id":"oppo-reno-12-5g","name":"Oppo Reno 12 5G"},{"id":"oppo-reno-13f-4g","name":"Oppo Reno 13F 4G"},{"id":"oppo-reno-12-pro-5g","name":"Oppo Reno 12 Pro 5G"},{"id":"oppo-reno-14f-5g","name":"Oppo Reno 14F 5G"},{"id":"oppo-reno9-a","name":"Oppo Reno9 A"},{"id":"oppo-reno-8t-4g","name":"Oppo Reno 8T 4G"}]},{"id":"f-series","name":"F Series","models":[{"id":"oppo-f21-pro","name":"Oppo F21 Pro"},{"id":"oppo-f27-pro","name":"Oppo F27 Pro"},{"id":"oppo-f5","name":"Oppo F5"},{"id":"oppo-f9-pro","name":"Oppo F9 Pro"},{"id":"oppo-f29-pro-5g","name":"Oppo F29 Pro 5G"}]},{"id":"find-series","name":"Find Series","models":[{"id":"oppo-find-x5","name":"Oppo Find X5"},{"id":"oppo-find-x3-neo","name":"Oppo Find X3 Neo"},{"id":"oppo-find-x3-pro-5g","name":"Oppo Find X3 Pro 5G"},{"id":"oppo-find-x5-lite","name":"Oppo Find X5 Lite"}]},{"id":"r-series","name":"R Series","models":[{"id":"oppo-neo-7","name":"Oppo Neo 7"},{"id":"oppo-r11s","name":"Oppo R11s"},{"id":"oppo-r5","name":"Oppo R5"},{"id":"oppo-r7","name":"Oppo R7"}]},{"id":"pad-series","name":"Pad Series","models":[{"id":"oppo-pad-air","name":"Oppo Pad Air"},{"id":"oppo-pad-se","name":"Oppo Pad SE"},{"id":"oppo-pad-neo","name":"Oppo Pad Neo"}]}]},"photos":{"oppo-a15":{"isp-pinout":[{"src":"photos/p017.jpg","source":"YouTube"},{"src":"photos/p018.jpg","source":"Ahmad Service Center"}]},"oppo-a54":{"isp-pinout":[{"src":"photos/p048.jpg","source":"FideTec"}],"test-point":[{"src":"https://egsmtool.com/testpoints/image/637?v=5","source":"E-GSM Tool"}]},"oppo-a11-2019":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/616?v=5","source":"E-GSM Tool"}]},"oppo-a16":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/611?v=5","source":"E-GSM Tool"}]},"oppo-a17":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/602?v=5","source":"E-GSM Tool"}]},"oppo-a33m":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/817?v=5","source":"E-GSM Tool"}]},"oppo-a52":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/809?v=5","source":"E-GSM Tool"}]},"oppo-a53":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/640?v=5","source":"E-GSM Tool"}]},"oppo-a71":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/638?v=5","source":"E-GSM Tool"}]},"oppo-a72":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/819?v=5","source":"E-GSM Tool"}]},"oppo-a74-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/910?v=5","source":"E-GSM Tool"}]},"oppo-a78-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/619?v=5","source":"E-GSM Tool"}]},"oppo-a79-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/631?v=5","source":"E-GSM Tool"}]},"oppo-a83":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/624?v=5","source":"E-GSM Tool"}]},"oppo-a9-2020":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/806?v=5","source":"E-GSM Tool"}]},"oppo-f5":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/634?v=5","source":"E-GSM Tool"}]},"oppo-find-x3-pro-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/597?v=5","source":"E-GSM Tool"}]},"oppo-find-x5-lite":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/802?v=5","source":"E-GSM Tool"}]},"oppo-neo-7":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/625?v=5","source":"E-GSM Tool"}]},"oppo-pad-air":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/633?v=5","source":"E-GSM Tool"}]},"oppo-r5":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/803?v=5","source":"E-GSM Tool"}]},"oppo-r7":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/805?v=5","source":"E-GSM Tool"}]},"oppo-reno-11-pro-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/807?v=5","source":"E-GSM Tool"}]},"oppo-reno-4-z-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/810?v=5","source":"E-GSM Tool"}]},"oppo-reno-6":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/820?v=5","source":"E-GSM Tool"}]},"oppo-reno-6-pro-plus":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1478?v=5","source":"E-GSM Tool"}]},"oppo-reno5-4g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/629?v=5","source":"E-GSM Tool"}]}},"variants":{"803":"R8106","629":"CPH2159","1478":"PENM00","820":"CPH2235","637":"CPH2239","597":"CPH2173","611":"CPH2269","602":"CPH2477","638":"CPH1801","809":"CPH2061","806":"CPH1941","619":"CPH2495","640":"CPH2127","910":"CPH2197 / CPH2263","807":"PJJ110","624":"CPH1729 / CPH1827","802":"CPH2371","819":"CPH2067","625":"A33F / A33W / A33FW","633":"OPD2102A","616":"PCHM10","634":"CPH1723","631":"CPH2557","805":"R7F","810":"CPH2065"}}
+{
+ "brand": {
+  "id": "oppo",
+  "name": "Oppo",
+  "series": [
+   {
+    "id": "a-series",
+    "name": "A Series",
+    "models": [
+     {
+      "id": "oppo-a15",
+      "name": "Oppo A15"
+     },
+     {
+      "id": "oppo-a54",
+      "name": "Oppo A54"
+     },
+     {
+      "id": "oppo-a77",
+      "name": "Oppo A77"
+     },
+     {
+      "id": "oppo-a11-2019",
+      "name": "Oppo A11 2019"
+     },
+     {
+      "id": "oppo-a16",
+      "name": "Oppo A16"
+     },
+     {
+      "id": "oppo-a17",
+      "name": "Oppo A17"
+     },
+     {
+      "id": "oppo-a18",
+      "name": "Oppo A18"
+     },
+     {
+      "id": "oppo-a3-pro-5g-a80-5g",
+      "name": "Oppo A3 Pro 5G A80 5G"
+     },
+     {
+      "id": "oppo-a33m",
+      "name": "Oppo A33m"
+     },
+     {
+      "id": "oppo-a37",
+      "name": "Oppo A37"
+     },
+     {
+      "id": "oppo-a38",
+      "name": "Oppo A38"
+     },
+     {
+      "id": "oppo-a52",
+      "name": "Oppo A52"
+     },
+     {
+      "id": "oppo-a53",
+      "name": "Oppo A53"
+     },
+     {
+      "id": "oppo-a53-5g",
+      "name": "Oppo A53 5G"
+     },
+     {
+      "id": "oppo-a53s-2020",
+      "name": "Oppo A53s 2020"
+     },
+     {
+      "id": "oppo-a57",
+      "name": "Oppo A57"
+     },
+     {
+      "id": "oppo-a58",
+      "name": "Oppo A58"
+     },
+     {
+      "id": "oppo-a71",
+      "name": "Oppo A71"
+     },
+     {
+      "id": "oppo-a72",
+      "name": "Oppo A72"
+     },
+     {
+      "id": "oppo-a73-5g",
+      "name": "Oppo A73 5G"
+     },
+     {
+      "id": "oppo-a74-5g",
+      "name": "Oppo A74 5G"
+     },
+     {
+      "id": "oppo-a78-5g",
+      "name": "Oppo A78 5G"
+     },
+     {
+      "id": "oppo-a79-5g",
+      "name": "Oppo A79 5G"
+     },
+     {
+      "id": "oppo-a83",
+      "name": "Oppo A83"
+     },
+     {
+      "id": "oppo-a9-2020",
+      "name": "Oppo A9 2020"
+     },
+     {
+      "id": "oppo-a6x-5g",
+      "name": "Oppo A6X 5G"
+     },
+     {
+      "id": "oppo-a3x-5g",
+      "name": "Oppo A3X 5G"
+     },
+     {
+      "id": "oppo-a3x",
+      "name": "Oppo A3X"
+     },
+     {
+      "id": "oppo-a60-5g",
+      "name": "Oppo A60 5G"
+     },
+     {
+      "id": "oppo-a6-pro-5g",
+      "name": "Oppo A6 Pro 5G"
+     },
+     {
+      "id": "oppo-a6-pro-4g",
+      "name": "Oppo A6 Pro 4G"
+     },
+     {
+      "id": "oppo-a5-5g",
+      "name": "Oppo A5 5G"
+     },
+     {
+      "id": "oppo-a5-pro-5g",
+      "name": "Oppo A5 Pro 5G"
+     },
+     {
+      "id": "oppo-a6t-5g",
+      "name": "Oppo A6t 5G"
+     },
+     {
+      "id": "oppo-a6x-4g",
+      "name": "Oppo A6x 4G"
+     },
+     {
+      "id": "oppo-a40",
+      "name": "Oppo A40"
+     },
+     {
+      "id": "oppo-a78-4g",
+      "name": "Oppo A78 4G"
+     },
+     {
+      "id": "oppo-a3-5g",
+      "name": "Oppo A3 5G"
+     },
+     {
+      "id": "oppo-a6s-pro",
+      "name": "Oppo A6s Pro"
+     },
+     {
+      "id": "oppo-a1",
+      "name": "Oppo A1"
+     },
+     {
+      "id": "oppo-a1-5g",
+      "name": "Oppo A1 5G"
+     },
+     {
+      "id": "oppo-a1-energy-edition-5g",
+      "name": "Oppo A1 Energy Edition 5G"
+     },
+     {
+      "id": "oppo-a1-pro",
+      "name": "Oppo A1 Pro"
+     },
+     {
+      "id": "oppo-a11-emmc",
+      "name": "Oppo A11 [EMMC]"
+     },
+     {
+      "id": "oppo-a11-ufs",
+      "name": "Oppo A11 [UFS]"
+     },
+     {
+      "id": "a11k",
+      "name": "A11K"
+     },
+     {
+      "id": "oppo-a11n-emmc",
+      "name": "Oppo A11N [EMMC]"
+     },
+     {
+      "id": "oppo-a11n-ufs",
+      "name": "Oppo A11N [UFS]"
+     },
+     {
+      "id": "oppo-a11x-emmc",
+      "name": "Oppo A11X [EMMC]"
+     },
+     {
+      "id": "oppo-a11x-ufs",
+      "name": "Oppo A11X [UFS]"
+     },
+     {
+      "id": "oppo-a12",
+      "name": "Oppo A12"
+     },
+     {
+      "id": "oppo-a15-new-security",
+      "name": "Oppo A15 New Security"
+     },
+     {
+      "id": "oppo-a15s",
+      "name": "Oppo A15S"
+     },
+     {
+      "id": "oppo-a16k",
+      "name": "Oppo A16k"
+     },
+     {
+      "id": "oppo-a16s",
+      "name": "Oppo A16s"
+     },
+     {
+      "id": "oppo-a17k",
+      "name": "Oppo A17K"
+     },
+     {
+      "id": "oppo-a1k",
+      "name": "Oppo A1k"
+     },
+     {
+      "id": "oppo-a2",
+      "name": "Oppo A2"
+     },
+     {
+      "id": "oppo-a2-pro",
+      "name": "Oppo A2 Pro"
+     },
+     {
+      "id": "oppo-a2m",
+      "name": "Oppo A2m"
+     },
+     {
+      "id": "oppo-a3",
+      "name": "Oppo A3"
+     },
+     {
+      "id": "oppo-a3-4g",
+      "name": "Oppo A3 4G"
+     },
+     {
+      "id": "oppo-a3-5g-vibrant-edition",
+      "name": "Oppo A3 5G Vibrant Edition"
+     },
+     {
+      "id": "oppo-a3-pro",
+      "name": "Oppo A3 Pro"
+     },
+     {
+      "id": "oppo-a31",
+      "name": "Oppo A31"
+     },
+     {
+      "id": "oppo-a32-2020",
+      "name": "Oppo A32 (2020)"
+     },
+     {
+      "id": "oppo-a33-2020",
+      "name": "Oppo A33 (2020)"
+     },
+     {
+      "id": "oppo-a35",
+      "name": "Oppo A35"
+     },
+     {
+      "id": "oppo-a36",
+      "name": "Oppo A36"
+     },
+     {
+      "id": "oppo-a37fw",
+      "name": "Oppo A37fw"
+     },
+     {
+      "id": "oppo-a39",
+      "name": "Oppo A39"
+     },
+     {
+      "id": "oppo-a3i",
+      "name": "Oppo A3i"
+     },
+     {
+      "id": "oppo-a3s",
+      "name": "Oppo A3s"
+     },
+     {
+      "id": "oppo-a5",
+      "name": "Oppo A5"
+     },
+     {
+      "id": "oppo-a5-2020-emmc",
+      "name": "Oppo A5 2020 [EMMC]"
+     },
+     {
+      "id": "oppo-a5-2020-ufs",
+      "name": "Oppo A5 2020 UFS]"
+     },
+     {
+      "id": "oppo-a5-energy-edition",
+      "name": "Oppo A5 Energy Edition"
+     },
+     {
+      "id": "oppo-a5-pro-4g",
+      "name": "Oppo A5 Pro 4G"
+     },
+     {
+      "id": "oppo-a53-2016",
+      "name": "Oppo A53 [2016]"
+     },
+     {
+      "id": "oppo-a53s-5g",
+      "name": "Oppo A53s 5G"
+     },
+     {
+      "id": "oppo-a54s",
+      "name": "Oppo A54s"
+     },
+     {
+      "id": "oppo-a55-4g",
+      "name": "Oppo A55 4G"
+     },
+     {
+      "id": "oppo-a55-5g",
+      "name": "Oppo A55 5G"
+     },
+     {
+      "id": "oppo-a55s-5g",
+      "name": "OPPO A55s 5G"
+     },
+     {
+      "id": "oppo-a56",
+      "name": "Oppo A56"
+     },
+     {
+      "id": "a56s-5g",
+      "name": "A56s 5G"
+     },
+     {
+      "id": "oppo-a57-4g",
+      "name": "Oppo A57 4G"
+     },
+     {
+      "id": "oppo-a57-5g",
+      "name": "Oppo A57 5G"
+     },
+     {
+      "id": "oppo-a58-4g",
+      "name": "Oppo A58 4G"
+     },
+     {
+      "id": "oppo-a58-5g-china",
+      "name": "Oppo A58 5G (China)"
+     },
+     {
+      "id": "oppo-a59-5g",
+      "name": "Oppo A59 5G"
+     },
+     {
+      "id": "oppo-a5i",
+      "name": "Oppo A5i"
+     },
+     {
+      "id": "oppo-a5i-pro",
+      "name": "Oppo A5i Pro"
+     },
+     {
+      "id": "oppo-a5s",
+      "name": "Oppo A5s"
+     },
+     {
+      "id": "oppo-a5x",
+      "name": "Oppo A5x"
+     },
+     {
+      "id": "oppo-a5x-5g",
+      "name": "Oppo A5x 5G"
+     },
+     {
+      "id": "oppo-a6-5g",
+      "name": "Oppo A6 5G"
+     },
+     {
+      "id": "oppo-a6-gt",
+      "name": "Oppo A6 GT"
+     },
+     {
+      "id": "oppo-a60",
+      "name": "Oppo A60"
+     },
+     {
+      "id": "oppo-a7",
+      "name": "Oppo A7"
+     },
+     {
+      "id": "oppo-a72-5g",
+      "name": "Oppo A72 5G"
+     },
+     {
+      "id": "oppo-a73-2020",
+      "name": "Oppo A73 (2020)"
+     },
+     {
+      "id": "oppo-a74-2021",
+      "name": "Oppo A74 (2021)"
+     },
+     {
+      "id": "oppo-a76",
+      "name": "Oppo A76"
+     },
+     {
+      "id": "oppo-a77-4g",
+      "name": "Oppo A77 4G"
+     },
+     {
+      "id": "oppo-a77-5g",
+      "name": "Oppo A77 5G"
+     },
+     {
+      "id": "oppo-a77-mtk",
+      "name": "Oppo A77 MTK"
+     },
+     {
+      "id": "oppo-a77s",
+      "name": "Oppo A77s"
+     },
+     {
+      "id": "oppo-a7n",
+      "name": "Oppo A7N"
+     },
+     {
+      "id": "oppo-a7x",
+      "name": "OPPO A7x"
+     },
+     {
+      "id": "oppo-a8",
+      "name": "Oppo A8"
+     },
+     {
+      "id": "oppo-a80-5g",
+      "name": "Oppo A80 5G"
+     },
+     {
+      "id": "oppo-a83-testpoint",
+      "name": "Oppo A83 [TestPoint]"
+     },
+     {
+      "id": "oppo-a9",
+      "name": "Oppo A9"
+     },
+     {
+      "id": "oppo-a9-2020-emmc",
+      "name": "Oppo A9 2020 [EMMC]"
+     },
+     {
+      "id": "oppo-a9-2020-ufs",
+      "name": "Oppo A9 2020 [UFS]"
+     },
+     {
+      "id": "oppo-a91",
+      "name": "Oppo A91"
+     },
+     {
+      "id": "oppo-a92",
+      "name": "Oppo A92"
+     },
+     {
+      "id": "oppo-a92s-5g",
+      "name": "Oppo A92s 5G"
+     },
+     {
+      "id": "oppo-a93",
+      "name": "Oppo A93"
+     },
+     {
+      "id": "oppo-a93s-5g",
+      "name": "Oppo A93s 5G"
+     },
+     {
+      "id": "oppo-a94",
+      "name": "Oppo A94"
+     },
+     {
+      "id": "oppo-a94-5g",
+      "name": "Oppo A94 5G"
+     },
+     {
+      "id": "oppo-a95-4g",
+      "name": "Oppo A95 4G"
+     },
+     {
+      "id": "oppo-a95-5g",
+      "name": "Oppo A95 5G"
+     },
+     {
+      "id": "oppo-a96",
+      "name": "Oppo A96"
+     },
+     {
+      "id": "oppo-a97-5g",
+      "name": "Oppo A97 5G"
+     },
+     {
+      "id": "oppo-a98",
+      "name": "Oppo A98"
+     }
+    ]
+   },
+   {
+    "id": "reno-series",
+    "name": "Reno Series",
+    "models": [
+     {
+      "id": "oppo-reno-8",
+      "name": "Oppo Reno 8"
+     },
+     {
+      "id": "oppo-reno-10",
+      "name": "Oppo Reno 10"
+     },
+     {
+      "id": "oppo-reno-11-pro-5g",
+      "name": "Oppo Reno 11 Pro 5G"
+     },
+     {
+      "id": "oppo-reno-4-z-5g",
+      "name": "Oppo Reno 4 Z 5G"
+     },
+     {
+      "id": "oppo-reno-6",
+      "name": "Oppo Reno 6"
+     },
+     {
+      "id": "oppo-reno-6-pro-plus",
+      "name": "Oppo Reno 6 Pro+"
+     },
+     {
+      "id": "oppo-reno5-4g",
+      "name": "Oppo Reno5 4G"
+     },
+     {
+      "id": "oppo-reno-12f-5g",
+      "name": "Oppo Reno 12F 5G"
+     },
+     {
+      "id": "oppo-reno-12f-4g",
+      "name": "Oppo Reno 12F 4G"
+     },
+     {
+      "id": "oppo-reno-12-5g",
+      "name": "Oppo Reno 12 5G"
+     },
+     {
+      "id": "oppo-reno-13f-4g",
+      "name": "Oppo Reno 13F 4G"
+     },
+     {
+      "id": "oppo-reno-12-pro-5g",
+      "name": "Oppo Reno 12 Pro 5G"
+     },
+     {
+      "id": "oppo-reno-14f-5g",
+      "name": "Oppo Reno 14F 5G"
+     },
+     {
+      "id": "oppo-reno9-a",
+      "name": "Oppo Reno9 A"
+     },
+     {
+      "id": "oppo-reno-8t-4g",
+      "name": "Oppo Reno 8T 4G"
+     },
+     {
+      "id": "oppo-reno",
+      "name": "Oppo Reno"
+     },
+     {
+      "id": "oppo-reno-10x-zoom",
+      "name": "Oppo Reno 10X Zoom"
+     },
+     {
+      "id": "oppo-reno-3-pro-5g",
+      "name": "Oppo Reno 3 Pro 5G"
+     },
+     {
+      "id": "oppo-reno-3-youth",
+      "name": "Oppo Reno 3 Youth"
+     },
+     {
+      "id": "oppo-reno-5-5g",
+      "name": "Oppo Reno 5 5G"
+     },
+     {
+      "id": "oppo-reno-5a-5g",
+      "name": "Oppo Reno 5A 5G"
+     },
+     {
+      "id": "oppo-reno-5g",
+      "name": "Oppo Reno 5G"
+     },
+     {
+      "id": "oppo-reno-6-pro-5g",
+      "name": "Oppo Reno 6 Pro 5G"
+     },
+     {
+      "id": "oppo-reno-8-5g",
+      "name": "Oppo Reno 8 5G"
+     },
+     {
+      "id": "oppo-reno-8-pro-plus",
+      "name": "Oppo Reno 8 Pro Plus"
+     },
+     {
+      "id": "oppo-reno-a",
+      "name": "Oppo Reno A"
+     },
+     {
+      "id": "oppo-reno-ace",
+      "name": "Oppo Reno Ace"
+     },
+     {
+      "id": "oppo-reno-lite",
+      "name": "Oppo Reno Lite"
+     },
+     {
+      "id": "oppo-reno-z",
+      "name": "Oppo Reno Z"
+     },
+     {
+      "id": "oppo-reno10",
+      "name": "Oppo Reno10"
+     },
+     {
+      "id": "oppo-reno10-5g",
+      "name": "Oppo Reno10 5G"
+     },
+     {
+      "id": "oppo-reno10-pro-china",
+      "name": "Oppo Reno10 Pro (China)"
+     },
+     {
+      "id": "oppo-reno10-pro-5g",
+      "name": "Oppo Reno10 Pro 5G"
+     },
+     {
+      "id": "oppo-reno11-china",
+      "name": "Oppo Reno11 (China)"
+     },
+     {
+      "id": "oppo-reno11-5g",
+      "name": "Oppo Reno11 5G"
+     },
+     {
+      "id": "oppo-reno11-f-5g",
+      "name": "Oppo Reno11 F 5G"
+     },
+     {
+      "id": "oppo-reno11-pro",
+      "name": "Oppo Reno11 Pro"
+     },
+     {
+      "id": "oppo-reno11-pro-5g",
+      "name": "Oppo Reno11 Pro 5G"
+     },
+     {
+      "id": "oppo-reno12-f",
+      "name": "Oppo Reno12 F"
+     },
+     {
+      "id": "oppo-reno12-f-4g",
+      "name": "Oppo Reno12 F 4G"
+     },
+     {
+      "id": "oppo-reno13-china",
+      "name": "Oppo Reno13 (China)"
+     },
+     {
+      "id": "oppo-reno13-5g",
+      "name": "Oppo Reno13 5G"
+     },
+     {
+      "id": "oppo-reno13-f-4g",
+      "name": "Oppo Reno13 F 4G"
+     },
+     {
+      "id": "oppo-reno13-pro-5g",
+      "name": "Oppo Reno13 Pro 5G"
+     },
+     {
+      "id": "oppo-reno14-5g",
+      "name": "Oppo Reno14 5G"
+     },
+     {
+      "id": "oppo-reno16-f-5g",
+      "name": "Oppo Reno16 F 5G"
+     },
+     {
+      "id": "oppo-reno2-f",
+      "name": "Oppo Reno2 F"
+     },
+     {
+      "id": "oppo-reno2-z",
+      "name": "Oppo Reno2 Z"
+     },
+     {
+      "id": "oppo-reno3",
+      "name": "Oppo Reno3"
+     },
+     {
+      "id": "oppo-reno3-5g",
+      "name": "Oppo Reno3 5G"
+     },
+     {
+      "id": "oppo-reno3-a",
+      "name": "Oppo Reno3 A"
+     },
+     {
+      "id": "oppo-reno3-pro",
+      "name": "Oppo Reno3 Pro"
+     },
+     {
+      "id": "oppo-reno4-4g",
+      "name": "Oppo Reno4 4G"
+     },
+     {
+      "id": "oppo-reno4-5g",
+      "name": "Oppo Reno4 5G"
+     },
+     {
+      "id": "oppo-reno4-f",
+      "name": "Oppo Reno4 F"
+     },
+     {
+      "id": "oppo-reno4-lite",
+      "name": "Oppo Reno4 Lite"
+     },
+     {
+      "id": "oppo-reno4-pro-4g",
+      "name": "Oppo Reno4 Pro 4G"
+     },
+     {
+      "id": "oppo-reno4-pro-5g",
+      "name": "Oppo Reno4 Pro 5G"
+     },
+     {
+      "id": "oppo-reno4-se",
+      "name": "Oppo Reno4 SE"
+     },
+     {
+      "id": "oppo-reno5-5g",
+      "name": "Oppo Reno5 5G"
+     },
+     {
+      "id": "oppo-reno5-f",
+      "name": "Oppo Reno5 F"
+     },
+     {
+      "id": "oppo-reno5-lite",
+      "name": "Oppo Reno5 Lite"
+     },
+     {
+      "id": "oppo-reno5-pro-5g",
+      "name": "Oppo Reno5 Pro 5G"
+     },
+     {
+      "id": "oppo-reno5-z",
+      "name": "Oppo Reno5 Z"
+     },
+     {
+      "id": "oppo-reno6-5g",
+      "name": "Oppo Reno6 5G"
+     },
+     {
+      "id": "oppo-reno6-lite-2022",
+      "name": "Oppo Reno6 Lite (2022)"
+     },
+     {
+      "id": "oppo-reno6-pro-5g",
+      "name": "Oppo Reno6 Pro 5G"
+     },
+     {
+      "id": "oppo-reno6-z-5g",
+      "name": "Oppo Reno6 Z 5G"
+     },
+     {
+      "id": "oppo-reno7-4g",
+      "name": "Oppo Reno7 4G"
+     },
+     {
+      "id": "oppo-reno7-lite-5g",
+      "name": "Oppo Reno7 Lite 5G"
+     },
+     {
+      "id": "oppo-reno7-pro-5g",
+      "name": "Oppo Reno7 Pro 5G"
+     },
+     {
+      "id": "oppo-reno7-se-5g",
+      "name": "Oppo Reno7 SE 5G"
+     },
+     {
+      "id": "oppo-reno7-z-5g",
+      "name": "Oppo Reno7 Z 5G"
+     },
+     {
+      "id": "oppo-reno8-4g",
+      "name": "Oppo Reno8 4G"
+     },
+     {
+      "id": "oppo-reno8-lite",
+      "name": "Oppo Reno8 Lite"
+     },
+     {
+      "id": "oppo-reno8-pro",
+      "name": "Oppo Reno8 Pro"
+     },
+     {
+      "id": "oppo-reno8-t",
+      "name": "Oppo Reno8 T"
+     },
+     {
+      "id": "oppo-reno8-t-4g",
+      "name": "Oppo Reno8 T 4G"
+     },
+     {
+      "id": "oppo-reno8-t-5g",
+      "name": "Oppo Reno8 T 5G"
+     },
+     {
+      "id": "oppo-reno8-z-5g",
+      "name": "Oppo Reno8 Z 5G"
+     },
+     {
+      "id": "oppo-reno9",
+      "name": "Oppo Reno9"
+     },
+     {
+      "id": "oppo-reno9-pro",
+      "name": "Oppo Reno9 Pro"
+     }
+    ]
+   },
+   {
+    "id": "f-series",
+    "name": "F Series",
+    "models": [
+     {
+      "id": "oppo-f21-pro",
+      "name": "Oppo F21 Pro"
+     },
+     {
+      "id": "oppo-f27-pro",
+      "name": "Oppo F27 Pro"
+     },
+     {
+      "id": "oppo-f5",
+      "name": "Oppo F5"
+     },
+     {
+      "id": "oppo-f9-pro",
+      "name": "Oppo F9 Pro"
+     },
+     {
+      "id": "oppo-f29-pro-5g",
+      "name": "Oppo F29 Pro 5G"
+     },
+     {
+      "id": "oppo-a57-f3-lite",
+      "name": "Oppo A57 - F3 Lite"
+     },
+     {
+      "id": "oppo-f1-plus",
+      "name": "Oppo F1 Plus"
+     },
+     {
+      "id": "oppo-f11",
+      "name": "Oppo F11"
+     },
+     {
+      "id": "oppo-f11-pro",
+      "name": "Oppo F11 Pro"
+     },
+     {
+      "id": "oppo-f15",
+      "name": "Oppo F15"
+     },
+     {
+      "id": "oppo-f17-2020",
+      "name": "Oppo F17 (2020)"
+     },
+     {
+      "id": "oppo-f17-pro",
+      "name": "Oppo F17 Pro"
+     },
+     {
+      "id": "oppo-f19-2021",
+      "name": "Oppo F19 (2021)"
+     },
+     {
+      "id": "oppo-f19-pro-5g",
+      "name": "Oppo F19 Pro 5G"
+     },
+     {
+      "id": "oppo-f19-pro-plus",
+      "name": "Oppo F19 Pro Plus"
+     },
+     {
+      "id": "oppo-f19s-2021",
+      "name": "Oppo F19s (2021)"
+     },
+     {
+      "id": "oppo-f1f",
+      "name": "Oppo F1f"
+     },
+     {
+      "id": "oppo-f1s",
+      "name": "Oppo F1s"
+     },
+     {
+      "id": "f1w",
+      "name": "F1w"
+     },
+     {
+      "id": "oppo-f21-pro-5g",
+      "name": "Oppo F21 Pro 5G"
+     },
+     {
+      "id": "oppo-f23",
+      "name": "Oppo F23"
+     },
+     {
+      "id": "oppo-f25-pro-5g",
+      "name": "Oppo F25 Pro 5G"
+     },
+     {
+      "id": "oppo-f27-5g",
+      "name": "Oppo F27 5G"
+     },
+     {
+      "id": "oppo-f27-pro-5g",
+      "name": "Oppo F27 Pro+ 5G"
+     },
+     {
+      "id": "oppo-f3-plus",
+      "name": "Oppo F3 Plus"
+     },
+     {
+      "id": "oppo-f31-5g",
+      "name": "Oppo F31 5G"
+     },
+     {
+      "id": "oppo-f31-pro",
+      "name": "Oppo F31 Pro+"
+     },
+     {
+      "id": "oppo-f31-pro-5g",
+      "name": "Oppo F31 Pro 5G"
+     },
+     {
+      "id": "oppo-f5-f5-youth",
+      "name": "Oppo F5 - F5 Youth"
+     },
+     {
+      "id": "oppo-f7",
+      "name": "Oppo F7"
+     },
+     {
+      "id": "oppo-f7-f7-youth",
+      "name": "Oppo F7 - F7 Youth"
+     },
+     {
+      "id": "oppo-f9-f9-pro",
+      "name": "Oppo F9 - F9 Pro"
+     }
+    ]
+   },
+   {
+    "id": "find-series",
+    "name": "Find Series",
+    "models": [
+     {
+      "id": "oppo-find-x5",
+      "name": "Oppo Find X5"
+     },
+     {
+      "id": "oppo-find-x3-neo",
+      "name": "Oppo Find X3 Neo"
+     },
+     {
+      "id": "oppo-find-x3-pro-5g",
+      "name": "Oppo Find X3 Pro 5G"
+     },
+     {
+      "id": "oppo-find-x5-lite",
+      "name": "Oppo Find X5 Lite"
+     },
+     {
+      "id": "oppo-find-n-5g",
+      "name": "Oppo Find N 5G"
+     },
+     {
+      "id": "oppo-find-n3-5g",
+      "name": "Oppo Find N3 5G"
+     },
+     {
+      "id": "oppo-find-n3-flip",
+      "name": "Oppo Find N3 Flip"
+     },
+     {
+      "id": "oppo-find-n5",
+      "name": "Oppo Find N5"
+     },
+     {
+      "id": "oppo-find-x2",
+      "name": "Oppo Find X2"
+     },
+     {
+      "id": "oppo-find-x2-lite",
+      "name": "Oppo Find X2 Lite"
+     },
+     {
+      "id": "oppo-find-x2-neo",
+      "name": "Oppo Find X2 Neo"
+     },
+     {
+      "id": "oppo-find-x2-pro",
+      "name": "Oppo Find X2 Pro"
+     },
+     {
+      "id": "oppo-find-x3",
+      "name": "Oppo Find X3"
+     },
+     {
+      "id": "oppo-find-x6",
+      "name": "Oppo Find X6"
+     },
+     {
+      "id": "oppo-find-x6-pro-5g",
+      "name": "Oppo Find X6 Pro 5G"
+     },
+     {
+      "id": "oppo-find-x7-ultra",
+      "name": "Oppo Find X7 Ultra"
+     },
+     {
+      "id": "oppo-find-x8-ultra",
+      "name": "Oppo Find X8 Ultra"
+     }
+    ]
+   },
+   {
+    "id": "r-series",
+    "name": "R Series",
+    "models": [
+     {
+      "id": "oppo-neo-7",
+      "name": "Oppo Neo 7"
+     },
+     {
+      "id": "oppo-r11s",
+      "name": "Oppo R11s"
+     },
+     {
+      "id": "oppo-r5",
+      "name": "Oppo R5"
+     },
+     {
+      "id": "oppo-r7",
+      "name": "Oppo R7"
+     },
+     {
+      "id": "oppo-r15",
+      "name": "Oppo R15"
+     },
+     {
+      "id": "oppo-r15-neo",
+      "name": "Oppo R15 Neo"
+     },
+     {
+      "id": "oppo-r17",
+      "name": "Oppo R17"
+     },
+     {
+      "id": "oppo-r17-pro",
+      "name": "Oppo R17 Pro"
+     },
+     {
+      "id": "oppo-r7f",
+      "name": "Oppo R7f"
+     },
+     {
+      "id": "oppo-r7s-plus",
+      "name": "Oppo R7s Plus"
+     },
+     {
+      "id": "oppo-r7sm",
+      "name": "Oppo R7sm"
+     },
+     {
+      "id": "oppo-r9-plus",
+      "name": "Oppo R9 Plus"
+     },
+     {
+      "id": "oppo-r9s",
+      "name": "Oppo R9s"
+     },
+     {
+      "id": "oppo-r9s-plus",
+      "name": "Oppo R9S Plus"
+     }
+    ]
+   },
+   {
+    "id": "pad-series",
+    "name": "Pad Series",
+    "models": [
+     {
+      "id": "oppo-pad-air",
+      "name": "Oppo Pad Air"
+     },
+     {
+      "id": "oppo-pad-se",
+      "name": "Oppo Pad SE"
+     },
+     {
+      "id": "oppo-pad-neo",
+      "name": "Oppo Pad Neo"
+     },
+     {
+      "id": "oppo-pad-3",
+      "name": "Oppo Pad 3"
+     },
+     {
+      "id": "oppo-pad-air2",
+      "name": "Oppo Pad Air2"
+     }
+    ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "oppo-ax5s",
+      "name": "Oppo AX5S"
+     },
+     {
+      "id": "oppo-k10",
+      "name": "Oppo K10"
+     },
+     {
+      "id": "oppo-k10-5g",
+      "name": "Oppo K10 5G"
+     },
+     {
+      "id": "oppo-k10-pro",
+      "name": "Oppo K10 Pro"
+     },
+     {
+      "id": "oppo-k10x",
+      "name": "Oppo K10x"
+     },
+     {
+      "id": "oppo-k11-5g",
+      "name": "Oppo K11 5G"
+     },
+     {
+      "id": "oppo-k11x",
+      "name": "Oppo K11x"
+     },
+     {
+      "id": "oppo-k12",
+      "name": "Oppo K12"
+     },
+     {
+      "id": "oppo-k12-plus",
+      "name": "Oppo K12 Plus"
+     },
+     {
+      "id": "oppo-k12x-china",
+      "name": "Oppo K12x (China)"
+     },
+     {
+      "id": "oppo-k12x-5g",
+      "name": "Oppo K12x 5G"
+     },
+     {
+      "id": "oppo-k13x-5g",
+      "name": "Oppo K13x 5G"
+     },
+     {
+      "id": "oppo-k14x-5g",
+      "name": "Oppo K14x 5G"
+     },
+     {
+      "id": "oppo-k3",
+      "name": "Oppo K3"
+     },
+     {
+      "id": "oppo-k7-5g",
+      "name": "Oppo K7 5G"
+     },
+     {
+      "id": "oppo-k7x",
+      "name": "Oppo K7x"
+     },
+     {
+      "id": "oppo-k9-pro",
+      "name": "Oppo K9 Pro"
+     },
+     {
+      "id": "oppo-k9s",
+      "name": "Oppo K9s"
+     },
+     {
+      "id": "oppo-mirror-5",
+      "name": "Oppo Mirror 5"
+     },
+     {
+      "id": "oppo-rx17-pro",
+      "name": "Oppo RX17 Pro"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {
+  "oppo-a15": {
+   "isp-pinout": [
+    {
+     "src": "photos/p017.jpg",
+     "source": "YouTube"
+    },
+    {
+     "src": "photos/p018.jpg",
+     "source": "Ahmad Service Center"
+    }
+   ]
+  },
+  "oppo-a54": {
+   "isp-pinout": [
+    {
+     "src": "photos/p048.jpg",
+     "source": "FideTec"
+    }
+   ],
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/637?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a11-2019": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/616?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a16": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/611?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a17": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/602?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a33m": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/817?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a52": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/809?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a53": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/640?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a71": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/638?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a72": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/819?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a74-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/910?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a78-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/619?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a79-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/631?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a83": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/624?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-a9-2020": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/806?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-f5": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/634?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-find-x3-pro-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/597?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-find-x5-lite": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/802?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-neo-7": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/625?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-pad-air": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/633?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-r5": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/803?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-r7": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/805?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-reno-11-pro-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/807?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-reno-4-z-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/810?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-reno-6": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/820?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-reno-6-pro-plus": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1478?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oppo-reno5-4g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/629?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  }
+ },
+ "variants": {
+  "803": "R8106",
+  "629": "CPH2159",
+  "1478": "PENM00",
+  "820": "CPH2235",
+  "637": "CPH2239",
+  "597": "CPH2173",
+  "611": "CPH2269",
+  "602": "CPH2477",
+  "638": "CPH1801",
+  "809": "CPH2061",
+  "806": "CPH1941",
+  "619": "CPH2495",
+  "640": "CPH2127",
+  "910": "CPH2197 / CPH2263",
+  "807": "PJJ110",
+  "624": "CPH1729 / CPH1827",
+  "802": "CPH2371",
+  "819": "CPH2067",
+  "625": "A33F / A33W / A33FW",
+  "633": "OPD2102A",
+  "616": "PCHM10",
+  "634": "CPH1723",
+  "631": "CPH2557",
+  "805": "R7F",
+  "810": "CPH2065"
+ }
+}

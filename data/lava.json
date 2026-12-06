@@ -1,1 +1,36 @@
-{"brand":{"id":"lava","name":"Lava","series":[{"id":"all-models","name":"All Models","models":[{"id":"lava-shark-4g","name":"Lava Shark 4G"},{"id":"lava-bold-n2","name":"Lava Bold N2"}]}]},"photos":{},"variants":{}}
+{
+ "brand": {
+  "id": "lava",
+  "name": "Lava",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "lava-shark-4g",
+      "name": "Lava Shark 4G"
+     },
+     {
+      "id": "lava-bold-n2",
+      "name": "Lava Bold N2"
+     },
+     {
+      "id": "lava-bold-n2-lite",
+      "name": "Lava Bold N2 Lite"
+     },
+     {
+      "id": "lava-bold-n2-pro",
+      "name": "Lava Bold N2 Pro"
+     },
+     {
+      "id": "lava-yuva-2-5g",
+      "name": "Lava Yuva 2 5G"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

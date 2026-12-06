@@ -1,0 +1,28 @@
+{
+ "brand": {
+  "id": "mobicel",
+  "name": "Mobicel",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "mobicel-rx-pro",
+      "name": "Mobicel RX Pro"
+     },
+     {
+      "id": "mobicel-vx18",
+      "name": "Mobicel VX18"
+     },
+     {
+      "id": "mobicel-x1",
+      "name": "Mobicel X1"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

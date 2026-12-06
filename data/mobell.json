@@ -1,0 +1,100 @@
+{
+ "brand": {
+  "id": "mobell",
+  "name": "Mobell",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "mobell-nova-f7",
+      "name": "Mobell Nova F7"
+     },
+     {
+      "id": "mobell-nova-f7-pro",
+      "name": "Mobell Nova F7 Pro"
+     },
+     {
+      "id": "mobell-nova-i6",
+      "name": "Mobell Nova i6"
+     },
+     {
+      "id": "mobell-nova-p2",
+      "name": "Mobell Nova P2"
+     },
+     {
+      "id": "mobell-nova-p3",
+      "name": "Mobell Nova P3"
+     },
+     {
+      "id": "mobell-nova-s2",
+      "name": "Mobell Nova S2"
+     },
+     {
+      "id": "mobell-p41",
+      "name": "Mobell P41"
+     },
+     {
+      "id": "mobell-s30",
+      "name": "Mobell S30"
+     },
+     {
+      "id": "mobell-s37",
+      "name": "Mobell S37"
+     },
+     {
+      "id": "mobell-s40",
+      "name": "Mobell S40"
+     },
+     {
+      "id": "mobell-s47",
+      "name": "Mobell S47"
+     },
+     {
+      "id": "mobell-s50",
+      "name": "Mobell S50"
+     },
+     {
+      "id": "mobell-s51",
+      "name": "Mobell S51"
+     },
+     {
+      "id": "mobell-s60",
+      "name": "Mobell S60"
+     },
+     {
+      "id": "mobell-tab-7",
+      "name": "Mobell Tab 7"
+     },
+     {
+      "id": "mobell-tab-7i",
+      "name": "Mobell Tab 7i"
+     },
+     {
+      "id": "mobell-tab-7s-sc7731g",
+      "name": "Mobell Tab 7S (SC7731G)"
+     },
+     {
+      "id": "mobell-tab-8-pro",
+      "name": "Mobell Tab 8 Pro"
+     },
+     {
+      "id": "mobell-tab-8a",
+      "name": "Mobell Tab 8A"
+     },
+     {
+      "id": "mobell-tab-8i",
+      "name": "Mobell Tab 8i"
+     },
+     {
+      "id": "mobell-tab-8s",
+      "name": "Mobell Tab 8s"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

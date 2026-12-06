@@ -1,0 +1,32 @@
+{
+ "brand": {
+  "id": "sharp",
+  "name": "Sharp",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "sharp-a2-lite",
+      "name": "Sharp A2 Lite"
+     },
+     {
+      "id": "sharp-pi",
+      "name": "Sharp PI"
+     },
+     {
+      "id": "sharp-r1",
+      "name": "Sharp R1"
+     },
+     {
+      "id": "sharp-r1s",
+      "name": "Sharp R1S"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "treswave",
+  "name": "Treswave",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "treswave-sense",
+      "name": "Treswave Sense"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}

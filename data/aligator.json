@@ -1,0 +1,20 @@
+{
+ "brand": {
+  "id": "aligator",
+  "name": "Aligator",
+  "series": [
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "aligator-s5550",
+      "name": "Aligator S5550"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {},
+ "variants": {}
+}
