@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 547,
+   "models": 549,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36497,6 +36497,22 @@
    "sn": "Number Series",
    "m": "honor-changwan-6",
    "mn": "Honor Changwan 6"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "galaxy-z-fold-8-ultra",
+   "mn": "Galaxy Z Fold 8 Ultra"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s10-plus-5g",
+   "mn": "Galaxy Tab S10 Plus 5G"
   }
  ],
  "routes": {
@@ -53050,6 +53066,18 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "bit": 5
     }
    ]
   },
@@ -82943,9 +82971,10 @@
       3,
       4,
       5,
-      6
+      6,
+      7
      ],
-     "bit": 6
+     "bit": 7
     }
    ],
    "routeOnly": true
@@ -84373,9 +84402,10 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
-      2
+      2,
+      3
      ],
-     "bit": 2
+     "bit": 3
     }
    ],
    "routeOnly": true
@@ -84419,6 +84449,7 @@
       1,
       2,
       3,
+      4,
       5
      ],
      "bit": 5
@@ -86013,6 +86044,7 @@
      "bits": [
       1,
       2,
+      3,
       6,
       7
      ],
@@ -87162,6 +87194,34 @@
     {
      "mode": "Modem / MTK",
      "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-z-fold-8-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      2
+     ],
+     "bit": 2
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s10-plus-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      4
+     ],
+     "bit": 4
     }
    ],
    "routeOnly": true
