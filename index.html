@@ -818,7 +818,7 @@
         if (d.comm && d.comm.length) {
           d.comm.forEach(function (cm) {
             var cAlt = { patch: cm.patch || null, bit: (cm.bit === undefined ? null : cm.bit) };
-            var cText = "✓ FRP" + (cm.mode ? " · " + esc(cm.mode) : "") + (cm.build ? " · build " + esc(cm.build) : "") + ' · <span class="listed-note">COMMUNITY REPORT</span>';
+            var cText = "✓ FRP" + (cm.mode ? " · " + esc(cm.mode) : "") + (cm.build ? " · build " + esc(cm.build) : "") + ' · <span class="listed-note">' + esc(cm.tag || "COMMUNITY REPORT") + "</span>";
             html += '<div class="route-strip tool">' + toolRowHtml(cm.tool, cText, cAlt) + "</div>";
           });
         }
