@@ -192885,7 +192885,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SCG32": {
     "chimera": {
@@ -219759,7 +219760,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S942N": {
     "chimera": {
@@ -219774,7 +219776,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S942U1": {
     "chimera": {
@@ -219794,7 +219797,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    }
   },
   "galaxy-a07s": {
@@ -222748,7 +222752,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S948N": {
     "chimera": {
@@ -222761,7 +222766,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S948U": {
     "chimera": {
@@ -222793,7 +222799,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    }
   },
   "galaxy-j3-emerge": {
@@ -223211,7 +223218,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S947N": {
     "chimera": {
@@ -223224,7 +223232,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    },
    "SM-S947U": {
     "chimera": {
@@ -223258,7 +223267,8 @@
     "chimera": {
      "frp": false,
      "modes": []
-    }
+    },
+    "isp": true
    }
   },
   "galaxy-j5-2016": {

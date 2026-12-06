@@ -37,7 +37,9 @@
         color-scheme: dark;
       }
       * { box-sizing: border-box; }
-      html { background: #000; }
+      html { background: #000; overflow-x: clip; }
+      body { overflow-x: clip; }
+      img, svg { max-width: 100%; }
       body {
         background-color: #000;
         /* Pure-CSS star field: layered radial-gradient dot tiles, two star sizes, static */
@@ -102,7 +104,8 @@
         letter-spacing: 0.13em; text-transform: uppercase;
       }
 
-      .breadcrumb { font-size: 0.86rem; --bs-breadcrumb-divider-color: #4d4d4d; margin-bottom: 0.5rem; }
+      .breadcrumb { font-size: 0.86rem; --bs-breadcrumb-divider-color: #4d4d4d; margin-bottom: 0.5rem; flex-wrap: wrap; }
+      .breadcrumb-item { min-width: 0; overflow-wrap: anywhere; }
       .breadcrumb a { color: var(--muted); text-decoration: none; font-weight: 500; }
       .breadcrumb a:hover { color: var(--accent); text-decoration: none; }
       .breadcrumb-item.active { color: var(--ink); font-weight: 650; }
@@ -135,6 +138,7 @@
       .folder-tile:hover::before, .folder-tile:focus-visible::before { opacity: 1; }
       .folder-tile:active { background: #1c1c1c; transform: translateY(0); }
       .folder-icon { flex: 0 0 auto; width: 68px; height: 54px; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.35)); }
+      .folder-tile > span { flex: 1 1 auto; min-width: 0; }
       @media (max-width: 400px) { .folder-icon { width: 56px; height: 44px; } .folder-tile { gap: 0.7rem; padding: 0.9rem 0.75rem; } }
       .folder-name { display: block; font-weight: 700; font-size: 1.08rem; line-height: 1.22; letter-spacing: -0.01em; word-break: break-word; color: var(--ink); }
       .folder-sub {
@@ -188,6 +192,7 @@
         border-radius: 12px; padding: 0.85rem 1.05rem;
         font-weight: 650; margin-bottom: 1rem; line-height: 1.45;
         box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+        overflow-wrap: break-word; min-width: 0;
       }
       .route-strip.tool { background: var(--tool-bg); border: 1px solid var(--tool-border); color: #bbf7d0; }
       .route-strip.isp { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
@@ -198,7 +203,7 @@
       .codes-line b { color: var(--accent); letter-spacing: 0.02em; }
       .vsplit { border: 1px solid #854d0e; background: #1c1503; border-radius: 0.75rem; padding: 0.8rem 1rem; margin: 0 0 1rem; }
       .vsplit h3 { font-size: 1rem; margin: 0 0 0.55rem; color: #fde68a; }
-      .vsplit .vrow { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-top: 1px solid #3a2c07; font-size: 0.95rem; }
+      .vsplit .vrow { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-top: 1px solid #3a2c07; font-size: 0.95rem; flex-wrap: wrap; }
       .vsplit .vrow:first-of-type { border-top: none; }
       .vsplit .vcode { font-weight: 700; color: #fff; }
       .vsplit .vyes { color: var(--accent); }
@@ -268,7 +273,7 @@
       .lb-overlay.open { display: flex; }
       .lb-box { width: 100%; max-width: 1020px; max-height: 100%; overflow: auto; }
       .lb-img { width: 100%; height: auto; max-height: 74vh; object-fit: contain; background: #050505; display: block; border: 1px solid var(--border); border-radius: 12px !important; }
-      .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.85rem; color: #fff; }
+      .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.85rem; color: #fff; flex-wrap: wrap; }
       .lb-bar #lbSource { color: var(--muted) !important; }
       .lb-nav {
         min-width: 3rem; min-height: 3rem;
@@ -283,6 +288,27 @@
         font-size: 1.4rem; line-height: 1; z-index: 2;
       }
       .lb-close:hover { background: var(--surface-hover); border-color: var(--accent); color: var(--accent); }
+      /* Mobile: nothing may force a tile or strip wider than the screen */
+      @media (max-width: 767.98px) {
+        .route-badge { white-space: normal; line-height: 1.4; max-width: 100%; }
+        .route-proof { white-space: normal; line-height: 1.45; }
+        .folder-name { font-size: 1rem; }
+        .folder-sub { font-size: 0.7rem; }
+        .route-strip { padding: 0.75rem 0.85rem; font-size: 0.94rem; }
+        .codes-line { font-size: 0.88rem; overflow-wrap: break-word; }
+        .page-title { letter-spacing: -0.02em; }
+        .breadcrumb { font-size: 0.8rem; }
+        .search-results .sr-brand { white-space: normal; text-align: right; }
+        .start-tag { white-space: normal; }
+      }
+      @media (max-width: 480px) {
+        .wordmark { font-size: 1.3rem; }
+        .wordmark-sub { white-space: normal; font-size: 0.64rem; letter-spacing: 0.1em; line-height: 1.5; }
+        .site-header-inner { padding-bottom: 1rem; }
+        .route-chip { padding: 0.34rem 0.8rem; font-size: 0.84rem; }
+        .photo-name { font-size: 0.86rem; }
+        main.container { padding-left: 0.85rem; padding-right: 0.85rem; }
+      }
       @media (prefers-reduced-motion: reduce) {
         .folder-tile, .photo-thumb, .route-chip { transition: none; }
         .folder-tile:hover, .photo-card:hover .photo-thumb { transform: none; }
@@ -549,7 +575,7 @@
         }).join("");
       }
       function folderGrid(items) {
-        var html = '<div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-2 g-md-3">';
+        var html = '<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-2 g-md-3">';
         items.forEach(function (it) {
           html +=
             '<div class="col"><a class="folder-tile" href="' + it.href + '">' +
@@ -666,7 +692,7 @@
           var bits = [];
           if (d.chimera) bits.push(d.chimera.frp ? "\u2713 Chimera FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + d.chimera.modes.join(" / ") : "") : "\u2717 Chimera no FRP");
           if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " \u00b7 patch " + d.tsm.patch.slice(0, 7) : ""));
-          if (d.isp) bits.push("\U0001F527 ISP only");
+          if (d.isp) bits.push("🔧 ISP only");
           var n = photosForCode(model.id, code).length;
           if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
           if (!bits.length) bits.push("open for details");
@@ -701,7 +727,7 @@
           html += '<div class="route-strip tool">\u2713 TSM PRO on this exact code: ' + routeLine(tAlt) + proofChips(tAlt) + "</div>";
         }
         if (d.isp) {
-          html += '<div class="route-strip isp">\U0001F527 ISP ONLY on this exact code \u2014 no software FRP route proven in any tool' + (d.isp.tool ? ' \u00b7 ISP job proven by ' + esc(d.isp.tool) : '') + (d.isp.patch ? ' \u00b7 patch ' + d.isp.patch : '') + "</div>";
+          html += '<div class="route-strip isp">🔧 ISP ONLY on this exact code \u2014 no software FRP route proven in any tool' + (d.isp.tool ? ' \u00b7 ISP job proven by ' + esc(d.isp.tool) : '') + (d.isp.patch ? ' \u00b7 patch ' + d.isp.patch : '') + "</div>";
         }
         if (!d.chimera && !d.tsm && !d.isp) {
           html += '<p class="codes-line">No per-code tool result recorded for this code yet \u2014 the model-level routes below cover the family.</p>';
