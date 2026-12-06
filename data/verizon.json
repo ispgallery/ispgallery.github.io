@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "verizon",
-  "name": "Verizon",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"verizon","name":"Verizon","series":[{"id":"all-models","name":"All Models","models":[{"id":"galaxy-tab-a-8-0-2018","name":"Galaxy Tab A 8.0 2018"},{"id":"ellipsis-8-hd","name":"Ellipsis 8 HD"},{"id":"gizmo-tab","name":"Gizmo Tab"}]}]},"photos":{},"variants":{}}
