@@ -92,7 +92,7 @@
    "id": "zte",
    "name": "ZTE",
    "series": 5,
-   "models": 279,
+   "models": 283,
    "hasTool": true,
    "hasIsp": false
   },
@@ -116,7 +116,7 @@
    "id": "motorola",
    "name": "Motorola",
    "series": 7,
-   "models": 172,
+   "models": 175,
    "hasTool": true,
    "hasIsp": false
   },
@@ -140,7 +140,7 @@
    "id": "asus",
    "name": "ASUS",
    "series": 3,
-   "models": 76,
+   "models": 96,
    "hasTool": true,
    "hasIsp": false
   },
@@ -38305,6 +38305,222 @@
    "sn": "All Models",
    "m": "zenfone-5z",
    "mn": "Zenfone 5Z"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "moto-g4",
+   "mn": "Moto G4"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "moto-g5-plus",
+   "mn": "Moto G5 Plus"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "moto-e4",
+   "mn": "Moto E4"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-v1000",
+   "mn": "ZTE Blade V1000"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-grand-x-view-3",
+   "mn": "ZTE Grand X View 3"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-a1",
+   "mn": "ZTE A1"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-optus-x-tap",
+   "mn": "ZTE Optus X Tap"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rog-phone-3",
+   "mn": "ROG Phone 3"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-4-selfie",
+   "mn": "Zenfone 4 Selfie"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenpad-3-8-0",
+   "mn": "Zenpad 3 8.0"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rog-phone-9-fe",
+   "mn": "ROG Phone 9 FE"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-3-deluxe",
+   "mn": "Zenfone 3 Deluxe"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-v",
+   "mn": "Zenfone V"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-live-plus",
+   "mn": "Zenfone Live Plus"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-6z",
+   "mn": "Zenfone 6Z"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-6",
+   "mn": "Zenfone 6"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-7-pro",
+   "mn": "Zenfone 7 Pro"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-7",
+   "mn": "Zenfone 7"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-v-live",
+   "mn": "Zenfone V Live"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rog-phone-2",
+   "mn": "ROG Phone 2"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "x00gd",
+   "mn": "X00GD"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-go",
+   "mn": "Zenfone Go"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-3-laser",
+   "mn": "Zenfone 3 Laser"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-12-ultra",
+   "mn": "Zenfone 12 Ultra"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smartphone-for-snapdragon-insiders",
+   "mn": "Smartphone for Snapdragon Insiders"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-8-flip",
+   "mn": "Zenfone 8 Flip"
+  },
+  {
+   "b": "asus",
+   "bn": "ASUS",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zenfone-3-zoom",
+   "mn": "Zenfone 3 Zoom"
   }
  ],
  "routes": {
@@ -42462,7 +42678,7 @@
     {
      "mode": "EDL / Modem",
      "tool": "Chimera",
-     "bit": 10,
+     "bit": 11,
      "bits": [
       0,
       1,
@@ -42474,7 +42690,8 @@
       7,
       8,
       9,
-      10
+      10,
+      11
      ]
     },
     {
@@ -79411,6 +79628,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79485,6 +79706,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80884,6 +81109,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -92545,6 +92774,276 @@
     }
    ],
    "routeOnly": true
+  },
+  "moto-g4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "moto-g5-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "moto-e4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-v1000": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-grand-x-view-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-a1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-optus-x-tap": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rog-phone-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-4-selfie": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenpad-3-8-0": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rog-phone-9-fe": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-3-deluxe": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-v": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-live-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-6z": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-7-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-v-live": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rog-phone-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "x00gd": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-go": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-3-laser": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-12-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smartphone-for-snapdragon-insiders": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-8-flip": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zenfone-3-zoom": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -94096,7 +94595,8 @@
   "moto-g8-power": [
    "MOTO G(8) POWER",
    "XT2055",
-   "sofia"
+   "sofia",
+   "sofiap"
   ],
   "moto-g82": [
    "XT2225-1",
@@ -94121,7 +94621,9 @@
   "moto-one-fusion": [
    "ONE FUSION",
    "ONE FUSION+",
-   "XT2073"
+   "XT2073",
+   "astro",
+   "liber"
   ],
   "moto-one-vision": [
    "ONE VISION",
@@ -104261,7 +104763,8 @@
    "nokia 5.3"
   ],
   "edge-20-lite": [
-   "EDGE 20 LITE"
+   "EDGE 20 LITE",
+   "kyoto"
   ],
   "moto-g-play": [
    "guamna"
@@ -104286,8 +104789,16 @@
    "EVERT_NT",
    "ali"
   ],
+  "moto-g4": [
+   "ATHENE",
+   "ATHENE_T",
+   "MSM8916",
+   "MSM8952",
+   "athene_13mp"
+  ],
   "moto-g9-plus": [
-   "MOTO G(9) PLUS"
+   "MOTO G(9) PLUS",
+   "odessa"
   ],
   "realme-gt-neo-5-240w": [
    "rmx3708"
@@ -104369,12 +104880,26 @@
   "moto-edge-60": [
    "scout"
   ],
+  "moto-g5-plus": [
+   "MSM8953",
+   "POTTER_N",
+   "POTTER_NT",
+   "potter"
+  ],
   "moto-z": [
-   "griffin"
+   "griffin",
+   "sheridan"
   ],
   "moto-g8-plus": [
    "MOTO G(8) PLUS",
    "doha"
+  ],
+  "moto-e4": [
+   "MOTO E (4)",
+   "PERRY_F",
+   "SPERRY",
+   "WOODS_F",
+   "owens"
   ],
   "realme-x7-pro": [
    "RMX2121"
@@ -104533,6 +105058,7 @@
    "Z2450"
   ],
   "zte-blade-a36e": [
+   "P963F66",
    "Z2466"
   ],
   "zte-axon-50-lite": [
@@ -104778,7 +105304,8 @@
    "BLADE V9"
   ],
   "zte-blade-a5-2019": [
-   "BLADE A5 2019"
+   "BLADE A5 2019",
+   "BLADE A5 2019RU"
   ],
   "zte-blade-x-max": [
    "Z983"
@@ -104884,6 +105411,7 @@
    "BOLTON"
   ],
   "zte-axon-20-4g": [
+   "A2121E",
    "A2121L"
   ],
   "zte-overture-3": [
@@ -104962,6 +105490,7 @@
    "p00i"
   ],
   "zenfone-5-lite": [
+   "X017D_2",
    "x017da"
   ],
   "zenfone-4": [
@@ -104984,6 +105513,98 @@
   ],
   "moto-edge-x30-5g": [
    "hiphic"
+  ],
+  "zte-blade-v1000": [
+   "BLADE V1000"
+  ],
+  "zte-warp-7": [
+   "N9519"
+  ],
+  "zte-avid-4": [
+   "Z855"
+  ],
+  "zte-axon-30-ultra-5g": [
+   "A2022PG"
+  ],
+  "zte-grand-x-view-3": [
+   "K83CA"
+  ],
+  "zte-a1": [
+   "ZTG01"
+  ],
+  "zte-axon-m": [
+   "Z999"
+  ],
+  "zte-optus-x-tap": [
+   "P651 2021"
+  ],
+  "zte-blade-a521": [
+   "BLADE A521"
+  ],
+  "zte-optus-x-start-4": [
+   "P503"
+  ],
+  "rog-phone-3": [
+   "I003DD",
+   "i003d"
+  ],
+  "zenfone-4-selfie": [
+   "X00LD_1"
+  ],
+  "zenpad-3-8-0": [
+   "P008_1"
+  ],
+  "rog-phone-9-fe": [
+   "ai2401"
+  ],
+  "zenfone-3-deluxe": [
+   "Z016"
+  ],
+  "zenfone-v": [
+   "A006"
+  ],
+  "zenfone-live-plus": [
+   "X00LD_3"
+  ],
+  "zenfone-6z": [
+   "I01WD"
+  ],
+  "zenfone-6": [
+   "I01WD"
+  ],
+  "zenfone-7-pro": [
+   "I002D"
+  ],
+  "zenfone-7": [
+   "I002D"
+  ],
+  "zenfone-v-live": [
+   "a009"
+  ],
+  "rog-phone-2": [
+   "i001d"
+  ],
+  "x00gd": [
+   "_X00GD"
+  ],
+  "zenfone-go": [
+   "X00AD_2",
+   "X00BD_1"
+  ],
+  "zenfone-3-laser": [
+   "Z01B_1"
+  ],
+  "zenfone-12-ultra": [
+   "AI2501"
+  ],
+  "smartphone-for-snapdragon-insiders": [
+   "I007D"
+  ],
+  "zenfone-8-flip": [
+   "I004D"
+  ],
+  "zenfone-3-zoom": [
+   "Z01H_1"
   ]
  },
  "vsplit": {
@@ -117944,6 +118565,27 @@
     "modes": []
    }
   ],
+  "moto-e6s": [
+   {
+    "code": "MOTO E6S",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "fiji",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "XT2053-1",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "realme-gt-neo-3": [
    {
     "code": "RMX3561",
@@ -118347,6 +118989,20 @@
     "modes": []
    }
   ],
+  "edge-20-lite": [
+   {
+    "code": "EDGE 20 LITE",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "kyoto",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "moto-g-stylus-2022": [
    {
     "code": "MOTO G STYLUS (2022)",
@@ -118371,6 +119027,33 @@
    },
    {
     "code": "AION",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "moto-g4": [
+   {
+    "code": "MSM8916",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "MSM8952",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "ATHENE",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "ATHENE_T",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "athene_13mp",
     "frp": false,
     "modes": []
    }
@@ -118434,6 +119117,40 @@
     "modes": []
    }
   ],
+  "moto-g5-plus": [
+   {
+    "code": "MSM8953",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "POTTER_N",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "POTTER_NT",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "potter",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "moto-z": [
+   {
+    "code": "griffin",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "sheridan",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "moto-g8-plus": [
    {
     "code": "doha",
@@ -118444,6 +119161,33 @@
    },
    {
     "code": "MOTO G(8) PLUS",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "moto-e4": [
+   {
+    "code": "owens",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "MOTO E (4)",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "PERRY_F",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SPERRY",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "WOODS_F",
     "frp": false,
     "modes": []
    }
@@ -118626,6 +119370,20 @@
    },
    {
     "code": "A2017G",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "rog-phone-3": [
+   {
+    "code": "I003DD",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "i003d",
     "frp": false,
     "modes": []
    }
@@ -119148,6 +119906,31 @@
       "ODIN",
       "EUB",
       "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
      ]
     },
     "tsm": {
@@ -119174,10 +119957,16 @@
       10,
       11,
       12,
+      13,
+      14,
       15,
       16,
       17,
-      18
+      18,
+      20,
+      21,
+      22,
+      24
      ]
     }
    },
@@ -119614,6 +120403,26 @@
       "ODIN",
       "EUB",
       "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19
      ]
     },
     "tsm": {
@@ -122403,6 +123212,20 @@
      "modes": [
       "EDL",
       "MODEM"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
      ]
     },
     "tsm": {
@@ -123958,6 +124781,21 @@
      "modes": [
       "MODEM",
       "EDL"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
      ]
     },
     "tsm": {
@@ -127807,6 +128645,38 @@
     }
    },
    "SM-A546E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EUB",
+      "ODIN",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    },
     "tsm": {
      "mode": "Download Mode",
      "patch": "2026-10-05",
@@ -127962,10 +128832,14 @@
       11,
       13,
       14,
+      15,
+      16,
       17,
       18,
       19,
-      21
+      20,
+      21,
+      23
      ]
     }
    },
@@ -177982,7 +178856,12 @@
      ]
     }
    },
-   "XT2053-1": {},
+   "XT2053-1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "fiji": {
     "chimera": {
      "frp": true,
@@ -179844,6 +180723,12 @@
       "MTK"
      ]
     }
+   },
+   "kyoto": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "moto-g51-5g": {
@@ -180026,8 +180911,46 @@
     }
    }
   },
+  "moto-g4": {
+   "ATHENE": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "ATHENE_T": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "MSM8916": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "MSM8952": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "athene_13mp": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
   "moto-g9-plus": {
    "MOTO G(9) PLUS": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "odessa": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -180410,6 +181333,12 @@
      "frp": false,
      "modes": []
     }
+   },
+   "sofiap": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "moto-g41": {
@@ -180435,6 +181364,32 @@
      "modes": [
       "MTK"
      ]
+    }
+   }
+  },
+  "moto-g5-plus": {
+   "MSM8953": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "POTTER_N": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "POTTER_NT": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "potter": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -180470,6 +181425,12 @@
      "frp": true,
      "modes": []
     }
+   },
+   "sheridan": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "moto-g8-plus": {
@@ -180485,6 +181446,38 @@
      "modes": [
       "EDL"
      ]
+    }
+   }
+  },
+  "moto-e4": {
+   "MOTO E (4)": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "PERRY_F": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SPERRY": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "WOODS_F": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "owens": {
+    "chimera": {
+     "frp": true,
+     "modes": []
     }
    }
   },
@@ -181143,6 +182136,14 @@
    }
   },
   "zte-blade-a36e": {
+   "P963F66": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "Z2466": {
     "chimera": {
      "frp": true,
@@ -181447,7 +182448,19 @@
      "modes": []
     }
    },
-   "XT2073": {}
+   "XT2073": {},
+   "astro": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "liber": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
   },
   "edge-30-ultra": {
    "hiphi": {
@@ -182129,6 +183142,14 @@
       "UNISOC"
      ]
     }
+   },
+   "BLADE A5 2019RU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "zte-blade-x-max": {
@@ -182478,6 +183499,14 @@
    }
   },
   "zte-axon-20-4g": {
+   "A2121E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "A2121L": {
     "chimera": {
      "frp": true,
@@ -182750,6 +183779,14 @@
    }
   },
   "zenfone-5-lite": {
+   "X017D_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "x017da": {
     "chimera": {
      "frp": true,
@@ -182841,6 +183878,314 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   }
+  },
+  "zte-blade-v1000": {
+   "BLADE V1000": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-warp-7": {
+   "N9519": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-avid-4": {
+   "Z855": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-axon-30-ultra-5g": {
+   "A2022PG": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-grand-x-view-3": {
+   "K83CA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-a1": {
+   "ZTG01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-axon-m": {
+   "Z999": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-optus-x-tap": {
+   "P651 2021": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a521": {
+   "BLADE A521": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-optus-x-start-4": {
+   "P503": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "rog-phone-3": {
+   "I003DD": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "i003d": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zenfone-4-selfie": {
+   "X00LD_1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenpad-3-8-0": {
+   "P008_1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "rog-phone-9-fe": {
+   "ai2401": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-3-deluxe": {
+   "Z016": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-v": {
+   "A006": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-live-plus": {
+   "X00LD_3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-6z": {
+   "I01WD": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-6": {
+   "I01WD": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-7-pro": {
+   "I002D": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-7": {
+   "I002D": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-v-live": {
+   "a009": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "rog-phone-2": {
+   "i001d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "x00gd": {
+   "_X00GD": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zenfone-go": {
+   "X00AD_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "X00BD_1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-3-laser": {
+   "Z01B_1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-12-ultra": {
+   "AI2501": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "smartphone-for-snapdragon-insiders": {
+   "I007D": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-8-flip": {
+   "I004D": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zenfone-3-zoom": {
+   "Z01H_1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
     }
    }
   },
