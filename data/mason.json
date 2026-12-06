@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "mason",
-  "name": "Mason",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"mason","name":"Mason","series":[{"id":"all-models","name":"All Models","models":[{"id":"d450-series","name":"D450 Series"},{"id":"d450","name":"D450"},{"id":"l8","name":"L8"}]}]},"photos":{},"variants":{}}
