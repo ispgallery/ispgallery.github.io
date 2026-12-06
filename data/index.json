@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 313,
+   "models": 314,
    "hasTool": true,
    "hasIsp": false
   },
@@ -20,7 +20,7 @@
    "id": "honor",
    "name": "Honor",
    "series": 9,
-   "models": 164,
+   "models": 165,
    "hasTool": true,
    "hasIsp": false
   },
@@ -52,7 +52,7 @@
    "id": "xiaomi",
    "name": "Xiaomi",
    "series": 7,
-   "models": 220,
+   "models": 221,
    "hasTool": true,
    "hasIsp": false
   },
@@ -60,7 +60,7 @@
    "id": "redmi",
    "name": "Redmi",
    "series": 7,
-   "models": 124,
+   "models": 125,
    "hasTool": true,
    "hasIsp": false
   },
@@ -116,7 +116,7 @@
    "id": "motorola",
    "name": "Motorola",
    "series": 7,
-   "models": 125,
+   "models": 126,
    "hasTool": true,
    "hasIsp": false
   },
@@ -188,7 +188,7 @@
    "id": "lg",
    "name": "LG",
    "series": 2,
-   "models": 118,
+   "models": 119,
    "hasTool": true,
    "hasIsp": false
   },
@@ -33265,6 +33265,54 @@
    "sn": "All Models",
    "m": "infinix-zero-5g-2023",
    "mn": "Infinix ZERO 5G (2023)"
+  },
+  {
+   "b": "xiaomi",
+   "bn": "Xiaomi",
+   "s": "xiaomi-series",
+   "sn": "Xiaomi Series",
+   "m": "xiaomi-15",
+   "mn": "Xiaomi 15"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "motorola-moto-g72",
+   "mn": "Moto G72"
+  },
+  {
+   "b": "lg",
+   "bn": "LG",
+   "s": "lg-series",
+   "sn": "LG Series",
+   "m": "lg-x-style",
+   "mn": "LG X Style"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-enjoy-5-y6-pro",
+   "mn": "Honor Enjoy 5 / Y6 Pro"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "redmi-y2",
+   "mn": "Redmi Y2"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-70-pro",
+   "mn": "Huawei Enjoy 70 Pro"
   }
  ],
  "routes": {
@@ -75316,6 +75364,72 @@
     }
    ],
    "routeOnly": true
+  },
+  "xiaomi-15": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-12-01"
+    },
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
+    }
+   ],
+   "routeOnly": true
+  },
+  "motorola-moto-g72": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-08-01"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lg-x-style": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "UnlockTool"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-enjoy-5-y6-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "UnlockTool"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-y2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-70-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -75671,6 +75785,7 @@
   ],
   "vivo-s1-pro": [
    "1920",
+   "1920N",
    "1920V",
    "PD1945F",
    "PD1945F_EX"
@@ -75755,6 +75870,7 @@
   "vivo-v30-lite": [
    "V2314",
    "V2317",
+   "V2327",
    "V2342"
   ],
   "vivo-v40": [
@@ -75765,6 +75881,7 @@
    "PD2358F",
    "V2339",
    "V2342",
+   "V2417",
    "V2418",
    "V2424"
   ],
@@ -75782,7 +75899,8 @@
   ],
   "vivo-v7-plus": [
    "1716",
-   "PD1708"
+   "PD1708",
+   "PD1708F_EX"
   ],
   "vivo-v70-5g": [
    "PD2529F"
@@ -75790,8 +75908,10 @@
   "vivo-v9": [
    "1723",
    "1723CF",
+   "1727ID",
    "PD1730",
-   "PD1730F_EX"
+   "PD1730F_EX",
+   "V9"
   ],
   "vivo-x21": [
    "1725"
@@ -75815,6 +75935,7 @@
    "V2046A"
   ],
   "vivo-x60-pro": [
+   "V2046",
    "V2047A"
   ],
   "vivo-x7": [
@@ -75839,6 +75960,7 @@
    "PD1616"
   ],
   "vivo-x9s": [
+   "PD1616B",
    "X9SL"
   ],
   "vivo-x9s-plus": [
@@ -75861,7 +75983,8 @@
   "vivo-y11": [
    "1906",
    "PD1919",
-   "PD1930F_EX"
+   "PD1930F_EX",
+   "Y11"
   ],
   "vivo-y11s": [
    "V2028"
@@ -75880,7 +76003,8 @@
    "2026",
    "PD2036",
    "PD2060F",
-   "V2026"
+   "V2026",
+   "V2026_21"
   ],
   "vivo-y19": [
    "1915",
@@ -75903,6 +76027,7 @@
    "V2101"
   ],
   "vivo-y20g": [
+   "2026I",
    "V2037"
   ],
   "vivo-y20i": [
@@ -76028,6 +76153,7 @@
   "vivo-y91": [
    "1811",
    "1816",
+   "1817",
    "PD1818",
    "Y91"
   ],
@@ -76070,7 +76196,8 @@
    "PCHM10"
   ],
   "oppo-a16": [
-   "CPH2269"
+   "CPH2269",
+   "op4f97"
   ],
   "oppo-a17": [
    "CPH2477"
@@ -76084,7 +76211,8 @@
    "CPH2127"
   ],
   "oppo-a71": [
-   "CPH1801"
+   "CPH1801",
+   "cph1717"
   ],
   "oppo-a72": [
    "CPH2067"
@@ -76294,7 +76422,9 @@
    "X608"
   ],
   "infinix-hot-s3": [
-   "X573"
+   "X573",
+   "X573B",
+   "X573S"
   ],
   "infinix-smart-7": [
    "X6515"
@@ -76354,7 +76484,8 @@
    "NE2211",
    "NE2213",
    "NE2215",
-   "NE2217"
+   "NE2217",
+   "OP516FL1"
   ],
   "oneplus-11": [
    "CPH2449",
@@ -76369,6 +76500,8 @@
    "pjd110"
   ],
   "oneplus-9": [
+   "9",
+   "9TMO",
    "LE2111",
    "LE2113",
    "LE2115",
@@ -76388,12 +76521,14 @@
    "IN2017"
   ],
   "oneplus-8-5g": [
+   "8TMO",
    "IN2015",
    "ONEPLUS8VZW",
    "in2011"
   ],
   "oneplus-8t": [
    "8T",
+   "8TTMO",
    "KB2000",
    "KB2001",
    "KB2003",
@@ -76401,6 +76536,8 @@
    "KB2007"
   ],
   "oneplus-9-pro": [
+   "9PRO",
+   "9PROTMO",
    "LE2120",
    "LE2123",
    "LE2125",
@@ -76420,7 +76557,8 @@
   ],
   "oneplus-nord-5g": [
    "AC2001",
-   "AC2003"
+   "AC2003",
+   "nord"
   ],
   "oneplus-nord-ce-5g": [
    "EB2101",
@@ -79912,6 +80050,9 @@
   "lg-stylo-4-plus": [
    "Q710PL"
   ],
+  "lg-x-style": [
+   "K200"
+  ],
   "lg-w30": [
    "LM-X440IM",
    "lm-x440zm"
@@ -79947,8 +80088,14 @@
   "huawei-p40-lite-5g": [
    "CDY-NX9A"
   ],
+  "honor-enjoy-5-y6-pro": [
+   "TIT-AL00"
+  ],
   "xiaomi-mi-note-2": [
    "scorpio"
+  ],
+  "xiaomi-15": [
+   "dada"
   ],
   "xiaomi-civi-1s": [
    "2109119BC"
@@ -80026,6 +80173,9 @@
    "LUA-L03",
    "LUA-U03"
   ],
+  "huawei-enjoy-70-pro": [
+   "ctr-al20"
+  ],
   "galaxy-a5-2017": [
    "SM-A520F"
   ],
@@ -80080,10 +80230,12 @@
    "v1813a"
   ],
   "vivo-y1s": [
+   "1929",
    "2015",
    "Y1S"
   ],
   "vivo-y15s": [
+   "V2139",
    "v2120"
   ],
   "vivo-v9-youth": [
@@ -80147,6 +80299,7 @@
    "v2109"
   ],
   "vivo-y81s": [
+   "V1732T",
    "Y81S"
   ],
   "vivo-x100-pro": [
@@ -80281,7 +80434,8 @@
   ],
   "vivo-y81": [
    "1803",
-   "1808"
+   "1808",
+   "V1732T"
   ],
   "vivo-v7": [
    "1718",
@@ -80435,6 +80589,7 @@
    "x6731b"
   ],
   "oneplus-nord-n200-5g": [
+   "CT0817",
    "DE2117",
    "DE2118",
    "N200",
@@ -80454,7 +80609,9 @@
    "cph2467"
   ],
   "oneplus-nord-n20-5g": [
+   "OP5159L1",
    "OP515AL1",
+   "cph2459",
    "gn2200"
   ],
   "oneplus-nord-ce4": [
@@ -80462,6 +80619,7 @@
   ],
   "oneplus-6t": [
    "6T",
+   "6TSINGLE",
    "A6013"
   ],
   "oneplus-ace-5": [
@@ -80472,14 +80630,17 @@
    "7T",
    "7TTMO",
    "HD1901",
+   "HD1903",
    "HD1905",
-   "HD1907"
+   "HD1907",
+   "hd1900"
   ],
   "oneplus-ace-2": [
    "phk110"
   ],
   "oneplus-5t": [
-   "5T"
+   "5T",
+   "A5010"
   ],
   "oneplus-ace-3": [
    "pje110"
@@ -80598,13 +80759,16 @@
    "v2334a"
   ],
   "vivo-s1": [
+   "1907_19",
    "PD1831",
    "S1",
    "v1831a",
+   "v1831t",
    "v1913a"
   ],
   "vivo-y19e": [
-   "V2430"
+   "V2430",
+   "V2431"
   ],
   "vivo-y15c": [
    "v2147"
@@ -80627,6 +80791,7 @@
    "x663b"
   ],
   "infinix-hot-10i": [
+   "PR652C",
    "X659",
    "pr652b",
    "x658e",
@@ -80706,9 +80871,13 @@
    "7PRO",
    "7PROTMO",
    "GM1910",
+   "GM1911",
+   "GM1913",
    "GM1915",
    "GM1917",
-   "GM1925"
+   "GM1920",
+   "GM1925",
+   "op7pronrspr"
   ],
   "oneplus-nord-ce-2-lite": [
    "CPH2409",
@@ -80720,6 +80889,7 @@
   "oneplus-13": [
    "CPH2649",
    "cph2653",
+   "cph2655",
    "pjz110"
   ],
   "oneplus-8-5g-uw": [
@@ -80795,6 +80965,8 @@
    "cph2021"
   ],
   "oppo-a5-2020": [
+   "OP4B79",
+   "OP4B79L1",
    "cph1931"
   ],
   "oppo-reno2-f": [
@@ -80853,6 +81025,7 @@
    "x683"
   ],
   "infinix-note-7": [
+   "X690C",
    "x690",
    "x690b"
   ],
@@ -80888,6 +81061,7 @@
    "x656"
   ],
   "vivo-t3-lite-5g": [
+   "V2356",
    "v2346"
   ],
   "vivo-v11i": [
@@ -80985,7 +81159,8 @@
    "cph2493"
   ],
   "oneplus-3t": [
-   "3T"
+   "3T",
+   "A3010"
   ],
   "oneplus-nord-ce4-lite-5g": [
    "CPH2619"
@@ -80993,7 +81168,9 @@
   "oneplus-7t-pro": [
    "7TPRO",
    "7TPRONR",
+   "HD1910",
    "HD1911",
+   "HD1913",
    "HD1925"
   ],
   "oneplus-8-pro": [
@@ -81004,13 +81181,16 @@
    "in2023"
   ],
   "oneplus-3": [
-   "3"
+   "3",
+   "A3003"
   ],
   "oneplus-nord-ce-2-5g": [
    "iv2201"
   ],
   "oneplus-7": [
    "7",
+   "GM1900",
+   "GM1903",
    "GM1905"
   ],
   "huawei-y6-2018-dual": [
@@ -81092,6 +81272,7 @@
   ],
   "infinix-hot-7-pro": [
    "X625B",
+   "X625D",
    "x625c"
   ],
   "infinix-hot-12-play-nfc": [
@@ -81138,7 +81319,8 @@
    "cph2125"
   ],
   "oppo-a7": [
-   "cph1901"
+   "cph1901",
+   "pbfm00"
   ],
   "oppo-a80-5g": [
    "OP4B80"
@@ -81165,6 +81347,7 @@
    "pkx110"
   ],
   "oneplus-10t": [
+   "CPH2417",
    "cph2413",
    "cph2415",
    "cph2419"
@@ -81176,6 +81359,7 @@
    "pgz110"
   ],
   "oneplus-10r": [
+   "cph2411",
    "cph2423"
   ],
   "oneplus-nord-n300-5g": [
@@ -81289,10 +81473,12 @@
   ],
   "infinix-smart-2": [
    "X5515",
-   "X5515F"
+   "X5515F",
+   "X5515I"
   ],
   "infinix-smart-3": [
-   "X5516B"
+   "X5516B",
+   "X5516C"
   ],
   "infinix-note-60-pro": [
    "x6878"
@@ -81353,6 +81539,7 @@
    "V2343"
   ],
   "vivo-y01": [
+   "V2118",
    "v2166"
   ],
   "oppo-a36-2022-standard-edition-dual-sim-td-lte-cn-128gb": [
@@ -81457,13 +81644,15 @@
    "V1813T"
   ],
   "vivo-x20": [
+   "PD1709",
    "PD1709F_EX"
   ],
   "vivo-pd1806": [
    "V11I"
   ],
   "vivo-v3": [
-   "V3"
+   "V3",
+   "V3M A"
   ],
   "galaxy-j3-2017": [
    "SM-J330F"
@@ -81484,6 +81673,7 @@
    "X6856"
   ],
   "infinix-zero-5g-2023": [
+   "X6815C",
    "X6815D"
   ],
   "infinix-hot-70": [
@@ -81521,6 +81711,85 @@
   ],
   "honor-8-youth-edition": [
    "PRA-AL00X"
+  ],
+  "vivo-y3s": [
+   "v2044"
+  ],
+  "vivo-y21t": [
+   "V2131"
+  ],
+  "oneplus-open": [
+   "cph2551"
+  ],
+  "oneplus-nord-ce5": [
+   "CPH2717",
+   "cph2719"
+  ],
+  "infinix-hot-3-lte": [
+   "X553-A1"
+  ],
+  "infinix-smart-2-hd": [
+   "X609"
+  ],
+  "oppo-a5-5g": [
+   "cph2735"
+  ],
+  "oppo-a59-5g": [
+   "a59"
+  ],
+  "oppo-a8": [
+   "pdbm00"
+  ],
+  "oppo-f23": [
+   "cph2527"
+  ],
+  "oppo-f27-pro-5g": [
+   "cph2643"
+  ],
+  "oppo-f29-pro-5g": [
+   "CPH2705"
+  ],
+  "oppo-f7": [
+   "cph1819"
+  ],
+  "oppo-find-x6": [
+   "pgfm10"
+  ],
+  "oppo-k10x": [
+   "pggm10"
+  ],
+  "oppo-k12-plus": [
+   "pks110"
+  ],
+  "oppo-reno-5f": [
+   "cph2217"
+  ],
+  "oppo-reno3-a": [
+   "a002op"
+  ],
+  "oppo-reno5-z": [
+   "cph2211"
+  ],
+  "oppo-reno6-5g": [
+   "cph2251"
+  ],
+  "oppo-reno7": [
+   "cph2363"
+  ],
+  "oppo-reno8-pro": [
+   "pgam10"
+  ],
+  "vivo-y75": [
+   "V2117"
+  ],
+  "vivo-y20-2021": [
+   "V2043_21"
+  ],
+  "vivo-y02s": [
+   "V2203"
+  ],
+  "oneplus-pad-3": [
+   "OPD2415"
   ]
  },
  "vsplit": {
@@ -82889,6 +83158,46 @@
     "modes": []
    }
   ],
+  "vivo-v9": [
+   {
+    "code": "1723",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "1723CF",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1730",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1730F_EX",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "1727ID",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "V9",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "vivo-y17": [
    {
     "code": "Y17",
@@ -82899,6 +83208,27 @@
    },
    {
     "code": "1902D",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-y11": [
+   {
+    "code": "1906",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1930F_EX",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Y11",
     "frp": false,
     "modes": []
    }
@@ -82936,6 +83266,22 @@
     "code": "1719",
     "frp": false,
     "modes": []
+   }
+  ],
+  "vivo-x70-pro": [
+   {
+    "code": "V2134A",
+    "frp": true,
+    "modes": [
+     "EUB"
+    ]
+   },
+   {
+    "code": "v2105",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
    }
   ],
   "vivo-y95": [
@@ -82984,6 +83330,13 @@
     ]
    },
    {
+    "code": "1817",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "Y91",
     "frp": true,
     "modes": [
@@ -82992,6 +83345,20 @@
    },
    {
     "code": "PD1818",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-x60-pro": [
+   {
+    "code": "V2047A",
+    "frp": true,
+    "modes": [
+     "EUB"
+    ]
+   },
+   {
+    "code": "V2046",
     "frp": false,
     "modes": []
    }
@@ -83152,6 +83519,55 @@
     "modes": []
    }
   ],
+  "oneplus-7t": [
+   {
+    "code": "7T",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "7TTMO",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1901",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1903",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1905",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1907",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "hd1900",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "vivo-x7-plus": [
    {
     "code": "PD1603",
@@ -83225,7 +83641,56 @@
     ]
    }
   ],
+  "vivo-s1": [
+   {
+    "code": "PD1831",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "S1",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "v1831a",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "v1831t",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "v1913a",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "1907_19",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "infinix-hot-10i": [
+   {
+    "code": "PR652C",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
    {
     "code": "X659",
     "frp": true,
@@ -83338,6 +83803,13 @@
     ]
    },
    {
+    "code": "GM1911",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "GM1915",
     "frp": true,
     "modes": [
@@ -83352,6 +83824,13 @@
     ]
    },
    {
+    "code": "GM1920",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "GM1925",
     "frp": true,
     "modes": [
@@ -83359,7 +83838,19 @@
     ]
    },
    {
+    "code": "op7pronrspr",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "GM1910",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "GM1913",
     "frp": false,
     "modes": []
    }
@@ -83447,6 +83938,20 @@
     ]
    }
   ],
+  "vivo-t3-lite-5g": [
+   {
+    "code": "v2346",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "V2356",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "oppo-a9": [
    {
     "code": "cph1941",
@@ -83518,7 +84023,110 @@
     ]
    }
   ],
+  "oneplus-3t": [
+   {
+    "code": "3T",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "A3010",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-7t-pro": [
+   {
+    "code": "7TPRO",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "7TPRONR",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1911",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1913",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1925",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HD1910",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-3": [
+   {
+    "code": "3",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "A3003",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "oneplus-7": [
+   {
+    "code": "7",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1905",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "GM1900",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "GM1903",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "oneplus-10-pro": [
+   {
+    "code": "OP516FL1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
    {
     "code": "ne2211",
     "frp": true,
@@ -83598,6 +84206,39 @@
    },
    {
     "code": "PD2318",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-x20": [
+   {
+    "code": "PD1709F_EX",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1709",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "infinix-hot-s3": [
+   {
+    "code": "X573",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "X573B",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "X573S",
     "frp": false,
     "modes": []
    }
