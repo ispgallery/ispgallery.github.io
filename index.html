@@ -412,10 +412,21 @@
         return alts;
       }
       function routeLine(a) { return a.mode ? esc(a.mode) + " · " + esc(a.tool) : "cable + " + esc(a.tool); }
+      function bitRuns(bits) {
+        var runs = [], start = bits[0], prev = bits[0];
+        for (var i = 1; i < bits.length; i++) {
+          if (bits[i] === prev + 1) { prev = bits[i]; continue; }
+          runs.push(start === prev ? String(start) : start + "–" + prev);
+          start = prev = bits[i];
+        }
+        runs.push(start === prev ? String(start) : start + "–" + prev);
+        return runs.join(" · ");
+      }
       function proofChips(a) {
         var out = "";
         if (a.patch) out += '<span class="proof-chip">🛡 PATCH ' + esc(a.patch) + "</span>";
-        if (a.bit !== undefined && a.bit !== null) out += '<span class="proof-chip bit">BIT ' + esc(String(a.bit)) + "</span>";
+        if (a.bits && a.bits.length > 1) out += '<span class="proof-chip bit">BITS ' + esc(bitRuns(a.bits)) + "</span>";
+        else if (a.bit !== undefined && a.bit !== null) out += '<span class="proof-chip bit">BIT ' + esc(String(a.bit)) + "</span>";
         return out ? '<span class="proof-chips">' + out + "</span>" : "";
       }
       function bestProof(modelId) {
