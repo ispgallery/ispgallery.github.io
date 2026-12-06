@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "multilaser",
-  "name": "Multilaser",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"multilaser","name":"Multilaser","series":[{"id":"all-models","name":"All Models","models":[{"id":"m8-4g","name":"M8 4G"},{"id":"m10-4g","name":"M10 4G"},{"id":"m10-4g-pro","name":"M10 4G Pro"},{"id":"f","name":"F"},{"id":"m10-4g-t3","name":"M10 4G T3"},{"id":"ultra-10","name":"Ultra 10"},{"id":"elite-2","name":"Elite 2"},{"id":"m7-3g","name":"M7 3G"},{"id":"u10-ru","name":"U10 RU"},{"id":"m10-3g","name":"M10 3G"},{"id":"oba-conecta-4g","name":"Oba Conecta 4G"},{"id":"m10-4g-t1","name":"M10 4G T1"},{"id":"obasmart-3","name":"Obasmart 3"},{"id":"m7-3g-plus","name":"M7-3G Plus"},{"id":"g-3","name":"G 3"},{"id":"ms80","name":"MS80"},{"id":"mlx8-4g","name":"MLX8 4G"},{"id":"gmax-2","name":"Gmax 2"},{"id":"obasmart","name":"Obasmart"}]}]},"photos":{},"variants":{}}

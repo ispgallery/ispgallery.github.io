@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "maxwest",
-  "name": "Maxwest",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"maxwest","name":"Maxwest","series":[{"id":"all-models","name":"All Models","models":[{"id":"astro-6t","name":"Astro 6T"},{"id":"astro-a65","name":"Astro A65"},{"id":"astro-10r","name":"Astro 10R"},{"id":"gravity-g64","name":"Gravity G64"},{"id":"astro-a64","name":"Astro A64"},{"id":"astro-8","name":"Astro 8"},{"id":"gravity-g6","name":"Gravity G6"},{"id":"astro-a63","name":"Astro A63"},{"id":"gravity-g65","name":"Gravity G65"},{"id":"mx-n62","name":"MX-N62"},{"id":"nitro-55e","name":"Nitro 55E"},{"id":"astro-10-a","name":"Astro 10 A"},{"id":"nitro-g55","name":"Nitro G55"},{"id":"nitro","name":"Nitro"},{"id":"astro-5t","name":"Astro 5T"},{"id":"nitro-g56","name":"Nitro G56"},{"id":"astro-8r","name":"Astro 8R"},{"id":"astro-8q","name":"Astro 8Q"},{"id":"astro","name":"Astro"}]}]},"photos":{},"variants":{}}

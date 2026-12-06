@@ -556,7 +556,7 @@
    "id": "qsmart",
    "name": "QSmart",
    "series": 1,
-   "models": 1,
+   "models": 5,
    "hasTool": true,
    "hasIsp": false
   },
@@ -564,7 +564,7 @@
    "id": "schok",
    "name": "Schok",
    "series": 1,
-   "models": 1,
+   "models": 2,
    "hasTool": true,
    "hasIsp": false
   },
@@ -596,7 +596,7 @@
    "id": "symphony",
    "name": "Symphony",
    "series": 1,
-   "models": 2,
+   "models": 12,
    "hasTool": true,
    "hasIsp": false
   },
@@ -972,9 +972,9 @@
    "id": "multilaser",
    "name": "Multilaser",
    "count": 0,
-   "series": 0,
-   "models": 0,
-   "hasTool": false,
+   "series": 1,
+   "models": 19,
+   "hasTool": true,
    "hasIsp": false
   },
   {
@@ -998,6 +998,33 @@
   {
    "id": "maxwest",
    "name": "Maxwest",
+   "count": 0,
+   "series": 1,
+   "models": 19,
+   "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "morep",
+   "name": "Morep",
+   "count": 0,
+   "series": 1,
+   "models": 7,
+   "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "myphone",
+   "name": "MyPhone",
+   "count": 0,
+   "series": 1,
+   "models": 4,
+   "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "mason",
+   "name": "Mason",
    "count": 0,
    "series": 0,
    "models": 0,
@@ -55381,6 +55408,518 @@
    "sn": "All Models",
    "m": "alcatel-3",
    "mn": "Alcatel 3"
+  },
+  {
+   "b": "qsmart",
+   "bn": "QSmart",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "xolo-lt900",
+   "mn": "Xolo LT900"
+  },
+  {
+   "b": "qsmart",
+   "bn": "QSmart",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "disney-mobile-f-08d",
+   "mn": "Disney Mobile F-08D"
+  },
+  {
+   "b": "qsmart",
+   "bn": "QSmart",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "i6i-2020",
+   "mn": "i6i 2020"
+  },
+  {
+   "b": "qsmart",
+   "bn": "QSmart",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "x20",
+   "mn": "X20"
+  },
+  {
+   "b": "schok",
+   "bn": "Schok",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "sv55216a",
+   "mn": "SV55216A"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "dragon-touch",
+   "mn": "Dragon Touch"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "atom-ii",
+   "mn": "ATOM II"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z35",
+   "mn": "Z35"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "10x",
+   "mn": "10X"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z40",
+   "mn": "Z40"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z50-eea",
+   "mn": "Z50 EEA"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z70-eea",
+   "mn": "Z70 EEA"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "gm-6-ds",
+   "mn": "GM 6 DS"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "g10-v-us",
+   "mn": "G10 V US"
+  },
+  {
+   "b": "symphony",
+   "bn": "Symphony",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "symtab-80",
+   "mn": "Symtab 80"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-plus-ds",
+   "mn": "Mavic Plus DS"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-plus",
+   "mn": "Mavic Plus"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-v1",
+   "mn": "Smart V1"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-10",
+   "mn": "Mavic 10"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v5",
+   "mn": "V5"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-40",
+   "mn": "Mavic 40"
+  },
+  {
+   "b": "morep",
+   "bn": "Morep",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-20",
+   "mn": "Mavic 20"
+  },
+  {
+   "b": "myphone",
+   "bn": "MyPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hammer-iron-4",
+   "mn": "Hammer Iron 4"
+  },
+  {
+   "b": "myphone",
+   "bn": "MyPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hammer-energy-18x9",
+   "mn": "Hammer Energy 18x9"
+  },
+  {
+   "b": "myphone",
+   "bn": "MyPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hammer-iron-3-lte",
+   "mn": "Hammer Iron 3 LTE"
+  },
+  {
+   "b": "myphone",
+   "bn": "MyPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hammer-energy-2",
+   "mn": "Hammer Energy 2"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m8-4g",
+   "mn": "M8 4G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m10-4g",
+   "mn": "M10 4G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m10-4g-pro",
+   "mn": "M10 4G Pro"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "f",
+   "mn": "F"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m10-4g-t3",
+   "mn": "M10 4G T3"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "ultra-10",
+   "mn": "Ultra 10"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "elite-2",
+   "mn": "Elite 2"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m7-3g",
+   "mn": "M7 3G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u10-ru",
+   "mn": "U10 RU"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m10-3g",
+   "mn": "M10 3G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "oba-conecta-4g",
+   "mn": "Oba Conecta 4G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m10-4g-t1",
+   "mn": "M10 4G T1"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "obasmart-3",
+   "mn": "Obasmart 3"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m7-3g-plus",
+   "mn": "M7-3G Plus"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "g-3",
+   "mn": "G 3"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "ms80",
+   "mn": "MS80"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mlx8-4g",
+   "mn": "MLX8 4G"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "gmax-2",
+   "mn": "Gmax 2"
+  },
+  {
+   "b": "multilaser",
+   "bn": "Multilaser",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "obasmart",
+   "mn": "Obasmart"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-6t",
+   "mn": "Astro 6T"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-a65",
+   "mn": "Astro A65"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-10r",
+   "mn": "Astro 10R"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "gravity-g64",
+   "mn": "Gravity G64"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-a64",
+   "mn": "Astro A64"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-8",
+   "mn": "Astro 8"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "gravity-g6",
+   "mn": "Gravity G6"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-a63",
+   "mn": "Astro A63"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "gravity-g65",
+   "mn": "Gravity G65"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mx-n62",
+   "mn": "MX-N62"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "nitro-55e",
+   "mn": "Nitro 55E"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-10-a",
+   "mn": "Astro 10 A"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "nitro-g55",
+   "mn": "Nitro G55"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "nitro",
+   "mn": "Nitro"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-5t",
+   "mn": "Astro 5T"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "nitro-g56",
+   "mn": "Nitro G56"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-8r",
+   "mn": "Astro 8R"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro-8q",
+   "mn": "Astro 8Q"
+  },
+  {
+   "b": "maxwest",
+   "bn": "Maxwest",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "astro",
+   "mn": "Astro"
   }
  ],
  "routes": {
@@ -112403,7 +112942,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "MTK",
+     "mode": "UNISOC",
      "tool": "Chimera"
     }
    ],
@@ -125142,7 +125681,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "MTK",
+     "mode": "UNISOC",
      "tool": "Chimera"
     }
    ],
@@ -128327,7 +128866,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "EDL",
+     "mode": "MTK",
      "tool": "Chimera"
     }
    ],
@@ -129384,6 +129923,576 @@
    "routeOnly": true
   },
   "nola-up": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "i6i-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "sv55216a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "dragon-touch": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "atom-ii": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z40": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z50-eea": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z70-eea": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "gm-6-ds": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "g10-v-us": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "symtab-80": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mavic-plus-ds": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mavic-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-v1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mavic-40": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mavic-20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hammer-iron-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hammer-energy-18x9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hammer-iron-3-lte": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hammer-energy-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m8-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m10-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m10-4g-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "f": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m10-4g-t3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "ultra-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "elite-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m7-3g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "u10-ru": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m10-3g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "oba-conecta-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m10-4g-t1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "obasmart-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m7-3g-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "g-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "ms80": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mlx8-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "gmax-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "obasmart": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-6t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-a65": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-10r": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "gravity-g64": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-a64": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "gravity-g6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-a63": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "gravity-g65": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mx-n62": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "nitro-55e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-10-a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "nitro-g55": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "nitro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-5t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "nitro-g56": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-8r": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro-8q": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "astro": {
    "r": "tool",
    "alts": [
     {
@@ -148608,6 +149717,7 @@
    "M653"
   ],
   "mavic-10": [
+   "M830",
    "M850"
   ],
   "5740g": [
@@ -148966,6 +150076,186 @@
   ],
   "nola-up": [
    "NOLA UP"
+  ],
+  "i6i-2020": [
+   "I6I 2020"
+  ],
+  "astro-6t": [
+   "MX-A6T"
+  ],
+  "astro-a65": [
+   "MX-A65"
+  ],
+  "astro-10r": [
+   "MX-A10R"
+  ],
+  "gravity-g64": [
+   "GRAVITY G64"
+  ],
+  "astro-a64": [
+   "MX-A64"
+  ],
+  "astro-8": [
+   "MX-A8"
+  ],
+  "gravity-g6": [
+   "MX-GG6"
+  ],
+  "astro-a63": [
+   "ASTRO_A63",
+   "MX-A63"
+  ],
+  "gravity-g65": [
+   "MX-GG65"
+  ],
+  "mx-n62": [
+   "MX-NN62WW01"
+  ],
+  "nitro-55e": [
+   "MX-N55E"
+  ],
+  "astro-10-a": [
+   "MX-A10"
+  ],
+  "nitro-g55": [
+   "NITRO_G55"
+  ],
+  "nitro": [
+   "NITRO"
+  ],
+  "astro-5t": [
+   "ASTRO 5T"
+  ],
+  "nitro-g56": [
+   "NITRO G56"
+  ],
+  "astro-8r": [
+   "ASTRO 8R"
+  ],
+  "astro-8q": [
+   "ASTRO 8Q"
+  ],
+  "astro": [
+   "ASTRO"
+  ],
+  "m8-4g": [
+   "M8-4G",
+   "M8_4G",
+   "ML_SO0V_M8_4G"
+  ],
+  "m10-4g": [
+   "M10-4G",
+   "M10_4G",
+   "M10_4G_T3"
+  ],
+  "m10-4g-pro": [
+   "M10_4G_PRO"
+  ],
+  "f": [
+   "_F"
+  ],
+  "m10-4g-t3": [
+   "M10-4G-T3"
+  ],
+  "ultra-10": [
+   "ULTRA_10"
+  ],
+  "elite-2": [
+   "_ELITE_2"
+  ],
+  "m7-3g": [
+   "M7-3G",
+   "M7_3G"
+  ],
+  "u10-ru": [
+   "U10"
+  ],
+  "m10-3g": [
+   "M10_3G"
+  ],
+  "oba-conecta-4g": [
+   "OBA_CONECTA_4G"
+  ],
+  "m10-4g-t1": [
+   "M10_4G_T1"
+  ],
+  "obasmart-3": [
+   "OBASMART_3"
+  ],
+  "m7-3g-plus": [
+   "M7-3G-PLUS"
+  ],
+  "g-3": [
+   "_G_3"
+  ],
+  "ms80": [
+   "ML-TI-MS80"
+  ],
+  "mlx8-4g": [
+   "MLX8_4G"
+  ],
+  "gmax-2": [
+   "_GMAX_2"
+  ],
+  "obasmart": [
+   "OBA_CONECTA_MAX"
+  ],
+  "sv55216a": [
+   "SV55216",
+   "SV55216A",
+   "VOLT SV55"
+  ],
+  "mavic-plus-ds": [
+   "M610DS"
+  ],
+  "mavic-plus": [
+   "M610"
+  ],
+  "smart-v1": [
+   "M521"
+  ],
+  "mavic-40": [
+   "MAVIC_40",
+   "_MAVIC_40"
+  ],
+  "mavic-20": [
+   "_MAVIC_20"
+  ],
+  "dragon-touch": [
+   "MAX_10"
+  ],
+  "atom-ii": [
+   "ATOM II"
+  ],
+  "z40": [
+   "Z40"
+  ],
+  "z50-eea": [
+   "Z50"
+  ],
+  "z70-eea": [
+   "Z70"
+  ],
+  "gm-6-ds": [
+   "G100"
+  ],
+  "g10-v-us": [
+   "G10"
+  ],
+  "symtab-80": [
+   "SYMTAB_80"
+  ],
+  "hammer-iron-4": [
+   "HAMMER_IRON_4"
+  ],
+  "hammer-energy-18x9": [
+   "HAMMER_ENERGY_18X9"
+  ],
+  "hammer-iron-3-lte": [
+   "HAMMER_IRON_3_LTE"
+  ],
+  "hammer-energy-2": [
+   "HAMMER_ENERGY_2"
   ]
  },
  "vsplit": {
@@ -166159,6 +167449,16 @@
     ]
    }
   ],
+  "disney-mobile-f-08d": [
+   {
+    "code": "BLAZE",
+    "frp": true,
+    "modes": [
+     "MTK",
+     "UNISOC"
+    ]
+   }
+  ],
   "x9": [
    {
     "code": "_X9",
@@ -166350,6 +167650,23 @@
     "modes": []
    }
   ],
+  "mavic-10": [
+   {
+    "code": "M830",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "M850",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MTK"
+    ]
+   }
+  ],
   "aquaris-m5": [
    {
     "code": "AQUARIS_M5",
@@ -166374,6 +167691,27 @@
    },
    {
     "code": "AQUARIS M",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "sv55216a": [
+   {
+    "code": "SV55216",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "VOLT SV55",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SV55216A",
     "frp": false,
     "modes": []
    }
@@ -254472,7 +255810,8 @@
     "chimera": {
      "frp": true,
      "modes": [
-      "MTK"
+      "MTK",
+      "UNISOC"
      ]
     }
    }
@@ -257777,11 +259116,20 @@
    }
   },
   "mavic-10": {
+   "M830": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "M850": {
     "chimera": {
      "frp": true,
      "modes": [
-      "EDL"
+      "EDL",
+      "MTK"
      ]
     }
    }
@@ -259038,6 +260386,646 @@
      "frp": true,
      "modes": [
       "UNISOC"
+     ]
+    }
+   }
+  },
+  "i6i-2020": {
+   "I6I 2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-6t": {
+   "MX-A6T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-a65": {
+   "MX-A65": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "astro-10r": {
+   "MX-A10R": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "gravity-g64": {
+   "GRAVITY G64": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-a64": {
+   "MX-A64": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "astro-8": {
+   "MX-A8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "gravity-g6": {
+   "MX-GG6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-a63": {
+   "ASTRO_A63": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "MX-A63": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "gravity-g65": {
+   "MX-GG65": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "mx-n62": {
+   "MX-NN62WW01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "nitro-55e": {
+   "MX-N55E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-10-a": {
+   "MX-A10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "nitro-g55": {
+   "NITRO_G55": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "nitro": {
+   "NITRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-5t": {
+   "ASTRO 5T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "nitro-g56": {
+   "NITRO G56": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "astro-8r": {
+   "ASTRO 8R": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro-8q": {
+   "ASTRO 8Q": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "astro": {
+   "ASTRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "m8-4g": {
+   "M8-4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "M8_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "ML_SO0V_M8_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m10-4g": {
+   "M10-4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "M10_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "M10_4G_T3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m10-4g-pro": {
+   "M10_4G_PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "f": {
+   "_F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "m10-4g-t3": {
+   "M10-4G-T3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "ultra-10": {
+   "ULTRA_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "elite-2": {
+   "_ELITE_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "m7-3g": {
+   "M7-3G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "M7_3G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "u10-ru": {
+   "U10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m10-3g": {
+   "M10_3G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "oba-conecta-4g": {
+   "OBA_CONECTA_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "m10-4g-t1": {
+   "M10_4G_T1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "obasmart-3": {
+   "OBASMART_3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "m7-3g-plus": {
+   "M7-3G-PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "g-3": {
+   "_G_3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "ms80": {
+   "ML-TI-MS80": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "mlx8-4g": {
+   "MLX8_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "gmax-2": {
+   "_GMAX_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "obasmart": {
+   "OBA_CONECTA_MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "sv55216a": {
+   "SV55216": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "SV55216A": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "VOLT SV55": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "mavic-plus-ds": {
+   "M610DS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "mavic-plus": {
+   "M610": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smart-v1": {
+   "M521": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "mavic-40": {
+   "MAVIC_40": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "_MAVIC_40": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "mavic-20": {
+   "_MAVIC_20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "dragon-touch": {
+   "MAX_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "atom-ii": {
+   "ATOM II": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z40": {
+   "Z40": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z50-eea": {
+   "Z50": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z70-eea": {
+   "Z70": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "gm-6-ds": {
+   "G100": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "g10-v-us": {
+   "G10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "symtab-80": {
+   "SYMTAB_80": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "hammer-iron-4": {
+   "HAMMER_IRON_4": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "hammer-energy-18x9": {
+   "HAMMER_ENERGY_18X9": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "hammer-iron-3-lte": {
+   "HAMMER_IRON_3_LTE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "hammer-energy-2": {
+   "HAMMER_ENERGY_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    }
