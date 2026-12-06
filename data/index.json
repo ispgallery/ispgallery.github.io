@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 383,
+   "models": 384,
    "hasTool": true,
    "hasIsp": false
   },
@@ -92,7 +92,7 @@
    "id": "zte",
    "name": "ZTE",
    "series": 5,
-   "models": 313,
+   "models": 320,
    "hasTool": true,
    "hasIsp": false
   },
@@ -172,7 +172,7 @@
    "id": "htc",
    "name": "HTC",
    "series": 2,
-   "models": 29,
+   "models": 32,
    "hasTool": true,
    "hasIsp": false
   },
@@ -39041,6 +39041,94 @@
    "sn": "All Models",
    "m": "xperia-l3",
    "mn": "Xperia L3"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "p-series",
+   "sn": "P Series",
+   "m": "huawei-p-smart-plus",
+   "mn": "Huawei P Smart Plus"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-vesta",
+   "mn": "ZTE Vesta"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a462",
+   "mn": "ZTE Blade A462"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-a55",
+   "mn": "ZTE A55"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a460",
+   "mn": "ZTE Blade A460"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a3-l",
+   "mn": "ZTE Blade A3 L"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-t920",
+   "mn": "ZTE T920"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-note-12-pro",
+   "mn": "ZTE Note 12 Pro"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "bolt",
+   "mn": "Bolt"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "desire-828",
+   "mn": "Desire 828"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "one-m9",
+   "mn": "One M9"
   }
  ],
  "routes": {
@@ -80066,6 +80154,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80736,6 +80828,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -81056,6 +81152,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -94283,6 +94383,116 @@
     }
    ],
    "routeOnly": true
+  },
+  "huawei-p-smart-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-vesta": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a462": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-a55": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a460": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a3-l": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-t920": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-note-12-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "bolt": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "desire-828": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "one-m9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -96216,6 +96426,7 @@
    "LT25I"
   ],
   "sony-xperia-xz2": [
+   "702SO",
    "H8216",
    "H8266"
   ],
@@ -98104,7 +98315,8 @@
   ],
   "galaxy-a22": [
    "SM-A225F",
-   "SM-A225M"
+   "SM-A225M",
+   "SM-A226B"
   ],
   "galaxy-a22-5g": [
    "SC-56B",
@@ -98116,7 +98328,9 @@
    "SM-A235D",
    "SM-A235F",
    "SM-A235M",
-   "SM-A235N"
+   "SM-A235N",
+   "SM-A236B",
+   "SM-A236U"
   ],
   "galaxy-a23-5g": [
    "SC-56C",
@@ -99310,6 +99524,7 @@
    "beryllium"
   ],
   "galaxy-a30s": [
+   "SM-A307FN",
    "SM-A307G",
    "SM-A307GN",
    "SM-A307GT"
@@ -106297,6 +106512,7 @@
    "OP4F53L1"
   ],
   "zte-blade-a35": [
+   "P963F95_A",
    "Z2453"
   ],
   "zte-blade-a34": [
@@ -106350,7 +106566,8 @@
    "Z2472"
   ],
   "zte-blade-a31-plus": [
-   "BLADE A31 PLUS"
+   "BLADE A31 PLUS",
+   "BLADE A31 PLUS RU"
   ],
   "zte-blade-v2020": [
    "8010",
@@ -106561,7 +106778,8 @@
    "z2470c"
   ],
   "zte-blade-v9": [
-   "BLADE V9"
+   "BLADE V9",
+   "P450F10"
   ],
   "zte-blade-a5-2019": [
    "BLADE A5 2019",
@@ -106584,6 +106802,10 @@
    "BLADE A3 2019",
    "BLADE A3 2019-T",
    "P500"
+  ],
+  "zte-vesta": [
+   "PROLINE",
+   "Z965"
   ],
   "zte-optus-x-pro-5g": [
    "A73 PRO 5G"
@@ -106620,10 +106842,12 @@
    "BLADE A3"
   ],
   "zte-blade-a7-2019": [
-   "BLADE A7 2019"
+   "BLADE A7 2019",
+   "BLADE A7 2019-T"
   ],
   "zte-blade-force": [
-   "N9517"
+   "N9517",
+   "WARP8"
   ],
   "zte-blade-a3-se": [
    "BLADE A3 SE"
@@ -106810,6 +107034,7 @@
    "N9519"
   ],
   "zte-avid-4": [
+   "CALBEE",
    "Z855"
   ],
   "zte-axon-30-ultra-5g": [
@@ -106978,6 +107203,10 @@
   "zte-axon-40-pro": [
    "A2023G"
   ],
+  "zte-blade-a462": [
+   "BLADE A462",
+   "P809A50"
+  ],
   "zte-jasper-lte": [
    "Z718TL"
   ],
@@ -107079,12 +107308,19 @@
    "htc_m8dugl",
    "htc_m8ul",
    "htc_m8vzw",
+   "htc_m8whl",
    "htc_m8wl",
    "htc_m8wlv"
   ],
   "one-x9": [
    "htc_e56ml_dtul",
    "htc_e56ml_tuhl"
+  ],
+  "one-m9": [
+   "htc_himar2uhl",
+   "htc_himauhl",
+   "htc_himaul",
+   "htc_himaulatt"
   ],
   "desire-728g": [
    "htc_a50cmg_dwg"
@@ -107118,7 +107354,9 @@
    "htc_oceuhl"
   ],
   "desire-530": [
+   "htc_a16",
    "htc_a16dwgl",
+   "htc_a16ul",
    "htc_a16wl"
   ],
   "desire-520": [
@@ -107145,6 +107383,8 @@
    "I4312"
   ],
   "sony-xperia-z5": [
+   "501SO",
+   "E6633",
    "E6653"
   ],
   "desire-626s": [
@@ -107190,13 +107430,51 @@
    "A2023H"
   ],
   "zte-axon-11-5g": [
-   "A2021E"
+   "A2021E",
+   "A2021G"
   ],
   "zte-5g-ug-phone-u23": [
    "5G UG PHONE U23"
   ],
   "zte-optus-x-wave": [
    "P609"
+  ],
+  "huawei-p-smart-plus": [
+   "INE-LX1"
+  ],
+  "zte-a55": [
+   "A55"
+  ],
+  "zte-blade-a460": [
+   "P809A20"
+  ],
+  "zte-blade-a3-l": [
+   "z3352ca"
+  ],
+  "zte-axon-11-se-5g": [
+   "9000N"
+  ],
+  "zte-blade-t2": [
+   "Z578DL"
+  ],
+  "zte-t920": [
+   "T920"
+  ],
+  "zte-note-12-pro": [
+   "SWEET"
+  ],
+  "bolt": [
+   "htc_acahl",
+   "htc_acauhl",
+   "htc_acaul",
+   "htc_acawhl"
+  ],
+  "desire-828": [
+   "htc_a51bml_dtul",
+   "htc_a51bml_tuhl"
+  ],
+  "sony-xperia-1-ii": [
+   "XQ-AT51"
   ]
  },
  "vsplit": {
@@ -120957,6 +121235,20 @@
     "modes": []
    }
   ],
+  "zte-blade-a31-plus": [
+   {
+    "code": "BLADE A31 PLUS",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "BLADE A31 PLUS RU",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "zte-blade-v2020": [
    {
     "code": "8010",
@@ -121036,6 +121328,34 @@
     "modes": []
    }
   ],
+  "zte-blade-v9": [
+   {
+    "code": "P450F10",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "BLADE V9",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "zte-vesta": [
+   {
+    "code": "PROLINE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Z965",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "zte-axon-50-ultra": [
    {
     "code": "9050N",
@@ -121085,6 +121405,34 @@
     "modes": [
      "UNISOC"
     ]
+   }
+  ],
+  "zte-blade-a7-2019": [
+   {
+    "code": "BLADE A7 2019",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "BLADE A7 2019-T",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "zte-blade-force": [
+   {
+    "code": "WARP8",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "N9517",
+    "frp": false,
+    "modes": []
    }
   ],
   "zte-blade-v0800": [
@@ -121287,6 +121635,20 @@
     "modes": []
    }
   ],
+  "zte-avid-4": [
+   {
+    "code": "CALBEE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Z855",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "zte-blade-a521": [
    {
     "code": "P809F10",
@@ -121409,6 +121771,20 @@
     "modes": []
    }
   ],
+  "zte-blade-a462": [
+   {
+    "code": "P809A50",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "BLADE A462",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "one-x9": [
    {
     "code": "htc_e56ml_dtul",
@@ -121417,6 +121793,28 @@
    },
    {
     "code": "htc_e56ml_tuhl",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "one-m9": [
+   {
+    "code": "htc_himauhl",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "htc_himaul",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "htc_himaulatt",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "htc_himar2uhl",
     "frp": false,
     "modes": []
    }
@@ -121439,7 +121837,17 @@
   ],
   "desire-530": [
    {
+    "code": "htc_a16",
+    "frp": true,
+    "modes": []
+   },
+   {
     "code": "htc_a16dwgl",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "htc_a16ul",
     "frp": true,
     "modes": []
    },
@@ -121447,6 +121855,22 @@
     "code": "htc_a16wl",
     "frp": false,
     "modes": []
+   }
+  ],
+  "zte-axon-11-5g": [
+   {
+    "code": "A2021E",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "A2021G",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
    }
   ]
  },
@@ -121527,12 +121951,36 @@
    }
   },
   "galaxy-a30s": {
+   "SM-A307FN": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EUB"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
    "SM-A307G": {
     "chimera": {
      "frp": true,
      "modes": [
       "EUB",
       "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
      ]
     }
    },
@@ -121817,6 +122265,23 @@
      "modes": [
       "EDL",
       "MODEM"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
      ]
     },
     "tsm": {
@@ -121856,6 +122321,64 @@
     "tsm": {
      "mode": "Download Mode",
      "bit": 12
+    }
+   },
+   "SM-A236B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   },
+   "SM-A236U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
     }
    }
   },
@@ -123632,6 +124155,28 @@
       "ODIN",
       "MTK",
       "MODEM"
+     ]
+    }
+   },
+   "SM-A226B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
      ]
     }
    }
@@ -126268,6 +126813,16 @@
      "modes": [
       "EUB",
       "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
      ]
     }
    },
@@ -184222,6 +184777,14 @@
    }
   },
   "zte-blade-a35": {
+   "P963F95_A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "Z2453": {
     "chimera": {
      "frp": true,
@@ -184495,6 +185058,12 @@
      "modes": [
       "UNISOC"
      ]
+    }
+   },
+   "BLADE A31 PLUS RU": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -185335,6 +185904,14 @@
      "frp": false,
      "modes": []
     }
+   },
+   "P450F10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "zte-blade-a5-2019": {
@@ -185426,6 +186003,22 @@
      "modes": [
       "UNISOC"
      ]
+    }
+   }
+  },
+  "zte-vesta": {
+   "PROLINE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "Z965": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -185572,6 +186165,12 @@
       "UNISOC"
      ]
     }
+   },
+   "BLADE A7 2019-T": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "zte-blade-force": {
@@ -185579,6 +186178,14 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   },
+   "WARP8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
     }
    }
   },
@@ -186275,6 +186882,14 @@
    }
   },
   "zte-avid-4": {
+   "CALBEE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "Z855": {
     "chimera": {
      "frp": false,
@@ -186872,6 +187487,22 @@
     }
    }
   },
+  "zte-blade-a462": {
+   "BLADE A462": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "P809A50": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
   "zte-jasper-lte": {
    "Z718TL": {
     "chimera": {
@@ -187220,6 +187851,12 @@
      "modes": []
     }
    },
+   "htc_m8whl": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "htc_m8wl": {
     "chimera": {
      "frp": false,
@@ -187243,6 +187880,32 @@
    "htc_e56ml_tuhl": {
     "chimera": {
      "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "one-m9": {
+   "htc_himar2uhl": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "htc_himauhl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_himaul": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_himaulatt": {
+    "chimera": {
+     "frp": true,
      "modes": []
     }
    }
@@ -187364,7 +188027,19 @@
    }
   },
   "desire-530": {
+   "htc_a16": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
    "htc_a16dwgl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_a16ul": {
     "chimera": {
      "frp": true,
      "modes": []
@@ -187470,6 +188145,18 @@
    }
   },
   "sony-xperia-z5": {
+   "501SO": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "E6633": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "E6653": {
     "chimera": {
      "frp": false,
@@ -187502,6 +188189,12 @@
    }
   },
   "sony-xperia-xz2": {
+   "702SO": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "H8216": {
     "chimera": {
      "frp": false,
@@ -187686,6 +188379,14 @@
       "MTK"
      ]
     }
+   },
+   "A2021G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "zte-5g-ug-phone-u23": {
@@ -187707,6 +188408,241 @@
      ]
     }
    }
+  },
+  "huawei-p-smart-plus": {
+   "INE-LX1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "zte-a55": {
+   "A55": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a460": {
+   "P809A20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-blade-a3-l": {
+   "z3352ca": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-axon-11-se-5g": {
+   "9000N": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-t2": {
+   "Z578DL": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-t920": {
+   "T920": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-note-12-pro": {
+   "SWEET": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "bolt": {
+   "htc_acahl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_acauhl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_acaul": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_acawhl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   }
+  },
+  "desire-828": {
+   "htc_a51bml_dtul": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_a51bml_tuhl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   }
+  },
+  "sony-xperia-1-ii": {
+   "XQ-AT51": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "sony-xperia-v": {
+   "LT25I": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "galaxy-a25": {
+   "SM-A256B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EUB",
+      "ODIN"
+     ],
+     "bits": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-01",
+     "bit": 14
+    }
+   },
+   "SM-A256E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EUB",
+      "ODIN",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 14
+    }
+   },
+   "SM-A256N": {},
+   "SM-A256U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EUB",
+      "ODIN"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-01",
+     "bit": 14
+    }
+   },
+   "SM-A256U1": {
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-01-05",
+     "bit": 10
+    }
+   },
+   "SM-S256VL": {}
   },
   "galaxy-a04e": {
    "SM-A042F": {
@@ -187752,38 +188688,6 @@
    "SM-A115U": {},
    "SM-A115W": {},
    "SM-S115DL": {}
-  },
-  "galaxy-a25": {
-   "SM-A256B": {
-    "tsm": {
-     "mode": "Download Mode",
-     "patch": "2026-08-01",
-     "bit": 14
-    }
-   },
-   "SM-A256E": {
-    "tsm": {
-     "mode": "Download Mode",
-     "patch": "2026-08-05",
-     "bit": 14
-    }
-   },
-   "SM-A256N": {},
-   "SM-A256U": {
-    "tsm": {
-     "mode": "Download Mode",
-     "patch": "2026-08-01",
-     "bit": 14
-    }
-   },
-   "SM-A256U1": {
-    "tsm": {
-     "mode": "Download Mode",
-     "patch": "2026-01-05",
-     "bit": 10
-    }
-   },
-   "SM-S256VL": {}
   },
   "galaxy-a34": {
    "SM-A3460": {},
@@ -188477,9 +189381,6 @@
   },
   "nubia-s-5g": {
    "A403ZT": {}
-  },
-  "sony-xperia-v": {
-   "LT25I": {}
   },
   "tcl-10l": {
    "T770H": {}
