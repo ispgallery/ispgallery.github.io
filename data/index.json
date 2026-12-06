@@ -332,7 +332,7 @@
    "id": "villaon",
    "name": "Villaon",
    "series": 1,
-   "models": 3,
+   "models": 13,
    "hasTool": true,
    "hasIsp": false
   },
@@ -692,6 +692,24 @@
   {
    "id": "vodafone",
    "name": "Vodafone",
+   "count": 0,
+   "series": 1,
+   "models": 11,
+   "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "vestel",
+   "name": "Vestel",
+   "count": 0,
+   "series": 1,
+   "models": 6,
+   "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "verizon",
+   "name": "Verizon",
    "count": 0,
    "series": 0,
    "models": 0,
@@ -52027,6 +52045,222 @@
    "sn": "All Models",
    "m": "ztab-10",
    "mn": "ZTAB 10"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-prime-7",
+   "mn": "Smart Prime 7"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-n9",
+   "mn": "Smart N9"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-n10",
+   "mn": "Smart N10"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-n9-lite",
+   "mn": "Smart N9 Lite"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-v10",
+   "mn": "Smart V10"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-e8",
+   "mn": "Smart E8"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-ultra-6",
+   "mn": "Smart Ultra 6"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "895",
+   "mn": "895"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-e9",
+   "mn": "Smart E9"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-platinum-7",
+   "mn": "Smart Platinum 7"
+  },
+  {
+   "b": "vodafone",
+   "bn": "Vodafone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart-ultra-7",
+   "mn": "Smart Ultra 7"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "ts-pro",
+   "mn": "TS Pro"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v45",
+   "mn": "V45"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vodacom-v54",
+   "mn": "Vodacom V54"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v20-se",
+   "mn": "V20 SE"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v30-pro",
+   "mn": "V30 Pro"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hyper-100",
+   "mn": "Hyper 100"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v30-rs",
+   "mn": "V30 RS"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "vodacom-vibe-20",
+   "mn": "Vodacom Vibe 20"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "a110s",
+   "mn": "A110s"
+  },
+  {
+   "b": "villaon",
+   "bn": "Villaon",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v50s",
+   "mn": "V50S"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z20",
+   "mn": "Z20"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "venus-v3-5570",
+   "mn": "Venus V3 5570"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "venus-v3-5040",
+   "mn": "Venus V3 5040"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "venus-v6",
+   "mn": "Venus V6"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5530",
+   "mn": "5530"
+  },
+  {
+   "b": "vestel",
+   "bn": "Vestel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5000",
+   "mn": "5000"
   }
  ],
  "routes": {
@@ -122595,6 +122829,276 @@
     }
    ],
    "routeOnly": true
+  },
+  "smart-prime-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-n9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-n10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-n9-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-v10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-e8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-ultra-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "895": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-e9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-platinum-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart-ultra-7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "ts-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v45": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vodacom-v54": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v20-se": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v30-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hyper-100": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v30-rs": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "vodacom-vibe-20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "a110s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v50s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "venus-v3-5570": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "venus-v3-5040": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "venus-v6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5530": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5000": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -141074,6 +141578,97 @@
   ],
   "ztab-10": [
    "ztab10"
+  ],
+  "smart-prime-7": [
+   "P809V50",
+   "VFD 600"
+  ],
+  "smart-n9": [
+   "VFD 720"
+  ],
+  "smart-n10": [
+   "VFD 630"
+  ],
+  "smart-n9-lite": [
+   "SMART_N9_LITE",
+   "VFD 620"
+  ],
+  "smart-v10": [
+   "VFD 730",
+   "VFD730"
+  ],
+  "smart-e8": [
+   "VFD 510",
+   "VFD 513",
+   "VFD511"
+  ],
+  "smart-ultra-6": [
+   "P839V55",
+   "SMART ULTRA 6"
+  ],
+  "895": [
+   "VF-895N"
+  ],
+  "smart-e9": [
+   "VFD 527",
+   "VFD 528",
+   "VFD 529"
+  ],
+  "smart-platinum-7": [
+   "VFD 900",
+   "VFD900"
+  ],
+  "smart-ultra-7": [
+   "VFD700"
+  ],
+  "ts-pro": [
+   "V651L"
+  ],
+  "v45": [
+   "V651W"
+  ],
+  "vodacom-v54": [
+   "V501L"
+  ],
+  "v20-se": [
+   "V20_SE",
+   "V501W"
+  ],
+  "v30-pro": [
+   "V30"
+  ],
+  "hyper-100": [
+   "V6752L"
+  ],
+  "v30-rs": [
+   "V6751L"
+  ],
+  "vodacom-vibe-20": [
+   "V652L"
+  ],
+  "a110s": [
+   "V655L"
+  ],
+  "v50s": [
+   "V654L"
+  ],
+  "z20": [
+   "CUNDA"
+  ],
+  "venus-v3-5570": [
+   "VENUS_V3_5570"
+  ],
+  "venus-v3-5040": [
+   "VENUS_V3_5040"
+  ],
+  "venus-v6": [
+   "VENUS V6"
+  ],
+  "5530": [
+   "PARS"
+  ],
+  "5000": [
+   "LEO"
   ]
  },
  "vsplit": {
@@ -158058,6 +158653,67 @@
     "modes": [
      "UNISOC"
     ]
+   }
+  ],
+  "smart-prime-7": [
+   {
+    "code": "P809V50",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "VFD 600",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "smart-e8": [
+   {
+    "code": "VFD511",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "VFD 510",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "VFD 513",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "smart-ultra-6": [
+   {
+    "code": "P839V55",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SMART ULTRA 6",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "smart-platinum-7": [
+   {
+    "code": "VFD900",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "VFD 900",
+    "frp": false,
+    "modes": []
    }
   ]
  },
@@ -246770,6 +247426,334 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   }
+  },
+  "smart-prime-7": {
+   "P809V50": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "VFD 600": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "smart-n9": {
+   "VFD 720": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smart-n10": {
+   "VFD 630": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smart-n9-lite": {
+   "SMART_N9_LITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "VFD 620": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smart-v10": {
+   "VFD 730": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "VFD730": {}
+  },
+  "smart-e8": {
+   "VFD 510": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "VFD 513": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "VFD511": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "smart-ultra-6": {
+   "P839V55": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "SMART ULTRA 6": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "895": {
+   "VF-895N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "smart-e9": {
+   "VFD 527": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "VFD 528": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "VFD 529": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smart-platinum-7": {
+   "VFD 900": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "VFD900": {}
+  },
+  "smart-ultra-7": {
+   "VFD700": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "ts-pro": {
+   "V651L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v45": {
+   "V651W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "vodacom-v54": {
+   "V501L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v20-se": {
+   "V20_SE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "V501W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v30-pro": {
+   "V30": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "hyper-100": {
+   "V6752L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v30-rs": {
+   "V6751L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "vodacom-vibe-20": {
+   "V652L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "a110s": {
+   "V655L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v50s": {
+   "V654L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z20": {
+   "CUNDA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "venus-v3-5570": {
+   "VENUS_V3_5570": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "venus-v3-5040": {
+   "VENUS_V3_5040": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "venus-v6": {
+   "VENUS V6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "5530": {
+   "PARS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "5000": {
+   "LEO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
      ]
     }
    }
