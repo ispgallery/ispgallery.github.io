@@ -296,6 +296,10 @@
      {
       "id": "huawei-mate-se",
       "name": "Huawei Mate SE"
+     },
+     {
+      "id": "huawei-mate-30e-pro-5g",
+      "name": "Huawei Mate 30E Pro 5G"
      }
     ]
    },
@@ -916,6 +920,10 @@
      {
       "id": "huawei-mediapad-x2",
       "name": "Huawei MediaPad X2"
+     },
+     {
+      "id": "huawei-mediapad-enjoy-tablet-2",
+      "name": "Huawei Mediapad Enjoy Tablet 2"
      }
     ]
    },
@@ -1030,6 +1038,14 @@
      {
       "id": "huawei-enjoy-70-pro",
       "name": "Huawei Enjoy 70 Pro"
+     },
+     {
+      "id": "huawei-enjoy-50",
+      "name": "Huawei Enjoy 50"
+     },
+     {
+      "id": "huawei-enjoy-20-se",
+      "name": "Huawei Enjoy 20 SE"
      }
     ]
    },
@@ -1344,6 +1360,14 @@
      {
       "id": "huawei-x40-5g-premium-edition",
       "name": "Huawei X40 5G Premium Edition"
+     },
+     {
+      "id": "huawei-matepad-pro",
+      "name": "Huawei MatePad Pro"
+     },
+     {
+      "id": "huawei-matepad-t-10s",
+      "name": "Huawei MatePad T 10s"
      }
     ]
    },
