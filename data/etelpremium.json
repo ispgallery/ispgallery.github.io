@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "etelpremium",
-  "name": "Etelpremium",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"etelpremium","name":"Etelpremium","series":[{"id":"all-models","name":"All Models","models":[{"id":"e27","name":"E27"},{"id":"note-25-ultra","name":"Note 25 Ultra"},{"id":"p68","name":"P68"},{"id":"p65","name":"P65"},{"id":"p66","name":"P66"}]}]},"photos":{},"variants":{}}
