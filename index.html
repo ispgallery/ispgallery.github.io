@@ -190,6 +190,9 @@
       .route-strip.tool { background: var(--tool-bg); border: 1px solid var(--tool-border); color: #bbf7d0; }
       .route-strip.isp { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
       .codes-line { margin: 0 0 0.9rem; font-size: 0.92rem; color: var(--muted, #9ca3af); }
+      .var-head { font-size: 1.05rem; margin: 0.2rem 0 0.6rem; color: var(--accent); }
+      .vstrip-no { border: 1px solid #7f1d1d; background: #1c0505; color: #fca5a5; border-radius: 0.75rem; padding: 0.65rem 0.9rem; margin: 0 0 0.6rem; font-size: 0.95rem; }
+      .vsec-head { font-size: 1rem; margin: 1.1rem 0 0.5rem; color: #fff; }
       .codes-line b { color: var(--accent); letter-spacing: 0.02em; }
       .vsplit { border: 1px solid #854d0e; background: #1c1503; border-radius: 0.75rem; padding: 0.8rem 1rem; margin: 0 0 1rem; }
       .vsplit h3 { font-size: 1rem; margin: 0 0 0.55rem; color: #fde68a; }
@@ -353,7 +356,7 @@
       var PHOTOS = {};
       var VARIANTS = {};
       var ROUTES = {};
-      var CODES = {}, VSPLIT = {};
+      var CODES = {}, VSPLIT = {}, VDETAIL = {};
       var BRAND_FILES = {};
       var brandLoading = {};
 
@@ -639,6 +642,100 @@
         });
         return h + "</div>";
       }
+
+      function normCode(c) { return (c || "").toUpperCase().replace(/\s+/g, ""); }
+      function photosForCode(modelId, code) {
+        var out = [];
+        CATEGORIES.forEach(function (c) {
+          photosOf(modelId, c.id).forEach(function (p) {
+            var m = /\/image\/(\d+)/.exec(p.src || "");
+            var vc = m ? VARIANTS[m[1]] : null;
+            if (vc && normCode(vc) === normCode(code)) out.push({ cat: c, p: p });
+          });
+        });
+        return out;
+      }
+      function variantFoldersHtml(brand, series, model) {
+        var vd = VDETAIL[model.id];
+        if (!vd || !Object.keys(vd).length) return codesHtml(model.id) + vsplitHtml(model.id);
+        var codes = Object.keys(vd).sort();
+        var items = codes.map(function (code) {
+          var d = vd[code] || {};
+          var bits = [];
+          if (d.chimera) bits.push(d.chimera.frp ? "\u2713 Chimera FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + d.chimera.modes.join(" / ") : "") : "\u2717 Chimera no FRP");
+          if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " \u00b7 patch " + d.tsm.patch.slice(0, 7) : ""));
+          var n = photosForCode(model.id, code).length;
+          if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
+          if (!bits.length) bits.push("open for details");
+          return { name: code, sub: bits.join(" \u00b7 "), href: hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) };
+        });
+        return '<h2 class="var-head">Variants \u2014 pick your exact code</h2>' + folderGrid(items);
+      }
+      function renderVariant(brand, series, model, code) {
+        titleEl.textContent = model.name + " (" + code + ")";
+        subtitleEl.textContent = brand.name;
+        searchWrap.classList.add("d-none");
+        setCrumbs([
+          { label: "Home", href: "#/" },
+          { label: brand.name, href: hashFor("b", brand.id) },
+          { label: series.name, href: hashFor("b", brand.id, series.id) },
+          { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
+          { label: code }
+        ]);
+        var d = (VDETAIL[model.id] || {})[code] || {};
+        var html = "";
+        if (d.chimera) {
+          if (d.chimera.frp) {
+            var chAlt = { mode: (d.chimera.modes || []).join(" / ") || null, tool: "Chimera" };
+            if (d.chimera.bits && d.chimera.bits.length) { chAlt.bits = d.chimera.bits; chAlt.bit = Math.max.apply(null, d.chimera.bits); }
+            html += '<div class="route-strip tool">\u2713 Chimera on this exact code: ' + routeLine(chAlt) + proofChips(chAlt) + "</div>";
+          } else {
+            html += '<div class="vstrip-no">\u2717 Chimera: no FRP for this exact code</div>';
+          }
+        }
+        if (d.tsm) {
+          var tAlt = { mode: d.tsm.mode || null, tool: "TSM PRO", patch: d.tsm.patch || null, bit: (d.tsm.bit === undefined ? null : d.tsm.bit) };
+          html += '<div class="route-strip tool">\u2713 TSM PRO on this exact code: ' + routeLine(tAlt) + proofChips(tAlt) + "</div>";
+        }
+        if (!d.chimera && !d.tsm) {
+          html += '<p class="codes-line">No per-code tool result recorded for this code yet \u2014 the model-level routes below cover the family.</p>';
+        }
+        var rt = routeOf(model.id);
+        var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
+        if (alts.length) {
+          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3>' + alts.map(function (a, i) {
+            return '<div class="route-strip tool">\u26a1 ' + (i === 0 ? "Best route: " : "Also proven: ") + routeLine(a) + proofChips(a) + "</div>";
+          }).join("");
+        }
+        var vphotos = photosForCode(model.id, code);
+        if (vphotos.length) {
+          html += '<h3 class="vsec-head">Photos for this exact code</h3>';
+          CATEGORIES.forEach(function (c) {
+            var inCat = vphotos.filter(function (x) { return x.cat.id === c.id; });
+            if (!inCat.length) return;
+            html += '<h4 class="vsec-head">' + esc(c.name) + '</h4><div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">';
+            inCat.forEach(function (x, i) {
+              html += '<div class="col"><button type="button" class="photo-card" data-vlb="' + c.id + ":" + i + '">' +
+                '<img class="photo-thumb" loading="lazy" decoding="async" src="' + x.p.src + '" alt="' + esc(model.name + " " + code + " " + c.name + " photo") + '">' +
+                '<span class="photo-name d-block">' + esc(photoTitle(x.p, model.name, c.name)) + "</span>" +
+                '<span class="photo-source d-block">Source: ' + esc(x.p.source) + "</span></button></div>";
+            });
+            html += "</div>";
+          });
+        } else {
+          html += '<p class="codes-line">No photos tagged with this exact code yet \u2014 all photos for this model are on the model page.</p>';
+        }
+        view.innerHTML = html;
+        view.querySelectorAll("[data-vlb]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var parts2 = btn.getAttribute("data-vlb").split(":");
+            var cat = findCategory(parts2[0]);
+            var inCat = photosForCode(model.id, code).filter(function (x) { return x.cat.id === cat.id; }).map(function (x) { return x.p; });
+            lbList = inCat; lbModelName = model.name + " (" + code + ")"; lbCatName = cat.name;
+            openLightbox(parseInt(parts2[1], 10));
+          });
+        });
+      }
       function renderModel(brand, series, model) {
         titleEl.textContent = model.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
@@ -663,7 +760,7 @@
         /* Route-only models with no photos: the strip is the whole page — the
            category folders stay hidden until a photo exists for the model. */
         if (rt && rt.routeOnly && modelPhotoCount(model.id) === 0) {
-          view.innerHTML = strip + codesHtml(model.id) + vsplitHtml(model.id) +
+          view.innerHTML = strip + variantFoldersHtml(brand, series, model) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
@@ -675,7 +772,7 @@
             return (a.id === "test-point" ? 0 : 1) - (b.id === "test-point" ? 0 : 1);
           });
         }
-        view.innerHTML = strip + codesHtml(model.id) + vsplitHtml(model.id) + folderGrid(cats.map(function (c) {
+        view.innerHTML = strip + variantFoldersHtml(brand, series, model) + folderGrid(cats.map(function (c) {
           var n = photosOf(model.id, c.id).length;
           return {
             name: c.name,
@@ -800,6 +897,7 @@
         var model = findModel(series, parts[3]);
         if (!model) return renderSeries(brand, series);
         if (parts.length === 4) return renderModel(brand, series, model);
+        if (parts.length === 6 && parts[4] === "v") return renderVariant(brand, series, model, decodeURIComponent(parts[5]));
         var cat = findCategory(parts[4]);
         if (!cat) return renderModel(brand, series, model);
         return renderCategory(brand, series, model, cat);
@@ -864,6 +962,7 @@
         ROUTES = idx.routes || {};
         CODES = idx.codes || {};
         VSPLIT = idx.vsplit || {};
+        VDETAIL = idx.vdetail || {};
         CATALOG = (idx.brands || []).map(function (b) {
           var o = B(b.id, b.name, []);
           o._meta = { series: b.series, models: b.models, hasTool: b.hasTool, hasIsp: b.hasIsp };
