@@ -90564,8 +90564,12 @@
   ],
   "huawei-y635": [
    "HWY635",
+   "Y635-CL00",
    "Y635-L01",
-   "Y635-L21"
+   "Y635-L02",
+   "Y635-L03",
+   "Y635-L21",
+   "Y635-TL00"
   ],
   "huawei-y6ii": [
    "CAM-AL00",
@@ -95243,6 +95247,7 @@
   "huawei-ascend-g7": [
    "G7-L01",
    "G7-L03",
+   "G7-L11",
    "G7-UL10",
    "G740-L00"
   ],
@@ -97211,7 +97216,8 @@
    "DLI-L22"
   ],
   "huawei-ascend-xt": [
-   "H1611"
+   "H1611",
+   "Texas"
   ]
  },
  "vsplit": {
@@ -102601,6 +102607,41 @@
     "modes": []
    }
   ],
+  "huawei-ascend-g7": [
+   {
+    "code": "G7-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G7-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G7-UL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G740-L00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "G7-L11",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "oppo-a96": [
    {
     "code": "OP5267",
@@ -103788,6 +103829,20 @@
    },
    {
     "code": "TIT-CL00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-ascend-xt": [
+   {
+    "code": "H1611",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Texas",
     "frp": false,
     "modes": []
    }
@@ -113672,8 +113727,42 @@
      "modes": []
     }
    },
-   "Y635-L01": {},
-   "Y635-L21": {}
+   "Y635-CL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Y635-L01": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Y635-L02": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Y635-L03": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Y635-L21": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Y635-TL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
   },
   "huawei-mediapad-m5-8-4": {
    "SHT": {
@@ -132321,6 +132410,12 @@
      ]
     }
    },
+   "G7-L11": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "G7-UL10": {
     "chimera": {
      "frp": true,
@@ -144420,6 +144515,12 @@
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "Texas": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
