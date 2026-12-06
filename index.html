@@ -188,6 +188,11 @@
       }
       .proof-chip.bit { color: #052a05; background: var(--accent); border-color: var(--accent); }
       .route-badge.isp { background: var(--isp-bg); color: var(--isp-text); border: 1px solid var(--isp-border); }
+      .route-badge.warn { background: var(--isp-bg); color: var(--isp-text); border: 1px solid var(--isp-border); }
+      .route-proof.listed { color: var(--muted); }
+      .route-strip.warn { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
+      .door-name { font-weight: 800; letter-spacing: 0.02em; }
+      .listed-note { color: var(--muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; }
       .route-strip {
         border-radius: 12px; padding: 0.85rem 1.05rem;
         font-weight: 650; margin-bottom: 1rem; line-height: 1.45;
@@ -487,27 +492,76 @@
         return best;
       }
       var LITE = {};
+      var DOOR_PRIORITY = { "download mode": 0, "edl": 1, "eub": 2, "brom": 3, "brom test point": 3, "preloader": 4, "mtk": 5, "unisoc": 6, "adb": 7, "mtp": 8, "test point": 9, "diag": 10 };
+      function doorGroups(modelId) {
+        var groups = [], byDoor = {};
+        routeAlts(modelId).forEach(function (a) {
+          var door = a.mode || "Cable route";
+          if (!byDoor[door]) { byDoor[door] = { door: door, alts: [] }; groups.push(byDoor[door]); }
+          byDoor[door].alts.push(a);
+        });
+        function gscore(g) {
+          var cls = 0, patch = "";
+          g.alts.forEach(function (a) {
+            if (a.patch) { if (cls < 2 || a.patch > patch) { cls = 2; patch = a.patch; } }
+            else if ((a.bit !== undefined && a.bit !== null) || (a.bits && a.bits.length)) { if (cls < 1) cls = 1; }
+          });
+          return [cls, patch];
+        }
+        groups.sort(function (g1, g2) {
+          var s1 = gscore(g1), s2 = gscore(g2);
+          if (s1[0] !== s2[0]) return s2[0] - s1[0];
+          if (s1[1] !== s2[1]) return s1[1] < s2[1] ? 1 : -1;
+          var p1 = DOOR_PRIORITY[g1.door.split("/")[0].trim().toLowerCase()];
+          var p2 = DOOR_PRIORITY[g2.door.split("/")[0].trim().toLowerCase()];
+          if (p1 === undefined) p1 = 50;
+          if (p2 === undefined) p2 = 50;
+          if (p1 !== p2) return p1 - p2;
+          return g1.door < g2.door ? -1 : 1;
+        });
+        return groups;
+      }
+      function altHasProof(a) { return !!(a.patch || (a.bits && a.bits.length) || (a.bit !== undefined && a.bit !== null)); }
+      function doorStripsHtml(modelId, firstNote) {
+        return doorGroups(modelId).map(function (g, gi) {
+          var inner = g.alts.map(function (a) {
+            return esc(a.tool) + proofChips(a) + (altHasProof(a) ? "" : ' <span class="listed-note">LISTED — no patch/bit proof</span>');
+          }).join(" · ");
+          return '<div class="route-strip tool">⚡ <span class="door-name">' + esc(g.door.toUpperCase()) + "</span>" +
+            (gi === 0 ? '<span class="start-tag">START HERE</span>' : "") + " — " + inner +
+            (gi === 0 && firstNote ? " — no soldering, no drill" : "") + "</div>";
+        }).join("");
+      }
+      function proofLineHtml(bp, fallbackTool) {
+        if (bp && bp.patch) return '<span class="route-proof">✓ ' + esc(bp.tool) + " patch " + esc(bp.patch.slice(0, 7)) + (bp.bit !== undefined && bp.bit !== null ? " · bit " + esc(String(bp.bit)) : "") + "</span>";
+        if (bp && bp.bits && bp.bits.length > 1) return '<span class="route-proof">✓ ' + esc(bp.tool) + " bits " + esc(bitRuns(bp.bits)) + "</span>";
+        if (bp && bp.bit !== undefined && bp.bit !== null) return '<span class="route-proof">✓ ' + esc(bp.tool) + " bit " + esc(String(bp.bit)) + "</span>";
+        return '<span class="route-proof listed">✓ ' + esc(fallbackTool || "") + " listed — no patch/bit proof</span>";
+      }
       function routeBadgeHtml(modelId) {
         var r = routeOf(modelId);
         if (!r) {
           var L = LITE[modelId];
           if (!L) return "";
           if (L[0] === 2) return '<span class="route-badge isp">🔧 ISP ONLY</span>';
-          var lh = '<span class="route-badge tool">⚡ ' + (L[1] > 1 ? L[1] + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>';
-          if (L[2]) lh += '<span class="route-proof">✓ proven to patch ' + esc(L[2].slice(0, 7)) + (L[3] !== null && L[3] !== undefined ? " · bit " + esc(String(L[3])) : "") + "</span>";
-          else if (L[3] !== null && L[3] !== undefined) lh += '<span class="route-proof">✓ proven to bit ' + esc(String(L[3])) + "</span>";
+          var lh = '<span class="route-badge tool">⚡ ' + esc(L[1]) + "</span>";
+          if (L[3]) lh += '<span class="route-proof">✓ ' + esc(L[2]) + " patch " + esc(L[3].slice(0, 7)) + (L[4] !== null && L[4] !== undefined ? " · bit " + esc(String(L[4])) : "") + "</span>";
+          else if (L[5]) lh += '<span class="route-proof">✓ ' + esc(L[2]) + " bits " + esc(L[5]) + "</span>";
+          else if (L[4] !== null && L[4] !== undefined) lh += '<span class="route-proof">✓ ' + esc(L[2]) + " bit " + esc(String(L[4])) + "</span>";
+          else lh += '<span class="route-proof listed">✓ ' + esc(L[2]) + " listed — no patch/bit proof</span>";
+          if (L[6]) lh += '<span class="route-badge warn">TSM ONLY — NO CHIMERA</span>';
           return lh;
         }
-        if (r.r === "tool") {
-          var na = routeAlts(modelId).length;
-          var h = '<span class="route-badge tool">⚡ ' + (na > 1 ? na + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>';
-          var bp = bestProof(modelId);
-          if (bp && bp.patch) h += '<span class="route-proof">✓ proven to patch ' + esc(bp.patch.slice(0, 7)) + (bp.bit !== undefined && bp.bit !== null ? " · bit " + esc(String(bp.bit)) : "") + "</span>";
-          else if (bp && bp.bit !== undefined && bp.bit !== null) h += '<span class="route-proof">✓ proven to bit ' + esc(String(bp.bit)) + "</span>";
-          return h;
-        }
         if (r.r === "isp") return '<span class="route-badge isp">🔧 ISP ONLY</span>';
-        return "";
+        if (r.r !== "tool") return "";
+        var groups = doorGroups(modelId);
+        if (!groups.length) return "";
+        var h = '<span class="route-badge tool">⚡ ' + esc(groups[0].door) + (groups.length > 1 ? " +" + (groups.length - 1) : "") + "</span>";
+        h += proofLineHtml(bestProof(modelId), groups[0].alts[0].tool);
+        var tools = {};
+        routeAlts(modelId).forEach(function (a) { tools[a.tool] = true; });
+        if (tools["TSM PRO"] && !tools["Chimera"]) h += '<span class="route-badge warn">TSM ONLY — NO CHIMERA</span>';
+        return h;
       }
       var routeFilter = "all";
       function modelMatchesRoute(modelId) {
@@ -710,6 +764,7 @@
           var bits = [];
           if (d.chimera) bits.push(d.chimera.frp ? "\u2713 Chimera FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + d.chimera.modes.join(" / ") : "") : "\u2717 Chimera no FRP");
           if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " \u00b7 patch " + d.tsm.patch.slice(0, 7) : ""));
+          if (d.tsm && !(d.chimera && d.chimera.frp)) bits.push("⚠ TSM only");
           if (d.isp) bits.push("🔧 ISP only");
           var n = photosForCode(model.id, code).length;
           if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
@@ -744,6 +799,9 @@
           var tAlt = { mode: d.tsm.mode || null, tool: "TSM PRO", patch: d.tsm.patch || null, bit: (d.tsm.bit === undefined ? null : d.tsm.bit) };
           html += '<div class="route-strip tool">\u2713 TSM PRO on this exact code: ' + routeLine(tAlt) + proofChips(tAlt) + "</div>";
         }
+        if (d.tsm && !(d.chimera && d.chimera.frp)) {
+          html += '<div class="route-strip warn">⚠ TSM ONLY for this exact code — no Chimera support for ' + esc(code) + "</div>";
+        }
         if (d.isp) {
           html += '<div class="route-strip isp">🔧 ISP ONLY on this exact code \u2014 no software FRP route proven in any tool' + (d.isp.tool ? ' \u00b7 ISP job proven by ' + esc(d.isp.tool) : '') + (d.isp.patch ? ' \u00b7 patch ' + d.isp.patch : '') + "</div>";
         }
@@ -753,9 +811,7 @@
         var rt = routeOf(model.id);
         var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
         if (alts.length) {
-          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3>' + alts.map(function (a, i) {
-            return '<div class="route-strip tool">\u26a1 ' + (i === 0 ? "Best route: " : "Also proven: ") + routeLine(a) + proofChips(a) + "</div>";
-          }).join("");
+          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3>' + doorStripsHtml(model.id, false);
         }
         var vphotos = photosForCode(model.id, code);
         if (vphotos.length) {
@@ -800,10 +856,7 @@
         var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
         var strip = "";
         if (alts.length) {
-          strip = alts.map(function (a, i) {
-            return '<div class="route-strip tool">⚡ ' + (i === 0 ? "Best route: " : "Also proven: ") +
-              routeLine(a) + (i === 0 ? " — no soldering, no drill" : "") + proofChips(a) + "</div>";
-          }).join("");
+          strip = doorStripsHtml(model.id, true);
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
         }
