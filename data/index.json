@@ -92045,6 +92045,15 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem / EDL",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2
+     ],
+     "bit": 2
     }
    ]
   },
@@ -106858,9 +106867,10 @@
      "mode": "ODIN",
      "tool": "Chimera",
      "bits": [
-      1
+      1,
+      2
      ],
-     "bit": 1
+     "bit": 2
     }
    ],
    "routeOnly": true
