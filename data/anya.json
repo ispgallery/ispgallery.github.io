@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "anya",
-  "name": "Anya",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"anya","name":"Anya","series":[{"id":"all-models","name":"All Models","models":[{"id":"s558","name":"S558"}]}]},"photos":{},"variants":{}}

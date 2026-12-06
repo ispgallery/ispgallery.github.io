@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "astech",
-  "name": "Astech",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"astech","name":"Astech","series":[{"id":"all-models","name":"All Models","models":[{"id":"solely-tab-s7","name":"Solely Tab S7"},{"id":"solely-tab-s8","name":"Solely Tab S8"},{"id":"iris","name":"Iris"}]}]},"photos":{},"variants":{}}

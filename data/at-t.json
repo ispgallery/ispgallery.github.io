@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "at-t",
-  "name": "AT&T",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"at-t","name":"AT&T","series":[{"id":"all-models","name":"All Models","models":[{"id":"pelican","name":"Pelican"},{"id":"walcotta","name":"Walcotta"},{"id":"maestro-max-lte-a-us","name":"Maestro Max LTE-A US"},{"id":"ponderosa","name":"Ponderosa"}]}]},"photos":{},"variants":{}}
