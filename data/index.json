@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 586,
+   "models": 588,
    "hasTool": true,
    "hasIsp": false
   },
@@ -57705,6 +57705,22 @@
    "sn": "All Models",
    "m": "55h6sg",
    "mn": "55H6SG"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-pro-10-1",
+   "mn": "Galaxy Tab Pro 10.1"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "xcover-series",
+   "sn": "XCover Series",
+   "m": "galaxy-xcover-3",
+   "mn": "Galaxy XCover 3"
   }
  ],
  "routes": {
@@ -92508,6 +92524,7 @@
      "tool": "Chimera",
      "bits": [
       1,
+      2,
       3
      ],
      "bit": 3
@@ -92521,6 +92538,18 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "bit": 5
     }
    ]
   },
@@ -92556,6 +92585,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -106587,9 +106620,10 @@
      "tool": "Chimera",
      "bits": [
       1,
-      2
+      2,
+      3
      ],
-     "bit": 2
+     "bit": 3
     }
    ],
    "routeOnly": true
@@ -106742,6 +106776,7 @@
      "mode": "Modem / ODIN",
      "tool": "Chimera",
      "bits": [
+      1,
       2
      ],
      "bit": 2
@@ -133825,6 +133860,30 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-tab-pro-10-1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-xcover-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -137404,6 +137463,7 @@
   ],
   "galaxy-a54": [
    "SC-53D",
+   "SCG21",
    "SM-A5460",
    "SM-A546B",
    "SM-A546E",
@@ -137563,6 +137623,7 @@
   ],
   "galaxy-z-fold-4": [
    "SC-55C",
+   "SCG16",
    "SM-F9360",
    "SM-F936B",
    "SM-F936N",
@@ -137767,6 +137828,7 @@
    "SM-A356N",
    "SM-A356U",
    "SM-A356U1",
+   "SM-A356W",
    "SM-S356V"
   ],
   "galaxy-a36": [
@@ -137853,6 +137915,7 @@
    "SM-A705MN",
    "SM-A705U",
    "SM-A705W",
+   "SM-A705XC",
    "SM-A705YN"
   ],
   "galaxy-a71": [
@@ -138023,11 +138086,13 @@
    "SM-M625F"
   ],
   "galaxy-note-10-plus": [
+   "SC-01M",
    "SCV45",
    "SM-N9700",
    "SM-N970F",
    "SM-N970U1",
    "SM-N970W",
+   "SM-N970XU",
    "SM-N9750",
    "SM-N975C",
    "SM-N975F",
@@ -138039,6 +138104,7 @@
   ],
   "galaxy-note-20-ultra-5g": [
    "SC-53A",
+   "SCG06",
    "SM-N9860",
    "SM-N986B",
    "SM-N986N",
@@ -138054,6 +138120,7 @@
   "galaxy-s10-plus": [
    "SC-03L",
    "SC-04L",
+   "SC-05L",
    "SCV42",
    "SM-G9730",
    "SM-G9738",
@@ -138066,8 +138133,7 @@
    "SM-G9750",
    "SM-G975F",
    "SM-G975N",
-   "SM-G975U",
-   "SM-G975U1"
+   "SM-G975U"
   ],
   "galaxy-s10e": [
    "SM-G9700",
@@ -138103,7 +138169,7 @@
   "galaxy-s20-plus-5g": [
    "SC-51A",
    "SC-52A",
-   "SC51Aa",
+   "SC51AA",
    "SCG01",
    "SCG02",
    "SM-G9810",
@@ -138120,6 +138186,7 @@
   ],
   "galaxy-s20-ultra-5g": [
    "SCG03",
+   "SM-G9880",
    "SM-G988B",
    "SM-G988N",
    "SM-G988U",
@@ -138321,6 +138388,7 @@
    "SM-T560NU",
    "SM-T561",
    "SM-T561M",
+   "SM-T561Y",
    "SM-T562",
    "SM-T567V"
   ],
@@ -138389,11 +138457,13 @@
   ],
   "galaxy-z-flip-3-5g": [
    "SC-54B",
+   "SCG12",
    "SM-F7110",
    "SM-F711B",
    "SM-F711N",
    "SM-F711U",
-   "SM-F711U1"
+   "SM-F711U1",
+   "SM-F711W"
   ],
   "galaxy-z-flip-5-5g": [
    "SC-54D",
@@ -138404,6 +138474,7 @@
    "SM-F731Q",
    "SM-F731U",
    "SM-F731U1",
+   "SM-F731W",
    "SM-W7024"
   ],
   "galaxy-z-flip-6-5g": [
@@ -138423,6 +138494,7 @@
    "SM-F916B",
    "SM-F916N",
    "SM-F916Q",
+   "SM-F916U",
    "SM-F916U1",
    "SM-F916W",
    "SM-F986"
@@ -138442,6 +138514,7 @@
   "galaxy-z-fold-6-5g": [
    "SC-55E",
    "SCG28",
+   "SM-F9560",
    "SM-F956B",
    "SM-F956N",
    "SM-F956Q",
@@ -139355,12 +139428,14 @@
   "galaxy-note-8": [
    "SC-01K",
    "SM-N9500",
+   "SM-N9508",
    "SM-N950F",
    "SM-N950FD",
    "SM-N950N",
    "SM-N950U",
    "SM-N950U1",
-   "SM-N950W"
+   "SM-N950W",
+   "SM-N950XU"
   ],
   "xiaomi-mi-11i-hypercharge": [
    "pissarro"
@@ -139431,6 +139506,7 @@
   "galaxy-s23-5g": [
    "SC-51D",
    "SCG19",
+   "SM-S9110",
    "SM-S911B",
    "SM-S911C",
    "SM-S911N",
@@ -139563,6 +139639,7 @@
    "SM-J530FM",
    "SM-J530G",
    "SM-J530GM",
+   "SM-J530K",
    "SM-J530S",
    "SM-J530Y",
    "SM-J530YM"
@@ -139703,6 +139780,7 @@
    "SM-G935A",
    "SM-G935F",
    "SM-G935FD",
+   "SM-G935K",
    "SM-G935P",
    "SM-G935R4",
    "SM-G935S",
@@ -139782,6 +139860,8 @@
   "galaxy-a5-2017": [
    "SM-A520F",
    "SM-A520K",
+   "SM-A520L",
+   "SM-A520S",
    "SM-A520W"
   ],
   "galaxy-a2-core": [
@@ -139808,6 +139888,7 @@
    "SM-G530T",
    "SM-G530T1",
    "SM-G530W",
+   "SM-G530Y",
    "SM-G532F",
    "SM-G532G",
    "SM-G532M",
@@ -139989,6 +140070,7 @@
    "SM-G930R4",
    "SM-G930R7",
    "SM-G930S",
+   "SM-G930T",
    "SM-G930T1",
    "SM-G930U",
    "SM-G930V",
@@ -140412,6 +140494,7 @@
    "V2124"
   ],
   "galaxy-j2-core-2020": [
+   "SM-J260FU",
    "SM-J260MU"
   ],
   "galaxy-tab-active-3": [
@@ -140605,7 +140688,8 @@
    "SC-42A",
    "SM-A215U",
    "SM-A215U1",
-   "SM-A215W"
+   "SM-A215W",
+   "SM-S215DL"
   ],
   "oneplus-ace-6": [
    "plq110"
@@ -143104,15 +143188,16 @@
    "SM-N9000Q",
    "SM-N9005",
    "SM-N9006",
+   "SM-N9007",
    "SM-N9008S",
    "SM-N9008V",
+   "SM-N9009",
    "SM-N900A",
    "SM-N900L",
    "SM-N900P",
    "SM-N900T",
    "SM-N900U",
-   "SM-N900V",
-   "SM-N900W8"
+   "SM-N900V"
   ],
   "oppo-reno3": [
    "CPH2048"
@@ -143208,12 +143293,13 @@
    "SM-N910P",
    "SM-N910S",
    "SM-N910T",
+   "SM-N910T1",
    "SM-N910T3",
-   "SM-N910W8",
-   "SM-N916K",
-   "SM-N916L"
+   "SM-N910V",
+   "SM-N910W8"
   ],
   "galaxy-tab-3-7-0": [
+   "SM-T210L",
    "SM-T211",
    "SM-T212",
    "SM-T215",
@@ -143223,6 +143309,8 @@
   "galaxy-a3": [
    "SM-A300F",
    "SM-A300FU",
+   "SM-A300G",
+   "SM-A300XZ",
    "SM-A300Y"
   ],
   "galaxy-z-flip-8": [
@@ -143274,6 +143362,7 @@
   ],
   "galaxy-j7": [
    "SM-C710F",
+   "SM-J7009",
    "SM-J700F",
    "SM-J700K",
    "SM-J700M",
@@ -143287,6 +143376,7 @@
    "SM-T715N0",
    "SM-T715Y",
    "SM-T719",
+   "SM-T719C",
    "SM-T719Y"
   ],
   "galaxy-tab-a-10-1-2016": [
@@ -143294,6 +143384,7 @@
    "SM-P585",
    "SM-P585M",
    "SM-P585N0",
+   "SM-P585Y",
    "SM-P587",
    "SM-T585",
    "SM-T585C",
@@ -143384,6 +143475,7 @@
    "SM-J337R7",
    "SM-J337T",
    "SM-J337U",
+   "SM-J337V",
    "SM-J337VPP",
    "SM-J337W"
   ],
@@ -143414,6 +143506,7 @@
    "SM-J320P",
    "SM-J320R4",
    "SM-J320V",
+   "SM-J320VPP",
    "SM-J320W8",
    "SM-J320ZN",
    "SM-J321A",
@@ -143560,7 +143653,8 @@
    "SM-T387R4",
    "SM-T387T",
    "SM-T387V",
-   "SM-T387VK"
+   "SM-T387VK",
+   "SM-T387W"
   ],
   "galaxy-m36-5g": [
    "SM-M366B",
@@ -143640,6 +143734,7 @@
    "SM-J500H"
   ],
   "galaxy-j5-2016": [
+   "SM-J510F",
    "SM-J510FN",
    "SM-J510FQ",
    "SM-J510GN",
@@ -143661,6 +143756,7 @@
   "galaxy-note-edge": [
    "SC-01G",
    "SCL24",
+   "SM-N9150",
    "SM-N915A",
    "SM-N915F",
    "SM-N915FY",
@@ -143706,9 +143802,12 @@
    "SM-T817R4",
    "SM-T817T",
    "SM-T817V",
-   "SM-T817W"
+   "SM-T817W",
+   "SM-T818T",
+   "SM-T819"
   ],
   "galaxy-note-7": [
+   "SCV34",
    "SM-N930A",
    "SM-N930F",
    "SM-N930K",
@@ -143732,8 +143831,10 @@
    "SM-N920R4",
    "SM-N920R6",
    "SM-N920R7",
+   "SM-N920S",
    "SM-N920T",
-   "SM-N920V"
+   "SM-N920V",
+   "SM-N928P"
   ],
   "galaxy-tab-s-10-5": [
    "SCT21",
@@ -143754,6 +143855,7 @@
   "galaxy-tab-a-10-5-2018": [
    "SM-T595C",
    "SM-T595N",
+   "SM-T595X",
    "SM-T597",
    "SM-T597P",
    "SM-T597V",
@@ -143777,6 +143879,7 @@
    "SM-G550FY"
   ],
   "galaxy-s5-neo": [
+   "SM-G903F",
    "SM-G903FD",
    "SM-G903M",
    "SM-G903W"
@@ -143793,7 +143896,9 @@
    "SM-P355",
    "SM-P355C",
    "SM-P355M",
+   "SM-P355Y",
    "SM-T355",
+   "SM-T355C",
    "SM-T355Y",
    "SM-T357T",
    "SM-T357W"
@@ -143870,6 +143975,7 @@
    "SM-T737"
   ],
   "galaxy-j5": [
+   "SM-J5008",
    "SM-J500FN",
    "SM-J500M",
    "SM-J500N0"
@@ -143981,6 +144087,7 @@
    "SM-T377R4",
    "SM-T377T",
    "SM-T377W",
+   "SM-T378K",
    "SM-T378L",
    "SM-T378S"
   ],
@@ -144050,6 +144157,8 @@
   "galaxy-a5": [
    "SM-A500F",
    "SM-A500FU",
+   "SM-A500K",
+   "SM-A500L",
    "SM-A500M",
    "SM-A500S",
    "SM-A500W"
@@ -144074,6 +144183,7 @@
    "SM-G889YB"
   ],
   "galaxy-alpha": [
+   "SM-G8508S",
    "SM-G850A",
    "SM-G850F",
    "SM-G850FQ",
@@ -144081,7 +144191,8 @@
    "SM-G850L",
    "SM-G850M",
    "SM-G850S",
-   "SM-G850W"
+   "SM-G850W",
+   "SM-G850Y"
   ],
   "galaxy-a8-duos": [
    "SM-A8000",
@@ -144249,12 +144360,14 @@
    "SM-C701F"
   ],
   "galaxy-tab-active-2": [
+   "SM-T390",
    "SM-T395",
    "SM-T395C",
    "SM-T395N",
    "SM-T397U"
   ],
   "galaxy-grand-prime-ve": [
+   "SC7730SE",
    "SM-G531F",
    "SM-G531M",
    "SM-G531Y"
@@ -144302,7 +144415,10 @@
   ],
   "galaxy-tab-a-9-7": [
    "SM-P555",
+   "SM-P555C",
+   "SM-P555L",
    "SM-P555M",
+   "SM-P555S",
    "SM-T555"
   ],
   "galaxy-j2-pro-duos-2016": [
@@ -144398,6 +144514,7 @@
    "SM-S337TL"
   ],
   "galaxy-tab-s3-9-7": [
+   "SM-T825",
    "SM-T825C",
    "SM-T825N0",
    "SM-T825Y",
@@ -144406,6 +144523,7 @@
    "SM-T827V"
   ],
   "galaxy-j1-nxt": [
+   "SC7727SE",
    "SM-J105F",
    "SM-J105M",
    "SM-J105Y"
@@ -144484,8 +144602,10 @@
   "galaxy-core-prime": [
    "SM-G360AZ",
    "SM-G360F",
+   "SM-G360FY",
    "SM-G360G",
    "SM-G360GY",
+   "SM-G360HU",
    "SM-G360M",
    "SM-G360T",
    "SM-G360T1",
@@ -144704,6 +144824,7 @@
   ],
   "galaxy-s5-mini": [
    "SM-G800A",
+   "SM-G800F",
    "SM-G800H",
    "SM-G800M",
    "SM-G800R4",
@@ -144751,7 +144872,8 @@
    "SM-A910F"
   ],
   "galaxy-c9-pro": [
-   "SM-C9000"
+   "SM-C9000",
+   "SM-C9008"
   ],
   "galaxy-a9-2016-duos": [
    "SM-A9000"
@@ -144793,6 +144915,7 @@
   ],
   "galaxy-e5": [
    "SM-E500H",
+   "SM-E500M",
    "SM-E500YZ"
   ],
   "galaxy-folder-2-duos": [
@@ -144880,7 +145003,8 @@
    "TIT-TL00"
   ],
   "galaxy-folder-2": [
-   "SM-G160N"
+   "SM-G160N",
+   "SM-G165N"
   ],
   "galaxy-a51-2019-demo-unit": [
    "SM-A515X"
@@ -154093,6 +154217,27 @@
   ],
   "redmi-k30-ultra": [
    "M2006J10C"
+  ],
+  "galaxy-c7": [
+   "SM-C7000"
+  ],
+  "galaxy-m40": [
+   "SM-M405F"
+  ],
+  "galaxy-tab-pro-10-1": [
+   "SM-T525"
+  ],
+  "galaxy-tab-s4-10-5": [
+   "SM-T830X",
+   "SM-T835",
+   "SM-T837R4"
+  ],
+  "galaxy-tab-s6-10-5": [
+   "SM-T860X"
+  ],
+  "galaxy-xcover-3": [
+   "SM-G388F",
+   "SM-G389F"
   ]
  },
  "vsplit": {
@@ -154391,6 +154536,14 @@
   ],
   "galaxy-note-10-plus": [
    {
+    "code": "SC-01M",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
     "code": "SCV45",
     "frp": true,
     "modes": [
@@ -154424,6 +154577,13 @@
     "frp": true,
     "modes": [
      "EDL"
+    ]
+   },
+   {
+    "code": "SM-N970XU",
+    "frp": true,
+    "modes": [
+     "MODEM"
     ]
    },
    {
@@ -155040,6 +155200,13 @@
     "frp": true,
     "modes": [
      "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SC-05L",
+    "frp": true,
+    "modes": [
      "MODEM"
     ]
    },
@@ -157224,6 +157391,14 @@
     ]
    },
    {
+    "code": "SM-G9880",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-G988B",
     "frp": true,
     "modes": [
@@ -157378,6 +157553,14 @@
     "modes": [
      "EDL",
      "MODEM"
+    ]
+   },
+   {
+    "code": "SCG06",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
     ]
    },
    {
@@ -157813,6 +157996,13 @@
    },
    {
     "code": "SM-G935FD",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G935K",
     "frp": true,
     "modes": [
      "MODEM"
@@ -158472,6 +158662,11 @@
     "code": "SM-G530MU",
     "frp": false,
     "modes": []
+   },
+   {
+    "code": "SM-G530Y",
+    "frp": false,
+    "modes": []
    }
   ],
   "vivo-y66": [
@@ -159087,6 +159282,14 @@
     "modes": [
      "MODEM",
      "EDL"
+    ]
+   },
+   {
+    "code": "SC51AA",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
     ]
    },
    {
@@ -160677,6 +160880,13 @@
     "modes": [
      "MTK",
      "ODIN"
+    ]
+   },
+   {
+    "code": "SM-S215DL",
+    "frp": true,
+    "modes": [
+     "MTK"
     ]
    }
   ],
@@ -163176,6 +163386,14 @@
     ]
    },
    {
+    "code": "SM-F9560",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
     "code": "SM-F956B",
     "frp": true,
     "modes": [
@@ -163296,12 +163514,22 @@
     "modes": []
    },
    {
+    "code": "SM-N9007",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-N9008S",
     "frp": false,
     "modes": []
    },
    {
     "code": "SM-N9008V",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-N9009",
     "frp": false,
     "modes": []
    },
@@ -163495,6 +163723,16 @@
     "code": "SM-N910P",
     "frp": false,
     "modes": []
+   },
+   {
+    "code": "SM-N910T1",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-N910V",
+    "frp": false,
+    "modes": []
    }
   ],
   "galaxy-a3": [
@@ -163507,6 +163745,16 @@
    },
    {
     "code": "SM-A300F",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-A300G",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-A300XZ",
     "frp": false,
     "modes": []
    },
@@ -163875,6 +164123,65 @@
     "modes": []
    }
   ],
+  "galaxy-j7": [
+   {
+    "code": "SM-C710F",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-J700F",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J700K",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J700M",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J700P",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J700T",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-J700T1",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J7009",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-tab-a-10-1-2016": [
    {
     "code": "SM-P583",
@@ -163900,6 +164207,13 @@
    },
    {
     "code": "SM-P585N0",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-P585Y",
     "frp": true,
     "modes": [
      "MODEM"
@@ -164090,6 +164404,11 @@
    },
    {
     "code": "SM-T561M",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-T561Y",
     "frp": false,
     "modes": []
    },
@@ -164506,6 +164825,13 @@
     ]
    },
    {
+    "code": "SM-T387W",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-T387R4",
     "frp": false,
     "modes": []
@@ -164658,6 +164984,14 @@
     "frp": true,
     "modes": [
      "MODEM"
+    ]
+   },
+   {
+    "code": "SM-F916U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
     ]
    },
    {
@@ -164972,6 +165306,11 @@
     "modes": []
    },
    {
+    "code": "SM-N9150",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-N915F",
     "frp": false,
     "modes": []
@@ -165067,6 +165406,11 @@
     "modes": [
      "MODEM"
     ]
+   },
+   {
+    "code": "SCV34",
+    "frp": false,
+    "modes": []
    },
    {
     "code": "SM-N930U",
@@ -165185,6 +165529,13 @@
     ]
    },
    {
+    "code": "SM-T595X",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "SM-T597P",
     "frp": true,
     "modes": [
@@ -165290,6 +165641,34 @@
    },
    {
     "code": "SM-T737",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-j5": [
+   {
+    "code": "SM-J500FN",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J500M",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J500N0",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-J5008",
     "frp": false,
     "modes": []
    }
@@ -165561,6 +165940,16 @@
     "modes": []
    },
    {
+    "code": "SM-A500K",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-A500L",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-A500M",
     "frp": false,
     "modes": []
@@ -165632,6 +166021,11 @@
     ]
    },
    {
+    "code": "SM-G8508S",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-G850A",
     "frp": false,
     "modes": []
@@ -165658,6 +166052,11 @@
    },
    {
     "code": "SM-G850W",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-G850Y",
     "frp": false,
     "modes": []
    }
@@ -165900,6 +166299,11 @@
     ]
    },
    {
+    "code": "SM-T390",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-T397U",
     "frp": false,
     "modes": []
@@ -166045,6 +166449,15 @@
   ],
   "galaxy-tab-s3-9-7": [
    {
+    "code": "SM-T825",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "ODIN",
+     "EDL"
+    ]
+   },
+   {
     "code": "SM-T825C",
     "frp": true,
     "modes": [
@@ -166085,6 +166498,13 @@
    }
   ],
   "galaxy-j1-nxt": [
+   {
+    "code": "SC7727SE",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
    {
     "code": "SM-J105F",
     "frp": true,
@@ -166499,12 +166919,22 @@
     "modes": []
    },
    {
+    "code": "SM-G360FY",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-G360G",
     "frp": false,
     "modes": []
    },
    {
     "code": "SM-G360GY",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SM-G360HU",
     "frp": false,
     "modes": []
    },
@@ -166860,6 +167290,11 @@
     ]
    },
    {
+    "code": "SM-G800F",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "SM-G800H",
     "frp": false,
     "modes": []
@@ -166901,6 +167336,21 @@
     "modes": []
    }
   ],
+  "galaxy-c9-pro": [
+   {
+    "code": "SM-C9000",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-C9008",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-a08": [
    {
     "code": "SM-A085M",
@@ -166922,6 +167372,11 @@
     "modes": [
      "ADB"
     ]
+   },
+   {
+    "code": "SM-E500M",
+    "frp": false,
+    "modes": []
    },
    {
     "code": "SM-E500YZ",
@@ -171979,6 +172434,20 @@
     "frp": false,
     "modes": []
    }
+  ],
+  "galaxy-xcover-3": [
+   {
+    "code": "SM-G389F",
+    "frp": true,
+    "modes": [
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-G388F",
+    "frp": false,
+    "modes": []
+   }
   ]
  },
  "vdetail": {
@@ -173954,6 +174423,28 @@
      "bit": 9
     }
    },
+   "SM-A356W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM",
+      "EUB"
+     ],
+     "bits": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
    "SM-S356V": {
     "chimera": {
      "frp": true,
@@ -174333,6 +174824,18 @@
    }
   },
   "galaxy-note-10-plus": {
+   "SC-01M": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
    "SCV45": {
     "chimera": {
      "frp": true,
@@ -174406,6 +174909,14 @@
      "bits": [
       7,
       8
+     ]
+    }
+   },
+   "SM-N970XU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    },
@@ -177416,6 +177927,14 @@
       8
      ]
     }
+   },
+   "SM-G955XC": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "galaxy-a20s": {
@@ -177709,6 +178228,17 @@
      "frp": true,
      "modes": [
       "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
+   "SC-05L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
       "MODEM"
      ],
      "bits": [
@@ -181490,6 +182020,18 @@
      ]
     }
    },
+   "SCG21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EUB",
+      "MODEM"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
    "SM-A5460": {
     "chimera": {
      "frp": true,
@@ -182394,6 +182936,18 @@
      ]
     }
    },
+   "SM-N9508": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      7,
+      16
+     ]
+    }
+   },
    "SM-N950F": {
     "chimera": {
      "frp": true,
@@ -182480,6 +183034,14 @@
       6,
       7,
       8
+     ]
+    }
+   },
+   "SM-N950XU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    }
@@ -184271,6 +184833,23 @@
      ]
     }
    },
+   "SM-S9110": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
    "SM-S911B": {
     "chimera": {
      "frp": true,
@@ -186044,6 +186623,29 @@
      ]
     }
    },
+   "SM-G9880": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
    "SM-G988B": {
     "chimera": {
      "frp": true,
@@ -186721,6 +187323,23 @@
      ]
     }
    },
+   "SM-J530K": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM"
+     ],
+     "bits": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
    "SM-J530S": {
     "chimera": {
      "frp": true,
@@ -186893,6 +187512,18 @@
      "modes": [
       "EDL",
       "MODEM"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
+   "SCG06": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
      ],
      "bits": [
       1
@@ -189107,6 +189738,19 @@
      ]
     }
    },
+   "SM-G935K": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
    "SM-G935P": {
     "chimera": {
      "frp": true,
@@ -190463,6 +191107,42 @@
      ]
     }
    },
+   "SM-A520L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "SM-A520S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
    "SM-A520W": {
     "chimera": {
      "frp": true,
@@ -191196,6 +191876,12 @@
       1,
       2
      ]
+    }
+   },
+   "SM-G530Y": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "SM-G532F": {
@@ -192982,6 +193668,25 @@
      ]
     }
    },
+   "SM-G930T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN",
+      "EDL"
+     ],
+     "bits": [
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   },
    "SM-G930T1": {
     "chimera": {
      "frp": true,
@@ -193307,7 +194012,7 @@
      ]
     }
    },
-   "SC51Aa": {
+   "SC51AA": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -194558,6 +195263,14 @@
       4,
       5,
       6
+     ]
+    }
+   },
+   "SM-A705XC": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    },
@@ -198352,6 +199065,14 @@
    }
   },
   "galaxy-j2-core-2020": {
+   "SM-J260FU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "SM-J260MU": {
     "chimera": {
      "frp": true,
@@ -198840,6 +199561,18 @@
      ]
     }
    },
+   "SCG12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
    "SM-F7110": {
     "chimera": {
      "frp": true,
@@ -198986,6 +199719,33 @@
      "mode": "EDL",
      "patch": "2024-12-01",
      "bit": 10
+    }
+   },
+   "SM-F711W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ],
+     "bits": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ]
     }
    }
   },
@@ -200023,6 +200783,21 @@
       9
      ]
     }
+   },
+   "SM-S215DL": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
    }
   },
   "galaxy-z-flip-5-5g": {
@@ -200136,6 +200911,25 @@
     }
    },
    "SM-F731U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "SM-F731W": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -205155,6 +205949,18 @@
   },
   "galaxy-z-fold-4": {
    "SC-55C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
+   "SCG16": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -214959,6 +215765,19 @@
      ]
     }
    },
+   "SM-F9560": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2
+     ]
+    }
+   },
    "SM-F956B": {
     "chimera": {
      "frp": true,
@@ -215347,6 +216166,12 @@
      "modes": []
     }
    },
+   "SM-N9007": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-N9008S": {
     "chimera": {
      "frp": false,
@@ -215354,6 +216179,12 @@
     }
    },
    "SM-N9008V": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-N9009": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -215907,12 +216738,24 @@
      ]
     }
    },
+   "SM-N910T1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-N910T3": {
     "chimera": {
      "frp": true,
      "modes": [
       "ODIN"
      ]
+    }
+   },
+   "SM-N910V": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "SM-N910W8": {
@@ -215952,6 +216795,12 @@
    }
   },
   "galaxy-tab-3-7-0": {
+   "SM-T210L": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-T211": {
     "chimera": {
      "frp": false,
@@ -215999,6 +216848,18 @@
      "bits": [
       1
      ]
+    }
+   },
+   "SM-A300G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-A300XZ": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "SM-A300Y": {
@@ -216537,6 +217398,12 @@
      ]
     }
    },
+   "SM-J7009": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-J700F": {
     "chimera": {
      "frp": true,
@@ -216659,6 +217526,14 @@
      ]
     }
    },
+   "SM-T719C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ]
+    }
+   },
    "SM-T719Y": {
     "chimera": {
      "frp": true,
@@ -216711,6 +217586,18 @@
      ],
      "bits": [
       1
+     ]
+    }
+   },
+   "SM-P585Y": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2
      ]
     }
    },
@@ -217342,6 +218229,17 @@
      ]
     }
    },
+   "SM-J337V": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      3
+     ]
+    }
+   },
    "SM-J337VPP": {
     "chimera": {
      "frp": true,
@@ -217523,6 +218421,12 @@
      "modes": []
     }
    },
+   "SM-T561Y": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-T562": {
     "chimera": {
      "frp": false,
@@ -217621,6 +218525,14 @@
     }
    },
    "SM-J320V": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ]
+    }
+   },
+   "SM-J320VPP": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -219342,6 +220254,18 @@
       "EDL"
      ]
     }
+   },
+   "SM-T387W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ],
+     "bits": [
+      1,
+      3
+     ]
+    }
    }
   },
   "galaxy-m36-5g": {
@@ -219715,6 +220639,24 @@
      "frp": true,
      "modes": [
       "MODEM"
+     ]
+    }
+   },
+   "SM-F916U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     }
    },
@@ -220284,6 +221226,20 @@
    }
   },
   "galaxy-j5-2016": {
+   "SM-J510F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ],
+     "bits": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
    "SM-J510FN": {
     "chimera": {
      "frp": true,
@@ -220446,6 +221402,12 @@
     }
    },
    "SCL24": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-N9150": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -220745,9 +221707,36 @@
       "ODIN"
      ]
     }
+   },
+   "SM-T818T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SM-T819": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2
+     ]
+    }
    }
   },
   "galaxy-note-7": {
+   "SCV34": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-N930A": {
     "chimera": {
      "frp": true,
@@ -220976,6 +221965,17 @@
      ]
     }
    },
+   "SM-N920S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      2
+     ]
+    }
+   },
    "SM-N920T": {
     "chimera": {
      "frp": true,
@@ -221001,6 +222001,15 @@
      "bits": [
       2,
       3
+     ]
+    }
+   },
+   "SM-N928P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM"
      ]
     }
    }
@@ -221129,6 +222138,14 @@
      ],
      "bits": [
       4
+     ]
+    }
+   },
+   "SM-T595X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    },
@@ -221302,6 +222319,19 @@
    }
   },
   "galaxy-s5-neo": {
+   "SM-G903F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ],
+     "bits": [
+      1,
+      2
+     ]
+    }
+   },
    "SM-G903FD": {
     "chimera": {
      "frp": true,
@@ -221410,11 +222440,29 @@
      ]
     }
    },
+   "SM-P355Y": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ]
+    }
+   },
    "SM-T355": {
     "chimera": {
      "frp": true,
      "modes": [
       "MODEM"
+     ]
+    }
+   },
+   "SM-T355C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
      ]
     }
    },
@@ -221958,6 +223006,12 @@
    }
   },
   "galaxy-j5": {
+   "SM-J5008": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-J500FN": {
     "chimera": {
      "frp": true,
@@ -222881,6 +223935,17 @@
      ]
     }
    },
+   "SM-T378K": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1
+     ]
+    }
+   },
    "SM-T378L": {
     "chimera": {
      "frp": true,
@@ -223416,6 +224481,18 @@
      ]
     }
    },
+   "SM-A500K": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-A500L": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-A500M": {
     "chimera": {
      "frp": false,
@@ -223614,6 +224691,12 @@
    }
   },
   "galaxy-alpha": {
+   "SM-G8508S": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-G850A": {
     "chimera": {
      "frp": false,
@@ -223661,6 +224744,12 @@
     }
    },
    "SM-G850W": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-G850Y": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -225167,6 +226256,12 @@
    }
   },
   "galaxy-tab-active-2": {
+   "SM-T390": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-T395": {
     "chimera": {
      "frp": true,
@@ -225217,6 +226312,14 @@
    }
   },
   "galaxy-grand-prime-ve": {
+   "SC7730SE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ]
+    }
+   },
    "SM-G531F": {
     "chimera": {
      "frp": true,
@@ -225589,6 +226692,24 @@
      ]
     }
    },
+   "SM-P555C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM"
+     ]
+    }
+   },
+   "SM-P555L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ]
+    }
+   },
    "SM-P555M": {
     "chimera": {
      "frp": true,
@@ -225597,6 +226718,15 @@
      ],
      "bits": [
       1
+     ]
+    }
+   },
+   "SM-P555S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
      ]
     }
    },
@@ -226324,6 +227454,21 @@
    }
   },
   "galaxy-tab-s3-9-7": {
+   "SM-T825": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
    "SM-T825C": {
     "chimera": {
      "frp": true,
@@ -226381,6 +227526,14 @@
    }
   },
   "galaxy-j1-nxt": {
+   "SC7727SE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ]
+    }
+   },
    "SM-J105F": {
     "chimera": {
      "frp": true,
@@ -227040,6 +228193,12 @@
      "modes": []
     }
    },
+   "SM-G360FY": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-G360G": {
     "chimera": {
      "frp": false,
@@ -227047,6 +228206,12 @@
     }
    },
    "SM-G360GY": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-G360HU": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -228458,6 +229623,12 @@
      ]
     }
    },
+   "SM-G800F": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SM-G800H": {
     "chimera": {
      "frp": false,
@@ -228707,6 +229878,12 @@
       1
      ]
     }
+   },
+   "SM-C9008": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "galaxy-a9-2016-duos": {
@@ -228909,6 +230086,12 @@
      "modes": [
       "ADB"
      ]
+    }
+   },
+   "SM-E500M": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "SM-E500YZ": {
@@ -229320,6 +230503,14 @@
      ],
      "bits": [
       1
+     ]
+    }
+   },
+   "SM-G165N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
      ]
     }
    }
@@ -267574,6 +268765,107 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   }
+  },
+  "galaxy-c7": {
+   "SM-C7000": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      2,
+      3
+     ]
+    }
+   }
+  },
+  "galaxy-m40": {
+   "SM-M405F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "galaxy-tab-pro-10-1": {
+   "SM-T525": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "galaxy-tab-s4-10-5": {
+   "SM-T830X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SM-T835": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "SM-T837R4": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "galaxy-tab-s6-10-5": {
+   "SM-T860X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "galaxy-xcover-3": {
+   "SM-G388F": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SM-G389F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ],
+     "bits": [
+      1
      ]
     }
    }
