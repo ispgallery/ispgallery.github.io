@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "azumi",
-  "name": "Azumi",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"azumi","name":"Azumi","series":[{"id":"all-models","name":"All Models","models":[{"id":"v55","name":"V55"},{"id":"v51","name":"V51"},{"id":"v60","name":"V60"},{"id":"v4","name":"V4"},{"id":"k55ql","name":"K55QL"},{"id":"a5-plus","name":"A5 Plus"},{"id":"v5","name":"V5"},{"id":"v5-plus","name":"V5 Plus"},{"id":"a4-plus","name":"A4 Plus"},{"id":"v65","name":"V65"},{"id":"m5-plus","name":"M5 Plus"}]}]},"photos":{},"variants":{}}

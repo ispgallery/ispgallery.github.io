@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "alldocube",
-  "name": "Alldocube",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"alldocube","name":"Alldocube","series":[{"id":"all-models","name":"All Models","models":[{"id":"iplay-20-pro","name":"iPlay 20 Pro"},{"id":"kidzpad-pro","name":"KidzPad Pro"},{"id":"iplay-50","name":"iPlay 50"},{"id":"iplay-40h","name":"iPlay 40H"},{"id":"iplay-70-se","name":"iPlay 70 SE"},{"id":"iplay-20s","name":"iPlay 20S"},{"id":"iplay-8t","name":"iPlay 8T"},{"id":"t701-tv","name":"T701 TV"},{"id":"x-game","name":"X Game"}]}]},"photos":{},"variants":{}}
