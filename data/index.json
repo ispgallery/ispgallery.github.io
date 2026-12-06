@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 543,
+   "models": 547,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 365,
+   "models": 370,
    "hasTool": true,
    "hasIsp": false
   },
@@ -20,7 +20,7 @@
    "id": "honor",
    "name": "Honor",
    "series": 9,
-   "models": 194,
+   "models": 199,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36385,6 +36385,118 @@
    "sn": "Ascend Series",
    "m": "huawei-ascend-p2",
    "mn": "Huawei Ascend P2"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j3-2016-duos",
+   "mn": "Galaxy J3 2016 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j7-nxt-2017",
+   "mn": "Galaxy J7 Nxt 2017"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j7-max-2017",
+   "mn": "Galaxy J7 Max 2017"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-buddy-5",
+   "mn": "Galaxy Buddy 5"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "ascend-series",
+   "sn": "Ascend Series",
+   "m": "huawei-ascend-d2",
+   "mn": "Huawei Ascend D2"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-x1-7-0-3g",
+   "mn": "Huawei Mediapad X1 7.0 3G"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-x1-7-0-lte-a",
+   "mn": "Huawei Mediapad X1 7.0 LTE-A"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "x-series",
+   "sn": "X Series",
+   "m": "honor-x1-mediapad-x1-7-0-td-lte",
+   "mn": "Honor X1 / Mediapad X1 7.0 TD-LTE"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "x-series",
+   "sn": "X Series",
+   "m": "honor-x1-mediapad-x1-7-0-lte-a",
+   "mn": "Honor X1 / Mediapad X1 7.0 LTE-A"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-10-link-4g-lte",
+   "mn": "Huawei MediaPad 10 Link+ 4G LTE"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "pad-series",
+   "sn": "Pad Series",
+   "m": "honor-pad-5",
+   "mn": "Honor Pad 5"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-m5",
+   "mn": "Huawei Mediapad M5"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "play-series",
+   "sn": "Play Series",
+   "m": "honor-6-play-2017",
+   "mn": "Honor 6 Play (2017)"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-changwan-6",
+   "mn": "Honor Changwan 6"
   }
  ],
  "routes": {
@@ -36736,9 +36848,11 @@
      "tool": "Chimera",
      "bits": [
       3,
-      4
+      4,
+      6,
+      8
      ],
-     "bit": 4
+     "bit": 8
     }
    ]
   },
@@ -42238,9 +42352,10 @@
       10,
       11,
       12,
-      13
+      13,
+      14
      ],
-     "bit": 13
+     "bit": 14
     }
    ]
   },
@@ -84393,7 +84508,11 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
     }
    ],
    "routeOnly": true
@@ -85970,7 +86089,23 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "bit": 14
     }
    ]
   },
@@ -86205,10 +86340,13 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
+      1,
       2,
+      3,
       4,
       5,
       6,
+      8,
       9,
       10
      ],
@@ -86860,6 +86998,169 @@
    "alts": [
     {
      "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j3-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      0
+     ],
+     "bit": 0
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j7-nxt-2017": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "bit": 11
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j7-max-2017": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2
+     ],
+     "bit": 2
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-buddy-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN / Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-d2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-x1-7-0-3g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-x1-7-0-lte-a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-x1-mediapad-x1-7-0-td-lte": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-x1-mediapad-x1-7-0-lte-a": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-10-link-4g-lte": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-pad-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-m5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-6-play-2017": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-changwan-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
      "tool": "Chimera"
     }
    ],
@@ -88931,6 +89232,8 @@
    "ags5-w00"
   ],
   "huawei-mediapad-t5": [
+   "AGS2",
+   "AGS2-L03",
    "AGS2-L09"
   ],
   "huawei-nova-10": [
@@ -90218,6 +90521,7 @@
   "galaxy-a13-5g": [
    "SM-A136B",
    "SM-A136U",
+   "SM-A136U1",
    "SM-S136DL"
   ],
   "galaxy-a14-5g": [
@@ -90240,7 +90544,8 @@
   "galaxy-a52-5g": [
    "SM-A526B",
    "SM-A526U",
-   "SM-A526U1"
+   "SM-A526U1",
+   "SM-A526W"
   ],
   "galaxy-s23": [
    "SM-S911B",
@@ -90252,6 +90557,7 @@
    "SM-S921B",
    "SM-S921N",
    "SM-S921U",
+   "SM-S921U1",
    "SM-S921W"
   ],
   "galaxy-a32-5g": [
@@ -90472,7 +90778,8 @@
   ],
   "galaxy-a36": [
    "SM-A366B",
-   "SM-A366E"
+   "SM-A366E",
+   "SM-A366U"
   ],
   "galaxy-a40": [
    "SM-A405FM",
@@ -90679,6 +90986,7 @@
   ],
   "galaxy-note-10-plus": [
    "SM-N970F",
+   "SM-N970U1",
    "SM-N9750",
    "SM-N975F",
    "SM-N975U",
@@ -90798,7 +91106,8 @@
   "galaxy-s23-plus-5g": [
    "SM-S916B",
    "SM-S916N",
-   "SM-S916U"
+   "SM-S916U",
+   "SM-S916U1"
   ],
   "galaxy-s23-ultra-5g": [
    "SM-S9180",
@@ -90909,7 +91218,8 @@
   ],
   "galaxy-xcover-6-pro-5g": [
    "SM-G736B",
-   "SM-G736U"
+   "SM-G736U",
+   "SM-G736U1"
   ],
   "galaxy-xcover-7-5g": [
    "SM-G556B"
@@ -90930,7 +91240,8 @@
   "galaxy-z-flip-5-5g": [
    "SM-F731B",
    "SM-F731N",
-   "SM-F731U"
+   "SM-F731U",
+   "SM-F731U1"
   ],
   "galaxy-z-flip-6-5g": [
    "SM-F741B",
@@ -91687,7 +91998,10 @@
    "CAM-L22"
   ],
   "huawei-y3-2017": [
+   "CRO-L02",
    "CRO-L03",
+   "CRO-L22",
+   "CRO-L23",
    "CRO-U00"
   ],
   "huawei-gx8": [
@@ -92025,7 +92339,8 @@
   "huawei-y3-2018": [
    "CAG-L02",
    "CAG-L03",
-   "CAG-L22"
+   "CAG-L22",
+   "CAG-L23"
   ],
   "huawei-p-smart-z": [
    "STK-L21EEA",
@@ -92223,6 +92538,7 @@
    "MSM8916_64"
   ],
   "huawei-y5-2017": [
+   "MYA-L02",
    "MYA-L11"
   ],
   "honor-x10-lite": [
@@ -93270,7 +93586,8 @@
   ],
   "huawei-y3ii": [
    "LUA-L01",
-   "LUA-L02"
+   "LUA-L02",
+   "LUA-U23"
   ],
   "huawei-enjoy-6-dual-sim": [
    "NCE-AL00"
@@ -94371,7 +94688,11 @@
    "G610-U20"
   ],
   "huawei-y5-2017-maya": [
-   "MYA-L22"
+   "MYA-L03",
+   "MYA-L13",
+   "MYA-L22",
+   "MYA-L23",
+   "MYA-U29"
   ],
   "honor-magic-6-rsr": [
    "bal-an20"
@@ -94393,6 +94714,7 @@
    "SM-M105G"
   ],
   "galaxy-j2-core-2018": [
+   "SM-J260G",
    "SM-J260M"
   ],
   "galaxy-j6-2018": [
@@ -94714,6 +95036,7 @@
    "h399"
   ],
   "huawei-honor-7s": [
+   "DUA-L22",
    "dua-al00",
    "dua-lx3"
   ],
@@ -94959,7 +95282,8 @@
    "SM-T510"
   ],
   "galaxy-s6": [
-   "SM-G920F"
+   "SM-G920F",
+   "SM-G920T"
   ],
   "galaxy-m51": [
    "SM-M515F"
@@ -95218,7 +95542,8 @@
   "galaxy-z-fold-3-5g": [
    "SM-F926B",
    "SM-F926N",
-   "SM-F926U"
+   "SM-F926U",
+   "SM-F926U1"
   ],
   "galaxy-a3-2017": [
    "SM-A320F",
@@ -95720,7 +96045,8 @@
    "SM-T580"
   ],
   "galaxy-j7": [
-   "SM-J700M"
+   "SM-J700M",
+   "SM-J700T"
   ],
   "galaxy-note-5": [
    "SM-N920C"
@@ -95777,6 +96103,53 @@
   "huawei-ascend-p2": [
    "P2-6011",
    "P2-6070"
+  ],
+  "huawei-ascend-d2": [
+   "D2-0082",
+   "D2-6114"
+  ],
+  "huawei-mediapad-x1-7-0-3g": [
+   "7D-501u"
+  ],
+  "huawei-mediapad-x1-7-0-lte-a": [
+   "7D-501L"
+  ],
+  "honor-x1-mediapad-x1-7-0-td-lte": [
+   "7D-503L",
+   "7D-503LT"
+  ],
+  "honor-x1-mediapad-x1-7-0-lte-a": [
+   "7D-504L"
+  ],
+  "huawei-mediapad-10-link-4g-lte": [
+   "402HW"
+  ],
+  "honor-pad-5": [
+   "AGS2-AL00HN"
+  ],
+  "huawei-mediapad-m5": [
+   "AGS2-AL00"
+  ],
+  "honor-6-play-2017": [
+   "MYA-AL10"
+  ],
+  "honor-changwan-6": [
+   "MYA-TL10"
+  ],
+  "galaxy-j3-2016-duos": [
+   "SM-J320F"
+  ],
+  "galaxy-j7-nxt-2017": [
+   "SM-J701MT"
+  ],
+  "galaxy-j2-2018": [
+   "SM-J250F"
+  ],
+  "galaxy-tab-active-2": [
+   "SM-T395"
+  ],
+  "galaxy-j7-max-2017": [
+   "SM-G615F"
   ]
  },
  "vsplit": {
@@ -95833,6 +96206,13 @@
     "modes": [
      "MODEM",
      "EUB"
+    ]
+   },
+   {
+    "code": "SM-N970U1",
+    "frp": true,
+    "modes": [
+     "EDL"
     ]
    },
    {
@@ -97492,6 +97872,14 @@
      "MODEM",
      "EDL"
     ]
+   },
+   {
+    "code": "SM-S711U1",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
    }
   ],
   "galaxy-s10e": [
@@ -97773,6 +98161,14 @@
     "modes": [
      "MODEM",
      "EDL"
+    ]
+   },
+   {
+    "code": "SM-S921U1",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
     ]
    }
   ],
@@ -99128,6 +99524,14 @@
      "MODEM",
      "EDL"
     ]
+   },
+   {
+    "code": "SM-A716V",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
    }
   ],
   "huawei-nova-3i": [
@@ -100294,6 +100698,13 @@
     "frp": true,
     "modes": [
      "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-S906N",
+    "frp": true,
+    "modes": [
      "EDL"
     ]
    },
@@ -101979,6 +102390,37 @@
     }
    },
    "SM-A536V": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN",
+      "EUB"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      23
+     ]
+    },
     "tsm": {
      "mode": "Download Mode",
      "patch": "2025-05-05",
@@ -102805,6 +103247,24 @@
       7,
       8,
       9
+     ]
+    }
+   },
+   "SM-N970U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
      ]
     }
    },
@@ -104147,7 +104607,23 @@
      "bit": 11
     }
    },
-   "SM-A226L": {}
+   "SM-A226L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ]
+    }
+   }
   },
   "galaxy-m31": {
    "SM-M315F": {
@@ -105016,6 +105492,30 @@
     }
    },
    "SM-A326U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK",
+      "ODIN"
+     ],
+     "bits": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    },
     "tsm": {
      "mode": "BROM",
      "patch": "2024-08-01",
@@ -106959,11 +107459,38 @@
    }
   },
   "huawei-y3-2017": {
+   "CRO-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "CRO-L03": {
     "chimera": {
      "frp": true,
      "modes": [
       "MODEM"
+     ]
+    }
+   },
+   "CRO-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "CRO-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
      ]
     }
    },
@@ -111569,6 +112096,23 @@
     }
    },
    "SM-S711U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
     "tsm": {
      "mode": "EDL",
      "patch": "2026-06-05",
@@ -113041,6 +113585,15 @@
       "MTK"
      ]
     }
+   },
+   "CAG-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
    }
   },
   "huawei-y8p": {
@@ -113507,6 +114060,25 @@
      "mode": "Test Point",
      "patch": "2025-01-01",
      "bit": 12
+    }
+   },
+   "SM-A136U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11
+     ]
     }
    },
    "SM-S136DL": {
@@ -114667,6 +115239,21 @@
     }
    },
    "SM-A245N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MTK"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
     "tsm": {
      "mode": "MTK",
      "patch": "2026-02-05",
@@ -114901,6 +115488,18 @@
      "mode": "EDL",
      "patch": "2026-05-05",
      "bit": 6
+    }
+   },
+   "SM-S921U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      4
+     ]
     }
    },
    "SM-S921W": {
@@ -115854,6 +116453,15 @@
    }
   },
   "huawei-y5-2017": {
+   "MYA-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "MYA-L11": {
     "chimera": {
      "frp": true,
@@ -118002,6 +118610,35 @@
       "EDL"
      ],
      "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   },
+   "SM-A526W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      0,
       1,
       2,
       3,
@@ -120703,6 +121340,19 @@
      "mode": "MTP",
      "patch": "2026-01-01"
     }
+   },
+   "SM-A366U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    }
    }
   },
   "galaxy-a21s": {
@@ -121027,6 +121677,24 @@
     }
    },
    "SM-A716V": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
     "tsm": {
      "mode": "EDL",
      "bit": 9
@@ -122120,6 +122788,25 @@
      "modes": [
       "MODEM",
       "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "SM-F731U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
      ],
      "bits": [
       1,
@@ -124592,6 +125279,15 @@
     }
    },
    "LUA-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "LUA-U23": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -127368,6 +128064,23 @@
     }
    },
    "SM-S906N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
     "tsm": {
      "mode": "EDL",
      "patch": "2026-05-05",
@@ -128875,6 +129588,22 @@
    }
   },
   "huawei-mediapad-t5": {
+   "AGS2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "AGS2-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "AGS2-L09": {
     "chimera": {
      "frp": true,
@@ -130633,11 +131362,47 @@
    }
   },
   "huawei-y5-2017-maya": {
+   "MYA-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "MYA-L13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "MYA-L22": {
     "chimera": {
      "frp": true,
      "modes": [
       "MODEM"
+     ]
+    }
+   },
+   "MYA-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "MYA-U29": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
      ]
     }
    }
@@ -130926,6 +131691,17 @@
    }
   },
   "galaxy-j2-core-2018": {
+   "SM-J260G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      6
+     ]
+    }
+   },
    "SM-J260M": {
     "chimera": {
      "frp": true,
@@ -132537,6 +133313,15 @@
    }
   },
   "huawei-honor-7s": {
+   "DUA-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "dua-al00": {
     "chimera": {
      "frp": true,
@@ -133773,6 +134558,21 @@
       6
      ]
     }
+   },
+   "SM-G920T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "ODIN"
+     ],
+     "bits": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
    }
   },
   "galaxy-m51": {
@@ -135003,6 +135803,33 @@
      ],
      "bits": [
       0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ]
+    }
+   },
+   "SM-F926U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ],
+     "bits": [
       1,
       2,
       3,
@@ -136326,6 +137153,25 @@
      "mode": "EDL",
      "patch": "2026-02-01",
      "bit": 7
+    }
+   },
+   "SM-S916U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
     }
    }
   },
@@ -138923,10 +139769,53 @@
     }
    },
    "SM-G736U": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "EDL"
+     ],
+     "bits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+     ]
+    },
     "tsm": {
      "mode": "EDL",
      "patch": "2024-03-01",
      "bit": 7
+    }
+   },
+   "SM-G736U1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
     }
    }
   },
@@ -138950,6 +139839,20 @@
      "bits": [
       1,
       2
+     ]
+    }
+   },
+   "SM-J700T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN",
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3
      ]
     }
    }
@@ -139274,6 +140177,213 @@
      "frp": true,
      "modes": [
       "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-ascend-d2": {
+   "D2-0082": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "D2-6114": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-mediapad-x1-7-0-3g": {
+   "7D-501u": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-mediapad-x1-7-0-lte-a": {
+   "7D-501L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-x1-mediapad-x1-7-0-td-lte": {
+   "7D-503L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "7D-503LT": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-x1-mediapad-x1-7-0-lte-a": {
+   "7D-504L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-mediapad-10-link-4g-lte": {
+   "402HW": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-pad-5": {
+   "AGS2-AL00HN": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-mediapad-m5": {
+   "AGS2-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-6-play-2017": {
+   "MYA-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   }
+  },
+  "honor-changwan-6": {
+   "MYA-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   }
+  },
+  "galaxy-j3-2016-duos": {
+   "SM-J320F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "ODIN"
+     ],
+     "bits": [
+      0
+     ]
+    }
+   }
+  },
+  "galaxy-j7-nxt-2017": {
+   "SM-J701MT": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   }
+  },
+  "galaxy-j2-2018": {
+   "SM-J250F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "galaxy-tab-active-2": {
+   "SM-T395": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   }
+  },
+  "galaxy-j7-max-2017": {
+   "SM-G615F": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ],
+     "bits": [
+      1,
+      2
      ]
     }
    }
