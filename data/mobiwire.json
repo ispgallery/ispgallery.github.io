@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "mobiwire",
-  "name": "Mobiwire",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"mobiwire","name":"Mobiwire","series":[{"id":"all-models","name":"All Models","models":[{"id":"h5111l-common","name":"H5111L Common"},{"id":"kicka-5-plus-4g","name":"Kicka 5 Plus 4G"},{"id":"benin","name":"Benin"},{"id":"a01","name":"A01"},{"id":"v-pro-2-4g","name":"V Pro 2 4G"},{"id":"smart-p24","name":"Smart P24"},{"id":"smart-c11","name":"Smart C11"},{"id":"smart-n12","name":"Smart N12"},{"id":"smart-v25","name":"Smart V25"},{"id":"celtiis-smart-1","name":"Celtiis Smart 1"},{"id":"smart-e11","name":"Smart E11"},{"id":"awadjidje","name":"Awadjidje"},{"id":"h5111l","name":"H5111L"},{"id":"smart-green","name":"Smart Green"},{"id":"one","name":"One"},{"id":"smart-e25","name":"Smart E25"},{"id":"verda","name":"Verda"},{"id":"celtiis-smart-2","name":"Celtiis Smart 2"},{"id":"v-smart-2","name":"V Smart 2"},{"id":"altice-s35","name":"Altice S35"}]}]},"photos":{},"variants":{}}
