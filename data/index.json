@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 386,
+   "models": 387,
    "hasTool": true,
    "hasIsp": false
   },
@@ -228,7 +228,7 @@
    "id": "tcl",
    "name": "TCL",
    "series": 2,
-   "models": 115,
+   "models": 134,
    "hasTool": true,
    "hasIsp": false
   },
@@ -236,7 +236,7 @@
    "id": "ulefone",
    "name": "Ulefone",
    "series": 2,
-   "models": 34,
+   "models": 81,
    "hasTool": true,
    "hasIsp": false
   },
@@ -668,7 +668,7 @@
    "id": "wiko",
    "name": "Wiko",
    "series": 1,
-   "models": 77,
+   "models": 88,
    "hasTool": true,
    "hasIsp": false
   }
@@ -41793,6 +41793,630 @@
    "sn": "All Models",
    "m": "view-xl",
    "mn": "View XL"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-enjoy-tablet-2",
+   "mn": "Huawei Enjoy Tablet 2"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t700x",
+   "mn": "T700X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "idol-3",
+   "mn": "Idol 3"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-3l",
+   "mn": "Alcatel 3L"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5056e",
+   "mn": "5056E"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-3",
+   "mn": "Alcatel 3"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "a2x",
+   "mn": "A2X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "onetouch-pixi-3-8",
+   "mn": "OneTouch Pixi 3 8"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "pop-4s",
+   "mn": "Pop 4S"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "505",
+   "mn": "505"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "1x",
+   "mn": "1X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-lumos",
+   "mn": "Alcatel Lumos"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smartphone",
+   "mn": "Smartphone"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "xl2",
+   "mn": "XL2"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "idol-4",
+   "mn": "Idol 4"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-5x",
+   "mn": "Alcatel 5X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "9022x",
+   "mn": "9022X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "c7",
+   "mn": "C7"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "flip",
+   "mn": "Flip"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-10l-gen-3",
+   "mn": "Tab 10L Gen 3"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "pulp-fab-4g",
+   "mn": "Pulp Fab 4G"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t30",
+   "mn": "T30"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y50",
+   "mn": "Y50"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t21",
+   "mn": "T21"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-3-lite",
+   "mn": "View 3 Lite"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-2",
+   "mn": "View 2"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-max",
+   "mn": "View Max"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "freddy",
+   "mn": "Freddy"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tone-e20",
+   "mn": "Tone E20"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tommy-2-plus-4g",
+   "mn": "Tommy 2 Plus 4G"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tommy-2",
+   "mn": "Tommy 2"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-10",
+   "mn": "Note 10"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-14",
+   "mn": "Note 14"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x13",
+   "mn": "Armor X13"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-8-pro",
+   "mn": "Armor 8 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x5-q",
+   "mn": "Armor X5 Q"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x8",
+   "mn": "Armor X8"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-20-pro",
+   "mn": "Note 20 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-6",
+   "mn": "Note 6"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-8",
+   "mn": "Armor 8"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-9p",
+   "mn": "Note 9P"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-14-pro",
+   "mn": "Power Armor 14 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-13",
+   "mn": "Power Armor 13"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-19",
+   "mn": "Note 19"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-21",
+   "mn": "Armor 21"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x10-pro",
+   "mn": "Armor X10 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x7-pro",
+   "mn": "Armor X7 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-6p",
+   "mn": "Note 6P"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-16-pro",
+   "mn": "Power Armor 16 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-19-pro",
+   "mn": "Note 19 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-10p",
+   "mn": "Note 10P"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-7p",
+   "mn": "Note 7P"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-16s",
+   "mn": "Power Armor 16S"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-25-pro-plus",
+   "mn": "Armor 25 Pro Plus"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x9-pro",
+   "mn": "Armor X9 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x",
+   "mn": "Armor X"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x12",
+   "mn": "Armor X12"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-x11-pro",
+   "mn": "Power Armor X11 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x31",
+   "mn": "Armor X31"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x32",
+   "mn": "Armor X32"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-7e",
+   "mn": "Armor 7E"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-22",
+   "mn": "Armor 22"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rugking",
+   "mn": "RugKing"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-3",
+   "mn": "Armor 3"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-11-5g",
+   "mn": "Armor 11 5G"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-x6-pro",
+   "mn": "Armor X6 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-19t",
+   "mn": "Power Armor 19T"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-26-ultra",
+   "mn": "Armor 26 Ultra"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-12p",
+   "mn": "Note 12P"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-5",
+   "mn": "Power 5"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-17-pro",
+   "mn": "Armor 17 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-9",
+   "mn": "Armor 9"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-3w",
+   "mn": "Armor 3W"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "note-16-pro",
+   "mn": "Note 16 Pro"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-armor-14",
+   "mn": "Power Armor 14"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-2",
+   "mn": "Armor 2"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-6",
+   "mn": "Power 6"
+  },
+  {
+   "b": "ulefone",
+   "bn": "Ulefone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "armor-15",
+   "mn": "Armor 15"
   }
  ],
  "routes": {
@@ -42148,6 +42772,7 @@
      "bits": [
       3,
       4,
+      5,
       6,
       8
      ],
@@ -60219,13 +60844,13 @@
   },
   "alcatel-3": {
    "r": "tool",
-   "routeOnly": true,
    "alts": [
     {
-     "mode": "BROM",
-     "tool": "UnlockTool"
+     "mode": "EDL / MTK",
+     "tool": "Chimera"
     }
-   ]
+   ],
+   "routeOnly": true
   },
   "alcatel-3l-2021": {
    "r": "tool",
@@ -98399,7 +99024,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "MTK",
+     "mode": "EDL",
      "tool": "Chimera"
     }
    ],
@@ -99229,7 +99854,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "UNISOC",
+     "mode": "MTK",
      "tool": "Chimera"
     }
    ],
@@ -100389,6 +101014,756 @@
    "alts": [
     {
      "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-tablet-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t700x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "idol-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-3l": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5056e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "a2x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "onetouch-pixi-3-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "pop-4s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "505": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "1x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-lumos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smartphone": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "xl2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "idol-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-5x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "9022x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "flip": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-10l-gen-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "pulp-fab-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t30": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y50": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t21": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "view-3-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "view-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "freddy": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tone-e20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tommy-2-plus-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tommy-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-14": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x13": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-8-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x5-q": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-20-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-9p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-14-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-13": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-19": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-21": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x10-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x7-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-6p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-16-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-19-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-10p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-7p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-16s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-25-pro-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x9-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x12": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-x11-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x31": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x32": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-7e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-22": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rugking": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-11-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-x6-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-19t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-26-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-12p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-17-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-3w": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "note-16-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-armor-14": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "armor-15": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
      "tool": "Chimera"
     }
    ],
@@ -102651,9 +104026,9 @@
    "AGS2-W09"
   ],
   "huawei-nova-10": [
+   "NCO-AL00",
    "NCO-LX1",
-   "NCO-LX3",
-   "nco-al00"
+   "NCO-LX3"
   ],
   "huawei-nova-10-se": [
    "BNE-AL00",
@@ -107546,7 +108921,8 @@
    "ags3-w09hn"
   ],
   "huawei-mediapad-m6-8-4": [
-   "VRD-AL09"
+   "VRD-AL09",
+   "VRD-W09"
   ],
   "honor-note-8": [
    "EDI-AL10",
@@ -108826,8 +110202,8 @@
   ],
   "huawei-matepad-t-10s": [
    "AGS3-L09",
-   "AGS3K-W09",
-   "ags3-w09"
+   "AGS3-W09",
+   "AGS3K-W09"
   ],
   "honor-waterplay-8": [
    "HDL-AL09"
@@ -108895,7 +110271,7 @@
    "abr-al90"
   ],
   "honor-x7a-premium-edition": [
-   "rky-lx3"
+   "RKY-LX3"
   ],
   "huawei-honor-x6b": [
    "jdy-lx1",
@@ -113972,7 +115348,8 @@
    "t0080tt"
   ],
   "view-2": [
-   "B130DL"
+   "B130DL",
+   "w_c800"
   ],
   "lg-volt": [
    "X5"
@@ -114176,6 +115553,7 @@
   ],
   "tab-8-4g": [
    "9029W",
+   "9032X",
    "9132g"
   ],
   "10-5g-uw": [
@@ -114191,6 +115569,7 @@
    "5001a"
   ],
   "10l": [
+   "4187u",
    "t770b",
    "t770h"
   ],
@@ -114201,6 +115580,7 @@
   "10-se": [
    "T766H_EEA",
    "t766a",
+   "t766h",
    "t766j",
    "t766u"
   ],
@@ -114314,6 +115694,7 @@
    "BOLD K12"
   ],
   "c7": [
+   "A3A_PLUS",
    "C7",
    "c250eq"
   ],
@@ -114433,9 +115814,11 @@
    "w-p861"
   ],
   "power-u10": [
-   "W-V745-EEA"
+   "W-V745-EEA",
+   "w-v745"
   ],
   "sunny-5": [
+   "W-K380-TH",
    "W-K380-TVM",
    "w-k380"
   ],
@@ -114454,20 +115837,24 @@
    "w-v730"
   ],
   "power-u30": [
-   "W-V755-EEA"
+   "W-V755-EEA",
+   "w-v755"
   ],
   "y81": [
    "W-V680-EEA"
   ],
   "view-5": [
-   "W-V851-EEA"
+   "W-V851-EEA",
+   "w-v851"
   ],
   "y61": [
-   "W-K560-EEA"
+   "W-K560-EEA",
+   "w-k560"
   ],
   "y82": [
    "W-K630-EEA",
-   "w-k630"
+   "w-k630",
+   "w-k630-tru"
   ],
   "sunny-5-lite": [
    "w-k211"
@@ -114479,7 +115866,8 @@
    "W-K211-EEA"
   ],
   "view-5-plus": [
-   "W-V850-EEA"
+   "W-V850-EEA",
+   "w-v850"
   ],
   "10-5g": [
    "t790y"
@@ -114494,9 +115882,11 @@
    "5004s"
   ],
   "a30": [
-   "5102l"
+   "5102l",
+   "5102o"
   ],
   "l7": [
+   "5002H_TR",
    "5102B"
   ],
   "lx": [
@@ -114545,11 +115935,13 @@
    "T613P"
   ],
   "tbd": [
+   "4188C",
    "ALCATEL_5059R",
    "a501dl",
    "a507dl"
   ],
   "l9-plus": [
+   "5101A",
    "WRIGHT"
   ],
   "tab-kids": [
@@ -114562,6 +115954,7 @@
    "9050S"
   ],
   "l9": [
+   "5159A",
    "U5A_PLUS_4G"
   ],
   "201": [
@@ -114595,7 +115988,8 @@
    "W-U300"
   ],
   "y52": [
-   "W-K521-EEA"
+   "W-K521-EEA",
+   "w-k521"
   ],
   "y80": [
    "w-v720"
@@ -114612,7 +116006,8 @@
    "t60"
   ],
   "sunny-4": [
-   "W-K130-TMV"
+   "W-K130-TMV",
+   "w-k130"
   ],
   "tommy": [
    "TOMMY"
@@ -114622,13 +116017,15 @@
   ],
   "tommy-3": [
    "TOMMY3",
-   "W_K600"
+   "W_K600",
+   "w_c200sn"
   ],
   "view-3-pro": [
    "W-P611-EEA"
   ],
   "view-prime": [
-   "VIEW PRIME"
+   "VIEW PRIME",
+   "v12bn"
   ],
   "view-xl": [
    "VIEW XL"
@@ -114643,6 +116040,7 @@
    "4188L"
   ],
   "l10": [
+   "5124J",
    "FARADAY"
   ],
   "alcatel-1c": [
@@ -114658,10 +116056,257 @@
    "5133A"
   ],
   "20-5g": [
+   "T781",
    "t781k"
   ],
   "tcl-50-se": [
    "T611B"
+  ],
+  "tcl-20-pro-5g": [
+   "T810S"
+  ],
+  "t700x": [
+   "t700x"
+  ],
+  "idol-3": [
+   "IDOL3"
+  ],
+  "alcatel-3l": [
+   "5034D"
+  ],
+  "tcl-40-nxtpaper": [
+   "T612B"
+  ],
+  "tcl-30-v-5g": [
+   "T781SPP"
+  ],
+  "tcl-stylus": [
+   "T779W"
+  ],
+  "5056e": [
+   "POP455C"
+  ],
+  "alcatel-3": [
+   "5052A",
+   "5053A"
+  ],
+  "a2x": [
+   "a508dl"
+  ],
+  "onetouch-pixi-3-8": [
+   "PIXI384G"
+  ],
+  "pop-4s": [
+   "5095k"
+  ],
+  "note-10": [
+   "note 10",
+   "note_10"
+  ],
+  "note-14": [
+   "note 14"
+  ],
+  "armor-x13": [
+   "ARMOR X12 PRO",
+   "armor x13"
+  ],
+  "armor-8-pro": [
+   "ARMOR 8 PRO"
+  ],
+  "armor-x5-q": [
+   "ARMOR X5"
+  ],
+  "armor-x8": [
+   "ARMOR X8"
+  ],
+  "note-20-pro": [
+   "NOTE 20 PRO"
+  ],
+  "note-6": [
+   "NOTE 6"
+  ],
+  "armor-8": [
+   "ARMOR 8"
+  ],
+  "note-9p": [
+   "NOTE 9P"
+  ],
+  "power-armor-14-pro": [
+   "POWER ARMOR14 PRO"
+  ],
+  "power-armor-13": [
+   "POWER ARMOR 13"
+  ],
+  "note-19": [
+   "NOTE 19"
+  ],
+  "armor-21": [
+   "ARMOR 21"
+  ],
+  "armor-x10-pro": [
+   "ARMOR X10 PRO"
+  ],
+  "armor-x7-pro": [
+   "ARMOR X7 PRO"
+  ],
+  "note-6p": [
+   "NOTE 6P"
+  ],
+  "power-armor-16-pro": [
+   "POWER ARMOR 16 PRO"
+  ],
+  "note-19-pro": [
+   "NOTE 19 PRO",
+   "NOTE 21"
+  ],
+  "note-10p": [
+   "NOTE 10P"
+  ],
+  "note-7p": [
+   "note_7p"
+  ],
+  "power-armor-16s": [
+   "POWER ARMOR 16S"
+  ],
+  "armor-25-pro-plus": [
+   "ARMOR 25T PRO"
+  ],
+  "huawei-enjoy-tablet-2": [
+   "AGS3-AL00"
+  ],
+  "pulp-fab-4g": [
+   "PULP FAB 4G",
+   "l5261"
+  ],
+  "t30": [
+   "capt-an00"
+  ],
+  "y50": [
+   "W-K420-EEA"
+  ],
+  "t21": [
+   "dba-an00"
+  ],
+  "view-3-lite": [
+   "w-v800"
+  ],
+  "view-max": [
+   "w_p200"
+  ],
+  "freddy": [
+   "v3903bn"
+  ],
+  "tone-e20": [
+   "e20"
+  ],
+  "tommy-2-plus-4g": [
+   "v3941"
+  ],
+  "tommy-2": [
+   "tommy2",
+   "v3931ac"
+  ],
+  "505": [
+   "POP45"
+  ],
+  "1x": [
+   "5059t"
+  ],
+  "alcatel-lumos": [
+   "ALCATEL_5004C"
+  ],
+  "smartphone": [
+   "5086d"
+  ],
+  "xl2": [
+   "A503DL"
+  ],
+  "idol-4": [
+   "IDOL4"
+  ],
+  "alcatel-5x": [
+   "5060d"
+  ],
+  "9022x": [
+   "9022X"
+  ],
+  "flip": [
+   "4058E"
+  ],
+  "tab-10l-gen-3": [
+   "8493A"
+  ],
+  "armor-x9-pro": [
+   "armor x9 pro"
+  ],
+  "armor-x": [
+   "ARMOR_X"
+  ],
+  "armor-x12": [
+   "ARMOR X12"
+  ],
+  "power-armor-x11-pro": [
+   "POWER ARMOR X11 PRO"
+  ],
+  "armor-x31": [
+   "ARMOR X31"
+  ],
+  "armor-x32": [
+   "ARMOR X32"
+  ],
+  "armor-7e": [
+   "ARMOR 7E"
+  ],
+  "armor-22": [
+   "ARMOR 22"
+  ],
+  "rugking": [
+   "RUGKING"
+  ],
+  "armor-3": [
+   "ARMOR_3"
+  ],
+  "armor-11-5g": [
+   "ARMOR 11 5G"
+  ],
+  "armor-x6-pro": [
+   "ARMOR X6 PRO"
+  ],
+  "power-armor-19t": [
+   "POWER ARMOR 19T"
+  ],
+  "armor-26-ultra": [
+   "ARMOR 26 ULTRA"
+  ],
+  "note-12p": [
+   "NOTE 12P"
+  ],
+  "power-5": [
+   "POWER_5"
+  ],
+  "armor-17-pro": [
+   "ARMOR 17 PRO"
+  ],
+  "armor-9": [
+   "ARMOR 9"
+  ],
+  "armor-3w": [
+   "ARMOR_3W"
+  ],
+  "note-16-pro": [
+   "note 16 pro"
+  ],
+  "power-armor-14": [
+   "POWER ARMOR 14"
+  ],
+  "armor-2": [
+   "armor_2"
+  ],
+  "power-6": [
+   "POWER_6"
+  ],
+  "armor-15": [
+   "ARMOR 15"
   ]
  },
  "vsplit": {
@@ -122909,6 +124554,13 @@
     ]
    },
    {
+    "code": "AGS3-W09",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ags3-w09",
     "frp": true,
     "modes": [
@@ -129687,6 +131339,22 @@
     ]
    }
   ],
+  "view-2": [
+   {
+    "code": "B130DL",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "w_c800",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
   "cool-20": [
    {
     "code": "A20",
@@ -129738,6 +131406,29 @@
     "modes": []
    }
   ],
+  "10l": [
+   {
+    "code": "4187u",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "t770b",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "t770h",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
   "view-4": [
    {
     "code": "B135DL",
@@ -129759,6 +131450,29 @@
     "modes": []
    }
   ],
+  "c7": [
+   {
+    "code": "A3A_PLUS",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "C7",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "c250eq",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   }
+  ],
   "power-u20": [
    {
     "code": "W-V750BN-EEA",
@@ -129769,6 +131483,34 @@
    },
    {
     "code": "w-v750bn",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "tbd": [
+   {
+    "code": "ALCATEL_5059R",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "a501dl",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "a507dl",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "4188C",
     "frp": false,
     "modes": []
    }
@@ -129792,6 +131534,38 @@
     "code": "RAINBOW JAM 4G",
     "frp": false,
     "modes": []
+   }
+  ],
+  "alcatel-3": [
+   {
+    "code": "5052A",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "5053A",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "note-19-pro": [
+   {
+    "code": "NOTE 19 PRO",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "NOTE 21",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
    }
   ]
  },
@@ -155929,6 +157703,7 @@
      ],
      "bits": [
       3,
+      5,
       6,
       8
      ]
@@ -156693,6 +158468,12 @@
    }
   },
   "huawei-nova-10": {
+   "NCO-AL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "NCO-LX1": {
     "chimera": {
      "frp": false,
@@ -156700,12 +158481,6 @@
     }
    },
    "NCO-LX3": {
-    "chimera": {
-     "frp": false,
-     "modes": []
-    }
-   },
-   "nco-al00": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -160459,6 +162234,14 @@
   },
   "huawei-mediapad-m6-8-4": {
    "VRD-AL09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "VRD-W09": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -168143,18 +169926,18 @@
      ]
     }
    },
-   "AGS3K-W09": {
-    "chimera": {
-     "frp": false,
-     "modes": []
-    }
-   },
-   "ags3-w09": {
+   "AGS3-W09": {
     "chimera": {
      "frp": true,
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "AGS3K-W09": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -168484,7 +170267,7 @@
    }
   },
   "honor-x7a-premium-edition": {
-   "rky-lx3": {
+   "RKY-LX3": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -199693,6 +201476,14 @@
       "MTK"
      ]
     }
+   },
+   "w_c800": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "lg-volt": {
@@ -200502,6 +202293,14 @@
      ]
     }
    },
+   "9032X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "9132g": {
     "chimera": {
      "frp": true,
@@ -200552,6 +202351,14 @@
    }
   },
   "10l": {
+   "4187u": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "t770b": {
     "chimera": {
      "frp": true,
@@ -200597,6 +202404,14 @@
     }
    },
    "t766a": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "t766h": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -201016,6 +202831,14 @@
    }
   },
   "c7": {
+   "A3A_PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "C7": {
     "chimera": {
      "frp": true,
@@ -201452,9 +203275,25 @@
       "MTK"
      ]
     }
+   },
+   "w-v745": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "sunny-5": {
+   "W-K380-TH": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "W-K380-TVM": {
     "chimera": {
      "frp": true,
@@ -201534,6 +203373,14 @@
       "MTK"
      ]
     }
+   },
+   "w-v755": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "y81": {
@@ -201554,10 +203401,26 @@
       "MTK"
      ]
     }
+   },
+   "w-v851": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "y61": {
    "W-K560-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "w-k560": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -201576,6 +203439,14 @@
     }
    },
    "w-k630": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "w-k630-tru": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -201616,6 +203487,14 @@
   },
   "view-5-plus": {
    "W-V850-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "w-v850": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -201686,9 +203565,25 @@
       "MTK"
      ]
     }
+   },
+   "5102o": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "l7": {
+   "5002H_TR": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "5102B": {
     "chimera": {
      "frp": true,
@@ -201860,6 +203755,12 @@
    }
   },
   "tbd": {
+   "4188C": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "ALCATEL_5059R": {
     "chimera": {
      "frp": true,
@@ -201886,6 +203787,14 @@
    }
   },
   "l9-plus": {
+   "5101A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "WRIGHT": {
     "chimera": {
      "frp": true,
@@ -201926,6 +203835,14 @@
    }
   },
   "l9": {
+   "5159A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "U5A_PLUS_4G": {
     "chimera": {
      "frp": true,
@@ -202057,6 +203974,14 @@
       "UNISOC"
      ]
     }
+   },
+   "w-k521": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "y80": {
@@ -202121,6 +204046,14 @@
       "UNISOC"
      ]
     }
+   },
+   "w-k130": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "tommy": {
@@ -202159,6 +204092,14 @@
       "MTK"
      ]
     }
+   },
+   "w_c200sn": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "view-3-pro": {
@@ -202173,6 +204114,14 @@
   },
   "view-prime": {
    "VIEW PRIME": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "v12bn": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -202222,6 +204171,14 @@
    }
   },
   "l10": {
+   "5124J": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "FARADAY": {
     "chimera": {
      "frp": true,
@@ -202270,6 +204227,14 @@
    }
   },
   "20-5g": {
+   "T781": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "t781k": {
     "chimera": {
      "frp": true,
@@ -202284,6 +204249,846 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   }
+  },
+  "tcl-20-pro-5g": {
+   "T810S": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "t700x": {
+   "t700x": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "idol-3": {
+   "IDOL3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "alcatel-3l": {
+   "5034D": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tcl-40-nxtpaper": {
+   "T612B": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "tcl-30-v-5g": {
+   "T781SPP": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "tcl-stylus": {
+   "T779W": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "5056e": {
+   "POP455C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "alcatel-3": {
+   "5052A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "5053A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "a2x": {
+   "a508dl": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "onetouch-pixi-3-8": {
+   "PIXI384G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "pop-4s": {
+   "5095k": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-10": {
+   "note 10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "note_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "note-14": {
+   "note 14": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x13": {
+   "ARMOR X12 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "armor x13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-8-pro": {
+   "ARMOR 8 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x5-q": {
+   "ARMOR X5": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x8": {
+   "ARMOR X8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-20-pro": {
+   "NOTE 20 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "note-6": {
+   "NOTE 6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "armor-8": {
+   "ARMOR 8": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-9p": {
+   "NOTE 9P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-armor-14-pro": {
+   "POWER ARMOR14 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-armor-13": {
+   "POWER ARMOR 13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-19": {
+   "NOTE 19": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "armor-21": {
+   "ARMOR 21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x10-pro": {
+   "ARMOR X10 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x7-pro": {
+   "ARMOR X7 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-6p": {
+   "NOTE 6P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "power-armor-16-pro": {
+   "POWER ARMOR 16 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-19-pro": {
+   "NOTE 19 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "NOTE 21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "note-10p": {
+   "NOTE 10P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "note-7p": {
+   "note_7p": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-armor-16s": {
+   "POWER ARMOR 16S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "armor-25-pro-plus": {
+   "ARMOR 25T PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "huawei-enjoy-tablet-2": {
+   "AGS3-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "pulp-fab-4g": {
+   "PULP FAB 4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "l5261": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "t30": {
+   "capt-an00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y50": {
+   "W-K420-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "t21": {
+   "dba-an00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "view-3-lite": {
+   "w-v800": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "view-max": {
+   "w_p200": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "freddy": {
+   "v3903bn": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "tone-e20": {
+   "e20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tommy-2-plus-4g": {
+   "v3941": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tommy-2": {
+   "tommy2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "v3931ac": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "505": {
+   "POP45": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "1x": {
+   "5059t": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "alcatel-lumos": {
+   "ALCATEL_5004C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "smartphone": {
+   "5086d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "xl2": {
+   "A503DL": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "idol-4": {
+   "IDOL4": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "alcatel-5x": {
+   "5060d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "9022x": {
+   "9022X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "flip": {
+   "4058E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab-10l-gen-3": {
+   "8493A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x9-pro": {
+   "armor x9 pro": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x": {
+   "ARMOR_X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x12": {
+   "ARMOR X12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-armor-x11-pro": {
+   "POWER ARMOR X11 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x31": {
+   "ARMOR X31": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x32": {
+   "ARMOR X32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-7e": {
+   "ARMOR 7E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-22": {
+   "ARMOR 22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "rugking": {
+   "RUGKING": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "armor-3": {
+   "ARMOR_3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-11-5g": {
+   "ARMOR 11 5G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-x6-pro": {
+   "ARMOR X6 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-armor-19t": {
+   "POWER ARMOR 19T": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-26-ultra": {
+   "ARMOR 26 ULTRA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-12p": {
+   "NOTE 12P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "power-5": {
+   "POWER_5": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-17-pro": {
+   "ARMOR 17 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-9": {
+   "ARMOR 9": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-3w": {
+   "ARMOR_3W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "note-16-pro": {
+   "note 16 pro": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "power-armor-14": {
+   "POWER ARMOR 14": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-2": {
+   "armor_2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-6": {
+   "POWER_6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "armor-15": {
+   "ARMOR 15": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
     }
    }
   },
