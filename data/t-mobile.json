@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "t-mobile",
-  "name": "T-Mobile",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"t-mobile","name":"T-Mobile","series":[{"id":"all-models","name":"All Models","models":[{"id":"revvl-6","name":"REVVL 6"},{"id":"revvl-v","name":"REVVL V"},{"id":"revvl-6-pro","name":"REVVL 6 Pro"},{"id":"s5-pro","name":"S5 Pro"},{"id":"revvl-4","name":"REVVL 4"},{"id":"revvl-6x-5g","name":"REVVL 6X 5G"},{"id":"revvl-5g","name":"REVVL 5G"}]}]},"photos":{},"variants":{}}

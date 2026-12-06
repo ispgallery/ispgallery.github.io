@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "tch",
-  "name": "Tch",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"tch","name":"Tch","series":[{"id":"all-models","name":"All Models","models":[{"id":"one","name":"One"},{"id":"one-pro","name":"One Pro"}]}]},"photos":{},"variants":{}}
