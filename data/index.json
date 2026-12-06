@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 467,
+   "models": 478,
    "hasTool": true,
    "hasIsp": false
   },
@@ -35545,6 +35545,94 @@
    "sn": "Tablet Series",
    "m": "huawei-mediapad-m1-8-0-lte",
    "mn": "Huawei Mediapad M1 8.0 LTE"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "galaxy-note-edge",
+   "mn": "Galaxy Note Edge"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s5",
+   "mn": "Galaxy S5"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-grand-prime-duos",
+   "mn": "Galaxy Grand Prime Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-core-prime-ve",
+   "mn": "Galaxy Core Prime VE"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-grand-prime-tv",
+   "mn": "Galaxy Grand Prime+ TV"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s8-ultra-wifi",
+   "mn": "Galaxy Tab S8 Ultra WiFi"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-grand-prime-ve",
+   "mn": "Galaxy Grand Prime VE"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s7-edge-duos",
+   "mn": "Galaxy S7 Edge Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s9-fe-plus-wifi",
+   "mn": "Galaxy Tab S9 FE Plus WiFi"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s3-9-7-demo-unit",
+   "mn": "Galaxy Tab S3 9.7 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s10-fe-wifi",
+   "mn": "Galaxy Tab S10 FE+ WiFi"
   }
  ],
  "routes": {
@@ -36747,9 +36835,16 @@
      "mode": "Modem / ODIN",
      "tool": "Chimera",
      "bits": [
-      4
+      1,
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13
      ],
-     "bit": 4
+     "bit": 13
     }
    ]
   },
@@ -39640,9 +39735,10 @@
       2,
       3,
       4,
-      5
+      5,
+      9
      ],
-     "bit": 5
+     "bit": 9
     }
    ]
   },
@@ -41150,7 +41246,13 @@
     },
     {
      "mode": "Modem / EDL",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      2,
+      4,
+      7
+     ],
+     "bit": 7
     }
    ]
   },
@@ -47690,9 +47792,10 @@
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "bit": 12
+     "bit": 13
     },
     {
      "mode": "Download Mode",
@@ -51896,6 +51999,16 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem / EDL",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3
+     ],
+     "bit": 3
     }
    ]
   },
@@ -68550,6 +68663,20 @@
      "bits": [
       7
      ]
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "bit": 8
     }
    ]
   },
@@ -68579,6 +68706,18 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "bit": 5
     }
    ]
   },
@@ -82079,6 +82218,7 @@
      "mode": "UNISOC",
      "tool": "Chimera",
      "bits": [
+      0,
       1,
       2,
       3,
@@ -82811,6 +82951,7 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
+      1,
       2,
       3,
       4,
@@ -83006,7 +83147,11 @@
    "alts": [
     {
      "mode": "Modem / ODIN",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      2
+     ],
+     "bit": 2
     }
    ],
    "routeOnly": true
@@ -83087,9 +83232,14 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
-      4
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
      ],
-     "bit": 4
+     "bit": 8
     }
    ],
    "routeOnly": true
@@ -84228,6 +84378,167 @@
      "tool": "Chimera"
     }
    ]
+  },
+  "galaxy-note-edge": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-s5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera",
+     "bits": [
+      4
+     ],
+     "bit": 4
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-grand-prime-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-core-prime-ve": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-grand-prime-tv": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s8-ultra-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / EDL",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "bit": 9
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-grand-prime-ve": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-s7-edge-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "bit": 5
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s9-fe-plus-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EUB / Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "bit": 10
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s3-9-7-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN / Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s10-fe-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN / Modem",
+     "tool": "Chimera",
+     "bits": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      11
+     ],
+     "bit": 11
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
