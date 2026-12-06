@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 493,
+   "models": 499,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 355,
+   "models": 356,
    "hasTool": true,
    "hasIsp": false
   },
@@ -35873,6 +35873,62 @@
    "sn": "Tablet Series",
    "m": "huawei-mediapad-c5",
    "mn": "Huawei Mediapad C5"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a5-2016-duos",
+   "mn": "Galaxy A5 2016 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j1-nxt-duos",
+   "mn": "Galaxy J1 Nxt Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "z-series",
+   "sn": "Z Series",
+   "m": "galaxy-z-fold-8",
+   "mn": "Galaxy Z Fold 8"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s2-8-0-wifi",
+   "mn": "Galaxy Tab S2 8.0 WiFi"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-on7-duos",
+   "mn": "Galaxy On7 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "galaxy-note-8-demo-unit",
+   "mn": "Galaxy Note 8 Demo Unit"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "tablet-series",
+   "sn": "Tablet Series",
+   "m": "huawei-mediapad-5t-wifi",
+   "mn": "Huawei Mediapad 5T WiFi"
   }
  ],
  "routes": {
@@ -41568,8 +41624,12 @@
      "mode": "Modem / EDL",
      "tool": "Chimera",
      "bits": [
+      1,
       2,
+      3,
       4,
+      5,
+      6,
       7
      ],
      "bit": 7
@@ -41848,6 +41908,10 @@
     {
      "mode": "Fastboot",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -48017,6 +48081,10 @@
     {
      "mode": "Test Point",
      "tool": "Sigma Plus"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -48026,6 +48094,10 @@
     {
      "mode": "Safe Mode",
      "tool": "Sigma"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -69749,6 +69821,19 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL / Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "bit": 6
     }
    ]
   },
@@ -79349,6 +79434,15 @@
      "bits": [
       2
      ]
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2
+     ],
+     "bit": 2
     }
    ],
    "routeOnly": true
@@ -85356,6 +85450,93 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-a5-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j1-nxt-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      0
+     ],
+     "bit": 0
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-z-fold-8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2
+     ],
+     "bit": 2
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s2-8-0-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-on7-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-note-8-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-mediapad-5t-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -85576,7 +85757,9 @@
    "ELN-W09"
   ],
   "honor-play": [
-   "COR-AL00"
+   "COR-AL00",
+   "COR-AL10",
+   "COR-L29"
   ],
   "honor-play-4t-pro": [
    "AQM-AL10",
@@ -85623,6 +85806,7 @@
   ],
   "honor-view-10": [
    "BKL-AL20",
+   "BKL-L04",
    "BKL-L09"
   ],
   "honor-x10": [
@@ -87461,6 +87645,7 @@
    "PAR-AL00",
    "PAR-LX1",
    "PAR-LX1M",
+   "PAR-LX1RU",
    "PAR-LX9",
    "PAR-TL00",
    "PAR-TL20"
@@ -87642,7 +87827,9 @@
    "CLT-AL01",
    "CLT-L04",
    "CLT-L09",
+   "CLT-L0J",
    "CLT-L29",
+   "CLT-TL01",
    "HW-01K"
   ],
   "huawei-p30-lite": [
@@ -87877,7 +88064,8 @@
    "FLA-L22",
    "FLA-LX1",
    "FLA-LX2",
-   "FLA-LX3"
+   "FLA-LX3",
+   "FLA-TL10"
   ],
   "huawei-y9-prime": [
    "SKT-LX3",
@@ -90761,7 +90949,9 @@
    "ART-L29N"
   ],
   "huawei-mediapad-m5-lite": [
+   "BAH2-AL10",
    "BAH2-L09",
+   "BAH2-W09",
    "BAH2-W19",
    "JDN2-AL00",
    "JDN2-L09",
@@ -93222,6 +93412,7 @@
   ],
   "huawei-mediapad-c5": [
    "BZT-AL00",
+   "BZT-W09",
    "bzt4-al10"
   ],
   "huawei-honor-v40-5g": [
@@ -93931,7 +94122,8 @@
    "CMR-W19"
   ],
   "huawei-mate-rs-porsche-design": [
-   "NEO-AL00"
+   "NEO-AL00",
+   "NEO-L29"
   ],
   "galaxy-quantum-2": [
    "SM-A826S"
@@ -93968,6 +94160,7 @@
    "KNT-C00"
   ],
   "honor-4x": [
+   "CHE2-TL00H",
    "Che2-TL00M"
   ],
   "honor-magic": [
@@ -93984,6 +94177,12 @@
   ],
   "galaxy-a21-2020": [
    "SCV49"
+  ],
+  "huawei-mediapad-5t-wifi": [
+   "AGS2-W19"
+  ],
+  "huawei-dtab": [
+   "D-02K"
   ]
  },
  "vsplit": {
@@ -98494,6 +98693,48 @@
     ]
    },
    {
+    "code": "PAR-LX1",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "PAR-LX1M",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "PAR-LX1RU",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "PAR-LX9",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "PAR-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "PAR-TL20",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "PAR",
     "frp": false,
     "modes": []
@@ -99206,6 +99447,13 @@
   "huawei-mediapad-c5": [
    {
     "code": "BZT-AL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "BZT-W09",
     "frp": true,
     "modes": [
      "MODEM"
@@ -107754,6 +108002,14 @@
       "MODEM"
      ]
     }
+   },
+   "FLA-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "huawei-mediapad-m2": {
@@ -109677,7 +109933,23 @@
      ]
     }
    },
+   "CLT-L0J": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CLT-L29": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CLT-TL01": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -115412,7 +115684,23 @@
    }
   },
   "huawei-mediapad-m5-lite": {
+   "BAH2-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "BAH2-L09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "BAH2-W09": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -124982,11 +125270,54 @@
      ]
     }
    },
-   "PAR-LX1": {},
-   "PAR-LX1M": {},
-   "PAR-LX9": {},
-   "PAR-TL00": {},
-   "PAR-TL20": {}
+   "PAR-LX1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "PAR-LX1M": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "PAR-LX1RU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "PAR-LX9": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "PAR-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "PAR-TL20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
   },
   "huawei-ascend-g7": {
    "G7-L01": {
@@ -129752,6 +130083,14 @@
      ]
     }
    },
+   "BZT-W09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "bzt4-al10": {
     "chimera": {
      "frp": false,
@@ -133963,6 +134302,14 @@
   },
   "honor-view-10": {
    "BKL-AL20": {},
+   "BKL-L04": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "BKL-L09": {
     "chimera": {
      "frp": true,
@@ -134028,6 +134375,14 @@
   },
   "huawei-mate-rs-porsche-design": {
    "NEO-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "NEO-L29": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -134345,6 +134700,14 @@
    }
   },
   "honor-4x": {
+   "CHE2-TL00H": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "Che2-TL00M": {
     "chimera": {
      "frp": true,
@@ -134502,8 +134865,22 @@
    }
   },
   "huawei-nova-4": {
-   "VCE-AL00": {},
-   "VCE-L22": {},
+   "VCE-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "VCE-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "VCE-TL00": {
     "chimera": {
      "frp": true,
@@ -134564,6 +134941,81 @@
      ],
      "bits": [
       1
+     ]
+    }
+   }
+  },
+  "honor-10": {
+   "COL-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "COL-L29": {},
+   "COL-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-mediapad-5t-wifi": {
+   "AGS2-W19": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-dtab": {
+   "D-02K": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-play": {
+   "COR-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "COR-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "COR-L29": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-note-10": {
+   "RVL-AL09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    }
@@ -134963,11 +135415,6 @@
   "honor-x9b": {
    "ALI-NX1": {}
   },
-  "honor-10": {
-   "COL-AL10": {},
-   "COL-L29": {},
-   "COL-TL10": {}
-  },
   "honor-100-pro": {
    "MAA-AN10": {}
   },
@@ -135031,18 +135478,12 @@
    "LGE-N49B": {},
    "LGE-NX9": {}
   },
-  "honor-note-10": {
-   "RVL-AL09": {}
-  },
   "honor-pad-8": {
    "HEY-W09": {}
   },
   "honor-pad-x9": {
    "ELN-L09": {},
    "ELN-W09": {}
-  },
-  "honor-play": {
-   "COR-AL00": {}
   },
   "honor-play-50": {
    "JDY-AN00": {}
