@@ -156,7 +156,7 @@
    "id": "hisense",
    "name": "Hisense",
    "series": 2,
-   "models": 157,
+   "models": 159,
    "hasTool": true,
    "hasIsp": false
   },
@@ -284,7 +284,7 @@
    "id": "lava",
    "name": "Lava",
    "series": 1,
-   "models": 5,
+   "models": 30,
    "hasTool": true,
    "hasIsp": false
   },
@@ -572,7 +572,7 @@
    "id": "sharp",
    "name": "Sharp",
    "series": 1,
-   "models": 4,
+   "models": 7,
    "hasTool": true,
    "hasIsp": false
   },
@@ -50857,6 +50857,246 @@
    "sn": "All Models",
    "m": "phone-2a-plus",
    "mn": "Phone 2a Plus"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinity-h60-5g",
+   "mn": "Infinity H60 5G"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "h60-smart",
+   "mn": "H60 Smart"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z33",
+   "mn": "Z33"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-star",
+   "mn": "Yuva Star"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-2-pro",
+   "mn": "Yuva 2 Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-smart-2",
+   "mn": "Yuva Smart 2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-star-3",
+   "mn": "Yuva Star 3"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "blaze-2",
+   "mn": "Blaze 2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "blaze-nxt",
+   "mn": "Blaze NXT"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "iris-61",
+   "mn": "Iris 61"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v7",
+   "mn": "V7"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "iris-46",
+   "mn": "Iris 46"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z3",
+   "mn": "Z3"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-sar-2",
+   "mn": "Yuva Sar 2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "x4-plus",
+   "mn": "X4 Plus"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t81n",
+   "mn": "T81N"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z3-up",
+   "mn": "Z3 Up"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-2",
+   "mn": "Yuva 2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "blaze-pro",
+   "mn": "Blaze Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "shark-4g",
+   "mn": "Shark 4G"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "shark-2-4g",
+   "mn": "Shark 2 4G"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-4",
+   "mn": "Yuva 4"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z52",
+   "mn": "Z52"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "storm",
+   "mn": "Storm"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-pro",
+   "mn": "Yuva Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "blaze-2-pro",
+   "mn": "Blaze 2 Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "yuva-smart-4",
+   "mn": "Yuva Smart 4"
+  },
+  {
+   "b": "sharp",
+   "bn": "Sharp",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rouvo-v",
+   "mn": "Rouvo V"
+  },
+  {
+   "b": "sharp",
+   "bn": "Sharp",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "aquos-wish4",
+   "mn": "Aquos Wish4"
+  },
+  {
+   "b": "sharp",
+   "bn": "Sharp",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "aquos-c10",
+   "mn": "Aquos C10"
   }
  ],
  "routes": {
@@ -120055,6 +120295,306 @@
     }
    ],
    "routeOnly": true
+  },
+  "infinity-h60-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "h60-smart": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z33": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-star": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-2-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-smart-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-star-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "blaze-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "blaze-nxt": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "iris-61": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "v7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "iris-46": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-sar-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "x4-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t81n": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z3-up": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "blaze-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "shark-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "shark-2-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z52": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "storm": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "blaze-2-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "yuva-smart-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rouvo-v": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "aquos-wish4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "aquos-c10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -136990,7 +137530,8 @@
    "U607"
   ],
   "u71-pro": [
-   "U71 PRO"
+   "U71 PRO",
+   "hlte120e"
   ],
   "h40-lite": [
    "HLTE230E",
@@ -137205,7 +137746,8 @@
   "u50": [
    "HLTE233E_10",
    "U50",
-   "hisense u50"
+   "hisense u50",
+   "hlte222e_01"
   ],
   "u963": [
    "SC9832E",
@@ -137215,7 +137757,8 @@
   "e50": [
    "E50",
    "HLTE232E_20",
-   "hisense e50"
+   "hisense e50",
+   "hisense e50 128g"
   ],
   "e32-pro": [
    "E32 PRO",
@@ -137453,7 +137996,8 @@
   ],
   "e60": [
    "E60",
-   "hlte236e"
+   "hlte236e",
+   "hlte236e_10"
   ],
   "y63": [
    "Y63"
@@ -137472,7 +138016,8 @@
   "infinity-h50": [
    "HLTE322E",
    "hlte322e_01",
-   "hlte322e_02"
+   "hlte322e_02",
+   "hlte322e_10"
   ],
   "u967": [
    "U967"
@@ -137722,7 +138267,8 @@
    "hlte323e"
   ],
   "infinity-h40-lite": [
-   "INFINITY H40 LITE"
+   "INFINITY H40 LITE",
+   "hisense infinity h40 lite"
   ],
   "hlte230e": [
    "SC9863A"
@@ -137753,7 +138299,8 @@
    "H50"
   ],
   "v40i": [
-   "V40I"
+   "V40I",
+   "hlte237e"
   ],
   "v5": [
    "HLTE221E",
@@ -137884,7 +138431,8 @@
    "HLTE115E"
   ],
   "infinity-e30": [
-   "INFINITY E30"
+   "INFINITY E30",
+   "hisense infinity e30"
   ],
   "k8": [
    "K8"
@@ -138096,6 +138644,99 @@
   ],
   "f27": [
    "hisense f27"
+  ],
+  "rouvo-v": [
+   "STTM21VAPP"
+  ],
+  "aquos-wish4": [
+   "SH-52E"
+  ],
+  "aquos-c10": [
+   "SH-Z01"
+  ],
+  "z33": [
+   "lex402"
+  ],
+  "yuva-star": [
+   "lzg409"
+  ],
+  "yuva-2-pro": [
+   "lzx408"
+  ],
+  "yuva-smart-2": [
+   "lzg411"
+  ],
+  "yuva-star-3": [
+   "lzg412"
+  ],
+  "blaze-2": [
+   "lzx409"
+  ],
+  "blaze-nxt": [
+   "lzx407"
+  ],
+  "iris-61": [
+   "ln9910"
+  ],
+  "v7": [
+   "le9920_p"
+  ],
+  "iris-46": [
+   "lh9950"
+  ],
+  "z3": [
+   "lzg403"
+  ],
+  "yuva-sar-2": [
+   "lzg410"
+  ],
+  "x4-plus": [
+   "Z4 PLUS"
+  ],
+  "t81n": [
+   "T81N"
+  ],
+  "z3-up": [
+   "Z3 UP"
+  ],
+  "yuva-2": [
+   "lzx411"
+  ],
+  "blaze-pro": [
+   "LZX404"
+  ],
+  "shark-4g": [
+   "lzx419"
+  ],
+  "shark-2-4g": [
+   "lzx421"
+  ],
+  "yuva-4": [
+   "lzx417"
+  ],
+  "z52": [
+   "lh9920"
+  ],
+  "storm": [
+   "lzg404"
+  ],
+  "yuva-pro": [
+   "lix402"
+  ],
+  "blaze-2-pro": [
+   "LZX406"
+  ],
+  "yuva-smart-4": [
+   "lzg414"
+  ],
+  "hisense-u962": [
+   "hisense u962 2019"
+  ],
+  "infinity-h60-5g": [
+   "hnr510e"
+  ],
+  "h60-smart": [
+   "hisense h60 smart"
   ]
  },
  "vsplit": {
@@ -154652,6 +155293,34 @@
    },
    {
     "code": "tb-8504x",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "e50": [
+   {
+    "code": "E50",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "HLTE232E_20",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "hisense e50",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "hisense e50 128g",
     "frp": false,
     "modes": []
    }
@@ -237743,6 +238412,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hlte120e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "h40-lite": {
@@ -238667,6 +239344,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hlte222e_01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "u963": {
@@ -238718,6 +239403,12 @@
      "modes": [
       "UNISOC"
      ]
+    }
+   },
+   "hisense e50 128g": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -239729,6 +240420,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hlte236e_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "y63": {
@@ -239805,6 +240504,14 @@
     }
    },
    "hlte322e_02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hlte322e_10": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -240813,6 +241520,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hisense infinity h40 lite": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "hlte230e": {
@@ -240929,6 +241644,14 @@
   },
   "v40i": {
    "V40I": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hlte237e": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -241397,6 +242120,14 @@
   },
   "infinity-e30": {
    "INFINITY E30": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hisense infinity e30": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -242184,6 +242915,314 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   }
+  },
+  "rouvo-v": {
+   "STTM21VAPP": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "aquos-wish4": {
+   "SH-52E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "aquos-c10": {
+   "SH-Z01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "z33": {
+   "lex402": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "yuva-star": {
+   "lzg409": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "yuva-2-pro": {
+   "lzx408": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "yuva-smart-2": {
+   "lzg411": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "yuva-star-3": {
+   "lzg412": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "blaze-2": {
+   "lzx409": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "blaze-nxt": {
+   "lzx407": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "iris-61": {
+   "ln9910": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "v7": {
+   "le9920_p": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "iris-46": {
+   "lh9950": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z3": {
+   "lzg403": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "yuva-sar-2": {
+   "lzg410": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "x4-plus": {
+   "Z4 PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "t81n": {
+   "T81N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z3-up": {
+   "Z3 UP": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "yuva-2": {
+   "lzx411": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "blaze-pro": {
+   "LZX404": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "shark-4g": {
+   "lzx419": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "shark-2-4g": {
+   "lzx421": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "yuva-4": {
+   "lzx417": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z52": {
+   "lh9920": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "storm": {
+   "lzg404": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "yuva-pro": {
+   "lix402": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "blaze-2-pro": {
+   "LZX406": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "yuva-smart-4": {
+   "lzg414": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "hisense-u962": {
+   "hisense u962 2019": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "infinity-h60-5g": {
+   "hnr510e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "h60-smart": {
+   "hisense h60 smart": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
      ]
     }
    }
