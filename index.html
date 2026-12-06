@@ -382,10 +382,23 @@
 
       /* ---------- route helpers ---------- */
       function routeOf(modelId) { return ROUTES[modelId] || null; }
+      var TOOL_ORDER = ["Chimera", "UnlockTool", "TSM PRO", "Pandora"];
+      function routeAlts(modelId) {
+        var r = routeOf(modelId);
+        if (!r || r.r !== "tool") return [];
+        var alts = (r.alts && r.alts.length) ? r.alts.slice() : [{ mode: r.mode || null, tool: r.tool || "" }];
+        alts.sort(function (a, b) {
+          var ia = TOOL_ORDER.indexOf(a.tool), ib = TOOL_ORDER.indexOf(b.tool);
+          if (ia === -1) ia = 99; if (ib === -1) ib = 99;
+          return ia - ib;
+        });
+        return alts;
+      }
+      function routeLine(a) { return a.mode ? esc(a.mode) + " · " + esc(a.tool) : "cable + " + esc(a.tool); }
       function routeBadgeHtml(modelId) {
         var r = routeOf(modelId);
         if (!r) return "";
-        if (r.r === "tool") return '<span class="route-badge tool">⚡ TOOL ROUTE — NO ISP</span>';
+        if (r.r === "tool") { var na = routeAlts(modelId).length; return '<span class="route-badge tool">⚡ ' + (na > 1 ? na + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>'; }
         if (r.r === "isp") return '<span class="route-badge isp">🔧 ISP ONLY</span>';
         return "";
       }
@@ -535,10 +548,12 @@
           var n = modelPhotoCount(m.id);
           var rt = routeOf(m.id);
           var routeOnly = !!rt && !!rt.routeOnly && n === 0;
+          var alts0 = routeAlts(m.id);
+          var first0 = alts0[0] || { mode: rt ? rt.mode : null, tool: rt ? rt.tool : "" };
           return {
             name: m.name,
             sub: routeOnly
-              ? (rt.mode ? rt.mode + " · " + rt.tool : "Cable route · " + rt.tool)
+              ? (first0.mode ? first0.mode + " · " + first0.tool : "Cable route · " + first0.tool) + (alts0.length > 1 ? " +" + (alts0.length - 1) + " more" : "")
               : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout"),
             href: hashFor("b", brand.id, series.id, m.id),
             badge: routeBadgeHtml(m.id)
@@ -558,11 +573,13 @@
           { label: model.name }
         ]);
         var rt = routeOf(model.id);
+        var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
         var strip = "";
-        if (rt && rt.r === "tool") {
-          strip = '<div class="route-strip tool">⚡ Best route: ' +
-            (rt.mode ? esc(rt.mode) + " · " + esc(rt.tool) : "cable + " + esc(rt.tool)) +
-            " — no soldering, no drill</div>";
+        if (alts.length) {
+          strip = alts.map(function (a, i) {
+            return '<div class="route-strip tool">⚡ ' + (i === 0 ? "Best route: " : "Also proven: ") +
+              routeLine(a) + (i === 0 ? " — no soldering, no drill" : "") + "</div>";
+          }).join("");
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
         }
@@ -574,7 +591,7 @@
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
         }
-        var tpFirst = !!rt && !!rt.mode && rt.mode.indexOf("Test Point") !== -1;
+        var tpFirst = alts.some(function (a) { return !!a.mode && a.mode.indexOf("Test Point") !== -1; });
         var cats = CATEGORIES.slice();
         if (tpFirst) {
           cats.sort(function (a, b) {
