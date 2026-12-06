@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 549,
+   "models": 552,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 370,
+   "models": 373,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36513,6 +36513,54 @@
    "sn": "Tab Series",
    "m": "galaxy-tab-s10-plus-5g",
    "mn": "Galaxy Tab S10 Plus 5G"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s5-mini",
+   "mn": "Galaxy S5 Mini"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-folder-2",
+   "mn": "Galaxy Folder 2"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a51-2019-demo-unit",
+   "mn": "Galaxy A51 2019 Demo Unit"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-ascend-y330-bucare",
+   "mn": "Huawei Ascend Y330 Bucare"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-5",
+   "mn": "Huawei Enjoy 5"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy5",
+   "mn": "Huawei Enjoy5"
   }
  ],
  "routes": {
@@ -80174,9 +80222,10 @@
      "tool": "Chimera",
      "bits": [
       1,
-      2
+      2,
+      3
      ],
-     "bit": 2
+     "bit": 3
     }
    ],
    "routeOnly": true
@@ -81799,6 +81848,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -84527,9 +84580,10 @@
      "tool": "Chimera",
      "bits": [
       2,
-      4
+      4,
+      5
      ],
-     "bit": 4
+     "bit": 5
     }
    ],
    "routeOnly": true
@@ -85293,7 +85347,15 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      5,
+      6,
+      7,
+      8,
+      11
+     ],
+     "bit": 11
     }
    ],
    "routeOnly": true
@@ -85469,9 +85531,11 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
      ],
-     "bit": 5
+     "bit": 7
     }
    ],
    "routeOnly": true
@@ -86336,6 +86400,8 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
+      1,
+      2,
       4,
       5,
       6
@@ -86991,7 +87057,11 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      2
+     ],
+     "bit": 2
     }
    ],
    "routeOnly": true
@@ -87225,6 +87295,70 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-s5-mini": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-folder-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a51-2019-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EUB / Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-y330-bucare": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem / MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -87309,7 +87443,8 @@
    "H30-L01M",
    "H30-L02",
    "H30-T10",
-   "H30-U10"
+   "H30-U10",
+   "Hol-U19"
   ],
   "honor-50-lite": [
    "NTH-L22",
@@ -89709,6 +89844,7 @@
    "SCL-L04",
    "SCL-L21",
    "SCL-U31",
+   "SCU-U31",
    "mrd-lx1",
    "mrd-lx1f",
    "mrd-lx3"
@@ -92475,6 +92611,7 @@
   ],
   "huawei-eco": [
    "LUA-L03",
+   "LUA-L13",
    "LUA-L23",
    "LUA-U03"
   ],
@@ -92739,7 +92876,8 @@
    "TAG-L13",
    "TAG-L21",
    "TAG-L22",
-   "TAG-L23"
+   "TAG-L23",
+   "TAG-L32"
   ],
   "huawei-enjoy-60x": [
    "stg-al00"
@@ -93647,6 +93785,8 @@
   "huawei-y3ii": [
    "LUA-L01",
    "LUA-L02",
+   "LUA-L22",
+   "LUA-U02",
    "LUA-U23"
   ],
   "huawei-enjoy-6-dual-sim": [
@@ -93834,6 +93974,9 @@
   ],
   "huawei-y5ii": [
    "CUN-L01",
+   "CUN-L02",
+   "CUN-L22",
+   "CUN-L23",
    "CUN-L33"
   ],
   "vivo-v50-lite": [
@@ -95864,6 +96007,8 @@
    "BAH3-AL10"
   ],
   "honor-5": [
+   "CUN-AL00",
+   "CUN-TL00",
    "JDN2-AL00HN"
   ],
   "honor-8": [
@@ -96210,6 +96355,15 @@
   ],
   "galaxy-j7-max-2017": [
    "SM-G615F"
+  ],
+  "huawei-ascend-y330-bucare": [
+   "Y330-U05"
+  ],
+  "huawei-enjoy-5": [
+   "TIT-CL10"
+  ],
+  "huawei-enjoy5": [
+   "TIT-TL00"
   ]
  },
  "vsplit": {
@@ -96366,6 +96520,11 @@
    },
    {
     "code": "HWSCLU-Q",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "SCU-U31",
     "frp": false,
     "modes": []
    },
@@ -99050,6 +99209,11 @@
     "code": "H30-U10",
     "frp": false,
     "modes": []
+   },
+   {
+    "code": "Hol-U19",
+    "frp": false,
+    "modes": []
    }
   ],
   "vivo-x80": [
@@ -100675,6 +100839,30 @@
    }
   ],
   "huawei-y5ii": [
+   {
+    "code": "CUN-L02",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "MTK"
+    ]
+   },
+   {
+    "code": "CUN-L22",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "MTK"
+    ]
+   },
+   {
+    "code": "CUN-L23",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "MTK"
+    ]
+   },
    {
     "code": "CUN-L33",
     "frp": true,
@@ -103875,6 +104063,12 @@
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "SCU-U31": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    },
    "mrd-lx1": {
@@ -115085,6 +115279,15 @@
      ]
     }
    },
+   "LUA-L13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "LUA-L23": {
     "chimera": {
      "frp": true,
@@ -119092,6 +119295,15 @@
       "MODEM"
      ]
     }
+   },
+   "TAG-L32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
    }
   },
   "huawei-enjoy-60x": {
@@ -119282,6 +119494,12 @@
     }
    },
    "H30-U10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Hol-U19": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -125347,6 +125565,24 @@
      ]
     }
    },
+   "LUA-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "LUA-U02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "LUA-U23": {
     "chimera": {
      "frp": true,
@@ -126372,6 +126608,33 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   },
+   "CUN-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "CUN-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "CUN-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
     }
    },
    "CUN-L33": {
@@ -137671,6 +137934,24 @@
    }
   },
   "honor-5": {
+   "CUN-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
+   "CUN-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   },
    "JDN2-AL00HN": {
     "chimera": {
      "frp": true,
@@ -140444,6 +140725,39 @@
      "bits": [
       1,
       2
+     ]
+    }
+   }
+  },
+  "huawei-ascend-y330-bucare": {
+   "Y330-U05": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   }
+  },
+  "huawei-enjoy-5": {
+   "TIT-CL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
+     ]
+    }
+   }
+  },
+  "huawei-enjoy5": {
+   "TIT-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM",
+      "MTK"
      ]
     }
    }
