@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "spc",
-  "name": "Spc",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"spc","name":"Spc","series":[{"id":"all-models","name":"All Models","models":[{"id":"wuum-s","name":"Wuum S"},{"id":"discovery-3-se","name":"Discovery 3 SE"},{"id":"discovery-se","name":"Discovery SE"},{"id":"discovery-pro","name":"Discovery Pro"},{"id":"discovery-2-eea","name":"Discovery 2 EEA"},{"id":"discovery-3-pro-eea","name":"Discovery 3 Pro EEA"},{"id":"smart-3","name":"Smart 3"},{"id":"zeus-2","name":"Zeus 2"},{"id":"smart-ultimate","name":"Smart Ultimate"}]}]},"photos":{},"variants":{}}

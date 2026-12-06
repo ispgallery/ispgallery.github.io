@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "spectra",
-  "name": "Spectra",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"spectra","name":"Spectra","series":[{"id":"all-models","name":"All Models","models":[{"id":"j2","name":"J2"},{"id":"j3-mtn","name":"J3 MTN"},{"id":"j2-pro","name":"J2 Pro"},{"id":"zcm-z1-pro","name":"ZCM Z1 Pro"},{"id":"zcm-z1","name":"ZCM Z1"},{"id":"a1","name":"A1"}]}]},"photos":{},"variants":{}}
