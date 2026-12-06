@@ -148,7 +148,7 @@
    "id": "blu",
    "name": "BLU",
    "series": 2,
-   "models": 140,
+   "models": 141,
    "hasTool": true,
    "hasIsp": false
   },
@@ -228,7 +228,7 @@
    "id": "tcl",
    "name": "TCL",
    "series": 2,
-   "models": 78,
+   "models": 107,
    "hasTool": true,
    "hasIsp": false
   },
@@ -668,7 +668,7 @@
    "id": "wiko",
    "name": "Wiko",
    "series": 1,
-   "models": 39,
+   "models": 61,
    "hasTool": true,
    "hasIsp": false
   }
@@ -41161,6 +41161,422 @@
    "sn": "All Models",
    "m": "alcatel-joy-tab",
    "mn": "Alcatel Joy Tab"
+  },
+  {
+   "b": "blu",
+   "bn": "BLU",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "g40",
+   "mn": "G40"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "10-5g",
+   "mn": "10 5G"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-a31-pro",
+   "mn": "Alcatel A31 Pro"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "205",
+   "mn": "205"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5004s",
+   "mn": "5004S"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "a30",
+   "mn": "A30"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "l7",
+   "mn": "L7"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "lx",
+   "mn": "LX"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "l9s",
+   "mn": "L9S"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-8-lte-gen-2",
+   "mn": "Tab 8 LTE Gen 2"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "7",
+   "mn": "7"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-3x",
+   "mn": "Alcatel 3X"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "alcatel-joy-tab-kids",
+   "mn": "Alcatel Joy Tab Kids"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "1c",
+   "mn": "1C"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "a3",
+   "mn": "A3"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t-pro",
+   "mn": "T Pro"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u50-plus",
+   "mn": "U50 Plus"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "go-5c",
+   "mn": "Go 5C"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-10l-lte-gen-2",
+   "mn": "Tab 10L LTE Gen 2"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-10-fhd-4g",
+   "mn": "Tab 10 FHD 4G"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-lite",
+   "mn": "Tab Lite"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tbd",
+   "mn": "TBD"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "l9-plus",
+   "mn": "L9 Plus"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-kids",
+   "mn": "Tab Kids"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-hd-wifi",
+   "mn": "Tab HD WiFi"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab-disney-edition",
+   "mn": "Tab Disney Edition"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "l9",
+   "mn": "L9"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "201",
+   "mn": "201"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "flip-go",
+   "mn": "Flip Go"
+  },
+  {
+   "b": "tcl",
+   "bn": "TCL",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "10-tabmax-4g",
+   "mn": "10 TabMax 4G"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t3",
+   "mn": "T3"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "voix",
+   "mn": "Voix"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t10",
+   "mn": "T10"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "10",
+   "mn": "10"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "t50",
+   "mn": "T50"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-u10",
+   "mn": "Power U10"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "sunny-5",
+   "mn": "Sunny 5"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "life-3",
+   "mn": "Life 3"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y62",
+   "mn": "Y62"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-u20",
+   "mn": "Power U20"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-4-lite",
+   "mn": "View 4 Lite"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "power-u30",
+   "mn": "Power U30"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y81",
+   "mn": "Y81"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-5",
+   "mn": "View 5"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-4",
+   "mn": "View 4"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y61",
+   "mn": "Y61"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y82",
+   "mn": "Y82"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "sunny-5-lite",
+   "mn": "Sunny 5 Lite"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "ride-3",
+   "mn": "Ride 3"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "y51",
+   "mn": "Y51"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-3",
+   "mn": "View 3"
+  },
+  {
+   "b": "wiko",
+   "bn": "Wiko",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "view-5-plus",
+   "mn": "View 5 Plus"
   }
  ],
  "routes": {
@@ -96387,7 +96803,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": null,
+     "mode": "MTK",
      "tool": "Chimera"
     }
    ],
@@ -99042,6 +99458,476 @@
     }
    ],
    "routeOnly": true
+  },
+  "g40": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "10-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-a31-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "205": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5004s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "a30": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "l7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lx": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-8-lte-gen-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "7": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-3x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "alcatel-joy-tab-kids": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "1c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "a3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "u50-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "go-5c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-10l-lte-gen-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-10-fhd-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tbd": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "l9-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-kids": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-hd-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab-disney-edition": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "l9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "201": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "flip-go": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "10-tabmax-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "voix": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "t50": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-u10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "sunny-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "life-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y62": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-u20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "view-4-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "power-u30": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y81": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "view-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y61": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y82": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "sunny-5-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "ride-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "y51": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "view-5-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -101005,10 +101891,12 @@
    "T770H"
   ],
   "tcl-20-se": [
+   "T671E",
    "T671H"
   ],
   "tcl-40-se": [
-   "T610K"
+   "T610K",
+   "T610P"
   ],
   "huawei-p30": [
    "ELE-AL00",
@@ -112005,7 +112893,8 @@
    "htc_pmeuhl",
    "htc_pmeuhljapan",
    "htc_pmewhl",
-   "htc_pmewl"
+   "htc_pmewl",
+   "vhem"
   ],
   "one-a9": [
    "htc_hiaetuhl",
@@ -112240,6 +113129,7 @@
    "t452q"
   ],
   "t-pro": [
+   "5130M",
    "JAKARTA",
    "MILAN"
   ],
@@ -112282,19 +113172,25 @@
   ],
   "c5l-max": [
    "C5L MAX",
-   "C5L_MAX"
+   "C5L_MAX",
+   "c0161ww",
+   "c0170ww",
+   "c0175"
   ],
   "g35": [
    "G35"
   ],
   "g52l": [
-   "G52L"
+   "G52L",
+   "g0830ww"
   ],
   "m10l-pro": [
-   "M10L PRO"
+   "M10L PRO",
+   "m0215"
   ],
   "g53": [
    "G53",
+   "g0850",
    "g0850_iw",
    "g0850_tigo",
    "g0851"
@@ -112303,13 +113199,16 @@
    "J10L"
   ],
   "c9": [
-   "C9"
+   "C9",
+   "c0230"
   ],
   "g33": [
    "G33"
   ],
   "m8l": [
-   "M8L"
+   "M8L",
+   "m0170ww",
+   "m0172ww"
   ],
   "j12": [
    "J12"
@@ -112318,20 +113217,23 @@
    "J13"
   ],
   "c6-2020": [
-   "C6 2020"
+   "C6 2020",
+   "c230eq"
   ],
   "g54": [
    "G54"
   ],
   "g63": [
-   "G63"
+   "G63",
+   "g0870"
   ],
   "c7-max": [
    "C7 MAX"
   ],
   "j9l": [
    "J9L",
-   "j0082ww"
+   "j0082ww",
+   "j0090ww"
   ],
   "g44": [
    "G44"
@@ -112357,7 +113259,9 @@
   ],
   "m8l-plus": [
    "M8L PLUS",
-   "m0212ww_nd"
+   "m0208ww",
+   "m0212ww_nd",
+   "m0213_nd"
   ],
   "x6": [
    "X0060",
@@ -112392,6 +113296,7 @@
    "5033FR"
   ],
   "l9s": [
+   "5107g",
    "TOKYO_LITE"
   ],
   "c6l-max": [
@@ -112410,7 +113315,8 @@
    "G64"
   ],
   "g71-plus": [
-   "G71 PLUS"
+   "G71 PLUS",
+   "g0570ww"
   ],
   "bold-k5": [
    "BOLD K5"
@@ -112419,7 +113325,8 @@
    "G34"
   ],
   "g93": [
-   "G93"
+   "G93",
+   "g0930"
   ],
   "c7x": [
    "C7X",
@@ -112436,10 +113343,12 @@
   ],
   "c6l-2021": [
    "C6L 2021",
+   "c0141tt",
    "c0150ww"
   ],
   "c5-max": [
-   "C5 MAX"
+   "C5 MAX",
+   "c270eq"
   ],
   "m10l-plus": [
    "M10L PLUS"
@@ -112522,7 +113431,8 @@
    "C5L"
   ],
   "s91-pro": [
-   "S91 PRO"
+   "S91 PRO",
+   "s0730ww"
   ],
   "g74": [
    "G74"
@@ -112541,7 +113451,8 @@
    "C6L"
   ],
   "s91": [
-   "S91"
+   "S91",
+   "s0690ww"
   ],
   "g51s": [
    "G51S",
@@ -112563,7 +113474,8 @@
    "STUDIO MINI 2023"
   ],
   "c5l-2020": [
-   "C5L 2020"
+   "C5L 2020",
+   "c0070ww"
   ],
   "t6": [
    "T6"
@@ -112585,7 +113497,8 @@
    "M6 2021"
   ],
   "view-3": [
-   "b140dl"
+   "b140dl",
+   "w-p311"
   ],
   "view-5-pro": [
    "B170D"
@@ -112662,14 +113575,16 @@
    "G80"
   ],
   "g71l": [
-   "G71L"
+   "G71L",
+   "g0710ww"
   ],
   "g91-max": [
    "G91 MAX",
    "g0690ww"
   ],
   "g91s": [
-   "G91S"
+   "G91S",
+   "g0550ww"
   ],
   "g6": [
    "G6"
@@ -112681,7 +113596,8 @@
    "G61"
   ],
   "g91": [
-   "G91"
+   "G91",
+   "g0410ww"
   ],
   "c9-max": [
    "C9 MAX",
@@ -112734,6 +113650,7 @@
    "BOLD N1"
   ],
   "501": [
+   "T433E",
    "t433d"
   ],
   "405": [
@@ -112746,6 +113663,7 @@
   "403": [
    "t431a",
    "t431d",
+   "t431p",
    "t431q",
    "t431u"
   ],
@@ -112758,6 +113676,7 @@
    "8193a"
   ],
   "ion": [
+   "t501c",
    "t501l"
   ],
   "tab-8-4g": [
@@ -112784,6 +113703,7 @@
    "5164d"
   ],
   "10-se": [
+   "T766H_EEA",
    "t766a",
    "t766j"
   ],
@@ -112795,7 +113715,9 @@
   ],
   "alcatel-1": [
    "5033a",
+   "5033d",
    "5033e",
+   "5033g",
    "5033m"
   ],
   "axel": [
@@ -112865,7 +113787,8 @@
    "b1550vl"
   ],
   "view-4": [
-   "B135DL"
+   "B135DL",
+   "W-V830-EEA"
   ],
   "g72-max": [
    "G72 MAX"
@@ -112930,7 +113853,8 @@
   ],
   "alcatel-1s": [
    "5024D_EEA",
-   "5024a"
+   "5024a",
+   "5024d"
   ],
   "tcl-ion-x": [
    "T430W"
@@ -112992,6 +113916,158 @@
   ],
   "t5-tigo": [
    "t0050tt"
+  ],
+  "t3": [
+   "w-v770"
+  ],
+  "voix": [
+   "u616at"
+  ],
+  "t10": [
+   "T10",
+   "w-v673"
+  ],
+  "t50": [
+   "T50",
+   "w-p861"
+  ],
+  "power-u10": [
+   "W-V745-EEA"
+  ],
+  "sunny-5": [
+   "W-K380-TVM"
+  ],
+  "life-3": [
+   "u316at"
+  ],
+  "y62": [
+   "W-K610-EEA"
+  ],
+  "power-u20": [
+   "W-V750BN-EEA"
+  ],
+  "view-4-lite": [
+   "W-V730-EEA"
+  ],
+  "power-u30": [
+   "W-V755-EEA"
+  ],
+  "y81": [
+   "W-V680-EEA"
+  ],
+  "view-5": [
+   "W-V851-EEA"
+  ],
+  "y61": [
+   "W-K560-EEA"
+  ],
+  "y82": [
+   "W-K630-EEA",
+   "w-k630"
+  ],
+  "sunny-5-lite": [
+   "w-k211"
+  ],
+  "ride-3": [
+   "u614as"
+  ],
+  "y51": [
+   "W-K211-EEA"
+  ],
+  "view-5-plus": [
+   "W-V850-EEA"
+  ],
+  "10-5g": [
+   "t790y"
+  ],
+  "alcatel-a31-pro": [
+   "t451a"
+  ],
+  "205": [
+   "4187d"
+  ],
+  "5004s": [
+   "5004s"
+  ],
+  "a30": [
+   "5102l"
+  ],
+  "l7": [
+   "5102B"
+  ],
+  "lx": [
+   "a502dl"
+  ],
+  "tab-8-lte-gen-2": [
+   "8188g"
+  ],
+  "7": [
+   "6062w"
+  ],
+  "alcatel-3x": [
+   "5058a"
+  ],
+  "alcatel-joy-tab-kids": [
+   "9029g"
+  ],
+  "1c": [
+   "5003D_EEA"
+  ],
+  "a3": [
+   "A509DL"
+  ],
+  "u50-plus": [
+   "U50PLUS"
+  ],
+  "go-5c": [
+   "U3A_PLUS_4G"
+  ],
+  "g40": [
+   "g0790uu"
+  ],
+  "tab-10l-lte-gen-2": [
+   "8192a"
+  ],
+  "tab-10-fhd-4g": [
+   "9060G"
+  ],
+  "tcl-k24": [
+   "T434D"
+  ],
+  "tab-lite": [
+   "9132S"
+  ],
+  "tcl-50-5g": [
+   "T613P"
+  ],
+  "tbd": [
+   "ALCATEL_5059R",
+   "a501dl",
+   "a507dl"
+  ],
+  "l9-plus": [
+   "WRIGHT"
+  ],
+  "tab-kids": [
+   "9049l"
+  ],
+  "tab-hd-wifi": [
+   "9460G"
+  ],
+  "tab-disney-edition": [
+   "9050S"
+  ],
+  "l9": [
+   "U5A_PLUS_4G"
+  ],
+  "201": [
+   "5033tp"
+  ],
+  "flip-go": [
+   "4058W"
+  ],
+  "10-tabmax-4g": [
+   "9295g"
   ]
  },
  "vsplit": {
@@ -127920,6 +128996,13 @@
   ],
   "t-pro": [
    {
+    "code": "5130M",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
     "code": "JAKARTA",
     "frp": true,
     "modes": [
@@ -127937,6 +129020,13 @@
   "g53": [
    {
     "code": "G53",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "g0850",
     "frp": true,
     "modes": [
      "UNISOC"
@@ -127961,6 +129051,22 @@
     "frp": true,
     "modes": [
      "MTK"
+    ]
+   }
+  ],
+  "g93": [
+   {
+    "code": "G93",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "g0930",
+    "frp": true,
+    "modes": [
+     "UNISOC"
     ]
    }
   ],
@@ -195070,6 +196176,14 @@
      "frp": true,
      "modes": []
     }
+   },
+   "vhem": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "one-a9": {
@@ -196281,6 +197395,14 @@
    }
   },
   "t-pro": {
+   "5130M": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "JAKARTA": {
     "chimera": {
      "frp": true,
@@ -196456,6 +197578,30 @@
       "UNISOC"
      ]
     }
+   },
+   "c0161ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "c0170ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "c0175": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "g35": {
@@ -196476,6 +197622,14 @@
       "UNISOC"
      ]
     }
+   },
+   "g0830ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "m10l-pro": {
@@ -196486,10 +197640,26 @@
       "MTK"
      ]
     }
+   },
+   "m0215": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "g53": {
    "G53": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "g0850": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -196540,6 +197710,14 @@
       "UNISOC"
      ]
     }
+   },
+   "c0230": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "g33": {
@@ -196554,6 +197732,22 @@
   },
   "m8l": {
    "M8L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "m0170ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "m0172ww": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -196590,6 +197784,14 @@
       "UNISOC"
      ]
     }
+   },
+   "c230eq": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "g54": {
@@ -196604,6 +197806,14 @@
   },
   "g63": {
    "G63": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "g0870": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -196632,6 +197842,14 @@
     }
    },
    "j0082ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "j0090ww": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -196727,7 +197945,23 @@
      ]
     }
    },
+   "m0208ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "m0212ww_nd": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "m0213_nd": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -196867,6 +198101,14 @@
    }
   },
   "l9s": {
+   "5107g": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "TOKYO_LITE": {
     "chimera": {
      "frp": true,
@@ -196934,6 +198176,14 @@
       "UNISOC"
      ]
     }
+   },
+   "g0570ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "bold-k5": {
@@ -196962,6 +198212,14 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   },
+   "g0930": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
      ]
     }
    }
@@ -197023,6 +198281,14 @@
      ]
     }
    },
+   "c0141tt": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "c0150ww": {
     "chimera": {
      "frp": true,
@@ -197034,6 +198300,14 @@
   },
   "c5-max": {
    "C5 MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "c270eq": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -197340,6 +198614,14 @@
       "MTK"
      ]
     }
+   },
+   "s0730ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "g74": {
@@ -197402,6 +198684,14 @@
   },
   "s91": {
    "S91": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "s0690ww": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -197486,6 +198776,14 @@
       "UNISOC"
      ]
     }
+   },
+   "c0070ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "t6": {
@@ -197558,6 +198856,14 @@
   },
   "view-3": {
    "b140dl": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "w-p311": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -197844,6 +199150,14 @@
       "UNISOC"
      ]
     }
+   },
+   "g0710ww": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "g91-max": {
@@ -197866,6 +199180,14 @@
   },
   "g91s": {
    "G91S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "g0550ww": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -197906,6 +199228,14 @@
   },
   "g91": {
    "G91": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "g0410ww": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -198103,6 +199433,14 @@
    }
   },
   "501": {
+   "T433E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "t433d": {
     "chimera": {
      "frp": true,
@@ -198150,6 +199488,14 @@
     }
    },
    "t431d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "t431p": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -198211,6 +199557,14 @@
    }
   },
   "ion": {
+   "t501c": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "t501l": {
     "chimera": {
      "frp": true,
@@ -198307,6 +199661,14 @@
    }
   },
   "10-se": {
+   "T766H_EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "t766a": {
     "chimera": {
      "frp": true,
@@ -198353,7 +199715,23 @@
      ]
     }
    },
+   "5033d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "5033e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "5033g": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -198598,6 +199976,14 @@
       "MTK"
      ]
     }
+   },
+   "W-V830-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "g72-max": {
@@ -198824,6 +200210,14 @@
       "UNISOC"
      ]
     }
+   },
+   "5024d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "tcl-ion-x": {
@@ -199025,6 +200419,555 @@
      "frp": true,
      "modes": [
       "UNISOC"
+     ]
+    }
+   }
+  },
+  "t3": {
+   "w-v770": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "voix": {
+   "u616at": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "t10": {
+   "T10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "w-v673": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "t50": {
+   "T50": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "w-p861": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-u10": {
+   "W-V745-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "sunny-5": {
+   "W-K380-TVM": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "life-3": {
+   "u316at": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y62": {
+   "W-K610-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-u20": {
+   "W-V750BN-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "view-4-lite": {
+   "W-V730-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "power-u30": {
+   "W-V755-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y81": {
+   "W-V680-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "view-5": {
+   "W-V851-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y61": {
+   "W-K560-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y82": {
+   "W-K630-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "w-k630": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "sunny-5-lite": {
+   "w-k211": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "ride-3": {
+   "u614as": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "y51": {
+   "W-K211-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "view-5-plus": {
+   "W-V850-EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "10-5g": {
+   "t790y": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "alcatel-a31-pro": {
+   "t451a": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "205": {
+   "4187d": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "tcl-20-se": {
+   "T671E": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "T671H": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "5004s": {
+   "5004s": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "a30": {
+   "5102l": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "l7": {
+   "5102B": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "lx": {
+   "a502dl": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab-8-lte-gen-2": {
+   "8188g": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "7": {
+   "6062w": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "alcatel-3x": {
+   "5058a": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "alcatel-joy-tab-kids": {
+   "9029g": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tcl-40-se": {
+   "T610K": {},
+   "T610P": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "1c": {
+   "5003D_EEA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "a3": {
+   "A509DL": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "u50-plus": {
+   "U50PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "go-5c": {
+   "U3A_PLUS_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "g40": {
+   "g0790uu": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab-10l-lte-gen-2": {
+   "8192a": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab-10-fhd-4g": {
+   "9060G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tcl-k24": {
+   "T434D": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "tab-lite": {
+   "9132S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tcl-50-5g": {
+   "T613P": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "tbd": {
+   "ALCATEL_5059R": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "a501dl": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "a507dl": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "l9-plus": {
+   "WRIGHT": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "tab-kids": {
+   "9049l": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "tab-hd-wifi": {
+   "9460G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab-disney-edition": {
+   "9050S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "l9": {
+   "U5A_PLUS_4G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "201": {
+   "5033tp": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "flip-go": {
+   "4058W": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "10-tabmax-4g": {
+   "9295g": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    }
@@ -199769,12 +201712,6 @@
   },
   "tcl-10l": {
    "T770H": {}
-  },
-  "tcl-20-se": {
-   "T671H": {}
-  },
-  "tcl-40-se": {
-   "T610K": {}
   },
   "huawei-y7": {
    "DUB-LX1": {},
