@@ -388,7 +388,7 @@
    "id": "bq",
    "name": "BQ",
    "series": 1,
-   "models": 1,
+   "models": 11,
    "hasTool": true,
    "hasIsp": false
   },
@@ -396,7 +396,7 @@
    "id": "china-mobile",
    "name": "China Mobile",
    "series": 1,
-   "models": 3,
+   "models": 5,
    "hasTool": true,
    "hasIsp": false
   },
@@ -420,7 +420,7 @@
    "id": "freetel",
    "name": "Freetel",
    "series": 1,
-   "models": 2,
+   "models": 4,
    "hasTool": true,
    "hasIsp": false
   },
@@ -444,7 +444,7 @@
    "id": "jiophone",
    "name": "JioPhone",
    "series": 1,
-   "models": 1,
+   "models": 3,
    "hasTool": true,
    "hasIsp": false
   },
@@ -508,7 +508,7 @@
    "id": "orbic",
    "name": "Orbic",
    "series": 1,
-   "models": 1,
+   "models": 4,
    "hasTool": true,
    "hasIsp": false
   },
@@ -939,6 +939,15 @@
    "series": 1,
    "models": 2,
    "hasTool": true,
+   "hasIsp": false
+  },
+  {
+   "id": "mobiwire",
+   "name": "Mobiwire",
+   "count": 0,
+   "series": 0,
+   "models": 0,
+   "hasTool": false,
    "hasIsp": false
   }
  ],
@@ -54262,6 +54271,158 @@
    "sn": "All Models",
    "m": "style-folder-2",
    "mn": "Style Folder 2"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5740g",
+   "mn": "5740G"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "aquaris-m5",
+   "mn": "Aquaris M5"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "6645l-element",
+   "mn": "6645L Element"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "aquaris-m5-5",
+   "mn": "Aquaris M5.5"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5731l-magic-s",
+   "mn": "5731L Magic S"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "6030g",
+   "mn": "6030G"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "7083g-plus",
+   "mn": "7083G Plus"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "6042",
+   "mn": "6042"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "5745l-clever",
+   "mn": "5745L Clever"
+  },
+  {
+   "b": "bq",
+   "bn": "BQ",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "4030g-nice-mini",
+   "mn": "4030G Nice Mini"
+  },
+  {
+   "b": "china-mobile",
+   "bn": "China Mobile",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "a4s",
+   "mn": "A4s"
+  },
+  {
+   "b": "china-mobile",
+   "bn": "China Mobile",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "mavic-10",
+   "mn": "Mavic 10"
+  },
+  {
+   "b": "freetel",
+   "bn": "Freetel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "cricket-wave",
+   "mn": "Cricket Wave"
+  },
+  {
+   "b": "freetel",
+   "bn": "Freetel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "samurai-rei-2",
+   "mn": "Samurai Rei 2"
+  },
+  {
+   "b": "jiophone",
+   "bn": "JioPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "phone-next",
+   "mn": "Phone Next"
+  },
+  {
+   "b": "jiophone",
+   "bn": "JioPhone",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "j20",
+   "mn": "J20"
+  },
+  {
+   "b": "orbic",
+   "bn": "Orbic",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rc545l",
+   "mn": "RC545L"
+  },
+  {
+   "b": "orbic",
+   "bn": "Orbic",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wonder",
+   "mn": "Wonder"
+  },
+  {
+   "b": "orbic",
+   "bn": "Orbic",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "rc609lp-rwanz",
+   "mn": "RC609LP RWANZ"
   }
  ],
  "routes": {
@@ -127092,6 +127253,196 @@
     }
    ],
    "routeOnly": true
+  },
+  "5740g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "aquaris-m5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "6645l-element": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "aquaris-m5-5": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5731l-magic-s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "6030g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "7083g-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "6042": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "5745l-clever": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "4030g-nice-mini": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "a4s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "mavic-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "cricket-wave": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "samurai-rei-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "phone-next": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "j20": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rc545l": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wonder": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "rc609lp-rwanz": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -146286,6 +146637,70 @@
   ],
   "style-folder-2": [
    "AT-M140"
+  ],
+  "cricket-wave": [
+   "CRICKET_WAVE",
+   "FTU18A00"
+  ],
+  "samurai-rei-2": [
+   "SAMURAI_REI2"
+  ],
+  "a4s": [
+   "M760"
+  ],
+  "china-mobile-a3s": [
+   "M653"
+  ],
+  "mavic-10": [
+   "M850"
+  ],
+  "5740g": [
+   "5740G"
+  ],
+  "aquaris-m5": [
+   "AQUARIS M5",
+   "AQUARIS_M5"
+  ],
+  "6645l-element": [
+   "6645L"
+  ],
+  "aquaris-m5-5": [
+   "AQUARIS M",
+   "AQUARIS_M55"
+  ],
+  "5731l-magic-s": [
+   "5731L"
+  ],
+  "6030g": [
+   "6030G"
+  ],
+  "7083g-plus": [
+   "7083G"
+  ],
+  "6042": [
+   "6042L"
+  ],
+  "5745l-clever": [
+   "5745L"
+  ],
+  "4030g-nice-mini": [
+   "4030G"
+  ],
+  "phone-next": [
+   "LS1542QW",
+   "LS1542QWN"
+  ],
+  "j20": [
+   "J20"
+  ],
+  "rc545l": [
+   "RC545L"
+  ],
+  "wonder": [
+   "RC555L"
+  ],
+  "rc609lp-rwanz": [
+   "RC609LP"
   ]
  },
  "vsplit": {
@@ -163498,6 +163913,48 @@
     "modes": [
      "MTK"
     ]
+   }
+  ],
+  "cricket-wave": [
+   {
+    "code": "CRICKET_WAVE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "FTU18A00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "aquaris-m5": [
+   {
+    "code": "AQUARIS_M5",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "AQUARIS M5",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "aquaris-m5-5": [
+   {
+    "code": "AQUARIS_M55",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "AQUARIS M",
+    "frp": false,
+    "modes": []
    }
   ]
  },
@@ -254792,6 +255249,230 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   }
+  },
+  "cricket-wave": {
+   "CRICKET_WAVE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "FTU18A00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "samurai-rei-2": {
+   "SAMURAI_REI2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "a4s": {
+   "M760": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "china-mobile-a3s": {
+   "M653": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "mavic-10": {
+   "M850": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "5740g": {
+   "5740G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "aquaris-m5": {
+   "AQUARIS M5": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "AQUARIS_M5": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "6645l-element": {
+   "6645L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "aquaris-m5-5": {
+   "AQUARIS M": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "AQUARIS_M55": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "5731l-magic-s": {
+   "5731L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "6030g": {
+   "6030G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "7083g-plus": {
+   "7083G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "6042": {
+   "6042L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "5745l-clever": {
+   "5745L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "4030g-nice-mini": {
+   "4030G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "phone-next": {
+   "LS1542QW": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "LS1542QWN": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "j20": {
+   "J20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "rc545l": {
+   "RC545L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "wonder": {
+   "RC555L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "rc609lp-rwanz": {
+   "RC609LP": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
      ]
     }
    }
