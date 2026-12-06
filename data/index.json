@@ -92,16 +92,16 @@
    "id": "zte",
    "name": "ZTE",
    "series": 5,
-   "models": 303,
+   "models": 304,
    "hasTool": true,
    "hasIsp": false
   },
   {
    "id": "google-pixel",
    "name": "Google Pixel",
-   "series": 2,
-   "models": 6,
-   "hasTool": false,
+   "series": 3,
+   "models": 9,
+   "hasTool": true,
    "hasIsp": false
   },
   {
@@ -172,7 +172,7 @@
    "id": "htc",
    "name": "HTC",
    "series": 2,
-   "models": 10,
+   "models": 21,
    "hasTool": true,
    "hasIsp": false
   },
@@ -38777,6 +38777,126 @@
    "sn": "All Models",
    "m": "rog-phone-6d-batman-edition",
    "mn": "ROG Phone 6D Batman Edition"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-10-vita",
+   "mn": "ZTE Blade 10 Vita"
+  },
+  {
+   "b": "google-pixel",
+   "bn": "Google Pixel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "hca6010",
+   "mn": "HCA6010"
+  },
+  {
+   "b": "google-pixel",
+   "bn": "Google Pixel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "nexus-6p",
+   "mn": "Nexus 6P"
+  },
+  {
+   "b": "google-pixel",
+   "bn": "Google Pixel",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "g9t",
+   "mn": "G9T"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e6",
+   "mn": "Wildfire E6"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e8-plus",
+   "mn": "Wildfire E8 Plus"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e5-life",
+   "mn": "Wildfire E5 Life"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e6-elite",
+   "mn": "Wildfire E6 Elite"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e1",
+   "mn": "Wildfire E1"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "desire-12",
+   "mn": "Desire 12"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "wildfire-e5-elite",
+   "mn": "Wildfire E5 Elite"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u19e",
+   "mn": "U19e"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "one-x9",
+   "mn": "One X9"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "desire-728g",
+   "mn": "Desire 728G"
+  },
+  {
+   "b": "htc",
+   "bn": "HTC",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "desire-728",
+   "mn": "Desire 728"
   }
  ],
  "routes": {
@@ -80046,6 +80166,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80286,6 +80410,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80714,6 +80842,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -81413,6 +81545,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -93648,6 +93784,156 @@
     }
    ],
    "routeOnly": true
+  },
+  "zte-blade-10-vita": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "hca6010": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "nexus-6p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "g9t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e8-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e5-life": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e6-elite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e1": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "desire-12": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "wildfire-e5-elite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "u19e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "one-x9": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "desire-728g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "desire-728": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -105679,10 +105965,12 @@
    "8050"
   ],
   "zte-blade-a73": [
-   "7060"
+   "7060",
+   "p606f07"
   ],
   "zte-blade-a5-2020": [
    "BLADE A5 2020",
+   "BLADE A5 2020-T",
    "BLADE A5 2020RU"
   ],
   "zte-blade-v50-vita": [
@@ -105715,7 +106003,8 @@
   ],
   "zte-blade-v2020": [
    "8010",
-   "8010RU"
+   "8010RU",
+   "p671f60"
   ],
   "zte-blade-a72s": [
    "A7050"
@@ -105841,7 +106130,8 @@
    "Z982"
   ],
   "zte-blade-l8": [
-   "BLADE L8"
+   "BLADE L8",
+   "BLADE L8RU"
   ],
   "zte-blade-a3-lite": [
    "BLADE A3 LITE"
@@ -105968,6 +106258,7 @@
    "z5157v"
   ],
   "zte-blade-x8": [
+   "T0801",
    "T0802",
    "T0805"
   ],
@@ -106175,7 +106466,8 @@
    "ZTG01"
   ],
   "zte-axon-m": [
-   "Z999"
+   "Z999",
+   "fujisan"
   ],
   "zte-optus-x-tap": [
    "P651 2021"
@@ -106343,6 +106635,7 @@
    "A2023PG"
   ],
   "zte-blade-v50-design": [
+   "NUBIA 8050",
    "p606f08"
   ],
   "zte-z2020n3": [
@@ -106389,6 +106682,72 @@
   ],
   "pixel-8a": [
    "PIXEL 8A"
+  ],
+  "hca6010": [
+   "GENERIC"
+  ],
+  "nexus-6p": [
+   "NEXUS 6P"
+  ],
+  "g9t": [
+   "2023A888"
+  ],
+  "wildfire-e6": [
+   "WILDFIRE E6",
+   "WILDFIRE_E6"
+  ],
+  "wildfire-e8-plus": [
+   "WILDFIRE E8 PLUS"
+  ],
+  "wildfire-e5-life": [
+   "WILDFIRE E5 LIFE"
+  ],
+  "wildfire-e6-elite": [
+   "WILDFIRE E6 ELITE"
+  ],
+  "wildfire-e1": [
+   "WILDFIRE E1"
+  ],
+  "desire-12": [
+   "DESIRE 12"
+  ],
+  "wildfire-e5-elite": [
+   "WILDFIRE E5 ELITE"
+  ],
+  "u19e": [
+   "2Q7A100"
+  ],
+  "htc-one-m8": [
+   "htc_m8_whl",
+   "htc_m8ul"
+  ],
+  "one-x9": [
+   "htc_e56ml_dtul",
+   "htc_e56ml_tuhl"
+  ],
+  "desire-728g": [
+   "htc_a50cmg_dwg"
+  ],
+  "desire-728": [
+   "htc_a50cml_tuhl"
+  ],
+  "zte-blade-v40-vita": [
+   "p606f02"
+  ],
+  "zte-optus-x-tap-2": [
+   "p652"
+  ],
+  "zte-blade-10-vita": [
+   "BLADE 10 VITA"
+  ],
+  "zte-blade-20-smart": [
+   "2050RU"
+  ],
+  "zte-zmax-2": [
+   "Z955L"
+  ],
+  "zte-blade-a51-lite": [
+   "BLADE A51 LITE"
   ]
  },
  "vsplit": {
@@ -120142,6 +120501,29 @@
     "modes": []
    }
   ],
+  "zte-blade-v2020": [
+   {
+    "code": "8010",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "8010RU",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "p671f60",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
   "moto-razr-2026": [
    {
     "code": "VOLCANO",
@@ -120210,6 +120592,29 @@
     "code": "B2017G",
     "frp": false,
     "modes": []
+   }
+  ],
+  "zte-blade-x8": [
+   {
+    "code": "T0801",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "T0802",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "T0805",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
    }
   ],
   "zte-blade-v0800": [
@@ -120497,6 +120902,18 @@
    },
    {
     "code": "I001DA",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "one-x9": [
+   {
+    "code": "htc_e56ml_dtul",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "htc_e56ml_tuhl",
     "frp": false,
     "modes": []
    }
@@ -183349,6 +183766,14 @@
       "UNISOC"
      ]
     }
+   },
+   "p606f07": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "zte-blade-a51": {
@@ -183372,6 +183797,14 @@
   },
   "zte-blade-a5-2020": {
    "BLADE A5 2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "BLADE A5 2020-T": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -183541,6 +183974,14 @@
      "frp": true,
      "modes": [
       "UNISOC"
+     ]
+    }
+   },
+   "p671f60": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    }
@@ -184086,6 +184527,14 @@
       "UNISOC"
      ]
     }
+   },
+   "BLADE L8RU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "zte-blade-a3-lite": {
@@ -184522,6 +184971,14 @@
    }
   },
   "zte-blade-x8": {
+   "T0801": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "T0802": {
     "chimera": {
      "frp": true,
@@ -185289,6 +185746,14 @@
       "EDL"
      ]
     }
+   },
+   "fujisan": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "zte-optus-x-tap": {
@@ -185872,6 +186337,14 @@
    }
   },
   "zte-blade-v50-design": {
+   "NUBIA 8050": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "p606f08": {
     "chimera": {
      "frp": true,
@@ -186021,6 +186494,234 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   }
+  },
+  "hca6010": {
+   "GENERIC": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "nexus-6p": {
+   "NEXUS 6P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "g9t": {
+   "2023A888": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "wildfire-e6": {
+   "WILDFIRE E6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "WILDFIRE_E6": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "wildfire-e8-plus": {
+   "WILDFIRE E8 PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "wildfire-e5-life": {
+   "WILDFIRE E5 LIFE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "wildfire-e6-elite": {
+   "WILDFIRE E6 ELITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "wildfire-e1": {
+   "WILDFIRE E1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "desire-12": {
+   "DESIRE 12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "wildfire-e5-elite": {
+   "WILDFIRE E5 ELITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "u19e": {
+   "2Q7A100": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "htc-one-m8": {
+   "htc_m8_whl": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "htc_m8ul": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "one-x9": {
+   "htc_e56ml_dtul": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   },
+   "htc_e56ml_tuhl": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "desire-728g": {
+   "htc_a50cmg_dwg": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   }
+  },
+  "desire-728": {
+   "htc_a50cml_tuhl": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-v40-vita": {
+   "p606f02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-optus-x-tap-2": {
+   "p652": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-libero-5g": {
+   "A003ZT": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-10-vita": {
+   "BLADE 10 VITA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-20-smart": {
+   "2050RU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-zmax-2": {
+   "Z955L": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-a51-lite": {
+   "BLADE A51 LITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
     }
    }
   },
@@ -186506,9 +187207,6 @@
   },
   "zte-blade-v8": {
    "BV0800": {}
-  },
-  "zte-libero-5g": {
-   "A003ZT": {}
   },
   "zte-libero-5g-ii-jp": {
    "A103ZT": {},
