@@ -179,7 +179,17 @@
         font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; color: var(--accent);
         text-transform: uppercase; white-space: nowrap;
       }
-      .proof-chips { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.5rem; }
+      .proof-chips { display: inline-flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; vertical-align: middle; margin: 0.1rem 0 0.1rem 0.45rem; }
+      .strip-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+      .strip-tools { margin-top: 0.55rem; display: flex; flex-direction: column; gap: 0.55rem; }
+      .strip-tool { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; border-radius: 10px; padding: 0.45rem 0.6rem; border: 1px solid var(--border); background: rgba(255,255,255,0.03); }
+      .strip-tool.tool-chimera { background: rgba(234, 179, 8, 0.10); border-color: rgba(234, 179, 8, 0.38); }
+      .strip-tool.tool-unlocktool { background: rgba(249, 115, 22, 0.10); border-color: rgba(249, 115, 22, 0.40); }
+      .strip-tool.tool-tsmpro { background: rgba(59, 130, 246, 0.11); border-color: rgba(59, 130, 246, 0.40); }
+      .strip-tool.tool-pandora { background: rgba(168, 85, 247, 0.10); border-color: rgba(168, 85, 247, 0.38); }
+      .st-tool { font-weight: 750; flex: 0 0 7.4rem; color: #fff; display: inline-flex; align-items: center; gap: 0.45rem; }
+      .tool-logo { width: 26px; height: 26px; object-fit: contain; border-radius: 7px; background: #fff; padding: 2px; flex: 0 0 auto; }
+      .strip-note { margin-top: 0.5rem; color: var(--muted); font-size: 0.85rem; font-weight: 600; }
       .proof-chip {
         font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
         font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em;
@@ -522,14 +532,20 @@
         return groups;
       }
       function altHasProof(a) { return !!(a.patch || (a.bits && a.bits.length) || (a.bit !== undefined && a.bit !== null)); }
+      var TOOL_LOGOS = { "Chimera": "assets/logo-chimera.png", "UnlockTool": "assets/logo-unlocktool.png", "TSM PRO": "assets/logo-tsm.png" };
+      function toolRowHtml(tool, text, alt) {
+        var logo = TOOL_LOGOS[tool] ? '<img class="tool-logo" src="' + TOOL_LOGOS[tool] + '" alt="" loading="lazy">' : "";
+        var tcls = "tool-" + tool.toLowerCase().replace(/[^a-z0-9]/g, "");
+        return '<div class="strip-tool ' + tcls + '"><span class="st-tool">' + logo + esc(tool) + "</span>" +
+          (text ? "<span>" + text + "</span>" : "") +
+          (alt ? proofChips(alt) + (altHasProof(alt) ? "" : ' <span class="listed-note">LISTED — no patch/bit proof</span>') : "") + "</div>";
+      }
       function doorStripsHtml(modelId, firstNote) {
         return doorGroups(modelId).map(function (g, gi) {
-          var inner = g.alts.map(function (a) {
-            return esc(a.tool) + proofChips(a) + (altHasProof(a) ? "" : ' <span class="listed-note">LISTED — no patch/bit proof</span>');
-          }).join(" · ");
-          return '<div class="route-strip tool">⚡ <span class="door-name">' + esc(g.door.toUpperCase()) + "</span>" +
-            (gi === 0 ? '<span class="start-tag">START HERE</span>' : "") + " — " + inner +
-            (gi === 0 && firstNote ? " — no soldering, no drill" : "") + "</div>";
+          var rows = g.alts.map(function (a) { return toolRowHtml(a.tool, "", a); }).join("");
+          return '<div class="route-strip tool"><div class="strip-head">⚡ <span class="door-name">' + esc(g.door.toUpperCase()) + "</span>" +
+            (gi === 0 ? '<span class="start-tag">START HERE</span>' : "") + '</div><div class="strip-tools">' + rows + "</div>" +
+            (gi === 0 && firstNote ? '<div class="strip-note">No soldering, no drill</div>' : "") + "</div>";
         }).join("");
       }
       function proofLineHtml(bp, fallbackTool) {
@@ -785,19 +801,19 @@
           { label: code }
         ]);
         var d = (VDETAIL[model.id] || {})[code] || {};
-        var html = "";
+        var html = '<h3 class="vsec-head">This exact code — ' + esc(code) + "</h3>";
         if (d.chimera) {
           if (d.chimera.frp) {
             var chAlt = { mode: (d.chimera.modes || []).join(" / ") || null, tool: "Chimera" };
             if (d.chimera.bits && d.chimera.bits.length) { chAlt.bits = d.chimera.bits; chAlt.bit = Math.max.apply(null, d.chimera.bits); }
-            html += '<div class="route-strip tool">\u2713 Chimera on this exact code: ' + routeLine(chAlt) + proofChips(chAlt) + "</div>";
+            html += '<div class="route-strip tool">' + toolRowHtml("Chimera", "\u2713 FRP" + (chAlt.mode ? " \u00b7 " + esc(chAlt.mode) : ""), chAlt) + "</div>";
           } else {
-            html += '<div class="vstrip-no">\u2717 Chimera: no FRP for this exact code</div>';
+            html += '<div class="vstrip-no">\u2717 Chimera — no FRP for this exact code</div>';
           }
         }
         if (d.tsm) {
           var tAlt = { mode: d.tsm.mode || null, tool: "TSM PRO", patch: d.tsm.patch || null, bit: (d.tsm.bit === undefined ? null : d.tsm.bit) };
-          html += '<div class="route-strip tool">\u2713 TSM PRO on this exact code: ' + routeLine(tAlt) + proofChips(tAlt) + "</div>";
+          html += '<div class="route-strip tool">' + toolRowHtml("TSM PRO", "\u2713 " + esc(tAlt.mode || "FRP"), tAlt) + "</div>";
         }
         if (d.tsm && !(d.chimera && d.chimera.frp)) {
           html += '<div class="route-strip warn">⚠ TSM ONLY for this exact code — no Chimera support for ' + esc(code) + "</div>";
@@ -811,7 +827,7 @@
         var rt = routeOf(model.id);
         var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
         if (alts.length) {
-          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3>' + doorStripsHtml(model.id, false);
+          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(model.id, false);
         }
         var vphotos = photosForCode(model.id, code);
         if (vphotos.length) {
