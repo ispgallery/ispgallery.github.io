@@ -156,7 +156,7 @@
    "id": "hisense",
    "name": "Hisense",
    "series": 2,
-   "models": 137,
+   "models": 145,
    "hasTool": true,
    "hasIsp": false
   },
@@ -180,7 +180,7 @@
    "id": "lenovo",
    "name": "Lenovo",
    "series": 5,
-   "models": 224,
+   "models": 227,
    "hasTool": true,
    "hasIsp": false
   },
@@ -50529,6 +50529,94 @@
    "sn": "All Models",
    "m": "redmagic-10-air",
    "mn": "Redmagic 10 Air"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "e40",
+   "mn": "E40"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "f17-pro",
+   "mn": "F17 Pro"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "e60-lite",
+   "mn": "E60 Lite"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "f25",
+   "mn": "F25"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "e70-pro",
+   "mn": "E70 Pro"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "e40-lite",
+   "mn": "E40 Lite"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "infinity-h50-zoom",
+   "mn": "Infinity H50 Zoom"
+  },
+  {
+   "b": "hisense",
+   "bn": "Hisense",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u965-2020",
+   "mn": "U965 2020"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "k10-5g",
+   "mn": "K10 5G"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "medion-lifetab-p1075x",
+   "mn": "Medion Lifetab P1075X"
+  },
+  {
+   "b": "lenovo",
+   "bn": "Lenovo",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "tab6",
+   "mn": "Tab6"
   }
  ],
  "routes": {
@@ -119317,6 +119405,116 @@
     }
    ],
    "routeOnly": true
+  },
+  "e40": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "f17-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "e60-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "f25": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "e70-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "e40-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "infinity-h50-zoom": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "u965-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "k10-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "medion-lifetab-p1075x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "tab6": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -121159,6 +121357,7 @@
    "K33"
   ],
   "lenovo-legion-y700": [
+   "TB-9707F",
    "TB320FC"
   ],
   "lenovo-p780": [
@@ -134746,7 +134945,8 @@
   "a7": [
    "5090A",
    "A7",
-   "L19111"
+   "L19111",
+   "ak47"
   ],
   "10-plus-se": [
    "T782P"
@@ -135153,7 +135353,8 @@
    "FIRE 5 PRO"
   ],
   "v40": [
-   "V40"
+   "V40",
+   "hisense v40"
   ],
   "p1": [
    "P1",
@@ -136117,6 +136318,7 @@
    "A3_PRO"
   ],
   "s5-pro": [
+   "L58041",
    "S5 PRO",
    "SPROUT"
   ],
@@ -136230,11 +136432,13 @@
    "U53"
   ],
   "e70": [
-   "E70"
+   "E70",
+   "hlte262e"
   ],
   "e50-lite": [
    "E50 LITE",
-   "E50 LITE 64GB"
+   "E50 LITE 64GB",
+   "HLTE228E_20"
   ],
   "e34": [
    "E34"
@@ -136300,6 +136504,7 @@
    "tb-x306x"
   ],
   "tab-m10": [
+   "TB-X306FC_PRC",
    "tb-x505l",
    "tb-x505x",
    "tb-x605f",
@@ -136340,10 +136545,12 @@
    "tb310xu"
   ],
   "tab-m7": [
+   "7305X",
    "tb-7305x",
    "tb-7306f"
   ],
   "dtab-compact": [
+   "D-52C",
    "d-42a"
   ],
   "tab": [
@@ -136360,13 +136567,15 @@
   ],
   "tab-m8-4th-gen": [
    "tb300fu",
-   "tb300xu"
+   "tb300xu",
+   "tb300xu_s"
   ],
   "tab-m10-fhd-plus-2nd-gen": [
    "tb-x606x"
   ],
   "tab4-8": [
-   "tb-8504f"
+   "tb-8504f",
+   "tb-8504x"
   ],
   "tab-k10-gen-2": [
    "tb311xu"
@@ -136454,14 +136663,16 @@
   ],
   "u963": [
    "SC9832E",
-   "U963"
+   "U963",
+   "hisense u963"
   ],
   "e50": [
    "E50",
    "HLTE232E_20"
   ],
   "e32-pro": [
-   "E32 PRO"
+   "E32 PRO",
+   "hlte242e_11"
   ],
   "t2-pro": [
    "T2 PRO"
@@ -136520,7 +136731,9 @@
    "X304F",
    "X304L",
    "X304X",
-   "tb-x304l"
+   "tb-x304f",
+   "tb-x304l",
+   "tb-x304x"
   ],
   "tab-4": [
    "701lv"
@@ -136553,7 +136766,8 @@
    "X104F1",
    "X104L",
    "X104X",
-   "tb-x104f"
+   "tb-x104f",
+   "tb-x104l"
   ],
   "tab-4-8-plus": [
    "TB-8704V"
@@ -136570,6 +136784,7 @@
    "yt-j706x"
   ],
   "a8": [
+   "AK57",
    "l10041"
   ],
   "yoga-tablet-3-10": [
@@ -136701,10 +136916,13 @@
   ],
   "e32-lite": [
    "E32 LITE",
+   "hisense e32 lite",
    "hlte106e_01"
   ],
   "infinity-h50": [
-   "HLTE322E"
+   "HLTE322E",
+   "hlte322e_01",
+   "hlte322e_02"
   ],
   "u967": [
    "U967"
@@ -136717,7 +136935,8 @@
    "hlte223e"
   ],
   "u50-lite": [
-   "U50 LITE"
+   "U50 LITE",
+   "hisense u50 lite"
   ],
   "ufone-smart-u5-c": [
    "E40"
@@ -136736,6 +136955,7 @@
   ],
   "u30": [
    "U30",
+   "hisense u30",
    "hlte106e"
   ],
   "hlte300e": [
@@ -136861,7 +137081,8 @@
    "k53"
   ],
   "k10-plus": [
-   "L39051"
+   "L39051",
+   "kama2"
   ],
   "k5-pro": [
    "kunlun"
@@ -136960,13 +137181,16 @@
    "T2"
   ],
   "e50s": [
-   "E50S 128GB"
+   "E50S 128GB",
+   "hlte239e_01"
   ],
   "infinity-h40": [
-   "INFINITY H40"
+   "INFINITY H40",
+   "hlte321e_10"
   ],
   "v40s": [
-   "V40S"
+   "V40S",
+   "hisense v40s"
   ],
   "e30": [
    "E30",
@@ -136982,7 +137206,8 @@
    "V40I"
   ],
   "v5": [
-   "HLTE221E"
+   "HLTE221E",
+   "hisense v5"
   ],
   "rocks-6": [
    "hlte226e"
@@ -137033,6 +137258,7 @@
    "L71091"
   ],
   "tab-p12-pro": [
+   "TB-Q706Z",
    "tb-q706f"
   ],
   "tab-k11-pro": [
@@ -137071,13 +137297,15 @@
   ],
   "lenovo-tab-7-essential": [
    "TB-7304I",
+   "TB-7304N",
    "TB-7304X"
   ],
   "smart-tab-m8-3rd-gen": [
    "TB-8506XS"
   ],
   "f16": [
-   "F16"
+   "F16",
+   "hisense f16_33"
   ],
   "u3": [
    "KS964"
@@ -137091,8 +137319,9 @@
   "f36-pro": [
    "F36 PRO"
   ],
-  "hisense-e40": [
-   "HLTE229E"
+  "e40": [
+   "HLTE229E",
+   "hisense e40"
   ],
   "u3-2021": [
    "HLTE100E"
@@ -137182,6 +137411,38 @@
   ],
   "redmagic-10-air": [
    "NX779J"
+  ],
+  "k10-5g": [
+   "TB-X607Z"
+  ],
+  "medion-lifetab-p1075x": [
+   "lifetab_p1075x"
+  ],
+  "tab6": [
+   "tb-a101lv"
+  ],
+  "f17-pro": [
+   "F17 PRO"
+  ],
+  "e60-lite": [
+   "hlte235e",
+   "hlte235e_10",
+   "hlte235e_12"
+  ],
+  "f25": [
+   "hisense f25"
+  ],
+  "e70-pro": [
+   "hlte263e"
+  ],
+  "e40-lite": [
+   "hisense e40 lite"
+  ],
+  "infinity-h50-zoom": [
+   "hlte234e"
+  ],
+  "u965-2020": [
+   "hisense u965 2020"
   ]
  },
  "vsplit": {
@@ -153268,6 +153529,13 @@
     "modes": [
      "UNISOC"
     ]
+   },
+   {
+    "code": "ak47",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
    }
   ],
   "tab-10": [
@@ -153329,6 +153597,13 @@
     "frp": true,
     "modes": [
      "MTK",
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "hisense v40",
+    "frp": true,
+    "modes": [
      "UNISOC"
     ]
    }
@@ -153486,6 +153761,11 @@
     "modes": [
      "EDL"
     ]
+   },
+   {
+    "code": "L58041",
+    "frp": false,
+    "modes": []
    }
   ],
   "p65": [
@@ -153558,6 +153838,11 @@
     "modes": [
      "EDL"
     ]
+   },
+   {
+    "code": "TB-X306FC_PRC",
+    "frp": false,
+    "modes": []
    }
   ],
   "tab-m8": [
@@ -153704,6 +153989,20 @@
     ]
    }
   ],
+  "tab4-8": [
+   {
+    "code": "tb-8504f",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "tb-8504x",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "k5-note": [
    {
     "code": "A7020A40",
@@ -153728,6 +154027,20 @@
    },
    {
     "code": "L38012",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "a8": [
+   {
+    "code": "l10041",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "AK57",
     "frp": false,
     "modes": []
    }
@@ -153966,6 +154279,20 @@
    },
    {
     "code": "PB-6505M",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "e40": [
+   {
+    "code": "hisense e40",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "HLTE229E",
     "frp": false,
     "modes": []
    }
@@ -231226,6 +231553,14 @@
       "UNISOC"
      ]
     }
+   },
+   "ak47": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "10-plus-se": {
@@ -232637,6 +232972,14 @@
      "frp": true,
      "modes": [
       "MTK",
+      "UNISOC"
+     ]
+    }
+   },
+   "hisense v40": {
+    "chimera": {
+     "frp": true,
+     "modes": [
       "UNISOC"
      ]
     }
@@ -236150,6 +236493,12 @@
    }
   },
   "s5-pro": {
+   "L58041": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "S5 PRO": {
     "chimera": {
      "frp": true,
@@ -236583,6 +236932,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hlte262e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "e50-lite": {
@@ -236595,6 +236952,14 @@
     }
    },
    "E50 LITE 64GB": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "HLTE228E_20": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -236842,6 +237207,12 @@
    }
   },
   "tab-m10": {
+   "TB-X306FC_PRC": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "tb-x505l": {
     "chimera": {
      "frp": true,
@@ -237072,6 +237443,14 @@
    }
   },
   "tab-m7": {
+   "7305X": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "tb-7305x": {
     "chimera": {
      "frp": true,
@@ -237090,6 +237469,14 @@
    }
   },
   "dtab-compact": {
+   "D-52C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "d-42a": {
     "chimera": {
      "frp": true,
@@ -237169,6 +237556,14 @@
       "MTK"
      ]
     }
+   },
+   "tb300xu_s": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "tab-m10-fhd-plus-2nd-gen": {
@@ -237188,6 +237583,12 @@
      "modes": [
       "EDL"
      ]
+    }
+   },
+   "tb-8504x": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -237513,6 +237914,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hisense u963": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "e50": {
@@ -237535,6 +237944,14 @@
   },
   "e32-pro": {
    "E32 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hlte242e_11": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -237768,7 +238185,23 @@
      ]
     }
    },
+   "tb-x304f": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "tb-x304l": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "tb-x304x": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -237939,6 +238372,14 @@
       "EDL"
      ]
     }
+   },
+   "tb-x104l": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "tab-4-8-plus": {
@@ -237994,6 +238435,12 @@
    }
   },
   "a8": {
+   "AK57": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "l10041": {
     "chimera": {
      "frp": true,
@@ -238520,6 +238967,14 @@
      ]
     }
    },
+   "hisense e32 lite": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "hlte106e_01": {
     "chimera": {
      "frp": true,
@@ -238531,6 +238986,22 @@
   },
   "infinity-h50": {
    "HLTE322E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hlte322e_01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hlte322e_02": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -238579,6 +239050,14 @@
   },
   "u50-lite": {
    "U50 LITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hisense u50 lite": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -238639,6 +239118,14 @@
   },
   "u30": {
    "U30": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hisense u30": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -239155,6 +239642,14 @@
       "EDL"
      ]
     }
+   },
+   "kama2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "k5-pro": {
@@ -239545,6 +240040,14 @@
       "UNISOC"
      ]
     }
+   },
+   "hlte239e_01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
    }
   },
   "infinity-h40": {
@@ -239555,10 +240058,26 @@
       "MTK"
      ]
     }
+   },
+   "hlte321e_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "v40s": {
    "V40S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hisense v40s": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -239617,6 +240136,14 @@
   },
   "v5": {
    "HLTE221E": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hisense v5": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -239792,6 +240319,14 @@
    }
   },
   "tab-p12-pro": {
+   "TB-Q706Z": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "tb-q706f": {
     "chimera": {
      "frp": true,
@@ -239922,6 +240457,12 @@
      "modes": []
     }
    },
+   "TB-7304N": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "TB-7304X": {
     "chimera": {
      "frp": false,
@@ -239941,6 +240482,14 @@
   },
   "f16": {
    "F16": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "hisense f16_33": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -239989,11 +240538,19 @@
     }
    }
   },
-  "hisense-e40": {
+  "e40": {
    "HLTE229E": {
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   },
+   "hisense e40": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
     }
    }
   },
@@ -240297,6 +240854,131 @@
      "frp": true,
      "modes": [
       "EDL"
+     ]
+    }
+   }
+  },
+  "k10-5g": {
+   "TB-X607Z": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "lenovo-legion-y700": {
+   "TB-9707F": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "TB320FC": {}
+  },
+  "medion-lifetab-p1075x": {
+   "lifetab_p1075x": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "tab6": {
+   "tb-a101lv": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "f17-pro": {
+   "F17 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "e60-lite": {
+   "hlte235e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hlte235e_10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "hlte235e_12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "f25": {
+   "hisense f25": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "e70-pro": {
+   "hlte263e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "e40-lite": {
+   "hisense e40 lite": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "infinity-h50-zoom": {
+   "hlte234e": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "u965-2020": {
+   "hisense u965 2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
      ]
     }
    }
@@ -240936,9 +241618,6 @@
   },
   "lenovo-k6-power": {
    "K33": {}
-  },
-  "lenovo-legion-y700": {
-   "TB320FC": {}
   },
   "lenovo-p780": {
    "BL-211": {}
