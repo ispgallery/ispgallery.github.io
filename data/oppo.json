@@ -1016,6 +1016,14 @@
      {
       "id": "oppo-reno-ace2",
       "name": "Oppo Reno Ace2"
+     },
+     {
+      "id": "oppo-reno15-pro-mini-5g",
+      "name": "Oppo Reno15 Pro Mini 5G"
+     },
+     {
+      "id": "oppo-reno11-a",
+      "name": "Oppo Reno11 A"
      }
     ]
    },
@@ -1174,6 +1182,10 @@
      {
       "id": "oppo-f9",
       "name": "Oppo F9"
+     },
+     {
+      "id": "oppo-f33-pro-5g",
+      "name": "Oppo F33 Pro 5G"
      }
     ]
    },
