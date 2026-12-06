@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 581,
+   "models": 582,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 377,
+   "models": 379,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36833,6 +36833,30 @@
    "sn": "A Series",
    "m": "galaxy-feel-2",
    "mn": "Galaxy Feel 2"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-a8-10-5-wifi",
+   "mn": "Galaxy Tab A8 10.5 WiFi"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "g-series",
+   "sn": "G Series",
+   "m": "huawei-g7-plus",
+   "mn": "Huawei G7 Plus"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "ascend-series",
+   "sn": "Ascend Series",
+   "m": "huawei-ascend-g330",
+   "mn": "Huawei Ascend G330"
   }
  ],
  "routes": {
@@ -49814,9 +49838,10 @@
       8,
       9,
       12,
-      14
+      14,
+      16
      ],
-     "bit": 14
+     "bit": 16
     }
    ]
   },
@@ -85853,13 +85878,15 @@
       3,
       4,
       5,
+      7,
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "bit": 12
+     "bit": 13
     }
    ]
   },
@@ -86253,6 +86280,7 @@
      "bits": [
       4,
       5,
+      6,
       7,
       8,
       9,
@@ -88276,6 +88304,54 @@
    "routeOnly": true
   },
   "huawei-g8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "galaxy-tab-a8-10-5-wifi": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "bit": 6
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-g7-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-g330": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-shot-x": {
    "r": "tool",
    "alts": [
     {
@@ -90778,7 +90854,12 @@
    "HWSCC-Q",
    "HWSCLU-Q",
    "SCL-L04",
+   "SCL-L05",
    "SCL-L21",
+   "SCL-L32",
+   "SCL-L43",
+   "SCL-L52",
+   "SCL-U23",
    "SCL-U31",
    "SCU-U31",
    "mrd-lx1",
@@ -93172,7 +93253,14 @@
    "LDN-TL10"
   ],
   "honor-4a": [
-   "HWSCL-Q"
+   "HWSCL-Q",
+   "SCL-AL00",
+   "SCL-CL00",
+   "SCL-TL00",
+   "SCL-TL00H",
+   "SCL-TL10",
+   "SCL-TL10H",
+   "SCL-U03"
   ],
   "huawei-y9-2019": [
    "JKM-AL00",
@@ -93384,6 +93472,11 @@
   ],
   "huawei-mate-9-lite": [
    "BLL-L23"
+  ],
+  "huawei-g7-plus": [
+   "HWRIO",
+   "HWRIO-AL00",
+   "RIO-TL00"
   ],
   "huawei-p40-lite": [
    "JNY-L01A",
@@ -95930,6 +96023,7 @@
   ],
   "huawei-ascend-g610": [
    "G610 fa",
+   "G610-C00",
    "G610-T00",
    "G610-T11",
    "G610-U00",
@@ -97258,6 +97352,9 @@
    "CHE-TL00",
    "CHE-TL00H",
    "CHE2-TL00H",
+   "Che1-CL10",
+   "Che1-CL20",
+   "Che1-L04",
    "Che2-L03",
    "Che2-L11",
    "Che2-L12",
@@ -97267,10 +97364,7 @@
    "Che2-UL00",
    "CherryPlus-L03",
    "CherryPlus-L11",
-   "CherryPlus-L12",
-   "CherryPlus-L23",
-   "CherryPlus-TL00",
-   "CherryPlus-TL00H"
+   "CherryPlus-L12"
   ],
   "honor-magic": [
    "NTS-AL00"
@@ -97499,7 +97593,12 @@
   ],
   "huawei-ascend-xt": [
    "H1611",
-   "Texas"
+   "Texas",
+   "Texas-A1"
+  ],
+  "huawei-ascend-g330": [
+   "U8818",
+   "U8825"
   ],
   "galaxy-f02s": [
    "SM-E025F"
@@ -97520,9 +97619,12 @@
    "SM-J510FN"
   ],
   "huawei-g8": [
+   "RIO-L11",
+   "RIO-L12",
    "RIO-L21",
    "RIO-L23",
    "RIO-L33",
+   "RIO-L43",
    "RIO-UL10"
   ],
   "galaxy-grand-prime-ve-duos": [
@@ -97688,6 +97790,41 @@
    },
    {
     "code": "SCL-L04",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L05",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L32",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L43",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-L52",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-U23",
     "frp": true,
     "modes": [
      "MODEM"
@@ -98524,6 +98661,62 @@
    },
    {
     "code": "dco-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "honor-4a": [
+   {
+    "code": "HWSCL-Q",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SCL-CL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-TL00H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-TL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-TL10H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-U03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SCL-AL00",
     "frp": false,
     "modes": []
    }
@@ -99447,6 +99640,25 @@
    },
    {
     "code": "MIX 2S",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-g7-plus": [
+   {
+    "code": "RIO-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWRIO",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "HWRIO-AL00",
     "frp": false,
     "modes": []
    }
@@ -103562,6 +103774,11 @@
     "modes": []
    },
    {
+    "code": "G610-C00",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "G610-U00",
     "frp": false,
     "modes": []
@@ -104140,6 +104357,170 @@
     ]
    }
   ],
+  "honor-4x": [
+   {
+    "code": "CHE-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHE-TL00H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHE2-TL00H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-L11",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-L12",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-L23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-TL00M",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che2-UL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-L11",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-L12",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-L23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-TL00H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-TL00M",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-TL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-TL10M",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-UL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CherryPlus-UL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Che1-CL10",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Che1-CL20",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Che1-L04",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "huawei-ascend-g730": [
    {
     "code": "G730-T00",
@@ -104288,6 +104669,11 @@
    },
    {
     "code": "Texas",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Texas-A1",
     "frp": false,
     "modes": []
    }
@@ -106493,7 +106879,47 @@
      ]
     }
    },
+   "SCL-L05": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "SCL-L21": {},
+   "SCL-L32": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-L43": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-L52": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-U23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "SCL-U31": {
     "chimera": {
      "frp": true,
@@ -110263,6 +110689,60 @@
      "frp": true,
      "modes": [
       "EDL"
+     ]
+    }
+   },
+   "SCL-AL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "SCL-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-TL00H": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-TL10H": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "SCL-U03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    }
@@ -114132,6 +114612,28 @@
   },
   "huawei-mate-9-lite": {
    "BLL-L23": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-g7-plus": {
+   "HWRIO": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "HWRIO-AL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "RIO-TL00": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -135576,6 +136078,12 @@
      "modes": []
     }
    },
+   "G610-C00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "G610-T00": {
     "chimera": {
      "frp": true,
@@ -143747,6 +144255,24 @@
      ]
     }
    },
+   "Che1-CL10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Che1-CL20": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Che1-L04": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "Che2-L03": {
     "chimera": {
      "frp": true,
@@ -145562,6 +146088,12 @@
      "frp": false,
      "modes": []
     }
+   },
+   "Texas-A1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "huawei-g9-plus": {
@@ -145571,6 +146103,20 @@
      "modes": [
       "MODEM"
      ]
+    }
+   }
+  },
+  "huawei-ascend-g330": {
+   "U8818": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "U8825": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -145673,6 +146219,22 @@
    }
   },
   "huawei-g8": {
+   "RIO-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "RIO-L12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "RIO-L21": {
     "chimera": {
      "frp": true,
@@ -145690,6 +146252,14 @@
     }
    },
    "RIO-L33": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "RIO-L43": {
     "chimera": {
      "frp": true,
      "modes": [
