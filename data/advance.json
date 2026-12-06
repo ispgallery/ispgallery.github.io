@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "advance",
-  "name": "Advance",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"advance","name":"Advance","series":[{"id":"all-models","name":"All Models","models":[{"id":"prime","name":"Prime"},{"id":"smartpad","name":"SmartPad"},{"id":"intro","name":"Intro"},{"id":"np6070","name":"NP6070"}]}]},"photos":{},"variants":{}}

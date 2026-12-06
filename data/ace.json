@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "ace",
-  "name": "Ace",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"ace","name":"Ace","series":[{"id":"all-models","name":"All Models","models":[{"id":"buzz-7-lite","name":"Buzz 7 Lite"},{"id":"buzz-7-prime","name":"Buzz 7 Prime"},{"id":"buzz-5-note","name":"Buzz 5 Note"},{"id":"buzz-2-plus","name":"Buzz 2 Plus"},{"id":"buzz-7-prime-plus","name":"Buzz 7 Prime Plus"},{"id":"wildfire","name":"Wildfire"},{"id":"buzz-8-lite","name":"Buzz 8 Lite"},{"id":"buzz-6-pro","name":"Buzz 6 Pro"},{"id":"buzz-7-note","name":"Buzz 7 Note"},{"id":"buzz-5-prime","name":"Buzz 5 Prime"},{"id":"buzz-5-lite","name":"Buzz 5 Lite"},{"id":"buzz-4-lite","name":"Buzz 4 Lite"},{"id":"buzz-6-prime","name":"Buzz 6 Prime"},{"id":"buzz-6-prime-plus","name":"Buzz 6 Prime Plus"},{"id":"buzz-4-note","name":"Buzz 4 Note"},{"id":"urban-3","name":"Urban 3"},{"id":"buzz-4-pro","name":"Buzz 4 Pro"},{"id":"buzz-4s","name":"Buzz 4S"},{"id":"buzz-7-pro","name":"Buzz 7 Pro"},{"id":"buzz-4","name":"Buzz 4"},{"id":"buzz-3","name":"Buzz 3"}]}]},"photos":{},"variants":{}}

@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "altice",
-  "name": "Altice",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"altice","name":"Altice","series":[{"id":"all-models","name":"All Models","models":[{"id":"s35","name":"S35"},{"id":"s24","name":"S24"},{"id":"s61","name":"S61"},{"id":"s42","name":"S42"},{"id":"e55","name":"E55"},{"id":"cat-s60","name":"Cat S60"},{"id":"s33","name":"S33"}]}]},"photos":{},"variants":{}}
