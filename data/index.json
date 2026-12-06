@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 373,
+   "models": 375,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36665,6 +36665,22 @@
    "sn": "M Series",
    "m": "galaxy-m17-5g",
    "mn": "Galaxy M17 5G"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "y-series",
+   "sn": "Y Series",
+   "m": "huawei-y6-prime-2018",
+   "mn": "Huawei Y6 Prime 2018"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "enjoy-series",
+   "sn": "Enjoy Series",
+   "m": "huawei-enjoy-8e",
+   "mn": "Huawei Enjoy 8e"
   }
  ],
  "routes": {
@@ -37220,9 +37236,11 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      10
      ],
-     "bit": 8
+     "bit": 10
     }
    ]
   },
@@ -42149,6 +42167,7 @@
       7,
       8,
       9,
+      10,
       11,
       12,
       13,
@@ -43817,6 +43836,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
     }
    ]
   },
@@ -85664,6 +85687,7 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
+      1,
       5,
       6,
       7
@@ -87038,7 +87062,13 @@
    "alts": [
     {
      "mode": "Modem",
-     "tool": "Chimera"
+     "tool": "Chimera",
+     "bits": [
+      4,
+      5,
+      6
+     ],
+     "bit": 6
     }
    ],
    "routeOnly": true
@@ -87692,6 +87722,26 @@
     }
    ],
    "routeOnly": true
+  },
+  "huawei-y6-prime-2018": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-enjoy-8e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -87779,6 +87829,8 @@
    "H30-T10",
    "H30-U10",
    "Hol-T00",
+   "Hol-T00 time & data ok by Naser",
+   "Hol-T00.galary rotate OK by Naser",
    "Hol-U10",
    "Hol-U19"
   ],
@@ -90193,6 +90245,7 @@
    "ATU-L21",
    "ATU-L22",
    "ATU-L31",
+   "ATU-LX2",
    "ATU-LX3"
   ],
   "huawei-y6-2019": [
@@ -92542,6 +92595,10 @@
    "CAM-L03E",
    "CAM-L22"
   ],
+  "huawei-y6-prime-2018": [
+   "ATU-L42",
+   "HWATU-QG"
+  ],
   "huawei-y3-2017": [
    "CRO-L02",
    "CRO-L03",
@@ -92959,7 +93016,8 @@
   "huawei-y5": [
    "Y560-L01",
    "Y560-L02",
-   "Y560-L03"
+   "Y560-L03",
+   "Y560-U02"
   ],
   "huawei-ascend-xt2": [
    "H1711",
@@ -94849,6 +94907,8 @@
   ],
   "huawei-ascend-g7": [
    "G7-L01",
+   "G7-L03",
+   "G7-UL10",
    "G740-L00"
   ],
   "huawei-enjoy-8": [
@@ -94916,6 +94976,10 @@
   ],
   "oneplus-nord-2": [
    "op515bl1"
+  ],
+  "huawei-enjoy-8e": [
+   "ATU-AL10",
+   "HWATU-QC"
   ],
   "huawei-nova-lite-3": [
    "POT-LX2J"
@@ -95246,11 +95310,13 @@
    "NEXT"
   ],
   "huawei-ascend-g610": [
+   "G610 fa",
    "G610-T00",
    "G610-T11",
    "G610-U00",
    "G610-U15",
-   "G610-U20"
+   "G610-U20",
+   "G610-U30"
   ],
   "huawei-y5-2017-maya": [
    "MYA-L03",
@@ -97596,6 +97662,20 @@
     "modes": []
    }
   ],
+  "huawei-y6-prime-2018": [
+   {
+    "code": "ATU-L42",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWATU-QG",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "lg-v30-plus": [
    {
     "code": "H930",
@@ -98638,6 +98718,25 @@
     ]
    }
   ],
+  "huawei-y6-2018": [
+   {
+    "code": "ATU-LX2",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ATU-L11",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "ATU-L22",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "huawei-ascend-p7": [
    {
     "code": "P7-L00",
@@ -98912,6 +99011,34 @@
    },
    {
     "code": "dvc-tn20",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-y5": [
+   {
+    "code": "Y560-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Y560-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Y560-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "Y560-U02",
     "frp": false,
     "modes": []
    }
@@ -99807,6 +99934,16 @@
    },
    {
     "code": "Hol-T00",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Hol-T00 time & data ok by Naser",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Hol-T00.galary rotate OK by Naser",
     "frp": false,
     "modes": []
    },
@@ -101803,6 +101940,20 @@
     "modes": []
    }
   ],
+  "huawei-enjoy-8e": [
+   {
+    "code": "ATU-AL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWATU-QC",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "vivo-x21": [
    {
     "code": "1725",
@@ -102213,6 +102364,11 @@
     ]
    },
    {
+    "code": "G610 fa",
+    "frp": false,
+    "modes": []
+   },
+   {
     "code": "G610-U00",
     "frp": false,
     "modes": []
@@ -102224,6 +102380,11 @@
    },
    {
     "code": "G610-U20",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "G610-U30",
     "frp": false,
     "modes": []
    }
@@ -108669,6 +108830,22 @@
     }
    }
   },
+  "huawei-y6-prime-2018": {
+   "ATU-L42": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "HWATU-QG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
   "huawei-y3-2017": {
    "CRO-L02": {
     "chimera": {
@@ -114033,6 +114210,14 @@
     }
    },
    "ATU-L31": {},
+   "ATU-LX2": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ATU-LX3": {}
   },
   "huawei-matepad-11-5-papermatte": {
@@ -116484,6 +116669,12 @@
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "Y560-U02": {
+    "chimera": {
+     "frp": false,
+     "modes": []
     }
    }
   },
@@ -120765,6 +120956,18 @@
     }
    },
    "Hol-T00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Hol-T00 time & data ok by Naser": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "Hol-T00.galary rotate OK by Naser": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -130810,6 +131013,22 @@
      ]
     }
    },
+   "G7-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "G7-UL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "G740-L00": {
     "chimera": {
      "frp": true,
@@ -131120,6 +131339,22 @@
   },
   "oneplus-nord-2": {
    "op515bl1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "huawei-enjoy-8e": {
+   "ATU-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "HWATU-QC": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -132995,6 +133230,12 @@
    }
   },
   "huawei-ascend-g610": {
+   "G610 fa": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "G610-T00": {
     "chimera": {
      "frp": true,
@@ -133024,6 +133265,12 @@
     }
    },
    "G610-U20": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "G610-U30": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -141137,7 +141384,14 @@
    }
   },
   "honor-6x": {
-   "BLN-AL10": {},
+   "BLN-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "BLN-AL20": {
     "chimera": {
      "frp": true,
