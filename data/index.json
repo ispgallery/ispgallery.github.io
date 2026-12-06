@@ -44,7 +44,7 @@
    "id": "realme",
    "name": "Realme",
    "series": 9,
-   "models": 253,
+   "models": 256,
    "hasTool": true,
    "hasIsp": false
   },
@@ -92,7 +92,7 @@
    "id": "zte",
    "name": "ZTE",
    "series": 5,
-   "models": 224,
+   "models": 236,
    "hasTool": true,
    "hasIsp": false
   },
@@ -37537,6 +37537,126 @@
    "sn": "All Models",
    "m": "nokia-2-v",
    "mn": "Nokia 2 V"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "narzo-series",
+   "sn": "Narzo Series",
+   "m": "realme-narzo-70-5g",
+   "mn": "Realme Narzo 70 5G"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-v3-q2i",
+   "mn": "Realme V3 Q2i"
+  },
+  {
+   "b": "realme",
+   "bn": "Realme",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "realme-a53s-5g",
+   "mn": "Realme A53s 5G"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a36e",
+   "mn": "ZTE Blade A36e"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-v50-vita",
+   "mn": "ZTE Blade V50 Vita"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a75-5g-s",
+   "mn": "ZTE Blade A75 5G S"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-v30-vita",
+   "mn": "ZTE Blade V30 Vita"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v60-design",
+   "mn": "ZTE Nubia V60 Design"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a71-2021",
+   "mn": "ZTE Blade A71 2021"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-40-vita",
+   "mn": "ZTE Blade 40 Vita"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a36-pro",
+   "mn": "ZTE Blade A36 Pro"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a72s",
+   "mn": "ZTE Blade A72s"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-v41-smart-2022",
+   "mn": "ZTE Blade V41 Smart 2022"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a35-core",
+   "mn": "ZTE Blade A35 Core"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-nubia-v60",
+   "mn": "ZTE Nubia V60"
   }
  ],
  "routes": {
@@ -39779,6 +39899,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -47001,6 +47125,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -49247,6 +49375,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -49265,6 +49397,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -51206,6 +51342,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70295,6 +70435,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70633,6 +70777,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -70858,6 +71006,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -78589,6 +78741,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -78819,6 +78975,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -78859,6 +79019,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -78889,6 +79053,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -78949,6 +79117,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79049,6 +79221,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79249,6 +79425,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -81681,6 +81861,10 @@
      "mode": "Diag",
      "tool": "TSM PRO",
      "patch": "2026-05-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ],
    "routeOnly": true
@@ -90637,6 +90821,156 @@
     }
    ],
    "routeOnly": true
+  },
+  "realme-narzo-70-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-v3-q2i": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "realme-a53s-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a36e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-v50-vita": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a75-5g-s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-v30-vita": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v60-design": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a71-2021": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-40-vita": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a36-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a72s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-v41-smart-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a35-core": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-nubia-v60": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -90684,7 +91018,8 @@
    "DNN-LX9"
   ],
   "honor-20": [
-   "YAL-AL00"
+   "YAL-AL00",
+   "YAL-TL00"
   ],
   "honor-20-lite": [
    "HRY-LX1T",
@@ -91748,7 +92083,8 @@
    "RMX3830"
   ],
   "realme-c61": [
-   "RMX3930"
+   "RMX3930",
+   "UMS9230_LATTE_NATV"
   ],
   "realme-c63": [
    "RMX3939"
@@ -91775,6 +92111,7 @@
   ],
   "realme-gt-master-edition": [
    "RMX3360",
+   "RMX3361",
    "RMX3363"
   ],
   "realme-gt-neo-3t": [
@@ -91793,7 +92130,8 @@
    "RMX2205"
   ],
   "realme-u1": [
-   "RMX1833"
+   "RMX1833",
+   "rmx1831"
   ],
   "realme-x2-pro": [
    "RMX1931",
@@ -91867,12 +92205,15 @@
    "P963F90W"
   ],
   "zte-blade-a51": [
-   "P963F60"
+   "P963F60",
+   "blade a51"
   ],
   "zte-blade-a52-lite": [
    "P963F51W"
   ],
   "zte-blade-a53-plus": [
+   "BLADE A53",
+   "BLADE A53+",
    "P963F62"
   ],
   "zte-blade-a72": [
@@ -101719,6 +102060,7 @@
    "rmx5062"
   ],
   "realme-c75-5g": [
+   "RMX3963",
    "rmx3943"
   ],
   "realme-c12": [
@@ -101792,6 +102134,7 @@
   ],
   "realme-14-pro-5g": [
    "RE6079L1",
+   "RMX5054",
    "rmx5051",
    "rmx5056"
   ],
@@ -101903,6 +102246,7 @@
    "RMX2111"
   ],
   "realme-5-pro": [
+   "RMX1971L1",
    "rmx1971"
   ],
   "moto-g22": [
@@ -101969,6 +102313,7 @@
    "rmx3560"
   ],
   "realme-gt5-240w": [
+   "RE5C33",
    "RMX3823"
   ],
   "realme-v60s": [
@@ -101997,6 +102342,8 @@
    "rmx3031"
   ],
   "realme-x50-5g": [
+   "RMX2144",
+   "RMX2144L1",
    "rmx2021"
   ],
   "nokia-c32": [
@@ -102401,6 +102748,7 @@
   ],
   "realme-gt2-pro": [
    "RED8ACL1",
+   "RMX3300",
    "rmx3301"
   ],
   "realme-v25": [
@@ -102447,9 +102795,11 @@
    "RMX3121"
   ],
   "realme-q3-pro-play": [
-   "RE811C"
+   "RE811C",
+   "rmx3142"
   ],
   "realme-gt-neo-5-se": [
+   "RE58D1L1",
    "rmx3701"
   ],
   "realme-gt-7t": [
@@ -102471,7 +102821,104 @@
    "rmx5258"
   ],
   "realme-v30": [
-   "RMX3618"
+   "RMX3618",
+   "RMX3619"
+  ],
+  "realme-narzo-80-pro-5g": [
+   "RMX5033"
+  ],
+  "realme-narzo-70-5g": [
+   "RMX3869"
+  ],
+  "realme-gt-neo3-150w": [
+   "RMX3563"
+  ],
+  "realme-7-5g": [
+   "rmx2111l1"
+  ],
+  "realme-x7-pro-ultra": [
+   "RMX3115"
+  ],
+  "realme-v3-q2i": [
+   "rmx2201"
+  ],
+  "realme-gt-neo": [
+   "RMX3350"
+  ],
+  "realme-pad-x": [
+   "RE54F2L1"
+  ],
+  "realme-narzo-50-pro": [
+   "RMX3395"
+  ],
+  "realme-a53s-5g": [
+   "OP4F53L1"
+  ],
+  "zte-blade-a35": [
+   "Z2453"
+  ],
+  "zte-blade-a34": [
+   "BLADE A34"
+  ],
+  "zte-blade-a54": [
+   "BLADE A54"
+  ],
+  "zte-blade-a55": [
+   "Z2450"
+  ],
+  "zte-blade-a36e": [
+   "Z2466"
+  ],
+  "zte-axon-50-lite": [
+   "8050"
+  ],
+  "zte-blade-a73": [
+   "7060"
+  ],
+  "zte-blade-a5-2020": [
+   "BLADE A5 2020"
+  ],
+  "zte-blade-v50-vita": [
+   "8550"
+  ],
+  "zte-blade-a75-5g-s": [
+   "Z2357N"
+  ],
+  "zte-blade-v30-vita": [
+   "8030"
+  ],
+  "zte-blade-a75-4g": [
+   "Z2359"
+  ],
+  "zte-nubia-v60-design": [
+   "Z2350"
+  ],
+  "zte-blade-a71-2021": [
+   "A7030"
+  ],
+  "zte-blade-40-vita": [
+   "8045"
+  ],
+  "zte-blade-a36-pro": [
+   "Z2472"
+  ],
+  "zte-blade-a31-plus": [
+   "BLADE A31 PLUS"
+  ],
+  "zte-blade-v2020": [
+   "8010"
+  ],
+  "zte-blade-a72s": [
+   "A7050"
+  ],
+  "zte-blade-v41-smart-2022": [
+   "A7050"
+  ],
+  "zte-blade-a35-core": [
+   "BLADE A35 CORE"
+  ],
+  "zte-nubia-v60": [
+   "Z2356"
   ]
  },
  "vsplit": {
@@ -115155,6 +115602,13 @@
     ]
    },
    {
+    "code": "RMX5054",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "rmx5051",
     "frp": true,
     "modes": [
@@ -115264,6 +115718,20 @@
     "modes": []
    }
   ],
+  "realme-gt5-240w": [
+   {
+    "code": "RMX3823",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "RE5C33",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "realme-c21y": [
    {
     "code": "rmx3261",
@@ -115298,6 +115766,29 @@
     "frp": true,
     "modes": [
      "EDL"
+    ]
+   }
+  ],
+  "realme-x50-5g": [
+   {
+    "code": "RMX2144",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "RMX2144L1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "rmx2021",
+    "frp": true,
+    "modes": [
+     "MTK"
     ]
    }
   ],
@@ -115530,6 +116021,27 @@
    },
    {
     "code": "RMX3310",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "realme-gt2-pro": [
+   {
+    "code": "RED8ACL1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "rmx3301",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "RMX3300",
     "frp": false,
     "modes": []
    }
@@ -166034,6 +166546,14 @@
       "MODEM"
      ]
     }
+   },
+   "YAL-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "huawei-nova-5i-pro": {
@@ -173368,6 +173888,14 @@
    }
   },
   "realme-c75-5g": {
+   "RMX3963": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "rmx3943": {
     "chimera": {
      "frp": true,
@@ -173862,6 +174390,14 @@
      ]
     }
    },
+   "RMX5054": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "rmx5051": {
     "chimera": {
      "frp": true,
@@ -174207,6 +174743,14 @@
   },
   "realme-gt-master-edition": {
    "RMX3360": {},
+   "RMX3361": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "RMX3363": {
     "chimera": {
      "frp": true,
@@ -174348,6 +174892,14 @@
    }
   },
   "realme-5-pro": {
+   "RMX1971L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "rmx1971": {
     "chimera": {
      "frp": true,
@@ -174672,6 +175224,12 @@
    }
   },
   "realme-gt5-240w": {
+   "RE5C33": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RMX3823": {
     "chimera": {
      "frp": true,
@@ -174810,6 +175368,22 @@
    }
   },
   "realme-x50-5g": {
+   "RMX2144": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "RMX2144L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "rmx2021": {
     "chimera": {
      "frp": true,
@@ -175538,6 +176112,12 @@
   },
   "realme-c61": {
    "RMX3930": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "UMS9230_LATTE_NATV": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -176965,6 +177545,12 @@
      ]
     }
    },
+   "RMX3300": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "rmx3301": {
     "chimera": {
      "frp": true,
@@ -177173,9 +177759,25 @@
       "EDL"
      ]
     }
+   },
+   "rmx3142": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "realme-gt-neo-5-se": {
+   "RE58D1L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "rmx3701": {
     "chimera": {
      "frp": true,
@@ -177250,6 +177852,375 @@
     "chimera": {
      "frp": false,
      "modes": []
+    }
+   },
+   "RMX3619": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-narzo-80-pro-5g": {
+   "RMX5033": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-narzo-70-5g": {
+   "RMX3869": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-gt-neo3-150w": {
+   "RMX3563": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-q3-pro-5g": {
+   "RMX2205": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-7-5g": {
+   "rmx2111l1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-x7-pro-ultra": {
+   "RMX3115": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-v3-q2i": {
+   "rmx2201": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-u1": {
+   "RMX1833": {},
+   "rmx1831": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "realme-gt-neo": {
+   "RMX3350": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-pad-x": {
+   "RE54F2L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "realme-narzo-50-pro": {
+   "RMX3395": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-a53s-5g": {
+   "OP4F53L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-blade-a35": {
+   "Z2453": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a34": {
+   "BLADE A34": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a54": {
+   "BLADE A54": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a55": {
+   "Z2450": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a36e": {
+   "Z2466": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-axon-50-lite": {
+   "8050": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a73": {
+   "7060": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a51": {
+   "P963F60": {},
+   "blade a51": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a5-2020": {
+   "BLADE A5 2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-v50-vita": {
+   "8550": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a75-5g-s": {
+   "Z2357N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a53-plus": {
+   "BLADE A53": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "BLADE A53+": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "P963F62": {}
+  },
+  "zte-blade-v30-vita": {
+   "8030": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a75-4g": {
+   "Z2359": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-nubia-v60-design": {
+   "Z2350": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a71-2021": {
+   "A7030": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-40-vita": {
+   "8045": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a36-pro": {
+   "Z2472": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a31-plus": {
+   "BLADE A31 PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-v2020": {
+   "8010": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a72s": {
+   "A7050": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-v41-smart-2022": {
+   "A7050": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a35-core": {
+   "BLADE A35 CORE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-nubia-v60": {
+   "Z2356": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
     }
    }
   },
@@ -177730,12 +178701,6 @@
   "realme-p1-pro": {
    "RMX3844": {}
   },
-  "realme-q3-pro-5g": {
-   "RMX2205": {}
-  },
-  "realme-u1": {
-   "RMX1833": {}
-  },
   "tecno-spark-6-go-2021": {
    "KE5": {}
   },
@@ -177751,14 +178716,8 @@
   "zte-blade-a32": {
    "P963F90W": {}
   },
-  "zte-blade-a51": {
-   "P963F60": {}
-  },
   "zte-blade-a52-lite": {
    "P963F51W": {}
-  },
-  "zte-blade-a53-plus": {
-   "P963F62": {}
   },
   "zte-blade-a72": {
    "P606F03": {}
