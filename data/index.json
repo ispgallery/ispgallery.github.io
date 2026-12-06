@@ -57863,6 +57863,11 @@
       9
      ],
      "bit": 9
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
     }
    ],
    "routeOnly": true
@@ -57881,7 +57886,8 @@
       7,
       8,
       12
-     ]
+     ],
+     "bit": 1
     },
     {
      "mode": "Preloader",
@@ -57902,6 +57908,11 @@
       5
      ],
      "bit": 5
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05"
     }
    ],
    "routeOnly": true
@@ -58591,7 +58602,8 @@
    "alts": [
     {
      "mode": "Preloader",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     },
     {
      "mode": "MTK",
@@ -59332,7 +59344,8 @@
    "alts": [
     {
      "mode": "Preloader",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-09-01"
     },
     {
      "mode": "MTK",
@@ -59400,7 +59413,8 @@
    "alts": [
     {
      "mode": "Preloader",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-06-05"
     },
     {
      "mode": "MTK",
@@ -59708,7 +59722,8 @@
    "alts": [
     {
      "mode": "Temp Root",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-12-05"
     }
    ]
   },
@@ -61327,6 +61342,11 @@
       15
      ],
      "bit": 15
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
     }
    ],
    "routeOnly": true
@@ -61740,7 +61760,8 @@
      "patch": "2025-06-01",
      "bits": [
       1
-     ]
+     ],
+     "bit": 11
     }
    ]
   },
@@ -62367,7 +62388,7 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-02-05",
+     "patch": "2026-05-05",
      "bits": [
       1
      ],
@@ -63298,7 +63319,7 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-08-05",
-     "bit": 1,
+     "bit": 5,
      "bits": [
       1,
       3,
@@ -63784,6 +63805,12 @@
       8
      ],
      "bit": 8
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-08-01",
+     "bit": 4
     }
    ]
   },
@@ -64609,6 +64636,10 @@
     {
      "mode": "Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -65579,6 +65610,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -65640,6 +65675,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2025-02-01"
     }
    ]
   },
@@ -66100,6 +66140,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2023-11-05"
     }
    ]
   },
@@ -66113,6 +66158,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2023-09-05"
     }
    ]
   },
@@ -66126,6 +66176,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-01-05"
     }
    ]
   },
@@ -66496,6 +66551,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -66787,6 +66846,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -66824,8 +66887,9 @@
      "tool": "UnlockTool"
     },
     {
-     "mode": null,
-     "tool": "TSM PRO"
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
     },
     {
      "mode": "MTK",
@@ -67100,6 +67164,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-06-01"
     }
    ]
   },
@@ -71042,6 +71111,12 @@
       9
      ],
      "bit": 9
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-07-01",
+     "bit": 8
     }
    ]
   },
@@ -71306,6 +71381,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -71766,6 +71845,11 @@
       9
      ],
      "bit": 9
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2024-10-05"
     }
    ],
    "routeOnly": true
@@ -74865,6 +74949,11 @@
       7
      ],
      "bit": 7
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-12-01"
     }
    ]
   },
@@ -75010,6 +75099,12 @@
       9
      ],
      "bit": 9
+    },
+    {
+     "mode": "MTP",
+     "tool": "TSM PRO",
+     "patch": "2025-12-01",
+     "bit": 1
     }
    ]
   },
@@ -75022,7 +75117,8 @@
     },
     {
      "mode": "EDL",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-10-01"
     }
    ]
   },
@@ -75036,7 +75132,7 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2024-11-01"
+     "patch": "2025-06-01"
     },
     {
      "mode": "EDL / Modem",
@@ -75401,6 +75497,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
     }
    ]
   },
@@ -75454,7 +75555,8 @@
     },
     {
      "mode": "Preloader",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
     },
     {
      "mode": "MTK",
@@ -75717,7 +75819,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-07-05"
+     "patch": "2026-01-01"
     }
    ]
   },
@@ -79252,6 +79354,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
     }
    ]
   },
@@ -79574,6 +79681,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ]
   },
@@ -79632,6 +79744,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ]
   },
@@ -85510,6 +85627,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
     }
    ]
   },
@@ -85610,6 +85732,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-04-01"
     }
    ]
   },
@@ -85725,7 +85852,7 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2025-10-01"
+     "patch": "2025-11-01"
     },
     {
      "mode": "EDL",
@@ -85888,6 +86015,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2022-08-01"
     }
    ]
   },
@@ -86201,6 +86333,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-10-05"
     }
    ]
   },
@@ -86248,6 +86385,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-10-01"
     }
    ]
   },
@@ -86462,6 +86604,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -86852,6 +86998,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-11-01"
     }
    ]
   },
@@ -86944,6 +87095,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-02-05"
     }
    ]
   },
@@ -87158,6 +87314,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-05-05"
     }
    ]
   },
@@ -87295,6 +87456,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -87614,6 +87779,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-12-01"
     }
    ]
   },
@@ -87628,6 +87798,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -87662,6 +87836,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -88285,6 +88463,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -88525,6 +88707,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-01-01"
     }
    ]
   },
@@ -88848,6 +89035,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-09-05"
     }
    ]
   },
@@ -89111,6 +89303,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ]
   },
@@ -89125,6 +89322,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-10-01"
     }
    ]
   },
@@ -89890,7 +90092,8 @@
     },
     {
      "mode": "EDL",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-12-01"
     }
    ]
   },
@@ -89990,7 +90193,8 @@
     },
     {
      "mode": "EDL",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-05-01"
     },
     {
      "mode": "MTK",
@@ -90153,6 +90357,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -90201,6 +90409,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
     }
    ]
   },
@@ -90211,6 +90424,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     }
    ]
   },
@@ -90263,6 +90481,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-02-05"
     }
    ]
   },
@@ -90333,6 +90556,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-05-05"
     }
    ]
   },
@@ -90384,7 +90612,8 @@
     },
     {
      "mode": "Diag",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
     },
     {
      "mode": "UNISOC",
@@ -90491,6 +90720,11 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ]
   },
@@ -90539,6 +90773,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-04-05"
     }
    ]
   },
@@ -90553,6 +90792,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-08-01"
     }
    ]
   },
@@ -90615,6 +90859,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ]
   },
@@ -90671,6 +90920,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-04-01"
     }
    ]
   },
@@ -90729,6 +90983,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-01-05"
     }
    ]
   },
@@ -90791,6 +91050,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -90987,7 +91250,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-06-05"
+     "patch": "2026-03-01"
     },
     {
      "mode": "UNISOC",
@@ -91006,7 +91269,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-01-05"
+     "patch": "2026-01-01"
     }
    ]
   },
@@ -91021,7 +91284,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-07-05"
+     "patch": "2026-04-01"
     }
    ]
   },
@@ -91424,6 +91687,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
     }
    ]
   },
@@ -91699,6 +91967,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-05-05"
     }
    ],
    "routeOnly": true
@@ -92794,6 +93067,11 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-08-01"
     }
    ]
   },
@@ -93279,6 +93557,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -93289,6 +93571,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-01-05"
     }
    ]
   },
@@ -93323,6 +93610,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-07-05"
     }
    ]
   },
@@ -93388,6 +93680,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-01-01"
     }
    ]
   },
@@ -93428,6 +93725,11 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ]
   },
@@ -93956,6 +94258,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-04-05"
     }
    ]
   },
@@ -94508,6 +94815,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -94789,7 +95100,8 @@
     },
     {
      "mode": "Diag",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2024-12-05"
     },
     {
      "mode": "UNISOC",
@@ -95141,7 +95453,7 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO",
-     "patch": "2025-08-01"
+     "patch": "2026-05-01"
     },
     {
      "mode": "UNISOC",
@@ -95159,7 +95471,8 @@
     },
     {
      "mode": "Diag",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
     },
     {
      "mode": "UNISOC",
@@ -95230,7 +95543,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-08-05"
+     "patch": "2026-01-01"
     },
     {
      "mode": "UNISOC",
@@ -98922,6 +99235,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -101187,7 +101504,7 @@
     {
      "mode": "Meta",
      "tool": "TSM PRO",
-     "patch": "2025-05-05"
+     "patch": "2025-07-05"
     }
    ],
    "routeOnly": true
@@ -101469,7 +101786,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-04-05"
+     "patch": "2026-04-01"
     },
     {
      "mode": "UNISOC",
@@ -101484,7 +101801,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-05-05"
+     "patch": "2026-05-01"
     },
     {
      "mode": "UNISOC",
@@ -101525,7 +101842,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2025-08-05"
+     "patch": "2026-04-01"
     },
     {
      "mode": "UNISOC",
@@ -101899,7 +102216,8 @@
    "alts": [
     {
      "mode": "EDL",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "patch": "2026-06-01"
     },
     {
      "mode": "EDL",
@@ -102429,7 +102747,7 @@
     {
      "mode": "Diag",
      "tool": "TSM PRO",
-     "patch": "2026-02-01"
+     "patch": "2026-02-05"
     },
     {
      "mode": "UNISOC",
@@ -102717,7 +103035,7 @@
       1,
       7
      ],
-     "bit": 1
+     "bit": 7
     },
     {
      "mode": "Modem / ODIN",
@@ -103728,6 +104046,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2022-04-01"
     }
    ],
    "routeOnly": true
@@ -103756,6 +104079,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-12-01"
     }
    ],
    "routeOnly": true
@@ -103775,6 +104103,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
     }
    ],
    "routeOnly": true
@@ -103858,6 +104191,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -103928,6 +104266,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
     }
    ],
    "routeOnly": true
@@ -103977,6 +104320,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-01-01"
     }
    ],
    "routeOnly": true
@@ -104114,6 +104462,12 @@
       7
      ],
      "bit": 7
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2024-06-01",
+     "bit": 8
     }
    ]
   },
@@ -104551,6 +104905,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-01-05"
     }
    ],
    "routeOnly": true
@@ -104720,6 +105079,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2022-07-05"
     }
    ],
    "routeOnly": true
@@ -104810,6 +105174,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -104840,6 +105208,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -104959,6 +105331,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
     }
    ],
    "routeOnly": true
@@ -104969,6 +105346,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -105009,6 +105391,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -105276,6 +105663,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ],
    "routeOnly": true
@@ -105326,6 +105718,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-05-05"
     }
    ],
    "routeOnly": true
@@ -105398,6 +105795,11 @@
       13
      ],
      "bit": 13
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
     }
    ]
   },
@@ -105860,6 +106262,11 @@
       6
      ],
      "bit": 6
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2025-08-01"
     }
    ]
   },
@@ -106476,6 +106883,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ],
    "routeOnly": true
@@ -106640,6 +107052,10 @@
       3
      ],
      "bit": 3
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -107184,6 +107600,11 @@
       8
      ],
      "bit": 8
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "bit": 8
     }
    ],
    "routeOnly": true
@@ -107281,6 +107702,12 @@
       13
      ],
      "bit": 13
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-05-01",
+     "bit": 8
     }
    ],
    "routeOnly": true
@@ -109129,6 +109556,12 @@
       7
      ],
      "bit": 7
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2025-05-01",
+     "bit": 2
     }
    ],
    "routeOnly": true
@@ -109718,6 +110151,11 @@
     {
      "mode": "EUB / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "bit": 8
     }
    ],
    "routeOnly": true
@@ -109914,6 +110352,12 @@
       8
      ],
      "bit": 8
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01",
+     "bit": 6
     }
    ],
    "routeOnly": true
@@ -110021,6 +110465,11 @@
       10
      ],
      "bit": 10
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -110042,6 +110491,11 @@
       8
      ],
      "bit": 8
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "bit": 7
     }
    ],
    "routeOnly": true
@@ -110204,6 +110658,11 @@
       14
      ],
      "bit": 14
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO",
+     "patch": "2026-05-05"
     }
    ],
    "routeOnly": true
@@ -110378,6 +110837,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-01-01"
     }
    ],
    "routeOnly": true
@@ -110466,6 +110930,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-10-01"
     }
    ],
    "routeOnly": true
@@ -110486,6 +110955,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110526,6 +110999,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-03-01"
     }
    ],
    "routeOnly": true
@@ -110576,6 +111054,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110586,6 +111068,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Fastboot",
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
     }
    ],
    "routeOnly": true
@@ -110626,6 +111113,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110636,6 +111127,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110646,6 +111141,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110656,6 +111155,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO",
+     "patch": "2026-07-01"
     }
    ],
    "routeOnly": true
@@ -110746,6 +111250,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -110875,6 +111383,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-02-05"
     }
    ],
    "routeOnly": true
@@ -110955,6 +111468,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -111064,6 +111582,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -111271,6 +111793,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-03-05"
     }
    ],
    "routeOnly": true
@@ -111291,6 +111818,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ],
    "routeOnly": true
@@ -111311,6 +111843,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -111341,6 +111878,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-09-05"
     }
    ],
    "routeOnly": true
@@ -111531,6 +112073,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-06-05"
     }
    ],
    "routeOnly": true
@@ -111561,6 +112108,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -111701,6 +112252,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2025-09-05"
     }
    ],
    "routeOnly": true
@@ -111991,6 +112547,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -112101,6 +112661,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -112611,6 +113175,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -113160,6 +113728,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
     }
    ],
    "routeOnly": true
@@ -113210,6 +113783,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ],
    "routeOnly": true
@@ -113330,6 +113908,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -113590,6 +114173,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-12-05"
     }
    ],
    "routeOnly": true
@@ -113620,6 +114208,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-09-05"
     }
    ],
    "routeOnly": true
@@ -113680,6 +114273,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-07-05"
     }
    ],
    "routeOnly": true
@@ -113710,6 +114308,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
     }
    ],
    "routeOnly": true
@@ -113730,6 +114333,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -113820,6 +114427,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -113890,6 +114501,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-05-01"
     }
    ],
    "routeOnly": true
@@ -114300,6 +114916,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -114360,6 +114980,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
     }
    ],
    "routeOnly": true
@@ -114370,6 +114995,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -114390,6 +115019,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
     }
    ],
    "routeOnly": true
@@ -114780,6 +115414,11 @@
     {
      "mode": "MTK / UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-10-05"
     }
    ],
    "routeOnly": true
@@ -114890,6 +115529,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
     }
    ],
    "routeOnly": true
@@ -114960,6 +115604,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-02-05"
     }
    ],
    "routeOnly": true
@@ -114980,6 +115629,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2023-12-05"
     }
    ],
    "routeOnly": true
@@ -115000,6 +115654,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-10-05"
     }
    ],
    "routeOnly": true
@@ -115010,6 +115669,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2023-12-05"
     }
    ],
    "routeOnly": true
@@ -115030,6 +115694,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2024-02-05"
     }
    ],
    "routeOnly": true
@@ -115040,6 +115709,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-09-05"
     }
    ],
    "routeOnly": true
@@ -115050,6 +115724,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115090,6 +115768,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115100,6 +115782,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2022-04-05"
     }
    ],
    "routeOnly": true
@@ -115110,6 +115797,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-12-01"
     }
    ],
    "routeOnly": true
@@ -115410,6 +116102,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-03-05"
     }
    ],
    "routeOnly": true
@@ -115420,6 +116117,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115520,6 +116221,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-11-05"
     }
    ],
    "routeOnly": true
@@ -115540,6 +116246,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-12-05"
     }
    ],
    "routeOnly": true
@@ -115580,6 +116291,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115660,6 +116375,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115670,6 +116389,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ],
    "routeOnly": true
@@ -115690,6 +116414,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-12-05"
     }
    ],
    "routeOnly": true
@@ -115700,6 +116429,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-05-05"
     }
    ],
    "routeOnly": true
@@ -115710,6 +116444,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2023-06-05"
     }
    ],
    "routeOnly": true
@@ -115850,6 +116589,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115870,6 +116613,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2023-04-05"
     }
    ],
    "routeOnly": true
@@ -115930,6 +116678,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -115950,6 +116702,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-11-05"
     }
    ],
    "routeOnly": true
@@ -116020,6 +116777,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-10-05"
     }
    ],
    "routeOnly": true
@@ -116739,6 +117501,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-02-01"
     }
    ],
    "routeOnly": true
@@ -117859,6 +118626,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -118419,6 +119190,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -118529,6 +119304,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-10-01"
     }
    ],
    "routeOnly": true
@@ -118629,6 +119409,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-09-05"
     }
    ],
    "routeOnly": true
@@ -119269,6 +120054,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -119779,6 +120569,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -120189,6 +120983,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-10-05"
     }
    ],
    "routeOnly": true
@@ -120549,6 +121348,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -120839,6 +121642,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-01-05"
     }
    ],
    "routeOnly": true
@@ -120849,6 +121657,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
     }
    ],
    "routeOnly": true
@@ -120859,6 +121672,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -120949,6 +121766,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-06-01"
     }
    ],
    "routeOnly": true
@@ -120969,6 +121791,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-12-05"
     }
    ],
    "routeOnly": true
@@ -120989,6 +121816,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -121429,6 +122260,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -121969,6 +122804,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     }
    ],
    "routeOnly": true
@@ -122059,6 +122899,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
     }
    ],
    "routeOnly": true
@@ -122219,6 +123064,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -122429,6 +123278,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -122439,6 +123292,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
     }
    ],
    "routeOnly": true
@@ -122469,6 +123327,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     }
    ],
    "routeOnly": true
@@ -122699,6 +123562,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-08-05"
     }
    ],
    "routeOnly": true
@@ -122739,6 +123607,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-10-05"
     }
    ],
    "routeOnly": true
@@ -122999,6 +123872,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ],
    "routeOnly": true
@@ -123029,6 +123907,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2024-12-05"
     }
    ],
    "routeOnly": true
@@ -123099,6 +123982,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-07-05"
     }
    ],
    "routeOnly": true
@@ -123269,6 +124157,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-10-05"
     }
    ],
    "routeOnly": true
@@ -123809,6 +124702,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-07-05"
     }
    ],
    "routeOnly": true
@@ -123889,6 +124787,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Meta",
+     "tool": "TSM PRO",
+     "patch": "2024-09-05"
     }
    ],
    "routeOnly": true
@@ -123909,6 +124812,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-07-05"
     }
    ],
    "routeOnly": true
@@ -123979,6 +124887,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-02-01"
     }
    ],
    "routeOnly": true
@@ -124079,6 +124992,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -124159,6 +125076,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-10-05"
     }
    ],
    "routeOnly": true
@@ -124369,6 +125291,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2021-09-01"
     }
    ],
    "routeOnly": true
@@ -124409,6 +125336,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -124429,6 +125360,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-01-01"
     }
    ],
    "routeOnly": true
@@ -124449,6 +125385,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2021-03-01"
     }
    ],
    "routeOnly": true
@@ -124459,6 +125400,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-04-05"
     }
    ],
    "routeOnly": true
@@ -124479,6 +125425,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-03-01"
     }
    ],
    "routeOnly": true
@@ -124489,6 +125440,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-01-05"
     }
    ],
    "routeOnly": true
@@ -124769,6 +125725,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-05-05"
     }
    ],
    "routeOnly": true
@@ -124849,6 +125810,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-07-05"
     }
    ],
    "routeOnly": true
@@ -124939,6 +125905,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-02-01"
     }
    ],
    "routeOnly": true
@@ -125039,6 +126010,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ],
    "routeOnly": true
@@ -125059,6 +126035,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-10-01"
     }
    ],
    "routeOnly": true
@@ -125459,6 +126440,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-01-01"
     }
    ],
    "routeOnly": true
@@ -125769,6 +126755,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -126019,6 +127009,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ],
    "routeOnly": true
@@ -126449,6 +127444,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ],
    "routeOnly": true
@@ -126459,6 +127459,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-01-01"
     }
    ],
    "routeOnly": true
@@ -126469,6 +127474,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-08-05"
     }
    ],
    "routeOnly": true
@@ -126479,6 +127489,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
     }
    ],
    "routeOnly": true
@@ -126519,6 +127534,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-05-01"
     }
    ],
    "routeOnly": true
@@ -126539,6 +127559,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -126549,6 +127574,10 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -126599,6 +127628,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-03-05"
     }
    ],
    "routeOnly": true
@@ -126649,6 +127683,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-03-05"
     }
    ],
    "routeOnly": true
@@ -126929,6 +127968,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -126949,6 +127992,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
     }
    ],
    "routeOnly": true
@@ -127019,6 +128067,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
     }
    ],
    "routeOnly": true
@@ -127049,6 +128102,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-06-01"
     }
    ],
    "routeOnly": true
@@ -127109,6 +128167,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -127129,6 +128191,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
     }
    ],
    "routeOnly": true
@@ -127149,6 +128216,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-08-05"
     }
    ],
    "routeOnly": true
@@ -127189,6 +128261,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2023-12-05"
     }
    ],
    "routeOnly": true
@@ -127259,6 +128336,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2026-08-01"
     }
    ],
    "routeOnly": true
@@ -127269,6 +128351,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-03-01"
     }
    ],
    "routeOnly": true
@@ -127619,6 +128706,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -127689,6 +128781,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -127859,6 +128955,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO",
+     "patch": "2026-04-01"
     }
    ],
    "routeOnly": true
@@ -128209,6 +129310,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-10-01"
     }
    ],
    "routeOnly": true
@@ -128219,6 +129325,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
     }
    ],
    "routeOnly": true
@@ -128259,6 +129370,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-02-05"
     }
    ],
    "routeOnly": true
@@ -128349,6 +129465,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ],
    "routeOnly": true
@@ -128369,6 +129490,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-05"
     }
    ],
    "routeOnly": true
@@ -128379,6 +129505,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-07-05"
     }
    ],
    "routeOnly": true
@@ -128559,6 +129690,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-08-05"
     }
    ],
    "routeOnly": true
@@ -128589,6 +129725,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-04-05"
     }
    ],
    "routeOnly": true
@@ -128619,6 +129760,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     }
    ],
    "routeOnly": true
@@ -128639,6 +129785,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Temp Root",
+     "tool": "TSM PRO",
+     "patch": "2026-09-01"
     }
    ],
    "routeOnly": true
@@ -129289,6 +130440,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO",
+     "patch": "2020-05-05"
     }
    ],
    "routeOnly": true
@@ -129749,6 +130905,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-02-05"
     }
    ],
    "routeOnly": true
@@ -130029,6 +131190,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2023-11-05"
     }
    ],
    "routeOnly": true
@@ -130069,6 +131235,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-11-05"
     }
    ],
    "routeOnly": true
@@ -130149,6 +131320,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ],
    "routeOnly": true
@@ -130189,6 +131365,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-11-01"
     }
    ],
    "routeOnly": true
@@ -130239,6 +131420,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-12-05"
     }
    ],
    "routeOnly": true
@@ -130584,6 +131770,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-09-05"
     }
    ],
    "routeOnly": true
@@ -130674,6 +131865,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -130684,6 +131879,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2026-01-05"
     }
    ],
    "routeOnly": true
@@ -130814,6 +132014,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2018-04-01"
     }
    ],
    "routeOnly": true
@@ -130854,6 +132059,11 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO",
+     "patch": "2022-04-01"
     }
    ],
    "routeOnly": true
@@ -130914,6 +132124,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-01-05"
     }
    ],
    "routeOnly": true
@@ -131044,6 +132259,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-06-05"
     }
    ],
    "routeOnly": true
@@ -131414,6 +132634,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-06-05"
     }
    ],
    "routeOnly": true
@@ -131624,6 +132849,11 @@
     {
      "mode": "UNISOC",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2025-07-01"
     }
    ],
    "routeOnly": true
@@ -131774,6 +133004,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -132534,6 +133768,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -132544,6 +133782,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Diag",
+     "tool": "TSM PRO",
+     "patch": "2024-04-05"
     }
    ],
    "routeOnly": true
@@ -132794,6 +134037,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2025-09-01"
     }
    ],
    "routeOnly": true
@@ -132854,6 +134102,11 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2023-07-01"
     }
    ],
    "routeOnly": true
@@ -132864,6 +134117,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "TSM PRO"
     }
    ],
    "routeOnly": true
@@ -133900,6 +135157,25 @@
     }
    ],
    "routeOnly": true
+  },
+  "tcl-40-se": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
+    }
+   ]
+  },
+  "moto-one-fusion": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO",
+     "patch": "2024-04-05"
+    }
+   ]
   }
  },
  "codes": {
@@ -172640,6 +173916,11 @@
       3,
       4
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2023-08-05",
+     "bit": 4
     }
    },
    "SM-A307G": {
@@ -172657,6 +173938,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2023-08-01",
+     "bit": 6
     }
    },
    "SM-A307GN": {
@@ -172674,6 +173960,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2023-08-05",
+     "bit": 4
     }
    },
    "SM-A307GT": {
@@ -173415,6 +174706,10 @@
       22,
       23
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05"
     }
    }
   },
@@ -173561,9 +174856,20 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-10-05",
+     "bit": 13
     }
    },
-   "SM-A127M": {},
+   "SM-A127M": {
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-10-05",
+     "bit": 13
+    }
+   },
    "SM-S127DL": {
     "chimera": {
      "frp": true,
@@ -173933,6 +175239,11 @@
       12,
       14
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-02-05",
+     "bit": 11
     }
    }
   },
@@ -173966,6 +175277,10 @@
       10,
       19
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "bit": 9
     }
    },
    "SM-A505FM": {
@@ -174395,6 +175710,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-07-05",
+     "bit": 21
     }
    }
   },
@@ -174555,6 +175875,11 @@
       11,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 13
     }
    }
   },
@@ -175356,6 +176681,18 @@
       "MODEM",
       "EUB"
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-10-05",
+     "bit": 13
+    }
+   },
+   "SM-M127G": {
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-10-05",
+     "bit": 13
     }
    },
    "SM-M127N": {
@@ -176748,6 +178085,11 @@
       10,
       11
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2025-09-01",
+     "bit": 11
     }
    },
    "SM-A528N": {
@@ -176766,6 +178108,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "Test Point",
+     "patch": "2025-09-01",
+     "bit": 7
     }
    }
   },
@@ -176786,6 +178133,11 @@
       "ODIN",
       "MODEM"
      ]
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-02-05",
+     "bit": 10
     }
    },
    "SM-A155M": {
@@ -176804,6 +178156,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "QR Code",
+     "patch": "2025-07-01",
+     "bit": 7
     }
    },
    "SM-A155N": {
@@ -177047,6 +178404,11 @@
       14,
       15
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-01-01",
+     "bit": 15
     }
    }
   },
@@ -177206,6 +178568,12 @@
      "mode": "EDL",
      "patch": "2025-09-01",
      "bit": 4
+    }
+   },
+   "SM-S929B": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-11-01"
     }
    }
   },
@@ -177387,6 +178755,11 @@
      "bits": [
       1
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-04-05",
+     "bit": 1
     }
    },
    "SM-S9180": {
@@ -178577,6 +179950,11 @@
       9
      ]
     }
+   },
+   "SM-S973U": {
+    "tsm": {
+     "mode": "EDL"
+    }
    }
   },
   "galaxy-a33": {
@@ -178748,6 +180126,11 @@
       13,
       14
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-05-05",
+     "bit": 14
     }
    }
   },
@@ -181653,6 +183036,13 @@
       19
      ]
     }
+   },
+   "SM-S991U": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-01-01",
+     "bit": 19
+    }
    }
   },
   "galaxy-a14": {
@@ -181681,6 +183071,11 @@
       15,
       16
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-02-05",
+     "bit": 13
     }
    },
    "SM-A145FB": {
@@ -181701,6 +183096,13 @@
       13,
       14
      ]
+    }
+   },
+   "SM-A145M": {
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-05-05",
+     "bit": 14
     }
    },
    "SM-A145MB": {
@@ -181726,6 +183128,13 @@
      ]
     }
    },
+   "SM-A145P": {
+    "tsm": {
+     "mode": "BROM",
+     "patch": "2025-10-01",
+     "bit": 9
+    }
+   },
    "SM-A145R": {
     "chimera": {
      "frp": true,
@@ -181748,6 +183157,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "BROM",
+     "patch": "2026-02-05",
+     "bit": 1
     }
    }
   },
@@ -182094,6 +183508,20 @@
       21,
       23
      ]
+    }
+   },
+   "SM-S990U": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-02-01",
+     "bit": 22
+    }
+   },
+   "SM-S990U2": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-07-01",
+     "bit": 10
     }
    }
   },
@@ -182672,6 +184100,10 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "bit": 9
     }
    },
    "SM-G965U1": {
@@ -183547,6 +184979,11 @@
       15,
       16
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-01-01",
+     "bit": 16
     }
    },
    "SM-G998B": {
@@ -183579,6 +185016,11 @@
       18,
       19
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-01-05",
+     "bit": 19
     }
    },
    "SM-G998N": {
@@ -183600,6 +185042,11 @@
       11,
       12
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-01-01",
+     "bit": 1
     }
    },
    "SM-G998U": {
@@ -183630,6 +185077,11 @@
       18,
       19
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-01-01",
+     "bit": 19
     }
    },
    "SM-G998U1": {
@@ -183659,6 +185111,9 @@
       18,
       19
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-G998W": {
@@ -183723,6 +185178,11 @@
       22,
       23
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2025-01-01",
+     "bit": 2
     }
    },
    "SM-G985F": {
@@ -184015,6 +185475,9 @@
       13,
       14
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    }
   },
@@ -184271,6 +185734,11 @@
      "modes": [
       "MODEM"
      ]
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-10-05",
+     "bit": 1
     }
    }
   },
@@ -184750,6 +186218,11 @@
       2,
       3
      ]
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-09-05",
+     "bit": 7
     }
    },
    "SM-A175N": {
@@ -184876,6 +186349,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-08-05",
+     "bit": 6
     }
    },
    "SM-N976V": {
@@ -186188,6 +187666,11 @@
       10,
       11
      ]
+    },
+    "tsm": {
+     "mode": "BROM",
+     "patch": "2025-01-01",
+     "bit": 10
     }
    },
    "SM-T225C": {
@@ -186217,6 +187700,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2025-05-01",
+     "bit": 10
     }
    },
    "SM-T227": {
@@ -186258,6 +187746,10 @@
       11,
       12
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2024-07-01"
     }
    },
    "SM-T229": {
@@ -186333,6 +187825,12 @@
      "bits": [
       12
      ]
+    }
+   },
+   "SM-G977U": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-05-01"
     }
    }
   },
@@ -187607,6 +189105,11 @@
      "bits": [
       1
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-06-05",
+     "bit": 1
     }
    },
    "SCG06": {
@@ -189533,6 +191036,9 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    }
   },
@@ -189988,6 +191494,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2020-03-01",
+     "bit": 6
     }
    },
    "SM-T295C": {
@@ -190246,6 +191757,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-02-05",
+     "bit": 6
     }
    }
   },
@@ -190364,6 +191880,11 @@
       17,
       18
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2025-08-01",
+     "bit": 1
     }
    }
   },
@@ -191507,6 +193028,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Test Point",
+     "patch": "2025-05-01",
+     "bit": 10
     }
    }
   },
@@ -191558,6 +193084,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-09-05",
+     "bit": 5
     }
    },
    "SM-A076E": {
@@ -191572,6 +193103,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-09-05",
+     "bit": 5
     }
    },
    "SM-A076M": {
@@ -191586,6 +193122,9 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode"
     }
    }
   },
@@ -191721,6 +193260,11 @@
       11,
       12
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-11-05",
+     "bit": 5
     }
    }
   },
@@ -193558,6 +195102,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "BROM",
+     "patch": "2026-01-01",
+     "bit": 6
     }
    }
   },
@@ -194089,6 +195638,11 @@
      "bits": [
       1
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-01-05",
+     "bit": 1
     }
    },
    "SC-52A": {
@@ -194646,6 +196200,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 1
     }
    },
    "SM-A266M": {
@@ -194669,6 +196228,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-10-05",
+     "bit": 12
     }
    },
    "SM-A266U": {
@@ -194717,6 +196281,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-09-05",
+     "bit": 4
     }
    }
   },
@@ -195429,6 +196998,11 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-02-01",
+     "bit": 9
     }
    },
    "SM-X115N": {
@@ -195746,6 +197320,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 7
     }
    }
   },
@@ -199201,6 +200780,10 @@
       15,
       16
      ]
+    },
+    "tsm": {
+     "patch": "2025-07-01",
+     "bit": 14
     }
    },
    "SM-T575N": {
@@ -199487,6 +201070,16 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-06-01",
+     "bit": 8
+    }
+   },
+   "SM-T503": {
+    "tsm": {
+     "patch": "2022-11-01"
     }
    },
    "SM-T505": {
@@ -199506,6 +201099,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-06-01",
+     "bit": 8
     }
    }
   },
@@ -199650,6 +201248,11 @@
      "bits": [
       1
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2025-05-01",
+     "bit": 1
     }
    },
    "SCG12": {
@@ -200830,6 +202433,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2024-06-01",
+     "bit": 13
     }
    },
    "SM-A215U1": {
@@ -206423,6 +208031,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-04-05",
+     "bit": 1
     }
    },
    "SM-X216C": {
@@ -206436,6 +208049,9 @@
       5,
       7
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-X216N": {
@@ -206455,6 +208071,9 @@
       11,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-X216R": {
@@ -206511,6 +208130,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2025-10-01",
+     "bit": 9
     }
    }
   },
@@ -206543,6 +208167,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-06-01",
+     "bit": 8
     }
    },
    "SM-T507": {
@@ -206560,6 +208189,10 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "bit": 7
     }
    },
    "SM-T509": {
@@ -210425,6 +212058,11 @@
       17,
       19
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-05-05",
+     "bit": 1
     }
    }
   },
@@ -213873,6 +215511,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-05-01",
+     "bit": 6
     }
    }
   },
@@ -215487,6 +217130,11 @@
       18,
       19
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-08-05",
+     "bit": 19
     }
    },
    "SM-F926N": {
@@ -215511,6 +217159,9 @@
       13,
       14
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-F926U": {
@@ -215567,6 +217218,10 @@
       16,
       17
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "bit": 4
     }
    },
    "SM-F926W": {
@@ -215990,6 +217645,9 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "patch": "2025-08-01"
     }
    },
    "SM-X205N": {
@@ -216989,6 +218647,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-06-05",
+     "bit": 1
     }
    },
    "SM-F776C": {
@@ -217798,6 +219461,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 12
     }
    },
    "SM-F766N": {
@@ -217812,6 +219480,11 @@
       10,
       12
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-01-01",
+     "bit": 7
     }
    },
    "SM-F766Q": {
@@ -217851,6 +219524,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 1
     }
    },
    "SM-F766Z": {
@@ -217932,6 +219610,10 @@
      "bits": [
       4
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05"
     }
    },
    "SM-X626C": {
@@ -217976,6 +219658,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 4
     }
    },
    "SM-S942C": {
@@ -218394,6 +220081,9 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-T727R4": {
@@ -218422,6 +220112,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-07-01",
+     "bit": 6
     }
    },
    "SM-T727V": {
@@ -218439,6 +220134,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-11-01",
+     "bit": 6
     }
    }
   },
@@ -219368,6 +221068,10 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-12-01"
     }
    }
   },
@@ -220016,6 +221720,11 @@
       14,
       16
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-04-05",
+     "bit": 13
     }
    }
   },
@@ -220223,6 +221932,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 5
     }
    },
    "SM-A376E": {
@@ -220237,6 +221951,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 5
     }
    },
    "SM-A376N": {
@@ -220300,6 +222019,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-06-05",
+     "bit": 6
     }
    }
   },
@@ -220336,6 +222060,10 @@
      "modes": [
       "EDL"
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2019-01-01"
     }
    },
    "SM-T387VK": {
@@ -220369,6 +222097,11 @@
      "bits": [
       2
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 8
     }
    },
    "SM-M366K": {
@@ -220708,6 +222441,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-08-01",
+     "bit": 4
     }
    },
    "SM-F916N": {
@@ -221096,6 +222834,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-10-05",
+     "bit": 10
     }
    },
    "SM-S731N": {
@@ -221130,6 +222873,11 @@
       10,
       11
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-06-05",
+     "bit": 9
     }
    },
    "SM-S731U1": {
@@ -221339,6 +223087,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 4
     }
    },
    "SM-S947C": {
@@ -222339,6 +224092,10 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "EDL",
+     "bit": 5
     }
    },
    "SM-T597W": {
@@ -222536,6 +224293,9 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    }
   },
@@ -223001,6 +224761,10 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "bit": 8
     }
    },
    "SM-T970": {
@@ -223019,6 +224783,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-08-01",
+     "bit": 7
     }
    }
   },
@@ -223118,6 +224887,11 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2025-06-01",
+     "bit": 9
     }
    },
    "SM-T735": {
@@ -223139,6 +224913,11 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-11-01",
+     "bit": 7
     }
    },
    "SM-T735C": {
@@ -223264,6 +225043,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-08-01",
+     "bit": 5
     }
    },
    "SM-F707U": {
@@ -223344,6 +225128,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-07-01",
+     "bit": 4
     }
    },
    "SM-X133": {
@@ -223358,6 +225147,11 @@
       3,
       4
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-07-01",
+     "bit": 4
     }
    }
   },
@@ -223376,6 +225170,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "MTP",
+     "patch": "2025-09-01",
+     "bit": 5
     }
    },
    "SM-X716N": {
@@ -223596,6 +225395,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-08-05",
+     "bit": 5
     }
    }
   },
@@ -223707,6 +225511,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2025-05-01",
+     "bit": 8
     }
    },
    "SM-P619": {
@@ -223729,6 +225538,11 @@
       10,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-07-01",
+     "bit": 4
     }
    }
   },
@@ -224213,6 +226027,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-08-05",
+     "bit": 7
     }
    }
   },
@@ -224314,6 +226133,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-05-05",
+     "bit": 6
     }
    }
   },
@@ -224577,6 +226401,9 @@
       10,
       11
      ]
+    },
+    "tsm": {
+     "mode": "EDL"
     }
    },
    "SM-X906C": {
@@ -224759,6 +226586,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-07-05",
+     "bit": 6
     }
    },
    "SM-X236C": {
@@ -225251,6 +227083,11 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2025-07-05",
+     "bit": 5
     }
    }
   },
@@ -225375,6 +227212,10 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "patch": "2024-05-01",
+     "bit": 6
     }
    }
   },
@@ -225542,6 +227383,11 @@
       6,
       7
      ]
+    },
+    "tsm": {
+     "mode": "MTP",
+     "patch": "2025-12-01",
+     "bit": 1
     }
    },
    "SM-F966N": {
@@ -225581,6 +227427,11 @@
       8,
       9
      ]
+    },
+    "tsm": {
+     "mode": "QR Code",
+     "patch": "2025-07-01",
+     "bit": 2
     }
    },
    "SM-F966U1": {
@@ -225596,6 +227447,11 @@
       4,
       7
      ]
+    },
+    "tsm": {
+     "mode": "QR Code",
+     "patch": "2025-07-01",
+     "bit": 2
     }
    },
    "SM-F966W": {
@@ -226017,6 +227873,10 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-08-05"
     }
    },
    "SM-X820N": {
@@ -226299,6 +228159,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-06-05",
+     "bit": 7
     }
    }
   },
@@ -226535,6 +228400,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-02-05",
+     "bit": 5
     }
    }
   },
@@ -226626,6 +228496,10 @@
       9,
       11
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-10-05"
     }
    }
   },
@@ -227240,6 +229114,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2024-11-05",
+     "bit": 6
     }
    }
   },
@@ -227365,6 +229244,11 @@
       12,
       13
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-08-01",
+     "bit": 13
     }
    }
   },
@@ -227382,6 +229266,11 @@
       4,
       5
      ]
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-06-05",
+     "bit": 6
     }
    },
    "SM-M166S": {
@@ -227731,6 +229620,13 @@
    }
   },
   "galaxy-tab-s11": {
+   "SM-X730": {
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-05-05",
+     "bit": 5
+    }
+   },
    "SM-X736B": {
     "chimera": {
      "frp": false,
@@ -228195,6 +230091,13 @@
      "modes": [
       "MODEM"
      ]
+    }
+   },
+   "SM-A276B": {
+    "tsm": {
+     "mode": "Temp Root",
+     "patch": "2026-05-01",
+     "bit": 1
     }
    },
    "SM-A276U": {
@@ -228852,6 +230755,10 @@
       2,
       3
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "bit": 2
     }
    },
    "SM-S741N": {
@@ -229375,6 +231282,11 @@
       1,
       3
      ]
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-05-05",
+     "bit": 5
     }
    }
   },
@@ -229441,6 +231353,11 @@
      "modes": [
       "MTK"
      ]
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-09-05",
+     "bit": 4
     }
    }
   },
@@ -229576,6 +231493,11 @@
       5,
       7
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2025-05-01",
+     "bit": 2
     }
    }
   },
@@ -229761,6 +231683,10 @@
       9,
       11
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2026-05-05"
     }
    }
   },
@@ -229928,6 +231854,9 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode"
     }
    },
    "SM-X920N": {
@@ -230167,6 +232096,11 @@
       12,
       15
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 15
     }
    }
   },
@@ -230185,6 +232119,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-08-05",
+     "bit": 1
     }
    },
    "SM-A085M": {
@@ -230193,6 +232132,9 @@
      "modes": [
       "MODEM"
      ]
+    },
+    "tsm": {
+     "mode": "Preloader"
     }
    }
   },
@@ -230235,6 +232177,9 @@
      "modes": [
       "MODEM"
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode"
     }
    },
    "SM-A185N": {
@@ -230315,6 +232260,13 @@
    }
   },
   "galaxy-tab-s10-lite": {
+   "SM-X400": {
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 8
+    }
+   },
    "SM-X406B": {
     "chimera": {
      "frp": true,
@@ -230329,6 +232281,10 @@
       5,
       7
      ]
+    },
+    "tsm": {
+     "mode": "MTP",
+     "patch": "2025-11-01"
     }
    },
    "SM-X406N": {
@@ -230364,6 +232320,11 @@
     "chimera": {
      "frp": false,
      "modes": []
+    },
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-02-05",
+     "bit": 4
     }
    }
   },
@@ -230926,6 +232887,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-07-01",
+     "bit": 6
     }
    }
   },
@@ -231105,6 +233071,11 @@
       9,
       10
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 1
     }
    }
   },
@@ -231127,6 +233098,11 @@
       7,
       8
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-08-05",
+     "bit": 7
     }
    }
   },
@@ -231502,6 +233478,11 @@
       13,
       14
      ]
+    },
+    "tsm": {
+     "mode": "Download Mode",
+     "patch": "2026-09-05",
+     "bit": 14
     }
    }
   },
@@ -231517,6 +233498,11 @@
       2,
       3
      ]
+    },
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2020-03-01",
+     "bit": 3
     }
    }
   },
@@ -231716,6 +233702,11 @@
       5,
       6
      ]
+    },
+    "tsm": {
+     "mode": "Test Point",
+     "patch": "2025-03-01",
+     "bit": 6
     }
    }
   },
@@ -269099,7 +271090,14 @@
    "SM-A115M": {},
    "SM-A115U": {},
    "SM-A115W": {},
-   "SM-S115DL": {}
+   "SM-S115DL": {},
+   "SM-X230": {
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2025-11-05",
+     "bit": 1
+    }
+   }
   },
   "galaxy-a34": {
    "SM-A3460": {},
@@ -269131,6 +271129,15 @@
      "mode": "EDL",
      "patch": "2026-02-05",
      "bit": 11
+    }
+   }
+  },
+  "galaxy-f70e-5g": {
+   "SM-E076B": {
+    "tsm": {
+     "mode": "Preloader",
+     "patch": "2026-09-05",
+     "bit": 4
     }
    }
   },
@@ -269224,6 +271231,33 @@
      "mode": "EDL",
      "patch": "2026-03-05",
      "bit": 7
+    }
+   }
+  },
+  "galaxy-tab-s12-ultra-5g": {
+   "SM-X946B": {
+    "tsm": {
+     "mode": "MTK",
+     "patch": "2026-08-05",
+     "bit": 1
+    }
+   }
+  },
+  "galaxy-tab-s5e": {
+   "SM-T720": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2022-11-01",
+     "bit": 3
+    }
+   }
+  },
+  "galaxy-z-fold2-5g": {
+   "SM-F918B": {
+    "tsm": {
+     "mode": "EDL",
+     "patch": "2023-12-05",
+     "bit": 5
     }
    }
   },
