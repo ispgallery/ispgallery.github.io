@@ -92,7 +92,7 @@
    "id": "zte",
    "name": "ZTE",
    "series": 5,
-   "models": 247,
+   "models": 261,
    "hasTool": true,
    "hasIsp": false
   },
@@ -116,7 +116,7 @@
    "id": "motorola",
    "name": "Motorola",
    "series": 7,
-   "models": 163,
+   "models": 166,
    "hasTool": true,
    "hasIsp": false
   },
@@ -37801,6 +37801,142 @@
    "sn": "All Models",
    "m": "zte-nubia-v70-design",
    "mn": "ZTE Nubia V70 Design"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "moto-g8-play",
+   "mn": "Moto G8 Play"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "lenovo-k10",
+   "mn": "Lenovo K10"
+  },
+  {
+   "b": "motorola",
+   "bn": "Motorola",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "kinzie",
+   "mn": "Kinzie"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-x10",
+   "mn": "ZTE Blade X10"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a7-2020",
+   "mn": "ZTE Blade A7 2020"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a53-pro",
+   "mn": "ZTE Blade A53 Pro"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a3-joy",
+   "mn": "ZTE Blade A3 Joy"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-avid-579",
+   "mn": "ZTE Avid 579"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-optus-x-plus",
+   "mn": "ZTE Optus X-Plus"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-grand-x-view-4",
+   "mn": "ZTE Grand X View 4"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a7p",
+   "mn": "ZTE Blade A7P"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-a52-pro",
+   "mn": "ZTE Blade A52 Pro"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-optus-x-total",
+   "mn": "ZTE Optus X-Total"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-note-13-pro",
+   "mn": "ZTE Note 13 Pro"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-x-max",
+   "mn": "ZTE Blade X Max"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-optus-x-tap-3",
+   "mn": "ZTE Optus X Tap 3"
+  },
+  {
+   "b": "zte",
+   "bn": "ZTE",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zte-blade-x10-ii",
+   "mn": "ZTE Blade X10 II"
   }
  ],
  "routes": {
@@ -70475,6 +70611,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79227,6 +79367,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79473,6 +79617,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79601,6 +79749,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -79969,6 +80121,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -80018,6 +80174,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2024-06-05"
+    },
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
     }
    ]
   },
@@ -91355,6 +91515,176 @@
     }
    ],
    "routeOnly": true
+  },
+  "moto-g8-play": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "lenovo-k10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "kinzie": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": null,
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-x10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a7-2020": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a53-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a3-joy": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-avid-579": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-optus-x-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-grand-x-view-4": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a7p": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-a52-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-optus-x-total": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-note-13-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-x-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-optus-x-tap-3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zte-blade-x10-ii": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -92433,6 +92763,7 @@
   ],
   "realme-c15": [
    "RMX2180",
+   "RMX2183",
    "RMX2195"
   ],
   "realme-c2": [
@@ -92453,7 +92784,8 @@
    "rmx2027"
   ],
   "realme-c30": [
-   "RMX3581"
+   "RMX3581",
+   "RMX3623"
   ],
   "realme-c31": [
    "RE549C",
@@ -92604,6 +92936,7 @@
   "zte-blade-a53-plus": [
    "BLADE A53",
    "BLADE A53+",
+   "BLADE A530",
    "P963F62"
   ],
   "zte-blade-a72": [
@@ -92870,6 +93203,7 @@
   ],
   "moto-g5s-plus": [
    "SANDERS_N",
+   "SANDERS_NT",
    "XT1804"
   ],
   "moto-g6-play": [
@@ -93493,6 +93827,7 @@
   "huawei-mate-9": [
    "MHA",
    "MHA-AL00",
+   "MHA-AL10",
    "MHA-L09",
    "MHA-L29",
    "MHA-TL00"
@@ -101700,6 +102035,7 @@
    "NEM-AL50",
    "NEM-AL60",
    "NEM-CL00",
+   "NEM-L21",
    "NEM-L31",
    "NEM-L51",
    "NEM-TL00",
@@ -102506,6 +102842,7 @@
   ],
   "realme-c85": [
    "RE645F",
+   "RMX5253",
    "rmx5566"
   ],
   "realme-12-5g": [
@@ -102658,6 +102995,7 @@
    "aruba"
   ],
   "moto-e22i": [
+   "MOTO",
    "borago"
   ],
   "moto-g20": [
@@ -102743,6 +103081,8 @@
    "rmx3031"
   ],
   "realme-x50-5g": [
+   "RMX2025",
+   "RMX2051",
    "RMX2144",
    "RMX2144L1",
    "rmx2021"
@@ -102938,6 +103278,7 @@
    "tesla"
   ],
   "moto-m": [
+   "XT1662",
    "XT1663"
   ],
   "moto-g50-5g": [
@@ -102991,9 +103332,11 @@
    "RMX3938"
   ],
   "realme-9-5g-speed-edition": [
+   "RE54BFL1",
    "RMX3461"
   ],
   "realme-xt": [
+   "RMX1921L1",
    "rmx1921"
   ],
   "realme-v50s": [
@@ -103030,6 +103373,7 @@
    "EDGE 2023"
   ],
   "moto-e5-plus": [
+   "AHANNAH",
    "RHANNAH",
    "hannah"
   ],
@@ -103041,6 +103385,7 @@
   ],
   "moto-g6": [
    "ALI_N",
+   "EVERT_NT",
    "ali"
   ],
   "moto-g9-plus": [
@@ -103081,7 +103426,9 @@
   ],
   "realme-x3": [
    "RMX2081L1",
+   "RMX2083",
    "RMX2085",
+   "RMX2085L1",
    "RMX2086L1",
    "rmx2081"
   ],
@@ -103105,6 +103452,7 @@
   ],
   "motorola-moto-g31": [
    "MOTO G31",
+   "XT2173-3",
    "cofud"
   ],
   "moto-z2-play": [
@@ -103157,6 +103505,7 @@
    "rmx3301"
   ],
   "realme-v25": [
+   "RE547D",
    "RMX3475"
   ],
   "realme-9-5g": [
@@ -103198,6 +103547,7 @@
    "vienna"
   ],
   "realme-15t": [
+   "RMX5112",
    "rmx5111"
   ],
   "realme-v11-5g": [
@@ -103220,6 +103570,7 @@
    "rmx3571"
   ],
   "realme-gt3-240w": [
+   "REE2B2L1",
    "RMX3709"
   ],
   "realme-pad-2-lite": [
@@ -103364,15 +103715,18 @@
    "RMX2071"
   ],
   "realme-pad-2": [
-   "RMP2204"
+   "RMP2204",
+   "RMP2205"
   ],
   "realme-x2": [
-   "RMX1992"
+   "RMX1992",
+   "RMX1992L1"
   ],
   "realme-5": [
    "RMX1911"
   ],
   "realme-v20": [
+   "RMX3610",
    "RMX3611"
   ],
   "moto-c-plus": [
@@ -103403,6 +103757,7 @@
    "BLADE L210"
   ],
   "zte-blade-a33": [
+   "BLADE A33",
    "BLADE A33+"
   ],
   "zte-blade-a3-2020": [
@@ -103440,6 +103795,90 @@
   ],
   "zte-nubia-v70-design": [
    "Z2458"
+  ],
+  "realme-narzo-n53": [
+   "rmx3761"
+  ],
+  "realme-p4-power-5g": [
+   "rmx5107"
+  ],
+  "realme-c83-5g": [
+   "RMX5256"
+  ],
+  "moto-g8-play": [
+   "G8PLAY"
+  ],
+  "lenovo-k10": [
+   "LENOVO K10"
+  ],
+  "kinzie": [
+   "kinzie"
+  ],
+  "zte-nubia-neo-5g": [
+   "NUBIA 8150N"
+  ],
+  "zte-blade-l220": [
+   "BLADE L220"
+  ],
+  "zte-zmax-pro": [
+   "Z981"
+  ],
+  "zte-blade-v10": [
+   "BLADE V10"
+  ],
+  "zte-blade-x10": [
+   "T1002"
+  ],
+  "zte-blade-a7-2020": [
+   "BLADE A7 2020"
+  ],
+  "zte-blade-a53-pro": [
+   "BLADE A53 PRO"
+  ],
+  "zte-maven": [
+   "Z835"
+  ],
+  "zte-blade-a3-joy": [
+   "z5156cc"
+  ],
+  "zte-avid-579": [
+   "z5156cc"
+  ],
+  "zte-optus-x-plus": [
+   "P602"
+  ],
+  "zte-grand-x-view-4": [
+   "K87CA"
+  ],
+  "zte-blade-a7p": [
+   "z6252ca"
+  ],
+  "zte-blade-a52-pro": [
+   "blade a52 pro"
+  ],
+  "zte-max-xl": [
+   "N9560"
+  ],
+  "zte-optus-x-total": [
+   "P656"
+  ],
+  "zte-note-13-pro": [
+   "z2470c"
+  ],
+  "zte-blade-v9": [
+   "BLADE V9"
+  ],
+  "zte-blade-a5-2019": [
+   "BLADE A5 2019"
+  ],
+  "zte-blade-x-max": [
+   "Z983"
+  ],
+  "zte-optus-x-tap-3": [
+   "P660"
+  ],
+  "zte-blade-x10-ii": [
+   "T1006"
   ]
  },
  "vsplit": {
@@ -104977,6 +105416,13 @@
   "huawei-mate-9": [
    {
     "code": "MHA-AL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "MHA-AL10",
     "frp": true,
     "modes": [
      "MODEM"
@@ -116077,6 +116523,20 @@
     "modes": []
    }
   ],
+  "realme-c30": [
+   {
+    "code": "rmx3581",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "RMX3623",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "realme-c33": [
    {
     "code": "RMX3624_NATV_VF",
@@ -116145,6 +116605,29 @@
     "code": "RMX1945",
     "frp": false,
     "modes": []
+   }
+  ],
+  "realme-c85": [
+   {
+    "code": "RE645F",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "RMX5253",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "rmx5566",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
    }
   ],
   "realme-14-pro-5g": [
@@ -116263,6 +116746,20 @@
     "modes": []
    }
   ],
+  "moto-e22i": [
+   {
+    "code": "borago",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "MOTO",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "realme-gt-neo-3": [
    {
     "code": "RMX3561",
@@ -116330,6 +116827,13 @@
   ],
   "realme-x50-5g": [
    {
+    "code": "RMX2025",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
     "code": "RMX2144",
     "frp": true,
     "modes": [
@@ -116349,6 +116853,11 @@
     "modes": [
      "MTK"
     ]
+   },
+   {
+    "code": "RMX2051",
+    "frp": false,
+    "modes": []
    }
   ],
   "realme-9-pro-plus": [
@@ -116489,6 +116998,20 @@
    },
    {
     "code": "RMX3269",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "realme-9-5g-speed-edition": [
+   {
+    "code": "RMX3461",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "RE54BFL1",
     "frp": false,
     "modes": []
    }
@@ -116659,6 +117182,20 @@
     "modes": []
    }
   ],
+  "realme-15t": [
+   {
+    "code": "rmx5111",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "RMX5112",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "realme-v11-5g": [
    {
     "code": "RMX3121",
@@ -116673,6 +117210,29 @@
     "modes": []
    }
   ],
+  "zte-blade-a53-plus": [
+   {
+    "code": "BLADE A53",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "BLADE A53+",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "BLADE A530",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
   "realme-gt2-explorer-master-edition": [
    {
     "code": "RE5465",
@@ -116683,6 +117243,20 @@
    },
    {
     "code": "RMX3551",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "realme-v20": [
+   {
+    "code": "RMX3611",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "RMX3610",
     "frp": false,
     "modes": []
    }
@@ -124428,6 +125002,14 @@
     }
    },
    "MHA-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MHA-AL10": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -169397,6 +169979,14 @@
      ]
     }
    },
+   "NEM-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "NEM-L31": {
     "chimera": {
      "frp": true,
@@ -174532,6 +175122,12 @@
       "UNISOC"
      ]
     }
+   },
+   "RMX3623": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "realme-c75-5g": {
@@ -174806,6 +175402,14 @@
      ]
     }
    },
+   "RMX2183": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "RMX2195": {}
   },
   "realme-narzo-50i-prime": {
@@ -174880,6 +175484,14 @@
      "frp": true,
      "modes": [
       "EDL"
+     ]
+    }
+   },
+   "RMX5253": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    },
@@ -175660,6 +176272,12 @@
    }
   },
   "moto-e22i": {
+   "MOTO": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "borago": {
     "chimera": {
      "frp": true,
@@ -176051,6 +176669,20 @@
    }
   },
   "realme-x50-5g": {
+   "RMX2025": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "RMX2051": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RMX2144": {
     "chimera": {
      "frp": true,
@@ -177193,6 +177825,14 @@
    }
   },
   "moto-m": {
+   "XT1662": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "XT1663": {
     "chimera": {
      "frp": true,
@@ -177406,6 +178046,12 @@
    }
   },
   "realme-9-5g-speed-edition": {
+   "RE54BFL1": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RMX3461": {
     "chimera": {
      "frp": true,
@@ -177463,6 +178109,14 @@
    }
   },
   "realme-xt": {
+   "RMX1921L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "rmx1921": {
     "chimera": {
      "frp": true,
@@ -177715,6 +178369,12 @@
    }
   },
   "moto-e5-plus": {
+   "AHANNAH": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RHANNAH": {
     "chimera": {
      "frp": false,
@@ -177769,6 +178429,12 @@
   },
   "moto-g6": {
    "ALI_N": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "EVERT_NT": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -177971,7 +178637,23 @@
      ]
     }
    },
+   "RMX2083": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "RMX2085": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "RMX2085L1": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -178069,6 +178751,12 @@
   },
   "motorola-moto-g31": {
    "MOTO G31": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "XT2173-3": {
     "chimera": {
      "frp": false,
      "modes": []
@@ -178304,6 +178992,12 @@
    }
   },
   "realme-v25": {
+   "RE547D": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RMX3475": {
     "chimera": {
      "frp": false,
@@ -178462,6 +179156,12 @@
      "modes": []
     }
    },
+   "SANDERS_NT": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "XT1804": {}
   },
   "moto-g-stylus-5g-2023": {
@@ -178491,6 +179191,12 @@
    }
   },
   "realme-15t": {
+   "RMX5112": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "rmx5111": {
     "chimera": {
      "frp": true,
@@ -178581,6 +179287,14 @@
    }
   },
   "realme-gt3-240w": {
+   "REE2B2L1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "RMX3709": {
     "chimera": {
      "frp": true,
@@ -178883,6 +179597,14 @@
      ]
     }
    },
+   "BLADE A530": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "P963F62": {}
   },
   "zte-blade-v30-vita": {
@@ -179118,10 +179840,26 @@
       "MTK"
      ]
     }
+   },
+   "RMP2205": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
    }
   },
   "realme-x2": {
    "RMX1992": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "RMX1992L1": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -179147,6 +179885,12 @@
    }
   },
   "realme-v20": {
+   "RMX3610": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "RMX3611": {
     "chimera": {
      "frp": true,
@@ -179286,6 +180030,14 @@
    }
   },
   "zte-blade-a33": {
+   "BLADE A33": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "BLADE A33+": {
     "chimera": {
      "frp": true,
@@ -179418,6 +180170,280 @@
   },
   "zte-nubia-v70-design": {
    "Z2458": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "realme-p1-pro": {
+   "RMX3844": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-narzo-n53": {
+   "rmx3761": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-p4-power-5g": {
+   "rmx5107": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "realme-c83-5g": {
+   "RMX5256": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "moto-g8-play": {
+   "G8PLAY": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "lenovo-k10": {
+   "LENOVO K10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "kinzie": {
+   "kinzie": {
+    "chimera": {
+     "frp": true,
+     "modes": []
+    }
+   }
+  },
+  "zte-nubia-neo-5g": {
+   "NUBIA 8150N": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-l220": {
+   "BLADE L220": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-zmax-pro": {
+   "Z981": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-v10": {
+   "BLADE V10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-blade-x10": {
+   "T1002": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-a7-2020": {
+   "BLADE A7 2020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-blade-a53-pro": {
+   "BLADE A53 PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-maven": {
+   "Z835": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-a3-joy": {
+   "z5156cc": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-avid-579": {
+   "z5156cc": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-optus-x-plus": {
+   "P602": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-grand-x-view-4": {
+   "K87CA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-blade-a7p": {
+   "z6252ca": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-blade-a52-pro": {
+   "blade a52 pro": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-max-xl": {
+   "N9560": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-optus-x-total": {
+   "P656": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-note-13-pro": {
+   "z2470c": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "zte-blade-v9": {
+   "BLADE V9": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "zte-blade-a5-2019": {
+   "BLADE A5 2019": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-x-max": {
+   "Z983": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "zte-optus-x-tap-3": {
+   "P660": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zte-blade-x10-ii": {
+   "T1006": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -179896,9 +180922,6 @@
   "realme-gt-2-pro": {
    "RMX3300": {},
    "RMX3301": {}
-  },
-  "realme-p1-pro": {
-   "RMX3844": {}
   },
   "tecno-spark-6-go-2021": {
    "KE5": {}
