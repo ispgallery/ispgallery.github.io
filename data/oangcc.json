@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "oangcc",
-  "name": "Oangcc",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"oangcc","name":"Oangcc","series":[{"id":"all-models","name":"All Models","models":[{"id":"x2-s-eea","name":"X2 S EEA"},{"id":"g2-s-eea","name":"G2 S EEA"},{"id":"cloudmobile-s500","name":"Cloudmobile S500"},{"id":"dt40-eea","name":"DT40 EEA"}]}]},"photos":{},"variants":{}}
