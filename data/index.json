@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 572,
+   "models": 573,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 376,
+   "models": 377,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36753,6 +36753,22 @@
    "sn": "Number Series",
    "m": "honor-changwan-7a",
    "mn": "Honor Changwan 7A"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a7-duos",
+   "mn": "Galaxy A7 Duos"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "ascend-series",
+   "sn": "Ascend Series",
+   "m": "huawei-ascend-xt",
+   "mn": "Huawei Ascend XT"
   }
  ],
  "routes": {
@@ -49117,6 +49133,7 @@
      "mode": "EUB / Modem",
      "tool": "Chimera",
      "bits": [
+      0,
       1,
       2,
       3,
@@ -49127,9 +49144,10 @@
       8,
       9,
       10,
-      11
+      11,
+      12
      ],
-     "bit": 11
+     "bit": 12
     },
     {
      "mode": "Download Mode",
@@ -87985,6 +88003,35 @@
      "tool": "Chimera"
     }
    ]
+  },
+  "galaxy-a7-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ADB",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-ascend-xt": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-g9-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
   }
  },
  "codes": {
@@ -90211,7 +90258,10 @@
   "huawei-nova-plus": [
    "HWMLA",
    "MLA-L01",
+   "MLA-L02",
+   "MLA-L03",
    "MLA-L11",
+   "MLA-L13",
    "NOVA PLUS"
   ],
   "huawei-nova-y60": [
@@ -92813,7 +92863,17 @@
    "PIC-LX9"
   ],
   "huawei-nova": [
+   "CAN-AL00",
+   "CAN-AL10",
+   "CAN-L01",
+   "CAN-L02",
+   "CAN-L03",
    "CAN-L11",
+   "CAN-L12",
+   "CAN-L13",
+   "CAN-TL10",
+   "CAN-TL20",
+   "CAZ-AL00",
    "CAZ-AL10",
    "HWCAN",
    "HWCAZ"
@@ -96826,7 +96886,8 @@
    "MT2-U071",
    "MT2C00",
    "MT2L01",
-   "MT2L02"
+   "MT2L02",
+   "MT2L03"
   ],
   "huawei-ee-eagle-4g-lte-mediapad-m1-8-0": [
    "S8-301L"
@@ -97100,7 +97161,8 @@
    "NCE-TL10"
   ],
   "huawei-ascend-g6": [
-   "G6-T00"
+   "G6-T00",
+   "G6-U25"
   ],
   "galaxy-m17-5g": [
    "SM-M176B"
@@ -97147,6 +97209,9 @@
   ],
   "huawei-honor-6a": [
    "DLI-L22"
+  ],
+  "huawei-ascend-xt": [
+   "H1611"
   ]
  },
  "vsplit": {
@@ -97744,11 +97809,39 @@
     ]
    },
    {
+    "code": "MLA-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "MLA-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "MLA-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "MLA-L11",
     "frp": true,
     "modes": [
      "MODEM",
      "EDL"
+    ]
+   },
+   {
+    "code": "MLA-L13",
+    "frp": true,
+    "modes": [
+     "MODEM"
     ]
    },
    {
@@ -97916,7 +98009,77 @@
   ],
   "huawei-nova": [
    {
+    "code": "CAN-AL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-AL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "CAN-L11",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-L12",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-L13",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-TL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAN-TL20",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CAZ-AL00",
     "frp": true,
     "modes": [
      "MODEM"
@@ -108450,13 +108613,44 @@
      ]
     }
    },
-   "MLA-L01": {},
+   "MLA-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MLA-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MLA-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "MLA-L11": {
     "chimera": {
      "frp": true,
      "modes": [
       "MODEM",
       "EDL"
+     ]
+    }
+   },
+   "MLA-L13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    },
@@ -108868,7 +109062,87 @@
    }
   },
   "huawei-nova": {
+   "CAN-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CAN-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-L12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-L13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAN-TL20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAZ-AL00": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -141687,6 +141961,14 @@
       "MODEM"
      ]
     }
+   },
+   "MT2L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "huawei-mediapad-m1-8-0-3g": {
@@ -143738,6 +144020,12 @@
      "frp": false,
      "modes": []
     }
+   },
+   "G6-U25": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
    }
   },
   "galaxy-m17-5g": {
@@ -144117,6 +144405,26 @@
   },
   "huawei-honor-6a": {
    "DLI-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-ascend-xt": {
+   "H1611": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-g9-plus": {
+   "MLA-AL10": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -145339,9 +145647,6 @@
   },
   "huawei-enjoy-50-plus": {
    "VP005": {}
-  },
-  "huawei-g9-plus": {
-   "MLA-AL10": {}
   },
   "huawei-hi-nova-9z": {
    "MNT-BD00": {}
