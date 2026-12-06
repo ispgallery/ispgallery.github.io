@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 510,
+   "models": 518,
    "hasTool": true,
    "hasIsp": false
   },
@@ -12,7 +12,7 @@
    "id": "huawei",
    "name": "Huawei",
    "series": 11,
-   "models": 359,
+   "models": 360,
    "hasTool": true,
    "hasIsp": false
   },
@@ -20,7 +20,7 @@
    "id": "honor",
    "name": "Honor",
    "series": 9,
-   "models": 190,
+   "models": 193,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36041,6 +36041,102 @@
    "sn": "Ascend Series",
    "m": "huawei-ascend-p6s",
    "mn": "Huawei Ascend P6S"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j2",
+   "mn": "Galaxy J2"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "j-series",
+   "sn": "J Series",
+   "m": "galaxy-j7-2016-duos",
+   "mn": "Galaxy J7 2016 Duos"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "galaxy-note-8-wimax-2",
+   "mn": "Galaxy Note 8 WiMAX 2+"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-s11-ultra-wifi-5g",
+   "mn": "Galaxy Tab S11 Ultra WiFi 5G"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a8",
+   "mn": "Galaxy A8"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a7-2018-demo-unit",
+   "mn": "Galaxy A7 2018 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-a8-2018-demo-unit",
+   "mn": "Galaxy A8 2018 Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "a-series",
+   "sn": "A Series",
+   "m": "galaxy-w25-flip",
+   "mn": "Galaxy W25 Flip"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-6-limited",
+   "mn": "Honor 6 Limited"
+  },
+  {
+   "b": "huawei",
+   "bn": "Huawei",
+   "s": "other-series",
+   "sn": "Other Series",
+   "m": "huawei-x3",
+   "mn": "Huawei X3"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "honor-3cl",
+   "mn": "Honor 3CL"
+  },
+  {
+   "b": "honor",
+   "bn": "Honor",
+   "s": "play-series",
+   "sn": "Play Series",
+   "m": "honor-g-play",
+   "mn": "Honor G Play"
   }
  ],
  "routes": {
@@ -37234,6 +37330,10 @@
      "bits": [
       4
      ]
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -41764,9 +41864,10 @@
       4,
       5,
       6,
-      7
+      7,
+      8
      ],
-     "bit": 7
+     "bit": 8
     }
    ]
   },
@@ -69651,12 +69752,15 @@
      "mode": "Modem / EDL",
      "tool": "Chimera",
      "bits": [
+      1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
      ],
-     "bit": 5
+     "bit": 7
     }
    ]
   },
@@ -84245,9 +84349,12 @@
      "bits": [
       1,
       2,
-      3
+      3,
+      4,
+      5,
+      6
      ],
-     "bit": 3
+     "bit": 6
     }
    ]
   },
@@ -85709,9 +85816,11 @@
      "mode": "Modem",
      "tool": "Chimera",
      "bits": [
-      5
+      4,
+      5,
+      6
      ],
-     "bit": 5
+     "bit": 6
     }
    ],
    "routeOnly": true
@@ -85876,6 +85985,152 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-j2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-j7-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-note-8-wimax-2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-s11-ultra-wifi-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1,
+      3
+     ],
+     "bit": 3
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a7-2018-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-a8-2018-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      1
+     ],
+     "bit": 1
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-w25-flip": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-3c": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "honor-6-limited": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "huawei-x3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-3cl": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "honor-g-play": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -85956,6 +86211,8 @@
    "BMH-AN10"
   ],
   "honor-3c": [
+   "H30-L01M",
+   "H30-T10",
    "H30-U10"
   ],
   "honor-50-lite": [
@@ -91983,7 +92240,17 @@
    "RNE-AL00"
   ],
   "huawei-mate-7": [
-   "JAZZ"
+   "JAZZ",
+   "Jazz-CL00",
+   "Jazz-CL10",
+   "Jazz-J1",
+   "Jazz-L09",
+   "Jazz-L11",
+   "Jazz-TL00",
+   "Jazz-TL10",
+   "Jazz-TL10A",
+   "Jazz-TL20",
+   "Jazz-UL00"
   ],
   "honor-30-youth": [
    "mxw-an00"
@@ -92223,6 +92490,7 @@
   "honor-6": [
    "H60-L01",
    "H60-L04",
+   "H60-L11",
    "ags3-w09hn"
   ],
   "huawei-mediapad-m6-8-4": [
@@ -94567,7 +94835,13 @@
    "CPN-L0J"
   ],
   "honor-v8": [
-   "KNT-C00"
+   "KNT-AL10",
+   "KNT-AL20",
+   "KNT-C00",
+   "KNT-CL10",
+   "KNT-L09",
+   "KNT-TL10",
+   "KNT-UL10"
   ],
   "honor-4x": [
    "CHE-TL00",
@@ -94632,6 +94906,20 @@
   ],
   "galaxy-tab-s7-fe": [
    "SM-T733"
+  ],
+  "honor-6-limited": [
+   "H60-L21"
+  ],
+  "huawei-x3": [
+   "H60-J1"
+  ],
+  "honor-3cl": [
+   "H30-L11",
+   "H30-L11M",
+   "H30-L12"
+  ],
+  "honor-g-play": [
+   "G735-L12"
   ]
  },
  "vsplit": {
@@ -97328,6 +97616,27 @@
     "modes": [
      "EDL"
     ]
+   }
+  ],
+  "honor-3c": [
+   {
+    "code": "H30-L01M",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "H30-T10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "H30-U10",
+    "frp": false,
+    "modes": []
    }
   ],
   "vivo-x80": [
@@ -116606,6 +116915,22 @@
    }
   },
   "honor-3c": {
+   "H30-L01M": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "H30-T10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "H30-U10": {
     "chimera": {
      "frp": false,
@@ -121195,6 +121520,86 @@
       "MODEM"
      ]
     }
+   },
+   "Jazz-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-CL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-J1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-L09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-TL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-TL10A": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-TL20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "Jazz-UL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
    }
   },
   "honor-30-youth": {
@@ -122597,6 +123002,14 @@
     }
    },
    "H60-L04": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "H60-L11": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -135965,7 +136378,55 @@
    }
   },
   "honor-v8": {
+   "KNT-AL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KNT-AL20": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "KNT-C00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KNT-CL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KNT-L09": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KNT-TL10": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "KNT-UL10": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -136552,6 +137013,62 @@
       7,
       8,
       9
+     ]
+    }
+   }
+  },
+  "honor-6-limited": {
+   "H60-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "huawei-x3": {
+   "H60-J1": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-3cl": {
+   "H30-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "H30-L11M": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "H30-L12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
+  },
+  "honor-g-play": {
+   "G735-L12": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
      ]
     }
    }
