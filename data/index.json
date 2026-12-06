@@ -20560,7 +20560,7 @@
    "s": "all-models",
    "sn": "All Models",
    "m": "motorola-moto-s50",
-   "mn": "Motorola Moto S50\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b"
+   "mn": "Motorola Moto S50​​​​​​​​​​​​​​​​"
   },
   {
    "b": "motorola",
@@ -33688,7 +33688,7 @@
    "s": "a-series",
    "sn": "A Series",
    "m": "oppo-a11x",
-   "mn": "Oppo A11x \u4e2d\u56fd\u7248"
+   "mn": "Oppo A11x 中国版"
   },
   {
    "b": "oppo",
@@ -33865,14 +33865,6 @@
    "sn": "Pop Series",
    "m": "tecno-pop-6",
    "mn": "Tecno Pop 6"
-  },
-  {
-   "b": "huawei",
-   "bn": "Huawei",
-   "s": "other-series",
-   "sn": "Other Series",
-   "m": "huawei-vne-l21",
-   "mn": "Huawei VNE-L21"
   },
   {
    "b": "honor",
@@ -77963,16 +77955,6 @@
    ],
    "routeOnly": true
   },
-  "huawei-vne-l21": {
-   "r": "tool",
-   "alts": [
-    {
-     "mode": "MTK",
-     "tool": "Chimera"
-    }
-   ],
-   "routeOnly": true
-  },
   "honor-x6c": {
    "r": "tool",
    "alts": [
@@ -85466,9 +85448,6 @@
    "jdy-lx1",
    "jdy-lx2",
    "jdy-lx3p"
-  ],
-  "huawei-vne-l21": [
-   "vne-lx1"
   ],
   "huawei-honor-50-se": [
    "jlh-an00"
@@ -111943,16 +111922,6 @@
     }
    },
    "jdy-lx3p": {
-    "chimera": {
-     "frp": true,
-     "modes": [
-      "MTK"
-     ]
-    }
-   }
-  },
-  "huawei-vne-l21": {
-   "vne-lx1": {
     "chimera": {
      "frp": true,
      "modes": [
