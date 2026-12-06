@@ -1,1 +1,1 @@
-{"brand":{"id":"anya","name":"Anya","series":[{"id":"all-models","name":"All Models","models":[{"id":"s558","name":"S558"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"anya","name":"Anya","series":[{"id":"all-models","name":"All Models","models":[{"id":"s558","name":"S558"}]}]},"photos":{},"variants":{},"routes":{"s558":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"s558":["S558"]},"vdetail":{"s558":{"S558":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}

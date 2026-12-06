@@ -1,1 +1,1 @@
-{"brand":{"id":"sbm","name":"Sbm","series":[{"id":"all-models","name":"All Models","models":[{"id":"blade-a521","name":"Blade A521"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"sbm","name":"Sbm","series":[{"id":"all-models","name":"All Models","models":[{"id":"blade-a521","name":"Blade A521"}]}]},"photos":{},"variants":{},"routes":{"blade-a521":{"r":"tool","alts":[{"mode":"EDL","tool":"Chimera"}],"routeOnly":true}},"codes":{"blade-a521":["P809F10"]},"vdetail":{"blade-a521":{"P809F10":{"chimera":{"frp":true,"modes":["EDL"]}}}}}

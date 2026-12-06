@@ -1,1 +1,1 @@
-{"brand":{"id":"mito","name":"Mito","series":[{"id":"all-models","name":"All Models","models":[{"id":"bolt","name":"Bolt"},{"id":"a37-z1","name":"A37 Z1"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"mito","name":"Mito","series":[{"id":"all-models","name":"All Models","models":[{"id":"bolt","name":"Bolt"},{"id":"a37-z1","name":"A37 Z1"}]}]},"photos":{},"variants":{},"routes":{"a37-z1":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"a37-z1":["_A37_Z1"]},"vdetail":{"a37-z1":{"_A37_Z1":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}

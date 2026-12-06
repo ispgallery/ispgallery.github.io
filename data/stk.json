@@ -1,1 +1,1 @@
-{"brand":{"id":"stk","name":"Stk","series":[{"id":"all-models","name":"All Models","models":[{"id":"optimus-4x-hd","name":"Optimus 4X HD"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"stk","name":"Stk","series":[{"id":"all-models","name":"All Models","models":[{"id":"optimus-4x-hd","name":"Optimus 4X HD"}]}]},"photos":{},"variants":{},"routes":{"optimus-4x-hd":{"r":"tool","alts":[{"mode":"MTK","tool":"Chimera"}],"routeOnly":true}},"codes":{"optimus-4x-hd":["X3"]},"vdetail":{"optimus-4x-hd":{"X3":{"chimera":{"frp":true,"modes":["MTK"]}}}}}

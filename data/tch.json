@@ -1,1 +1,1 @@
-{"brand":{"id":"tch","name":"Tch","series":[{"id":"all-models","name":"All Models","models":[{"id":"one","name":"One"},{"id":"one-pro","name":"One Pro"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"tch","name":"Tch","series":[{"id":"all-models","name":"All Models","models":[{"id":"one","name":"One"},{"id":"one-pro","name":"One Pro"}]}]},"photos":{},"variants":{},"routes":{"one":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"one":["ONE"]},"vdetail":{"one":{"ONE":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}

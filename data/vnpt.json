@@ -1,1 +1,1 @@
-{"brand":{"id":"vnpt","name":"VNPT","series":[{"id":"all-models","name":"All Models","models":[{"id":"vnpt-tab-8","name":"VNPT Tab 8"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"vnpt","name":"VNPT","series":[{"id":"all-models","name":"All Models","models":[{"id":"vnpt-tab-8","name":"VNPT Tab 8"}]}]},"photos":{},"variants":{},"routes":{"vnpt-tab-8":{"r":"tool","routeOnly":true,"alts":[{"mode":"BROM","tool":"UnlockTool"}]}}}

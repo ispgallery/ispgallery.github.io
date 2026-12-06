@@ -1,1 +1,1 @@
-{"brand":{"id":"mtn","name":"MTN","series":[{"id":"all-models","name":"All Models","models":[{"id":"5-99","name":"5.99"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"mtn","name":"MTN","series":[{"id":"all-models","name":"All Models","models":[{"id":"5-99","name":"5.99"}]}]},"photos":{},"variants":{},"routes":{"5-99":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"5-99":["H6032","H6032_MTN"]},"vdetail":{"5-99":{"H6032":{"chimera":{"frp":true,"modes":["UNISOC"]}},"H6032_MTN":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}

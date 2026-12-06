@@ -388,8 +388,10 @@
       var BRAND_FILES = {};
       var brandLoading = {};
 
-      /* Brand data lives in data/<brand>.json and loads on demand.
-         data/index.json (brands, search index, routes) loads at boot. */
+      /* Brand data lives in data/<brand>.json (structure, photos, and that
+         brand's routes/codes/vsplit/vdetail slices) and loads on demand.
+         data/index.json is brands-only and loads at boot; the search index
+         and the compact routes-lite map load lazily after boot. */
       function loadBrandData(id, done) {
         if (BRAND_FILES[id]) { if (done) done(); return; }
         if (brandLoading[id]) { brandLoading[id].push(done); return; }
@@ -405,6 +407,10 @@
           }
           Object.keys(d.photos || {}).forEach(function (k) { PHOTOS[k] = d.photos[k]; });
           Object.keys(d.variants || {}).forEach(function (k) { VARIANTS[k] = d.variants[k]; });
+          Object.keys(d.routes || {}).forEach(function (k) { ROUTES[k] = d.routes[k]; });
+          Object.keys(d.codes || {}).forEach(function (k) { CODES[k] = d.codes[k]; });
+          Object.keys(d.vsplit || {}).forEach(function (k) { VSPLIT[k] = d.vsplit[k]; });
+          Object.keys(d.vdetail || {}).forEach(function (k) { VDETAIL[k] = d.vdetail[k]; });
           BRAND_FILES[id] = true;
           var cbs = brandLoading[id]; delete brandLoading[id];
           cbs.forEach(function (cb) { if (cb) cb(); });
@@ -480,9 +486,18 @@
         }
         return best;
       }
+      var LITE = {};
       function routeBadgeHtml(modelId) {
         var r = routeOf(modelId);
-        if (!r) return "";
+        if (!r) {
+          var L = LITE[modelId];
+          if (!L) return "";
+          if (L[0] === 2) return '<span class="route-badge isp">🔧 ISP ONLY</span>';
+          var lh = '<span class="route-badge tool">⚡ ' + (L[1] > 1 ? L[1] + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>';
+          if (L[2]) lh += '<span class="route-proof">✓ proven to patch ' + esc(L[2].slice(0, 7)) + (L[3] !== null && L[3] !== undefined ? " · bit " + esc(String(L[3])) : "") + "</span>";
+          else if (L[3] !== null && L[3] !== undefined) lh += '<span class="route-proof">✓ proven to bit ' + esc(String(L[3])) + "</span>";
+          return lh;
+        }
         if (r.r === "tool") {
           var na = routeAlts(modelId).length;
           var h = '<span class="route-badge tool">⚡ ' + (na > 1 ? na + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>';
@@ -498,7 +513,10 @@
       function modelMatchesRoute(modelId) {
         if (routeFilter === "all") return true;
         var r = routeOf(modelId);
-        return !!r && r.r === routeFilter;
+        if (r) return r.r === routeFilter;
+        var L = LITE[modelId];
+        if (!L) return false;
+        return routeFilter === "tool" ? L[0] === 1 : L[0] === 2;
       }
       function seriesHasRoute(series) {
         return series.models.some(function (m) { return modelMatchesRoute(m.id); });
@@ -951,7 +969,38 @@
       var searchResults = document.getElementById("searchResults");
 
       function closeSearch() { searchResults.classList.add("d-none"); searchResults.innerHTML = ""; }
+      var searchState = 0, searchWaiters = [];
+      function loadSearchData(cb) {
+        if (searchState === 2) { if (cb) cb(); return; }
+        if (cb) searchWaiters.push(cb);
+        if (searchState === 1) return;
+        searchState = 1;
+        Promise.all([
+          fetch("data/search.json").then(function (r) { return r.json(); }),
+          fetch("data/routes-lite.json").then(function (r) { return r.json(); })
+        ]).then(function (res) {
+          buildSearchIndex(res[0].models || []);
+          LITE = res[1] || {};
+          searchState = 2;
+          var w = searchWaiters; searchWaiters = [];
+          w.forEach(function (f) { f(); });
+        }).catch(function () {
+          searchState = 0;
+          var w = searchWaiters; searchWaiters = [];
+          w.forEach(function (f) { f(); });
+        });
+      }
       searchInput.addEventListener("input", function () {
+        if (searchState !== 2) {
+          if (searchInput.value.trim().length >= 2) {
+            searchResults.innerHTML = '<div class="search-none">Loading search…</div>';
+            searchResults.classList.remove("d-none");
+          }
+          loadSearchData(function () {
+            searchInput.dispatchEvent(new Event("input"));
+          });
+          return;
+        }
         var q = searchInput.value.trim().toLowerCase().replace(/\s+/g, "");
         if (q.length < 2) { closeSearch(); return; }
         var hits = ALL_MODELS.filter(function (e) {
@@ -989,19 +1038,16 @@
         if (!searchWrap.contains(e.target)) closeSearch();
       });
 
-      /* ---------- boot: load the lightweight index, then route ---------- */
+      /* ---------- boot: load the brands-only index, then route ---------- */
       fetch("data/index.json").then(function (r) { return r.json(); }).then(function (idx) {
-        ROUTES = idx.routes || {};
-        CODES = idx.codes || {};
-        VSPLIT = idx.vsplit || {};
-        VDETAIL = idx.vdetail || {};
         CATALOG = (idx.brands || []).map(function (b) {
           var o = B(b.id, b.name, []);
           o._meta = { series: b.series, models: b.models, hasTool: b.hasTool, hasIsp: b.hasIsp };
           return o;
         });
-        buildSearchIndex(idx.models || []);
         route();
+        /* Warm the search data in the background so search feels instant. */
+        setTimeout(function () { loadSearchData(null); }, 1200);
       }).catch(function () {
         view.innerHTML = '<p class="filter-empty">Could not load gallery data.</p>';
       });

@@ -1,1 +1,1 @@
-{"brand":{"id":"etel","name":"Etel","series":[{"id":"all-models","name":"All Models","models":[{"id":"etel-e68","name":"Etel E68"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"etel","name":"Etel","series":[{"id":"all-models","name":"All Models","models":[{"id":"etel-e68","name":"Etel E68"}]}]},"photos":{},"variants":{},"routes":{"etel-e68":{"r":"tool","routeOnly":true,"alts":[{"mode":"Diag","tool":"TSM PRO","patch":"2026-02-05"}]}}}

@@ -1,1 +1,1 @@
-{"brand":{"id":"aligator","name":"Aligator","series":[{"id":"all-models","name":"All Models","models":[{"id":"aligator-s5550","name":"Aligator S5550"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"aligator","name":"Aligator","series":[{"id":"all-models","name":"All Models","models":[{"id":"aligator-s5550","name":"Aligator S5550"}]}]},"photos":{},"variants":{},"routes":{"aligator-s5550":{"r":"tool","routeOnly":true,"alts":[{"mode":"Diag","tool":"UnlockTool"}]}}}

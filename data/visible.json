@@ -1,1 +1,1 @@
-{"brand":{"id":"visible","name":"Visible","series":[{"id":"all-models","name":"All Models","models":[{"id":"midnight","name":"Midnight"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"visible","name":"Visible","series":[{"id":"all-models","name":"All Models","models":[{"id":"midnight","name":"Midnight"}]}]},"photos":{},"variants":{},"routes":{"midnight":{"r":"tool","alts":[{"mode":"MTK","tool":"Chimera"}],"routeOnly":true}},"codes":{"midnight":["WTVIS01"]},"vdetail":{"midnight":{"WTVIS01":{"chimera":{"frp":true,"modes":["MTK"]}}}}}

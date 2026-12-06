@@ -1,1 +1,1 @@
-{"brand":{"id":"moxee","name":"Moxee","series":[{"id":"all-models","name":"All Models","models":[{"id":"t2310","name":"T2310"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"moxee","name":"Moxee","series":[{"id":"all-models","name":"All Models","models":[{"id":"t2310","name":"T2310"}]}]},"photos":{},"variants":{},"routes":{"t2310":{"r":"tool","alts":[{"mode":"MTK","tool":"Chimera"},{"mode":"BROM","tool":"TSM PRO","patch":"2025-09-01"}],"routeOnly":true}},"codes":{"t2310":["T2310"]},"vdetail":{"t2310":{"T2310":{"chimera":{"frp":true,"modes":["MTK"]}}}}}

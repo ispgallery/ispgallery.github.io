@@ -1,1 +1,1 @@
-{"brand":{"id":"mafe","name":"Mafe","series":[{"id":"all-models","name":"All Models","models":[{"id":"lg-g-flex2","name":"LG G Flex2"},{"id":"v9","name":"V9"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"mafe","name":"Mafe","series":[{"id":"all-models","name":"All Models","models":[{"id":"lg-g-flex2","name":"LG G Flex2"},{"id":"v9","name":"V9"}]}]},"photos":{},"variants":{},"routes":{"v9":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"v9":["V9"]},"vdetail":{"v9":{"V9":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}

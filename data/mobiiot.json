@@ -1,1 +1,1 @@
-{"brand":{"id":"mobiiot","name":"Mobiiot","series":[{"id":"all-models","name":"All Models","models":[{"id":"mobigo-2","name":"Mobigo 2+"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"mobiiot","name":"Mobiiot","series":[{"id":"all-models","name":"All Models","models":[{"id":"mobigo-2","name":"Mobigo 2+"}]}]},"photos":{},"variants":{},"routes":{"mobigo-2":{"r":"tool","alts":[{"mode":"MTK","tool":"Chimera"}],"routeOnly":true}},"codes":{"mobigo-2":["MOBIGO2P"]},"vdetail":{"mobigo-2":{"MOBIGO2P":{"chimera":{"frp":true,"modes":["MTK"]}}}}}

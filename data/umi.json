@@ -1,1 +1,1 @@
-{"brand":{"id":"umi","name":"UMi","series":[{"id":"all-models","name":"All Models","models":[{"id":"umi-plus","name":"UMi Plus"},{"id":"umi-super","name":"UMi Super"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"umi","name":"UMi","series":[{"id":"all-models","name":"All Models","models":[{"id":"umi-plus","name":"UMi Plus"},{"id":"umi-super","name":"UMi Super"}]}]},"photos":{},"variants":{},"routes":{"umi-plus":{"r":"tool","routeOnly":true,"alts":[{"mode":"BROM","tool":"UnlockTool"}]},"umi-super":{"r":"tool","routeOnly":true,"alts":[{"mode":"BROM","tool":"UnlockTool"}]}}}

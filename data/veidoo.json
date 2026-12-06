@@ -1,1 +1,1 @@
-{"brand":{"id":"veidoo","name":"Veidoo","series":[{"id":"all-models","name":"All Models","models":[{"id":"t101-hd-4g","name":"T101 HD 4G"}]}]},"photos":{},"variants":{}}
+{"brand":{"id":"veidoo","name":"Veidoo","series":[{"id":"all-models","name":"All Models","models":[{"id":"t101-hd-4g","name":"T101 HD 4G"}]}]},"photos":{},"variants":{},"routes":{"t101-hd-4g":{"r":"tool","alts":[{"mode":"UNISOC","tool":"Chimera"}],"routeOnly":true}},"codes":{"t101-hd-4g":["ARCHOS T101 HD 4G"]},"vdetail":{"t101-hd-4g":{"ARCHOS T101 HD 4G":{"chimera":{"frp":true,"modes":["UNISOC"]}}}}}
