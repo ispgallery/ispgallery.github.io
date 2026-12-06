@@ -160,10 +160,27 @@
       /* Route layer */
       .route-badge {
         display: inline-block; margin-top: 0.4rem;
-        padding: 0.18rem 0.55rem; border-radius: 999px;
-        font-size: 0.68rem; font-weight: 750; letter-spacing: 0.05em; white-space: nowrap; text-transform: uppercase;
+        padding: 0.24rem 0.65rem; border-radius: 999px;
+        font-size: 0.68rem; font-weight: 800; letter-spacing: 0.05em; white-space: nowrap; text-transform: uppercase;
       }
-      .route-badge.tool { background: var(--tool-bg); color: var(--tool-text); border: 1px solid var(--tool-border); }
+      .route-badge.tool {
+        background: linear-gradient(135deg, rgba(34,197,94,0.30), rgba(34,197,94,0.10));
+        color: #86efac; border: 1px solid rgba(74,222,128,0.55);
+        box-shadow: 0 0 10px rgba(34,197,94,0.25), inset 0 1px 0 rgba(255,255,255,0.08);
+      }
+      .route-proof {
+        display: block; margin-top: 0.3rem;
+        font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; color: var(--accent);
+        text-transform: uppercase; white-space: nowrap;
+      }
+      .proof-chips { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.5rem; }
+      .proof-chip {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em;
+        padding: 0.16rem 0.5rem; border-radius: 6px;
+        background: rgba(0,0,0,0.45); color: #d1fae5; border: 1px solid rgba(74,222,128,0.45);
+      }
+      .proof-chip.bit { color: #052a05; background: var(--accent); border-color: var(--accent); }
       .route-badge.isp { background: var(--isp-bg); color: var(--isp-text); border: 1px solid var(--isp-border); }
       .route-strip {
         border-radius: 12px; padding: 0.85rem 1.05rem;
@@ -395,10 +412,33 @@
         return alts;
       }
       function routeLine(a) { return a.mode ? esc(a.mode) + " · " + esc(a.tool) : "cable + " + esc(a.tool); }
+      function proofChips(a) {
+        var out = "";
+        if (a.patch) out += '<span class="proof-chip">🛡 PATCH ' + esc(a.patch) + "</span>";
+        if (a.bit !== undefined && a.bit !== null) out += '<span class="proof-chip bit">BIT ' + esc(String(a.bit)) + "</span>";
+        return out ? '<span class="proof-chips">' + out + "</span>" : "";
+      }
+      function bestProof(modelId) {
+        var alts = routeAlts(modelId), best = null;
+        alts.forEach(function (a) {
+          if (a.patch && (!best || a.patch > best.patch)) best = a;
+        });
+        if (!best) {
+          alts.forEach(function (a) { if (!best && a.bit !== undefined && a.bit !== null) best = a; });
+        }
+        return best;
+      }
       function routeBadgeHtml(modelId) {
         var r = routeOf(modelId);
         if (!r) return "";
-        if (r.r === "tool") { var na = routeAlts(modelId).length; return '<span class="route-badge tool">⚡ ' + (na > 1 ? na + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>'; }
+        if (r.r === "tool") {
+          var na = routeAlts(modelId).length;
+          var h = '<span class="route-badge tool">⚡ ' + (na > 1 ? na + " TOOL ROUTES" : "TOOL ROUTE") + ' — NO ISP</span>';
+          var bp = bestProof(modelId);
+          if (bp && bp.patch) h += '<span class="route-proof">✓ proven to patch ' + esc(bp.patch.slice(0, 7)) + (bp.bit !== undefined && bp.bit !== null ? " · bit " + esc(String(bp.bit)) : "") + "</span>";
+          else if (bp && bp.bit !== undefined && bp.bit !== null) h += '<span class="route-proof">✓ proven to bit ' + esc(String(bp.bit)) + "</span>";
+          return h;
+        }
         if (r.r === "isp") return '<span class="route-badge isp">🔧 ISP ONLY</span>';
         return "";
       }
@@ -578,7 +618,7 @@
         if (alts.length) {
           strip = alts.map(function (a, i) {
             return '<div class="route-strip tool">⚡ ' + (i === 0 ? "Best route: " : "Also proven: ") +
-              routeLine(a) + (i === 0 ? " — no soldering, no drill" : "") + "</div>";
+              routeLine(a) + (i === 0 ? " — no soldering, no drill" : "") + proofChips(a) + "</div>";
           }).join("");
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
