@@ -13491,6 +13491,10 @@
     {
      "mode": "ODIN / EUB / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -13504,6 +13508,10 @@
     {
      "mode": "ODIN / EUB / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -13587,6 +13595,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -13596,6 +13608,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -14019,6 +14035,10 @@
     {
      "mode": "Temp Root",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": null,
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -15338,6 +15358,10 @@
     {
      "mode": "ODIN / MTK / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "BROM",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15382,6 +15406,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15448,6 +15476,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15523,6 +15555,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15532,6 +15568,10 @@
     {
      "mode": "Download Mode",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15585,6 +15625,14 @@
     {
      "mode": "Download Mode",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15638,6 +15686,10 @@
     {
      "mode": "Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EUB",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15682,6 +15734,10 @@
     {
      "mode": "Download Mode",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15717,6 +15773,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "ADB",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15850,6 +15910,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15859,6 +15923,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15895,6 +15963,10 @@
     {
      "mode": "EUB",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -15935,6 +16007,10 @@
     {
      "mode": "EUB",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16050,6 +16126,10 @@
     {
      "mode": "Modem / EUB / ODIN",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16098,6 +16178,10 @@
     {
      "mode": "ODIN / Modem / EUB",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16120,6 +16204,10 @@
     {
      "mode": "ODIN / Modem / EUB / EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16129,6 +16217,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16142,6 +16234,10 @@
     {
      "mode": "Modem / EDL / ODIN / EUB",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16181,6 +16277,10 @@
     {
      "mode": "EDL / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16194,6 +16294,10 @@
     {
      "mode": "ODIN / EUB / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16260,6 +16364,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16273,6 +16381,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16282,6 +16394,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Download Mode / EUB",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16318,6 +16434,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16609,6 +16729,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -16663,6 +16787,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -17086,6 +17214,10 @@
     {
      "mode": "Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -17984,6 +18116,10 @@
     {
      "mode": "Diag",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Test Point",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -18564,6 +18700,10 @@
     {
      "mode": "MTK",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -18645,6 +18785,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -18717,6 +18861,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -18987,6 +19135,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -19379,6 +19531,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTP",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -21872,6 +22028,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO"
+    },
+    {
+     "mode": "Modem",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -22564,6 +22724,10 @@
     {
      "mode": "Modem / EUB",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode / ADB",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -22804,6 +22968,10 @@
     {
      "mode": "Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -23334,6 +23502,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": null,
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -23364,6 +23536,10 @@
     {
      "mode": "EDL",
      "tool": "Chimera"
+    },
+    {
+     "mode": "EDL",
+     "tool": "UnlockTool"
     }
    ]
   },
@@ -24146,6 +24322,10 @@
     {
      "mode": "ODIN / EUB / Modem",
      "tool": "Chimera"
+    },
+    {
+     "mode": "Download Mode",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -25079,6 +25259,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -25304,6 +25488,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -25412,6 +25600,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
     }
    ]
   },
@@ -25835,6 +26027,24 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    }
+   ]
+  },
+  "realme-10": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Preloader",
+     "tool": "TSM PRO"
+    }
+   ]
+  },
+  "galaxy-tab-s9-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTP",
+     "tool": "TSM PRO"
     }
    ]
   }
