@@ -284,7 +284,7 @@
    "id": "lava",
    "name": "Lava",
    "series": 1,
-   "models": 52,
+   "models": 75,
    "hasTool": true,
    "hasIsp": false
   },
@@ -484,7 +484,7 @@
    "id": "mobiistar",
    "name": "Mobiistar",
    "series": 1,
-   "models": 32,
+   "models": 34,
    "hasTool": true,
    "hasIsp": false
   },
@@ -51529,6 +51529,206 @@
    "sn": "All Models",
    "m": "lg-destiny",
    "mn": "LG Destiny"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "v8",
+   "mn": "V8"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "r3-prime",
+   "mn": "R3 Prime"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z42-pro",
+   "mn": "Z42 Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "storm-lite",
+   "mn": "Storm Lite"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z1-pro",
+   "mn": "Z1 Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z2s",
+   "mn": "Z2S"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "r5s-play",
+   "mn": "R5S Play"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "storm-2-5g",
+   "mn": "Storm 2 5G"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z81",
+   "mn": "Z81"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "r3",
+   "mn": "R3"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "storm-lite-amoled",
+   "mn": "Storm Lite Amoled"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "blaze-3-5g",
+   "mn": "Blaze 3 5G"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z61-pro",
+   "mn": "Z61 Pro"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z51",
+   "mn": "Z51"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "x2",
+   "mn": "X2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z2",
+   "mn": "Z2"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "r3-note",
+   "mn": "R3 Note"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "iris-65",
+   "mn": "Iris 65"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "aura-plus",
+   "mn": "Aura Plus"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z100",
+   "mn": "Z100"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "iris-52",
+   "mn": "Iris 52"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "q5008",
+   "mn": "Q5008"
+  },
+  {
+   "b": "lava",
+   "bn": "Lava",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "z12",
+   "mn": "Z12"
+  },
+  {
+   "b": "mobiistar",
+   "bn": "Mobiistar",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "c1",
+   "mn": "C1"
+  },
+  {
+   "b": "mobiistar",
+   "bn": "Mobiistar",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "c2",
+   "mn": "C2"
   }
  ],
  "routes": {
@@ -121547,6 +121747,226 @@
     }
    ],
    "routeOnly": true
+  },
+  "v8": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "r3-prime": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z42-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "storm-lite": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z1-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z2s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "r5s-play": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "storm-2-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z81": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "r3": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "storm-lite-amoled": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "blaze-3-5g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z61-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z51": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "x2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z2": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "r3-note": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "iris-65": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "aura-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "z100": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "iris-52": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "q5008": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -139610,6 +140030,7 @@
    "lex402"
   ],
   "yuva-star": [
+   "LXX516",
    "lzg409"
   ],
   "yuva-2-pro": [
@@ -139637,8 +140058,10 @@
    "lh9950"
   ],
   "z3": [
+   "LMX04",
    "LZG403 225I",
    "LZG403 25",
+   "Z3_UP",
    "lzg403"
   ],
   "yuva-sar-2": [
@@ -139648,7 +140071,8 @@
    "Z4 PLUS"
   ],
   "t81n": [
-   "T81N"
+   "T81N",
+   "T81N_UP"
   ],
   "z3-up": [
    "Z3 UP"
@@ -139769,6 +140193,7 @@
    "LZX413"
   ],
   "iris-54": [
+   "LH9930",
    "LH9931"
   ],
   "iris-59": [
@@ -139799,6 +140224,7 @@
    "Z35"
   ],
   "z61": [
+   "Z61",
    "Z61_2GB"
   ],
   "t81": [
@@ -139814,6 +140240,7 @@
    "Z3 UP 2"
   ],
   "z1s": [
+   "LZG402 OM",
    "LZG402_1"
   ],
   "iris-51": [
@@ -139852,6 +140279,72 @@
   ],
   "lg-destiny": [
    "Y50"
+  ],
+  "v8": [
+   "LE9910"
+  ],
+  "r3-prime": [
+   "IRIS90"
+  ],
+  "z42-pro": [
+   "AF9020"
+  ],
+  "storm-lite": [
+   "LXX522"
+  ],
+  "z1-pro": [
+   "LZG401"
+  ],
+  "z2s": [
+   "LE000Z93P"
+  ],
+  "r5s-play": [
+   "LF6810"
+  ],
+  "storm-2-5g": [
+   "LXX520"
+  ],
+  "z81": [
+   "Z81"
+  ],
+  "r3": [
+   "r3"
+  ],
+  "storm-lite-amoled": [
+   "LXX523"
+  ],
+  "blaze-3-5g": [
+   "LXX511"
+  ],
+  "z61-pro": [
+   "Z61P"
+  ],
+  "z51": [
+   "ln9810"
+  ],
+  "x2": [
+   "LZG403_225"
+  ],
+  "z2": [
+   "LMG01"
+  ],
+  "r3-note": [
+   "LE9810"
+  ],
+  "iris-65": [
+   "IRIS65"
+  ],
+  "aura-plus": [
+   "AURA_PLUS"
+  ],
+  "z100": [
+   "Z100"
+  ],
+  "iris-52": [
+   "LH9810"
+  ],
+  "q5008": [
+   "LXX519"
   ]
  },
  "vsplit": {
@@ -155370,7 +155863,8 @@
     "code": "C2",
     "frp": true,
     "modes": [
-     "UNISOC"
+     "UNISOC",
+     "MTK"
     ]
    },
    {
@@ -156110,6 +156604,13 @@
   ],
   "c1": [
    {
+    "code": "C1",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
     "code": "MP07",
     "frp": true,
     "modes": [
@@ -156122,11 +156623,6 @@
     "modes": [
      "UNISOC"
     ]
-   },
-   {
-    "code": "C1",
-    "frp": false,
-    "modes": []
    }
   ],
   "bison-gt2-5g": [
@@ -156817,6 +157313,22 @@
     "code": "AIN065",
     "frp": false,
     "modes": []
+   }
+  ],
+  "t81n": [
+   {
+    "code": "T81N",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "T81N_UP",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
    }
   ]
  },
@@ -157967,6 +158479,7 @@
       13,
       14,
       15,
+      16,
       17,
       18,
       19
@@ -166400,6 +166913,7 @@
       11,
       12,
       13,
+      14,
       15,
       16,
       17,
@@ -228567,7 +229081,8 @@
     "chimera": {
      "frp": true,
      "modes": [
-      "UNISOC"
+      "UNISOC",
+      "MTK"
      ]
     }
    },
@@ -237939,8 +238454,10 @@
   "c1": {
    "C1": {
     "chimera": {
-     "frp": false,
-     "modes": []
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
     }
    },
    "MP07": {
@@ -244076,6 +244593,14 @@
    }
   },
   "yuva-star": {
+   "LXX516": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "lzg409": {
     "chimera": {
      "frp": true,
@@ -244166,6 +244691,14 @@
    }
   },
   "z3": {
+   "LMX04": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "LZG403 225I": {
     "chimera": {
      "frp": true,
@@ -244175,6 +244708,14 @@
     }
    },
    "LZG403 25": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "Z3_UP": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -244217,6 +244758,14 @@
      "frp": true,
      "modes": [
       "MTK"
+     ]
+    }
+   },
+   "T81N_UP": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
      ]
     }
    }
@@ -244618,6 +245167,14 @@
    }
   },
   "iris-54": {
+   "LH9930": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "LH9931": {
     "chimera": {
      "frp": true,
@@ -244718,6 +245275,14 @@
    }
   },
   "z61": {
+   "Z61": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "Z61_2GB": {
     "chimera": {
      "frp": true,
@@ -244768,6 +245333,14 @@
    }
   },
   "z1s": {
+   "LZG402 OM": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "LZG402_1": {
     "chimera": {
      "frp": true,
@@ -244897,6 +245470,226 @@
   },
   "lg-destiny": {
    "Y50": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "v8": {
+   "LE9910": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "r3-prime": {
+   "IRIS90": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z42-pro": {
+   "AF9020": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "storm-lite": {
+   "LXX522": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z1-pro": {
+   "LZG401": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z2s": {
+   "LE000Z93P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "r5s-play": {
+   "LF6810": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "storm-2-5g": {
+   "LXX520": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z81": {
+   "Z81": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "r3": {
+   "r3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "storm-lite-amoled": {
+   "LXX523": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "blaze-3-5g": {
+   "LXX511": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z61-pro": {
+   "Z61P": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z51": {
+   "ln9810": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "x2": {
+   "LZG403_225": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "z2": {
+   "LMG01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "r3-note": {
+   "LE9810": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "iris-65": {
+   "IRIS65": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "aura-plus": {
+   "AURA_PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "z100": {
+   "Z100": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "iris-52": {
+   "LH9810": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "q5008": {
+   "LXX519": {
     "chimera": {
      "frp": true,
      "modes": [
