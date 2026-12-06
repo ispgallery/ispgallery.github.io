@@ -189,6 +189,15 @@
       }
       .route-strip.tool { background: var(--tool-bg); border: 1px solid var(--tool-border); color: #bbf7d0; }
       .route-strip.isp { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
+      .codes-line { margin: 0 0 0.9rem; font-size: 0.92rem; color: var(--muted, #9ca3af); }
+      .codes-line b { color: var(--accent); letter-spacing: 0.02em; }
+      .vsplit { border: 1px solid #854d0e; background: #1c1503; border-radius: 0.75rem; padding: 0.8rem 1rem; margin: 0 0 1rem; }
+      .vsplit h3 { font-size: 1rem; margin: 0 0 0.55rem; color: #fde68a; }
+      .vsplit .vrow { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-top: 1px solid #3a2c07; font-size: 0.95rem; }
+      .vsplit .vrow:first-of-type { border-top: none; }
+      .vsplit .vcode { font-weight: 700; color: #fff; }
+      .vsplit .vyes { color: var(--accent); }
+      .vsplit .vno { color: #fca5a5; }
       .route-only-note { color: var(--muted); font-size: 1rem; line-height: 1.6; padding: 0.25rem 0 2rem; max-width: 62ch; }
       .route-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
       .route-chip {
@@ -344,6 +353,7 @@
       var PHOTOS = {};
       var VARIANTS = {};
       var ROUTES = {};
+      var CODES = {}, VSPLIT = {};
       var BRAND_FILES = {};
       var brandLoading = {};
 
@@ -613,6 +623,22 @@
         wireRouteChips();
       }
 
+      function codesHtml(modelId) {
+        var codes = CODES[modelId];
+        if (!codes || !codes.length) return "";
+        return '<p class="codes-line">Codes covered: <b>' + codes.map(esc).join(' · ') + "</b></p>";
+      }
+      function vsplitHtml(modelId) {
+        var rows = VSPLIT[modelId];
+        if (!rows || !rows.length) return "";
+        var h = '<div class="vsplit"><h3>⚠ Variants differ on this model — Chimera result per exact code:</h3>';
+        rows.forEach(function (r) {
+          h += '<div class="vrow"><span class="vcode">' + esc(r.code.toUpperCase()) + '</span>' +
+            (r.frp ? '<span class="vyes">✓ FRP' + (r.modes && r.modes.length ? ' · ' + r.modes.map(esc).join(' / ') : '') + '</span>'
+                   : '<span class="vno">✗ no FRP</span>') + "</div>";
+        });
+        return h + "</div>";
+      }
       function renderModel(brand, series, model) {
         titleEl.textContent = model.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
@@ -637,7 +663,7 @@
         /* Route-only models with no photos: the strip is the whole page — the
            category folders stay hidden until a photo exists for the model. */
         if (rt && rt.routeOnly && modelPhotoCount(model.id) === 0) {
-          view.innerHTML = strip +
+          view.innerHTML = strip + codesHtml(model.id) + vsplitHtml(model.id) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
@@ -649,7 +675,7 @@
             return (a.id === "test-point" ? 0 : 1) - (b.id === "test-point" ? 0 : 1);
           });
         }
-        view.innerHTML = strip + folderGrid(cats.map(function (c) {
+        view.innerHTML = strip + codesHtml(model.id) + vsplitHtml(model.id) + folderGrid(cats.map(function (c) {
           var n = photosOf(model.id, c.id).length;
           return {
             name: c.name,
@@ -836,6 +862,8 @@
       /* ---------- boot: load the lightweight index, then route ---------- */
       fetch("data/index.json").then(function (r) { return r.json(); }).then(function (idx) {
         ROUTES = idx.routes || {};
+        CODES = idx.codes || {};
+        VSPLIT = idx.vsplit || {};
         CATALOG = (idx.brands || []).map(function (b) {
           var o = B(b.id, b.name, []);
           o._meta = { series: b.series, models: b.models, hasTool: b.hasTool, hasIsp: b.hasIsp };

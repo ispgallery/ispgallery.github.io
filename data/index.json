@@ -71907,5 +71907,6568 @@
    ],
    "routeOnly": true
   }
+ },
+ "codes": {
+  "honor-50": [
+   "NTH-NX9"
+  ],
+  "honor-70": [
+   "FNE-NX9"
+  ],
+  "honor-90": [
+   "REA-AN00",
+   "REA-NX9"
+  ],
+  "honor-x7": [
+   "CMA-LX1",
+   "CMA-LX3"
+  ],
+  "honor-x8": [
+   "TFY-LX1",
+   "TFY-LX2",
+   "TFY-LX3"
+  ],
+  "honor-x9b": [
+   "ALI-NX1"
+  ],
+  "honor-10": [
+   "COL-AL10",
+   "COL-L29",
+   "COL-TL10"
+  ],
+  "honor-10-lite": [
+   "HRY-LX1"
+  ],
+  "honor-100-pro": [
+   "MAA-AN10"
+  ],
+  "honor-10x-lite": [
+   "DNN-LX9"
+  ],
+  "honor-20": [
+   "YAL-AL00"
+  ],
+  "honor-20-lite": [
+   "HRY-LX1T"
+  ],
+  "honor-20-pro": [
+   "YAL-AL10"
+  ],
+  "honor-200": [
+   "ELI-NX9"
+  ],
+  "honor-200-pro": [
+   "ELP-NX9"
+  ],
+  "honor-200-smart": [
+   "ALT-NX1",
+   "ALT-NX3"
+  ],
+  "honor-20i": [
+   "HRY-AL00TA"
+  ],
+  "honor-20s": [
+   "MAR-LX1H"
+  ],
+  "honor-30-5g": [
+   "BMH-AN10"
+  ],
+  "honor-3c": [
+   "H30-U10"
+  ],
+  "honor-50-lite": [
+   "NTH-L22",
+   "NTN-L22",
+   "NTN-LX1",
+   "NTN-LX3"
+  ],
+  "honor-5x": [
+   "KIW-L24"
+  ],
+  "honor-60-5g": [
+   "LSA-AN00"
+  ],
+  "honor-6c-pro": [
+   "JMM-L22"
+  ],
+  "honor-6x": [
+   "BLN-AL10",
+   "BLN-L21",
+   "BLN-L22"
+  ],
+  "honor-70-pro": [
+   "SDY-AN00"
+  ],
+  "honor-7i": [
+   "ATH-UL00",
+   "HWATH"
+  ],
+  "honor-8-lite": [
+   "PRA-AL00"
+  ],
+  "honor-80": [
+   "ANN-AN00"
+  ],
+  "honor-8a": [
+   "JAT-LX3"
+  ],
+  "honor-8c": [
+   "BKK-AL00",
+   "BKK-AL10",
+   "BKK-L21",
+   "BKK-LX1",
+   "BKK-LX2",
+   "BKK-TL00"
+  ],
+  "honor-8s": [
+   "KSA-AL00",
+   "KSA-LX9",
+   "KSA-TL00"
+  ],
+  "honor-8x": [
+   "JSN-L23"
+  ],
+  "honor-8x-max": [
+   "ARE-L22"
+  ],
+  "honor-9": [
+   "STF-L09"
+  ],
+  "honor-9-lite": [
+   "LLD-L21"
+  ],
+  "honor-90-lite": [
+   "CRT-NX1"
+  ],
+  "honor-9s": [
+   "DUA-LX9"
+  ],
+  "honor-9x": [
+   "HLK-LX1"
+  ],
+  "honor-changwan-7x": [
+   "BND-AL10"
+  ],
+  "honor-holly-4-plus": [
+   "TRT-AL00"
+  ],
+  "honor-magic-4-lite": [
+   "ANY-LX1",
+   "ANY-LX2",
+   "ANY-LX3"
+  ],
+  "honor-magic-4-pro": [
+   "GBD-NX9",
+   "LGE-AN10",
+   "LGE-N19B",
+   "LGE-N49B",
+   "LGE-NX9"
+  ],
+  "honor-magic5-lite": [
+   "RMO-NX1",
+   "RMO-NX3"
+  ],
+  "honor-note-10": [
+   "RVL-AL09"
+  ],
+  "honor-pad-8": [
+   "HEY-W09"
+  ],
+  "honor-pad-x8": [
+   "AGM-W09HN"
+  ],
+  "honor-pad-x9": [
+   "ELN-L09",
+   "ELN-W09"
+  ],
+  "honor-play": [
+   "COR-AL00"
+  ],
+  "honor-play-4t-pro": [
+   "AQM-AL10"
+  ],
+  "honor-play-50": [
+   "JDY-AN00"
+  ],
+  "honor-play-5t-pro": [
+   "CHL-AL00"
+  ],
+  "honor-play-8a": [
+   "JAT-AL00",
+   "JAT-L09",
+   "JAT-L29",
+   "JAT-TL00"
+  ],
+  "honor-v20": [
+   "PCT-L29"
+  ],
+  "honor-v30": [
+   "OXF-AN00"
+  ],
+  "honor-v30-pro": [
+   "OXF-AN10"
+  ],
+  "honor-v40-lite": [
+   "ALA-AN70"
+  ],
+  "honor-v9-8-pro": [
+   "DUK-AL00",
+   "DUK-AL20"
+  ],
+  "honor-view-10": [
+   "BKL-AL20"
+  ],
+  "honor-x10": [
+   "TEL-AN00A",
+   "TEL-AN10"
+  ],
+  "honor-x5-plus": [
+   "WOD-LX1",
+   "WOD-LX2",
+   "WOD-LX3"
+  ],
+  "honor-x5b": [
+   "GFY-LX2"
+  ],
+  "honor-x6": [
+   "VNE-LX1"
+  ],
+  "honor-x6a": [
+   "WDY-LX1",
+   "WDY-LX2"
+  ],
+  "honor-x6s": [
+   "VNE-LX3"
+  ],
+  "honor-x7a": [
+   "RKY-LX1",
+   "RKY-LX2",
+   "RKY-LX3"
+  ],
+  "honor-x7b": [
+   "CLK-LX1",
+   "CLK-LX2",
+   "CLK-LX3"
+  ],
+  "honor-x7d": [
+   "LGN-LX1",
+   "LGN-LX2"
+  ],
+  "honor-x8-5g": [
+   "VNE-L41"
+  ],
+  "honor-x8a": [
+   "CRT-LX1",
+   "CRT-LX2",
+   "CRT-LX3"
+  ],
+  "honor-x8a-5g": [
+   "RBN-NX3"
+  ],
+  "honor-x8b": [
+   "LLY-LX1",
+   "LLY-LX2",
+   "LLY-LX3"
+  ],
+  "honor-x9-5g": [
+   "ANY-AN00",
+   "ANY-L21CQ",
+   "ANY-LX1",
+   "ANY-LX2",
+   "ANY-LX3",
+   "ANY-N21"
+  ],
+  "honor-x9a": [
+   "ROM-NX1"
+  ],
+  "honor-x9c": [
+   "BRP-NX1",
+   "BRP-NX3"
+  ],
+  "honor-x9d": [
+   "MTN-NX1"
+  ],
+  "vivo-y20": [
+   "V2029"
+  ],
+  "vivo-y36": [
+   "2036",
+   "PD2280F",
+   "V2247"
+  ],
+  "vivo-v29": [
+   "V2250"
+  ],
+  "vivo-x80": [
+   "V2183A"
+  ],
+  "vivo-iqoo-11": [
+   "V2243A"
+  ],
+  "vivo-iqoo-5": [
+   "PD2024"
+  ],
+  "vivo-iqoo-neo-3": [
+   "PD1981"
+  ],
+  "vivo-iqoo-neo-5": [
+   "PD2055"
+  ],
+  "vivo-iqoo-neo-5-vitality-edition": [
+   "PD2118"
+  ],
+  "vivo-iqoo-neo-5se": [
+   "PD2157",
+   "PD2157F"
+  ],
+  "vivo-iqoo-neo-6": [
+   "I2126"
+  ],
+  "vivo-iqoo-pro-5g": [
+   "PD1922"
+  ],
+  "vivo-iqoo-u1": [
+   "V2023A"
+  ],
+  "vivo-iqoo-z5": [
+   "PD2148"
+  ],
+  "vivo-iqoo-z6-lite": [
+   "I2208"
+  ],
+  "vivo-iqoo-z7s-5g": [
+   "PD2251KF"
+  ],
+  "vivo-iqoo-z9-5g": [
+   "I2218",
+   "I2302"
+  ],
+  "vivo-iqoo-z9x": [
+   "PD2353BF"
+  ],
+  "vivo-nex-3": [
+   "1913",
+   "PD1924"
+  ],
+  "vivo-nex-a": [
+   "PD1-1806"
+  ],
+  "vivo-nex-s": [
+   "1805"
+  ],
+  "vivo-s1-pro": [
+   "1920",
+   "1920V",
+   "PD1945F"
+  ],
+  "vivo-s15": [
+   "V2203A"
+  ],
+  "vivo-s15e": [
+   "PD2190",
+   "V2190A"
+  ],
+  "vivo-s16e": [
+   "V2239A"
+  ],
+  "vivo-s5": [
+   "V1932A"
+  ],
+  "vivo-s6-5g": [
+   "V1962A"
+  ],
+  "vivo-t1-5g": [
+   "PD2201"
+  ],
+  "vivo-t2": [
+   "PD2251LF"
+  ],
+  "vivo-t2-5g": [
+   "V2240"
+  ],
+  "vivo-t2x-5g": [
+   "V2253"
+  ],
+  "vivo-u10": [
+   "1916"
+  ],
+  "vivo-u20": [
+   "1921"
+  ],
+  "vivo-u3x": [
+   "V1928A"
+  ],
+  "vivo-v11-pro": [
+   "1804"
+  ],
+  "vivo-v15-pro": [
+   "1818"
+  ],
+  "vivo-v17": [
+   "1919"
+  ],
+  "vivo-v17-neo": [
+   "V17NEO"
+  ],
+  "vivo-v17-pro": [
+   "1909",
+   "PD1931F"
+  ],
+  "vivo-v19": [
+   "PD1969F"
+  ],
+  "vivo-v20": [
+   "V2024",
+   "V2025"
+  ],
+  "vivo-v20-pro": [
+   "PD2020F"
+  ],
+  "vivo-v20-se": [
+   "PD2038CF",
+   "v2023"
+  ],
+  "vivo-v21-5g": [
+   "V2050"
+  ],
+  "vivo-v29e": [
+   "V2317"
+  ],
+  "vivo-v30-5g": [
+   "PD2323F"
+  ],
+  "vivo-v30-lite": [
+   "V2342"
+  ],
+  "vivo-v40": [
+   "PD2E63BF"
+  ],
+  "vivo-v40-lite": [
+   "PD2358F"
+  ],
+  "vivo-v40-se-5g": [
+   "PD2341",
+   "V2337"
+  ],
+  "vivo-v5-plus": [
+   "1611",
+   "PD1624"
+  ],
+  "vivo-v50": [
+   "PD2437BF"
+  ],
+  "vivo-v7-plus": [
+   "1716",
+   "PD1708"
+  ],
+  "vivo-v70-5g": [
+   "PD2529F"
+  ],
+  "vivo-v9": [
+   "1723",
+   "1723CF",
+   "PD1730",
+   "PD1730F_EX"
+  ],
+  "vivo-x21": [
+   "1725"
+  ],
+  "vivo-x27": [
+   "PD1838"
+  ],
+  "vivo-x27-pro": [
+   "PD1836"
+  ],
+  "vivo-x50": [
+   "V2001A"
+  ],
+  "vivo-x50-pro": [
+   "V2005A"
+  ],
+  "vivo-x50-pro-plus": [
+   "V2011A"
+  ],
+  "vivo-x60": [
+   "V2046A"
+  ],
+  "vivo-x60-pro": [
+   "V2047A"
+  ],
+  "vivo-x7": [
+   "PD1602"
+  ],
+  "vivo-x70": [
+   "V2104"
+  ],
+  "vivo-x70-pro": [
+   "V2105",
+   "V2134",
+   "V2134A"
+  ],
+  "vivo-x70t": [
+   "V2132A"
+  ],
+  "vivo-x80-pro": [
+   "V2145",
+   "V2185A"
+  ],
+  "vivo-x9": [
+   "PD1616"
+  ],
+  "vivo-x9s": [
+   "X9SL"
+  ],
+  "vivo-x9s-plus": [
+   "PD1635",
+   "X9SP"
+  ],
+  "vivo-y02": [
+   "PD2236",
+   "v2217",
+   "v2236"
+  ],
+  "vivo-y03": [
+   "PD2327",
+   "V2332"
+  ],
+  "vivo-y100a": [
+   "V2239"
+  ],
+  "vivo-y11": [
+   "1906",
+   "PD1919",
+   "PD1930F_EX"
+  ],
+  "vivo-y11s": [
+   "V2028"
+  ],
+  "vivo-y12a": [
+   "PD2060",
+   "V2102"
+  ],
+  "vivo-y12g": [
+   "PD2060F"
+  ],
+  "vivo-y12i": [
+   "PD1930"
+  ],
+  "vivo-y12s": [
+   "2026",
+   "PD2036",
+   "PD2060F",
+   "V2026"
+  ],
+  "vivo-y19": [
+   "1915",
+   "PD1934",
+   "Y19"
+  ],
+  "vivo-y200-5g": [
+   "PD2326F"
+  ],
+  "vivo-y200e-5g": [
+   "PD2341F",
+   "V2336"
+  ],
+  "vivo-y20a": [
+   "V2034",
+   "V2052",
+   "V2054",
+   "V2070",
+   "V2101"
+  ],
+  "vivo-y20g": [
+   "V2037"
+  ],
+  "vivo-y20i": [
+   "V2027",
+   "V2032"
+  ],
+  "vivo-y20s": [
+   "PD2034AM"
+  ],
+  "vivo-y20t-2021": [
+   "PD2034",
+   "V2129"
+  ],
+  "vivo-y22s": [
+   "V2206"
+  ],
+  "vivo-y30": [
+   "1938",
+   "1938N",
+   "PD1987F"
+  ],
+  "vivo-y300-5g": [
+   "PD2880F"
+  ],
+  "vivo-y31": [
+   "PD2050",
+   "V2036"
+  ],
+  "vivo-y31-2021": [
+   "PD2050F"
+  ],
+  "vivo-y31-5g": [
+   "PD2511F"
+  ],
+  "vivo-y31a": [
+   "PD1505"
+  ],
+  "vivo-y31s": [
+   "V2054A"
+  ],
+  "vivo-y33t": [
+   "PD2158",
+   "V2146",
+   "V2317A"
+  ],
+  "vivo-y35": [
+   "V2205"
+  ],
+  "vivo-y36-5g": [
+   "V2248"
+  ],
+  "vivo-y39-5g": [
+   "PD2444GF"
+  ],
+  "vivo-y50": [
+   "1935N",
+   "PD1965"
+  ],
+  "vivo-y51": [
+   "V2030"
+  ],
+  "vivo-y51a": [
+   "PD1510",
+   "Y51A"
+  ],
+  "vivo-y51s": [
+   "PD2050",
+   "V2035"
+  ],
+  "vivo-y52s": [
+   "PD2050",
+   "V2057A"
+  ],
+  "vivo-y53": [
+   "PD1628",
+   "PD1628F_EX"
+  ],
+  "vivo-y55": [
+   "PD1613",
+   "PD1613F_EX"
+  ],
+  "vivo-y55a": [
+   "PD1613"
+  ],
+  "vivo-y58-5g": [
+   "PD2354"
+  ],
+  "vivo-y66": [
+   "PD1621",
+   "PD1621B",
+   "Y66"
+  ],
+  "vivo-y70": [
+   "V2023"
+  ],
+  "vivo-y70s": [
+   "V2002A"
+  ],
+  "vivo-y72-5g": [
+   "PD2112F",
+   "V2041"
+  ],
+  "vivo-y83": [
+   "1802",
+   "Y83"
+  ],
+  "vivo-y85": [
+   "1726",
+   "Y85",
+   "Y85A"
+  ],
+  "vivo-y91": [
+   "1811",
+   "1816",
+   "PD1818",
+   "Y91"
+  ],
+  "vivo-y93": [
+   "1814",
+   "PD1818CF",
+   "PD1818F",
+   "Y93",
+   "v1818ca",
+   "v1818ct"
+  ],
+  "vivo-y95": [
+   "1807"
+  ],
+  "vivo-z1-pro": [
+   "PD1911F"
+  ],
+  "vivo-z1i": [
+   "V1730DA"
+  ],
+  "vivo-z1x": [
+   "PD1921"
+  ],
+  "vivo-z3i": [
+   "PD1813C"
+  ],
+  "vivo-z6-5g": [
+   "PD1933",
+   "V1963A"
+  ],
+  "oppo-a54": [
+   "CPH2239"
+  ],
+  "oppo-a11-2019": [
+   "PCHM10"
+  ],
+  "oppo-a16": [
+   "CPH2269"
+  ],
+  "oppo-a17": [
+   "CPH2477"
+  ],
+  "oppo-a52": [
+   "CPH2061",
+   "pdam10"
+  ],
+  "oppo-a53": [
+   "CPH2127"
+  ],
+  "oppo-a71": [
+   "CPH1801"
+  ],
+  "oppo-a72": [
+   "CPH2067"
+  ],
+  "oppo-a74-5g": [
+   "CPH2197",
+   "CPH2263"
+  ],
+  "oppo-a78-5g": [
+   "CPH2495"
+  ],
+  "oppo-a79-5g": [
+   "CPH2557"
+  ],
+  "oppo-a83": [
+   "CPH1729",
+   "CPH1827"
+  ],
+  "oppo-a9-2020": [
+   "CPH1941"
+  ],
+  "oppo-f5": [
+   "CPH1723"
+  ],
+  "oppo-find-x3-pro-5g": [
+   "CPH2173"
+  ],
+  "oppo-find-x5-lite": [
+   "CPH2371"
+  ],
+  "oppo-neo-7": [
+   "A33F",
+   "A33FW",
+   "A33W"
+  ],
+  "oppo-pad-air": [
+   "OPD2102A"
+  ],
+  "oppo-r5": [
+   "R8106"
+  ],
+  "oppo-r7": [
+   "R7F"
+  ],
+  "oppo-reno-11-pro-5g": [
+   "PJJ110"
+  ],
+  "oppo-reno-4-z-5g": [
+   "CPH2065"
+  ],
+  "oppo-reno-6": [
+   "CPH2235"
+  ],
+  "oppo-reno-6-pro-plus": [
+   "PENM00"
+  ],
+  "oppo-reno5-4g": [
+   "CPH2159"
+  ],
+  "realme-c55": [
+   "RMX3710"
+  ],
+  "realme-c35": [
+   "RMX3511"
+  ],
+  "realme-c53": [
+   "RMX3760"
+  ],
+  "realme-10-pro-plus": [
+   "RMX3686"
+  ],
+  "realme-11-pro-5g": [
+   "RMX3770"
+  ],
+  "realme-12-plus": [
+   "RMX3867"
+  ],
+  "realme-12-pro-plus": [
+   "RMX3842"
+  ],
+  "realme-13-5g": [
+   "RMX3951"
+  ],
+  "realme-3-pro": [
+   "RMX1851"
+  ],
+  "realme-7-pro": [
+   "RMX2170"
+  ],
+  "realme-8i": [
+   "RMX3151"
+  ],
+  "realme-9-pro-plus": [
+   "RE879EL1",
+   "RMX3392",
+   "RMX3393"
+  ],
+  "realme-c15": [
+   "RMX2180",
+   "RMX2195"
+  ],
+  "realme-c2": [
+   "RMX1941"
+  ],
+  "realme-c25s": [
+   "RMX3195"
+  ],
+  "realme-c25y": [
+   "RMX3265"
+  ],
+  "realme-c3": [
+   "RMX2020"
+  ],
+  "realme-c30": [
+   "RMX3581"
+  ],
+  "realme-c31": [
+   "RE549C",
+   "RMX3501"
+  ],
+  "realme-c33": [
+   "RMX3624"
+  ],
+  "realme-c51": [
+   "RMX3830"
+  ],
+  "realme-c61": [
+   "RMX3930"
+  ],
+  "realme-c63": [
+   "RMX3939"
+  ],
+  "realme-c67": [
+   "RMX3890"
+  ],
+  "realme-c71": [
+   "RMX5303"
+  ],
+  "realme-gt-2": [
+   "RMX3310",
+   "RMX3311",
+   "RMX3312"
+  ],
+  "realme-gt-2-pro": [
+   "RMX3300",
+   "RMX3301"
+  ],
+  "realme-gt-6t": [
+   "RMX3853"
+  ],
+  "realme-gt-master-edition": [
+   "RMX3360"
+  ],
+  "realme-gt-neo-3t": [
+   "RMX3370",
+   "RMX3371",
+   "RMX3372"
+  ],
+  "realme-narzo-50i": [
+   "RMX3235"
+  ],
+  "realme-p1-pro": [
+   "RMX3844"
+  ],
+  "realme-q3-pro-5g": [
+   "RMX2205"
+  ],
+  "realme-u1": [
+   "RMX1833"
+  ],
+  "realme-x2-pro": [
+   "RMX1931"
+  ],
+  "tecno-spark-20": [
+   "KJ5"
+  ],
+  "tecno-spark-10-pro": [
+   "KI7"
+  ],
+  "tecno-spark-6-go-2021": [
+   "KE5"
+  ],
+  "tecno-spark-7": [
+   "KF6KS"
+  ],
+  "infinix-smart-8": [
+   "X6525"
+  ],
+  "infinix-hot-11": [
+   "X662",
+   "X689F"
+  ],
+  "infinix-hot-11s": [
+   "X6812"
+  ],
+  "infinix-hot-30i": [
+   "BL49NX",
+   "x669",
+   "x669c",
+   "x669d"
+  ],
+  "infinix-hot-6-pro": [
+   "X608"
+  ],
+  "infinix-hot-s3": [
+   "X573"
+  ],
+  "infinix-smart-7": [
+   "X6515"
+  ],
+  "itel-a56": [
+   "W6004"
+  ],
+  "itel-a60s": [
+   "A662LM"
+  ],
+  "zte-blade-52-lite": [
+   "P963F51W"
+  ],
+  "zte-blade-a32": [
+   "P963F90W"
+  ],
+  "zte-blade-a51": [
+   "P963F60"
+  ],
+  "zte-blade-a52-lite": [
+   "P963F51W"
+  ],
+  "zte-blade-a53-plus": [
+   "P963F62"
+  ],
+  "zte-blade-a72": [
+   "P606F03"
+  ],
+  "zte-blade-a73-5g": [
+   "7160N"
+  ],
+  "zte-blade-a7s-2020": [
+   "A7020",
+   "P963F03"
+  ],
+  "zte-blade-v8": [
+   "BV0800"
+  ],
+  "zte-blade-v9-vita": [
+   "V0920"
+  ],
+  "zte-libero-5g": [
+   "A003ZT"
+  ],
+  "zte-libero-5g-ii-jp": [
+   "A103ZT",
+   "Z6571S"
+  ],
+  "zte-max-duo": [
+   "Z963VL"
+  ],
+  "zte-prestige-2": [
+   "N9136"
+  ],
+  "oneplus-10-pro": [
+   "NE2210",
+   "NE2211",
+   "NE2213",
+   "NE2215",
+   "NE2217"
+  ],
+  "oneplus-11": [
+   "CPH2449",
+   "PHB110"
+  ],
+  "oneplus-12": [
+   "CPH2581"
+  ],
+  "oneplus-9": [
+   "LE2113",
+   "LE2117",
+   "le2110"
+  ],
+  "oneplus-6": [
+   "6",
+   "A6000",
+   "A6003"
+  ],
+  "oneplus-8": [
+   "IN2013",
+   "IN2017"
+  ],
+  "oneplus-8-5g": [
+   "ONEPLUS8VZW"
+  ],
+  "oneplus-8t": [
+   "KB2000",
+   "KB2001",
+   "KB2003",
+   "KB2005"
+  ],
+  "oneplus-9-pro": [
+   "LE2120",
+   "LE2123"
+  ],
+  "oneplus-9rt": [
+   "MT2110",
+   "MT2111"
+  ],
+  "oneplus-nord": [
+   "AC2001",
+   "BE2013"
+  ],
+  "oneplus-nord-2t-5g-standard-edition-dual-sim-in-128gb": [
+   "CPH2401"
+  ],
+  "oneplus-nord-5g": [
+   "AC2001",
+   "AC2003"
+  ],
+  "oneplus-nord-ce-5g": [
+   "EB2101",
+   "EB2103",
+   "NORDCE"
+  ],
+  "oneplus-nord-n10-5g": [
+   "BE2028",
+   "N10",
+   "N10METRO",
+   "N10TMO",
+   "ONEPLUSN10METRO",
+   "ONEPLUSN10TMO"
+  ],
+  "moto-e13": [
+   "XT2345-3"
+  ],
+  "moto-g84": [
+   "XT2347-1",
+   "XT2347-2"
+  ],
+  "moto-e22": [
+   "XT2239-6"
+  ],
+  "moto-g32": [
+   "XT2235"
+  ],
+  "moto-g52": [
+   "XT2221-1"
+  ],
+  "moto-e14": [
+   "XT2421-13"
+  ],
+  "moto-e6": [
+   "XT2005"
+  ],
+  "moto-e6s": [
+   "XT2053-1"
+  ],
+  "moto-edge-40-neo": [
+   "XT2307-1"
+  ],
+  "moto-edge-50-fusion": [
+   "XT2429-1"
+  ],
+  "moto-edge-50-ultra": [
+   "XT2401-1"
+  ],
+  "moto-edge-5g": [
+   "XT2063-3"
+  ],
+  "moto-g-5g-2022": [
+   "XT2213-3"
+  ],
+  "moto-g-5g-2023": [
+   "XT2313-6"
+  ],
+  "moto-g-play-2023-2nd-gen": [
+   "XT2271"
+  ],
+  "moto-g-play-2024": [
+   "XT2417-1"
+  ],
+  "moto-g-power": [
+   "XT2041-3"
+  ],
+  "moto-g-power-2021": [
+   "XT2117-4"
+  ],
+  "moto-g-pure": [
+   "XT2163-4"
+  ],
+  "moto-g-stylus-2022": [
+   "XT2211-1"
+  ],
+  "moto-g-stylus-5g": [
+   "XT2131"
+  ],
+  "moto-g04s": [
+   "XT2421-8"
+  ],
+  "moto-g10": [
+   "XT2127-2"
+  ],
+  "moto-g14": [
+   "XT2341-3"
+  ],
+  "moto-g30": [
+   "XT2129-2"
+  ],
+  "moto-g34-5g": [
+   "XT2363-3"
+  ],
+  "moto-g35": [
+   "XT2433-2"
+  ],
+  "moto-g45-5g": [
+   "XT2363-8"
+  ],
+  "moto-g5": [
+   "XT1670"
+  ],
+  "moto-g51-5g": [
+   "XT2171"
+  ],
+  "moto-g53-5g": [
+   "XT2335-1"
+  ],
+  "moto-g54-5g": [
+   "XT2343-5"
+  ],
+  "moto-g55-5g": [
+   "XT2435-2"
+  ],
+  "moto-g5s-plus": [
+   "XT1804"
+  ],
+  "moto-g6-play": [
+   "XT1922"
+  ],
+  "moto-g62-5g": [
+   "XT2223"
+  ],
+  "moto-g64-5g": [
+   "XT2431-1"
+  ],
+  "moto-g8-power": [
+   "XT2055"
+  ],
+  "moto-g82": [
+   "XT2225-1"
+  ],
+  "moto-g85": [
+   "XT2427-2"
+  ],
+  "moto-g96": [
+   "XT2531-2"
+  ],
+  "moto-one": [
+   "XT1941"
+  ],
+  "moto-one-action": [
+   "XT2013"
+  ],
+  "moto-one-fusion": [
+   "XT2073"
+  ],
+  "moto-one-vision": [
+   "XT1970"
+  ],
+  "nokia-c22": [
+   "TA-1533"
+  ],
+  "nokia-g42": [
+   "TA-1581"
+  ],
+  "nokia-1-4": [
+   "TA-1322"
+  ],
+  "nokia-2-1": [
+   "TA-1084",
+   "TA-1093"
+  ],
+  "nokia-2-2": [
+   "TA-1179"
+  ],
+  "nokia-2-4": [
+   "TA-1274",
+   "TA-1275"
+  ],
+  "nokia-4-2": [
+   "TA-1184"
+  ],
+  "nokia-6": [
+   "TA-1021"
+  ],
+  "nokia-6-1-plus": [
+   "TA-1083"
+  ],
+  "nokia-6-2": [
+   "TA-1198"
+  ],
+  "nokia-7-2": [
+   "TA-1193"
+  ],
+  "nokia-7-plus": [
+   "TA-1041"
+  ],
+  "nokia-8-1": [
+   "X7"
+  ],
+  "nokia-9-pureview": [
+   "TA-1094"
+  ],
+  "nokia-c01-plus": [
+   "TA-1396"
+  ],
+  "nokia-c20": [
+   "TA-1339"
+  ],
+  "nokia-c21": [
+   "TA-1352",
+   "TA-1356"
+  ],
+  "nokia-c30": [
+   "TA-1345",
+   "TA-1359",
+   "TA-1369"
+  ],
+  "nokia-c300": [
+   "TA-1515"
+  ],
+  "nokia-g10": [
+   "TA-1334"
+  ],
+  "nokia-g11": [
+   "TA-1401"
+  ],
+  "nokia-g20": [
+   "TA-1365"
+  ],
+  "nokia-m-kopa-x20": [
+   "TA-1608"
+  ],
+  "nokia-x10": [
+   "TA-1350"
+  ],
+  "alcatel-1v-plus": [
+   "5007"
+  ],
+  "alcatel-avalon-v": [
+   "5059S"
+  ],
+  "alcatel-myflip": [
+   "A405DL"
+  ],
+  "alcatel-onetouch-pixi-4": [
+   "5010D"
+  ],
+  "asus-max-shot": [
+   "ZB634KL"
+  ],
+  "asus-rog-phone-9": [
+   "AI2501-12G256G-BK",
+   "AI2501-12G256G-WH",
+   "AI2501-16G512G-BK",
+   "AI2501-16G512G-WH"
+  ],
+  "asus-zenfone-10": [
+   "AI2302"
+  ],
+  "asus-zenfone-2-selfie": [
+   "ZD551KL"
+  ],
+  "asus-zenfone-3": [
+   "Z012D",
+   "Z017DB",
+   "ZE552KL"
+  ],
+  "asus-zenfone-3-max": [
+   "ZC520TL",
+   "ZC553KL"
+  ],
+  "asus-zenfone-4": [
+   "Z01KD",
+   "Z01KDA",
+   "Z01KS"
+  ],
+  "asus-zenfone-4-max": [
+   "X00HD"
+  ],
+  "asus-zenfone-4-selfie": [
+   "ZD553KL"
+  ],
+  "asus-zenfone-5z": [
+   "ZS620KL"
+  ],
+  "asus-zenfone-6": [
+   "ZS630KL"
+  ],
+  "asus-zenfone-8": [
+   "I006D",
+   "ZS590KS",
+   "ZS590KS-2A007EU"
+  ],
+  "asus-zenfone-9": [
+   "AI2202",
+   "AI2202-1A006EU"
+  ],
+  "asus-zenfone-go": [
+   "Z00VD"
+  ],
+  "asus-zenfone-l1": [
+   "ZA550KL"
+  ],
+  "asus-zenfone-max-m1": [
+   "ZB555KL"
+  ],
+  "asus-zenfone-max-m2": [
+   "ZB633KL"
+  ],
+  "asus-zenfone-max-pro": [
+   "X01BD"
+  ],
+  "asus-zenfone-max-pro-m1": [
+   "ZB602KL"
+  ],
+  "blu-view-3": [
+   "B140DL"
+  ],
+  "blu-view-5": [
+   "B160V"
+  ],
+  "hmd-arc": [
+   "TA-1682",
+   "TA-1697"
+  ],
+  "hmd-key": [
+   "TA-1690"
+  ],
+  "htc-u-ultra": [
+   "U-1U"
+  ],
+  "lenovo-a40-2020": [
+   "A2020A40"
+  ],
+  "lenovo-a850": [
+   "YCNA850"
+  ],
+  "lenovo-k10-note": [
+   "L38111"
+  ],
+  "lenovo-k12-note": [
+   "XT2083-4"
+  ],
+  "lenovo-k12-pro": [
+   "XT2091-8"
+  ],
+  "lenovo-k13": [
+   "XT2097-15"
+  ],
+  "lenovo-k5-note": [
+   "A7020A40",
+   "A7020A48",
+   "K52E78"
+  ],
+  "lenovo-k6": [
+   "K33A48",
+   "K33B36"
+  ],
+  "lenovo-k6-power": [
+   "K33"
+  ],
+  "lenovo-legion-y700": [
+   "TB320FC"
+  ],
+  "lenovo-p780": [
+   "BL-211"
+  ],
+  "lenovo-s5": [
+   "K520"
+  ],
+  "lenovo-s820": [
+   "S820T"
+  ],
+  "lenovo-tab-5": [
+   "801LV"
+  ],
+  "lenovo-tab-m10-hd": [
+   "TB-X306F",
+   "TB-X505F",
+   "TB-X505X"
+  ],
+  "lenovo-tab-m10-plus": [
+   "TB-X606X"
+  ],
+  "lenovo-tab-m10-plus-3rd-gen": [
+   "TB128FU"
+  ],
+  "lenovo-tab-m7": [
+   "TB-7305X"
+  ],
+  "lenovo-tab4-10": [
+   "TB-X304F"
+  ],
+  "lenovo-tab4-8": [
+   "TB-8504F",
+   "TB-8504X"
+  ],
+  "lenovo-vibe-c": [
+   "A2020"
+  ],
+  "lenovo-vibe-k5-note-pro": [
+   "A7020A48"
+  ],
+  "lenovo-vibe-x3": [
+   "X3A40"
+  ],
+  "lenovo-yoga-smart-tab": [
+   "YT-X705X"
+  ],
+  "lenovo-yoga-tab-13": [
+   "YT-K606F"
+  ],
+  "lenovo-z5": [
+   "JD2018"
+  ],
+  "lenovo-z5-pro-gt": [
+   "L78032"
+  ],
+  "lenovo-z5s": [
+   "L78071"
+  ],
+  "lenovo-zuk-z2-plus": [
+   "Z2132"
+  ],
+  "lenovo-zuk-z2-pro": [
+   "Z2121"
+  ],
+  "meizu-note-8": [
+   "M1822"
+  ],
+  "meizu-note-9": [
+   "M1923"
+  ],
+  "nothing-1": [
+   "A063"
+  ],
+  "nothing-2": [
+   "A065"
+  ],
+  "nothing-3a": [
+   "A059"
+  ],
+  "nubia-red-magic-11-pro": [
+   "NX809J"
+  ],
+  "nubia-red-magic-7": [
+   "NX679J"
+  ],
+  "nubia-red-magic-8-pro": [
+   "729J"
+  ],
+  "nubia-redmagic-5g": [
+   "NX659J"
+  ],
+  "nubia-redmagic-6-pro": [
+   "NX669J-P"
+  ],
+  "nubia-s-5g": [
+   "A403ZT"
+  ],
+  "sony-xperia-v": [
+   "LT25I"
+  ],
+  "sony-xperia-xz2": [
+   "H8266"
+  ],
+  "sony-xperia-xz3": [
+   "H8416",
+   "H9436",
+   "H9493"
+  ],
+  "sony-xperia-z": [
+   "C6603"
+  ],
+  "sony-xperia-z1": [
+   "C6903"
+  ],
+  "sony-xperia-z2": [
+   "D6503"
+  ],
+  "tcl-10l": [
+   "T770H"
+  ],
+  "tcl-20-se": [
+   "T671H"
+  ],
+  "tcl-40-se": [
+   "T610K"
+  ],
+  "huawei-p30": [
+   "ELE-AL00",
+   "ELE-L09",
+   "ELE-L29"
+  ],
+  "huawei-nova-7": [
+   "JEF-AN20"
+  ],
+  "huawei-p40": [
+   "ANA-NX9"
+  ],
+  "huawei-y7": [
+   "DUB-LX1",
+   "DUB-LX3"
+  ],
+  "huawei-y9": [
+   "JKM-LX1",
+   "JKM-LX3"
+  ],
+  "huawei-mate-20": [
+   "EVR-TL00",
+   "HMA-L29",
+   "SNE-LX1"
+  ],
+  "huawei-mate-30": [
+   "TAS-AN00"
+  ],
+  "huawei-nova-11": [
+   "FOA-LX9"
+  ],
+  "huawei-p50": [
+   "ABR-LX9"
+  ],
+  "huawei-ascend-mate-7": [
+   "MT7-CL00",
+   "MT7-J1",
+   "MT7-L09",
+   "MT7-TL00",
+   "MT7-TL10",
+   "MT7-UL00"
+  ],
+  "huawei-dtab-compact": [
+   "D-01J"
+  ],
+  "huawei-enjoy-10-plus": [
+   "STK-AL00"
+  ],
+  "huawei-enjoy-10e": [
+   "MED-AL00"
+  ],
+  "huawei-enjoy-20-pro": [
+   "DVC-AN00",
+   "DVC-AN20"
+  ],
+  "huawei-enjoy-50-plus": [
+   "VP005"
+  ],
+  "huawei-enjoy-60": [
+   "MGA-AL40"
+  ],
+  "huawei-enjoy-6s": [
+   "DIG-AL00",
+   "DIG-L01",
+   "DIG-L03",
+   "DIG-L21",
+   "DIG-L21HN",
+   "DIG-L23",
+   "DIG-TL10"
+  ],
+  "huawei-enjoy-7": [
+   "SLA-AL00"
+  ],
+  "huawei-enjoy-8-plus": [
+   "FLA-AL20"
+  ],
+  "huawei-enjoy-9": [
+   "DUB-AL00",
+   "DUB-AL00A",
+   "DUB-AL20",
+   "DUB-TL00"
+  ],
+  "huawei-g9-plus": [
+   "MLA-AL10"
+  ],
+  "huawei-gt3": [
+   "NMO-L01",
+   "NMO-L31"
+  ],
+  "huawei-hi-nova-9z": [
+   "MNT-BD00"
+  ],
+  "huawei-mate-10": [
+   "ALP-AL00",
+   "ALP-L09",
+   "ALP-L29"
+  ],
+  "huawei-mate-10-pro": [
+   "ALP-AL00A",
+   "BLA-L09",
+   "BLA-L09B",
+   "BLA-L09C",
+   "BLA-L29"
+  ],
+  "huawei-mate-20-lite": [
+   "SNE-AL00",
+   "SNE-LX1",
+   "SNE-LX2",
+   "SNE-LX3"
+  ],
+  "huawei-mate-20-pro": [
+   "LYA-AL00",
+   "LYA-L09",
+   "LYA-L29"
+  ],
+  "huawei-mate-20-x": [
+   "EVR-AL00",
+   "EVR-L29",
+   "EVR-N29"
+  ],
+  "huawei-mate-30-pro": [
+   "LIO-AL00",
+   "LIO-L29"
+  ],
+  "huawei-mate-30-pro-5g": [
+   "LIO-AN00",
+   "LIO-N29"
+  ],
+  "huawei-mate-40-pro": [
+   "NOH-NX9"
+  ],
+  "huawei-mate-40e": [
+   "AN50"
+  ],
+  "huawei-mate-50": [
+   "CET-AL00",
+   "CET-LX9"
+  ],
+  "huawei-mate-50-pro": [
+   "DCO-LX9",
+   "dco-al00"
+  ],
+  "huawei-mate-9": [
+   "MHA-AL00",
+   "MHA-L09",
+   "MHA-L29",
+   "MHA-TL00"
+  ],
+  "huawei-mate-9-pro": [
+   "LON-AL00",
+   "LON-AL10"
+  ],
+  "huawei-mate-s": [
+   "CRR-L09",
+   "CRR-UL00"
+  ],
+  "huawei-mate-x": [
+   "TAH-AN00"
+  ],
+  "huawei-mate-xs": [
+   "TAH-AN00M"
+  ],
+  "huawei-matepad-10-4-2020": [
+   "BAH3-L09",
+   "BAH3-W59"
+  ],
+  "huawei-matepad-se-11": [
+   "AGS6-L09",
+   "AGS6-W09"
+  ],
+  "huawei-matepad-t10s-2021": [
+   "AGS3K-L09"
+  ],
+  "huawei-mediapad-10-link": [
+   "S10-2312L"
+  ],
+  "huawei-mediapad-m1-8-0-3g": [
+   "S8-301U"
+  ],
+  "huawei-mediapad-m2": [
+   "D-01H",
+   "M2-801L",
+   "M2-803L"
+  ],
+  "huawei-mediapad-m3-lite-10": [
+   "BAH-L09",
+   "BAH-W09"
+  ],
+  "huawei-mediapad-m6-turbo": [
+   "VDR-AL10"
+  ],
+  "huawei-mediapad-t10s": [
+   "AGS3-L09",
+   "AGS3-W09"
+  ],
+  "huawei-mediapad-t3": [
+   "KOB-L09"
+  ],
+  "huawei-mediapad-t5": [
+   "AGS2-L09"
+  ],
+  "huawei-nova-10": [
+   "NCO-LX1",
+   "NCO-LX3"
+  ],
+  "huawei-nova-10-se": [
+   "BNE-AL00",
+   "BNE-LX1",
+   "BNE-LX2",
+   "BNE-LX3"
+  ],
+  "huawei-nova-11-pro": [
+   "GOA-LX9"
+  ],
+  "huawei-nova-11-ultra": [
+   "GOA-AL80U"
+  ],
+  "huawei-nova-11i": [
+   "MAO-LX9",
+   "mao-lx9n"
+  ],
+  "huawei-nova-12-lite": [
+   "FIN-AL60"
+  ],
+  "huawei-nova-12-se": [
+   "SUP-BD00"
+  ],
+  "huawei-nova-12i": [
+   "CTR-AL20",
+   "CTR-L81",
+   "CTR-L91"
+  ],
+  "huawei-nova-2": [
+   "PIC-AL00",
+   "PIC-LX9",
+   "PIC-TL00"
+  ],
+  "huawei-nova-2-plus": [
+   "BAC-L21",
+   "BAC-L22"
+  ],
+  "huawei-nova-2i": [
+   "RNE-L21",
+   "RNE-L22",
+   "RNE-L23"
+  ],
+  "huawei-nova-3": [
+   "PAR-AL00",
+   "PAR-LX1",
+   "PAR-LX1M",
+   "PAR-LX9",
+   "PAR-TL00",
+   "PAR-TL20"
+  ],
+  "huawei-nova-4": [
+   "VCE-AL00",
+   "VCE-L22"
+  ],
+  "huawei-nova-5-pro": [
+   "SEA-AL10",
+   "SEA-TL10"
+  ],
+  "huawei-nova-5i": [
+   "GLK-AL00"
+  ],
+  "huawei-nova-5i-pro": [
+   "SPN-AL00"
+  ],
+  "huawei-nova-5t": [
+   "YAL-L21",
+   "YAL-L41",
+   "YAL-L61"
+  ],
+  "huawei-nova-6-se": [
+   "JNY-AL10",
+   "JNY-TL10"
+  ],
+  "huawei-nova-7-pro-5g": [
+   "JER-AN20"
+  ],
+  "huawei-nova-7-se": [
+   "CDY-AN00"
+  ],
+  "huawei-nova-7i": [
+   "JNY-LX2"
+  ],
+  "huawei-nova-8": [
+   "ANG-L02B",
+   "ANG-L21B",
+   "ANG-L22B",
+   "ANG-LX1",
+   "ANG-LX2"
+  ],
+  "huawei-nova-8-pro-5g": [
+   "BRQ-AN00"
+  ],
+  "huawei-nova-8-se": [
+   "HCL-AL60"
+  ],
+  "huawei-nova-8i": [
+   "KRYO300_A73",
+   "NEN-L22",
+   "NEN-LX1",
+   "NEN-LX3"
+  ],
+  "huawei-nova-9-se": [
+   "FIO-BD00",
+   "JLN-AL00",
+   "JLN-LX1",
+   "JLN-LX3",
+   "JULIAQN-L01B",
+   "JULIAQN-L21B",
+   "JULIAQN-L23A",
+   "RMX2190"
+  ],
+  "huawei-nova-plus": [
+   "HWMLA",
+   "MLA-L01",
+   "NOVA PLUS"
+  ],
+  "huawei-nova-y60": [
+   "WKG-LX9"
+  ],
+  "huawei-nova-y61": [
+   "EVE-LX3",
+   "EVE-LX9"
+  ],
+  "huawei-nova-y72": [
+   "MGA-LX3"
+  ],
+  "huawei-nova-y72s": [
+   "GFY-LX1"
+  ],
+  "huawei-nova-y73": [
+   "MGA-LX3"
+  ],
+  "huawei-nova-y90": [
+   "CTR-LX1",
+   "CTR-LX2",
+   "CTR-LX3"
+  ],
+  "huawei-nova-y91": [
+   "STG-LX1",
+   "STG-LX3",
+   "stg-lx2"
+  ],
+  "huawei-p-smart-2018": [
+   "FIG-AL00",
+   "FIG-AL10",
+   "FIG-LA1",
+   "FIG-LX1",
+   "FIG-LX2",
+   "FIG-LX3",
+   "FIG-TL10"
+  ],
+  "huawei-p-smart-2019": [
+   "POT-LX1",
+   "POT-LX3"
+  ],
+  "huawei-p-smart-2021": [
+   "PPA-LX1",
+   "PPA-LX2"
+  ],
+  "huawei-p-smart-pro": [
+   "STK-L21"
+  ],
+  "huawei-p10-lite": [
+   "WAS-AL00",
+   "WAS-L03T",
+   "WAS-LX1",
+   "WAS-LX1A",
+   "WAS-LX2",
+   "WAS-LX2J",
+   "WAS-LX3",
+   "WAS-TL10"
+  ],
+  "huawei-p10-plus": [
+   "VKY-AL00",
+   "VKY-L09",
+   "VKY-L29"
+  ],
+  "huawei-p10-selfie": [
+   "BAC-L03"
+  ],
+  "huawei-p20": [
+   "EML-AL00",
+   "EML-L09",
+   "EML-L29",
+   "EML-TL00"
+  ],
+  "huawei-p20-lite": [
+   "ANE",
+   "ANE-L01",
+   "ANE-LX1",
+   "ANE-LX2",
+   "ANE-LX2J"
+  ],
+  "huawei-p20-pro": [
+   "CLT-AL01",
+   "CLT-L09",
+   "CLT-L29",
+   "HW-01K"
+  ],
+  "huawei-p30-lite": [
+   "HWV33",
+   "MAR-LX1A",
+   "MAR-LX1M",
+   "MAR-LX2",
+   "MAR-LX2J",
+   "MAR-LX3A"
+  ],
+  "huawei-p30-pro": [
+   "HW-02L",
+   "VOG-L04",
+   "VOG-L09",
+   "VOG-L29"
+  ],
+  "huawei-p40-lite-4g": [
+   "JNY-L01A",
+   "JNY-L02A",
+   "JNY-L21A",
+   "JNY-L21B",
+   "JNY-L22A",
+   "JNY-L22B",
+   "JNY-LX1"
+  ],
+  "huawei-p40-pro": [
+   "ELS-AN00",
+   "ELS-NX9"
+  ],
+  "huawei-p40-pro-plus": [
+   "ELS-AN10",
+   "ELS-NX9"
+  ],
+  "huawei-p50-pocket": [
+   "BAL-L49"
+  ],
+  "huawei-p50-pro": [
+   "JAD-LX9"
+  ],
+  "huawei-p60-pro": [
+   "MNA-LX9"
+  ],
+  "huawei-p8": [
+   "GRA-L09",
+   "GRA-UL00",
+   "GRA-UL10"
+  ],
+  "huawei-p8-lite-2017": [
+   "PRA-LA1",
+   "PRA-LX1",
+   "PRA-LX3"
+  ],
+  "huawei-p9": [
+   "EVA-AL00",
+   "EVA-AL10",
+   "EVA-L09",
+   "EVA-L19",
+   "EVA-L29"
+  ],
+  "huawei-p9-lite": [
+   "VNS-AL00",
+   "VNS-L21",
+   "VNS-L22",
+   "VNS-L23",
+   "VNS-L31",
+   "VNS-L52",
+   "VNS-L53"
+  ],
+  "huawei-p9-lite-mini": [
+   "HWSLA-Q",
+   "SLA-L22"
+  ],
+  "huawei-p9-lite-smart": [
+   "DIG-L03",
+   "HWDIG-L8940"
+  ],
+  "huawei-p9-plus": [
+   "VIE-AL10",
+   "VIE-L09",
+   "VIE-L29"
+  ],
+  "huawei-play-5-youth": [
+   "NEW-AN90"
+  ],
+  "huawei-shot-x": [
+   "ATH-UL01"
+  ],
+  "huawei-y5-2019": [
+   "AMN-LX9",
+   "amn-lx1",
+   "amn-lx2",
+   "amn-lx3"
+  ],
+  "huawei-y5-neo": [
+   "DRA-LX3"
+  ],
+  "huawei-y5-prime-2018": [
+   "ATU-AL10",
+   "DRA-AL00",
+   "DRA-L01",
+   "DRA-L21",
+   "DRA-LX2",
+   "DRA-LX3",
+   "DRA-TL00",
+   "DUA-L21",
+   "DUA-LX2"
+  ],
+  "huawei-y5p": [
+   "DRA-LX9"
+  ],
+  "huawei-y6": [
+   "HWSCC-Q",
+   "HWSCLU-Q",
+   "SCL-L04",
+   "SCL-L21",
+   "SCL-U31",
+   "mrd-lx1",
+   "mrd-lx1f",
+   "mrd-lx3"
+  ],
+  "huawei-y6-2017": [
+   "MYA-L41"
+  ],
+  "huawei-y6-2018": [
+   "ATU-L11",
+   "ATU-L21",
+   "ATU-L22",
+   "ATU-L31",
+   "ATU-LX3"
+  ],
+  "huawei-y6-2019": [
+   "MRD-LX1",
+   "MRD-LX1F",
+   "MRD-LX1N",
+   "MRD-LX3"
+  ],
+  "huawei-y6-pro-2019": [
+   "MRD-LX2"
+  ],
+  "huawei-y625": [
+   "HWY625-U",
+   "Y625-U21",
+   "Y625-U32"
+  ],
+  "huawei-y635": [
+   "HWY635",
+   "Y635-L01",
+   "Y635-L21"
+  ],
+  "huawei-y6ii": [
+   "CAM-L03",
+   "CAM-L21"
+  ],
+  "huawei-y6p": [
+   "MED-LX2",
+   "MED-LX9"
+  ],
+  "huawei-y6s": [
+   "JAT-L29"
+  ],
+  "huawei-y7-2017": [
+   "TRT-LX3"
+  ],
+  "huawei-y7-prime": [
+   "TRT-L21A"
+  ],
+  "huawei-y7-pro-2019": [
+   "DUB-AL00",
+   "DUB-AL20",
+   "DUB-LX2",
+   "DUB-TL00"
+  ],
+  "huawei-y70-plus": [
+   "MGA-LX3",
+   "MGA-LX9",
+   "MGA-LX9N"
+  ],
+  "huawei-y7p": [
+   "ART-L28",
+   "ART-L29"
+  ],
+  "huawei-y8p": [
+   "AQM-LX1"
+  ],
+  "huawei-y8s": [
+   "JKM-LX1",
+   "JKM-LX2",
+   "JKM-LX3"
+  ],
+  "huawei-y9-2018": [
+   "FLA-LX1",
+   "FLA-LX2"
+  ],
+  "huawei-y9-prime": [
+   "SKT-LX3"
+  ],
+  "huawei-y9-prime-2019": [
+   "STK-L01M",
+   "STK-L22",
+   "STK-LX3"
+  ],
+  "huawei-y9a": [
+   "FRL-L22",
+   "frl-l23"
+  ],
+  "lg-g-flex-2": [
+   "LG-H955"
+  ],
+  "lg-g4": [
+   "H812",
+   "H815",
+   "LG-AS811"
+  ],
+  "lg-g5": [
+   "H1",
+   "H830",
+   "H831",
+   "H850",
+   "LG-H860"
+  ],
+  "lg-g6": [
+   "H870",
+   "H870DS",
+   "H871",
+   "H872",
+   "H873",
+   "LG-H870",
+   "LUCYE"
+  ],
+  "lg-g7-thinq": [
+   "G710",
+   "JUDYLN",
+   "LM-G710",
+   "LM-G710N",
+   "lm-g710vm"
+  ],
+  "lg-g8-thinq": [
+   "LM-G820",
+   "LM-G820TM"
+  ],
+  "lg-g8s-thinq": [
+   "LM-G810",
+   "LM-G810EA"
+  ],
+  "lg-k22": [
+   "LM-K200ENW"
+  ],
+  "lg-k41s": [
+   "LM-K410ZMW",
+   "MDH15LM",
+   "lm-k410"
+  ],
+  "lg-k42": [
+   "LM-K420",
+   "lm-x420"
+  ],
+  "lg-k50s": [
+   "LM-X540HM",
+   "MMH45LM",
+   "lm-x540"
+  ],
+  "lg-k51": [
+   "LM-K500MM",
+   "LM-K500QM",
+   "LM-K500QM5",
+   "LM-K500QM6",
+   "LM-K500QN",
+   "LM-K500UM",
+   "MDH30XLM",
+   "lm-k500"
+  ],
+  "lg-k51s": [
+   "LM-K510",
+   "LM-K510HM",
+   "MDH35LM"
+  ],
+  "lg-k52": [
+   "LMK420BMW",
+   "lm-k520"
+  ],
+  "lg-k61": [
+   "LM-Q630EAW",
+   "lm-q630"
+  ],
+  "lg-k92-5g": [
+   "LM-K920"
+  ],
+  "lg-q6": [
+   "LG-M700",
+   "M700",
+   "MH",
+   "MHN"
+  ],
+  "lg-q61": [
+   "LM-Q630N",
+   "MDH40LM"
+  ],
+  "lg-q7": [
+   "LM-Q610"
+  ],
+  "lg-spirit": [
+   "LG-H440AR"
+  ],
+  "lg-stylo-6": [
+   "LM-Q730MM",
+   "LM-Q730QM",
+   "LM-Q730QM5",
+   "LM-Q730VM",
+   "MDH50LM",
+   "lm-q730"
+  ],
+  "lg-v20": [
+   "ELSA",
+   "H910",
+   "H918",
+   "H990",
+   "LG-F800K",
+   "LG-F800L",
+   "LG-F800S"
+  ],
+  "lg-v30": [
+   "LG-H930"
+  ],
+  "lg-v30-plus": [
+   "H930",
+   "H931",
+   "H932",
+   "JOAN",
+   "L-01K",
+   "LG-H930DS",
+   "LS998",
+   "US998"
+  ],
+  "lg-v35-thinq": [
+   "JUDYP",
+   "LM-V350AWM",
+   "lm-v350"
+  ],
+  "lg-v50-thinq": [
+   "LM-V450",
+   "LM-V500N"
+  ],
+  "lg-v50s-thinq-5g": [
+   "LM-V510N"
+  ],
+  "lg-v60-thinq-5g": [
+   "L-51A",
+   "LM-V4059N",
+   "LM-V600VM",
+   "lm-v600"
+  ],
+  "lg-velvet": [
+   "L-52A",
+   "LM-G900EM",
+   "LM-G900N",
+   "LM-G900TM",
+   "LM-G900UM",
+   "MCAYMANLM",
+   "lm-g910"
+  ],
+  "lg-xpression-plus": [
+   "LM-X410ASR"
+  ],
+  "lg-zero": [
+   "LG-H650AR"
+  ],
+  "redmi-note-11": [
+   "2201117TG",
+   "2201117TI",
+   "2201117TL",
+   "2201117TY"
+  ],
+  "redmi-12": [
+   "23053RN02A",
+   "23053RN02I",
+   "23053RN02L",
+   "23053RN02Y"
+  ],
+  "redmi-13c": [
+   "23100RN82L",
+   "23106RN0DA",
+   "23108RN04Y",
+   "2311DRN14I"
+  ],
+  "redmi-a2": [
+   "23026RN54G",
+   "23028RN4DG",
+   "23028RN4DH",
+   "23028RN4DI"
+  ],
+  "redmi-a3": [
+   "23129RN51H",
+   "23129RN51X",
+   "2312CRNCCL"
+  ],
+  "redmi-note-12": [
+   "23021RAA2Y",
+   "23021RAAEG",
+   "23021RAAEI",
+   "23027RAD4I",
+   "23028RA60L"
+  ],
+  "redmi-note-13": [
+   "23129RA5FL",
+   "23129RAA4G"
+  ],
+  "redmi-note-10": [
+   "M2101K7AG",
+   "M2101K7AI"
+  ],
+  "redmi-10-je": [
+   "XIG02"
+  ],
+  "redmi-10a": [
+   "220233L2G"
+  ],
+  "redmi-10c": [
+   "220333QAG",
+   "220333QL",
+   "220333QNY"
+  ],
+  "redmi-12c": [
+   "22120RN86C",
+   "22120RN86G",
+   "22120RN86H",
+   "22120RN86I",
+   "2212ARNC4L"
+  ],
+  "redmi-13-4g": [
+   "24040RN64Y",
+   "2404APC5FG"
+  ],
+  "redmi-13c-5g": [
+   "23124RN87C",
+   "23124RN87G",
+   "23124RN87I"
+  ],
+  "redmi-14c": [
+   "2409BRN2CY"
+  ],
+  "redmi-15": [
+   "25062RN2DA",
+   "25062RN2DY"
+  ],
+  "redmi-1s": [
+   "2013028",
+   "2013029"
+  ],
+  "redmi-2": [
+   "2014112",
+   "2014811",
+   "2014812",
+   "2014813",
+   "2014817",
+   "2014818",
+   "2014819",
+   "2014821"
+  ],
+  "redmi-3": [
+   "2015810",
+   "2015811",
+   "2015812",
+   "2015815",
+   "2015816",
+   "2015817",
+   "2015818",
+   "2015819"
+  ],
+  "redmi-3s": [
+   "2016030",
+   "2016031",
+   "2016032",
+   "2016033",
+   "2016035",
+   "2016036",
+   "2016037",
+   "land"
+  ],
+  "redmi-4": [
+   "2016090"
+  ],
+  "redmi-4a": [
+   "2016111",
+   "2016112",
+   "2016116",
+   "2016117"
+  ],
+  "redmi-4x": [
+   "MAE136",
+   "MAG138",
+   "MAI132",
+   "MAT136"
+  ],
+  "redmi-5-plus": [
+   "MEE7",
+   "MEG7",
+   "MEI7",
+   "MET7"
+  ],
+  "redmi-5a": [
+   "MCE3B",
+   "MCG3B",
+   "MCI3B",
+   "MCT3B"
+  ],
+  "redmi-6-pro": [
+   "M1805D1SC",
+   "M1805D1SE",
+   "M1805D1SI",
+   "M1805D1ST"
+  ],
+  "redmi-6a": [
+   "M1804C3CC",
+   "M1804C3CE",
+   "M1804C3CG",
+   "M1804C3CH",
+   "M1804C3CI",
+   "M1804C3CT"
+  ],
+  "redmi-7": [
+   "M1810F6LE",
+   "M1810F6LG",
+   "M1810F6LH",
+   "M1810F6LI",
+   "M1810F6LT"
+  ],
+  "redmi-7a": [
+   "M1903C3EC",
+   "M1903C3EE",
+   "M1903C3EG",
+   "M1903C3EH",
+   "M1903C3EI",
+   "M1903C3ET"
+  ],
+  "redmi-8": [
+   "M1908C3IC",
+   "M1908C3IE",
+   "M1908C3IG",
+   "M1908C3IH",
+   "M1908C3II"
+  ],
+  "redmi-8a": [
+   "M1908C3KE",
+   "M1908C3KG",
+   "M1908C3KH",
+   "M1908C3KI"
+  ],
+  "redmi-9": [
+   "M2004J19C",
+   "M2004J19G",
+   "M2004J19I"
+  ],
+  "redmi-9-power": [
+   "M2010J19SC",
+   "M2010J19SG",
+   "M2010J19SI",
+   "M2010J19SR",
+   "M2010J19ST"
+  ],
+  "redmi-9a": [
+   "M2006C3LC",
+   "M2006C3LG",
+   "M2006C3LI",
+   "M2006C3LII",
+   "M2006C3LVG"
+  ],
+  "redmi-9at": [
+   "M2006C3LC",
+   "M2006C3LG",
+   "M2006C3LI",
+   "M2006C3LII",
+   "M2006C3LVG"
+  ],
+  "redmi-9c": [
+   "M2006C3MG",
+   "M2006C3MT"
+  ],
+  "redmi-9c-nfc": [
+   "M2006C3MNG"
+  ],
+  "redmi-9t": [
+   "M2010J19SC",
+   "M2010J19SG",
+   "M2010J19SI",
+   "M2010J19SR",
+   "M2010J19ST"
+  ],
+  "redmi-a1": [
+   "220733SG",
+   "220733SH",
+   "220733SI",
+   "220733SL"
+  ],
+  "redmi-a1-plus": [
+   "220733SFG",
+   "220733SFH",
+   "220743FI"
+  ],
+  "redmi-a2-plus": [
+   "23028RNCAG"
+  ],
+  "redmi-a3x": [
+   "24044RN32L",
+   "24048RN6CG",
+   "24048RN6CI"
+  ],
+  "redmi-a4-5g": [
+   "24116RNC1I"
+  ],
+  "redmi-a5": [
+   "25028RN03A",
+   "25028RN03G",
+   "25028RN03I",
+   "25028RN03L",
+   "25028RN03Y"
+  ],
+  "redmi-go": [
+   "M1903C3GG",
+   "M1903C3GH",
+   "M1903C3GI"
+  ],
+  "redmi-k20": [
+   "M1903F10A",
+   "M1903F10C",
+   "M1903F10G",
+   "M1903F10I"
+  ],
+  "redmi-k20-pro": [
+   "M1903F11A",
+   "M1903F11C",
+   "M1903F11G",
+   "M1903F11I"
+  ],
+  "redmi-k30-4g": [
+   "M1912G7BC",
+   "M1912G7BE",
+   "M1912G7BI"
+  ],
+  "redmi-k30-pro": [
+   "M2001J11C",
+   "M2004J11G"
+  ],
+  "redmi-k40-pro": [
+   "M2012K11C"
+  ],
+  "redmi-k50-gaming": [
+   "21121210C"
+  ],
+  "redmi-k60": [
+   "23013RK75C"
+  ],
+  "redmi-k80": [
+   "24117RK2CC"
+  ],
+  "redmi-note-10-5g": [
+   "M2103K19C",
+   "M2103K19G"
+  ],
+  "redmi-note-10-je": [
+   "XIG02"
+  ],
+  "redmi-note-10-pro": [
+   "M2101K6G",
+   "M2101K6I",
+   "M2101K6P",
+   "M2101K6R",
+   "M2101K6T"
+  ],
+  "redmi-note-10s": [
+   "M2101K7BNY"
+  ],
+  "redmi-note-10t-5g": [
+   "M2103K19I"
+  ],
+  "redmi-note-11-pro-4g": [
+   "2201116TG"
+  ],
+  "redmi-note-11-pro-plus": [
+   "21091116UC",
+   "21091116UG",
+   "2201116SI"
+  ],
+  "redmi-note-11e-pro": [
+   "2201116PG",
+   "2201116PI",
+   "2201116SC",
+   "2201116SG",
+   "2201116SR"
+  ],
+  "redmi-note-11s": [
+   "2201117SY"
+  ],
+  "redmi-note-12-5g": [
+   "22101317C",
+   "22111317G",
+   "22111317I"
+  ],
+  "redmi-note-12-pro": [
+   "22101316C",
+   "22101316G",
+   "22101316I",
+   "22101316UC",
+   "22101316UCP",
+   "22101316UG",
+   "22101316UP"
+  ],
+  "redmi-note-12-pro-4g": [
+   "2209116AG"
+  ],
+  "redmi-note-12-pro-5g": [
+   "22101316C",
+   "22101316G",
+   "22101316I"
+  ],
+  "redmi-note-12-turbo-5g": [
+   "23049RAD8C"
+  ],
+  "redmi-note-12r": [
+   "23076RA4BC"
+  ],
+  "redmi-note-12s-4g": [
+   "2303CRA44A",
+   "2303ERA42L"
+  ],
+  "redmi-note-13-5g": [
+   "2312DRAABC",
+   "2312DRAABG",
+   "2312DRAABI"
+  ],
+  "redmi-note-13-pro": [
+   "23117RA68G",
+   "2312FPCA6G"
+  ],
+  "redmi-note-13-pro-4g": [
+   "23117RA68G",
+   "2312FPCA6G"
+  ],
+  "redmi-note-13-pro-5g": [
+   "2312CRAD3C",
+   "2312DRA50C",
+   "2312DRA50G",
+   "2312DRA50I"
+  ],
+  "redmi-note-14": [
+   "24117RN76G"
+  ],
+  "redmi-note-14-5g": [
+   "24094RAD4G"
+  ],
+  "redmi-note-14-pro-plus": [
+   "24115RA8EG"
+  ],
+  "redmi-note-2": [
+   "2015051",
+   "2015052",
+   "2015055",
+   "2015056",
+   "2015712"
+  ],
+  "redmi-note-3": [
+   "2015611",
+   "2015617"
+  ],
+  "redmi-note-3-pro": [
+   "2015112",
+   "2015115",
+   "2015116"
+  ],
+  "redmi-note-5-pro": [
+   "M1803E7SG",
+   "M1803E7SH",
+   "MEC7S",
+   "MEE7S",
+   "MEI7S",
+   "MET7S"
+  ],
+  "redmi-note-5a": [
+   "MDE6",
+   "MDG6",
+   "MDI6",
+   "MDT6"
+  ],
+  "redmi-note-5a-prime": [
+   "MDE6S",
+   "MDG6S",
+   "MDI6S",
+   "MDT6S"
+  ],
+  "redmi-note-6-pro": [
+   "M1806E7TG",
+   "M1806E7TH",
+   "M1806E7TI"
+  ],
+  "redmi-note-7": [
+   "M1901F7C",
+   "M1901F7E",
+   "M1901F7G",
+   "M1901F7H",
+   "M1901F7I",
+   "M1901F7T"
+  ],
+  "redmi-note-7-pro": [
+   "M1901F7BE",
+   "M1901F7S"
+  ],
+  "redmi-note-8-2021": [
+   "M1908C3JGG"
+  ],
+  "redmi-note-8-pro": [
+   "M1906G7E",
+   "M1906G7G",
+   "M1906G7I",
+   "M1906G7T"
+  ],
+  "redmi-note-8t": [
+   "M1908C3XG"
+  ],
+  "redmi-note-9-pro": [
+   "M2003J6B2G"
+  ],
+  "redmi-note-9-pro-5g": [
+   "M2007J17C",
+   "M2007J17G",
+   "M2007J17I"
+  ],
+  "redmi-note-9-pro-max": [
+   "M2003J6B1I"
+  ],
+  "redmi-note-9s": [
+   "M2003J6A1G",
+   "M2003J6A1I",
+   "M2003J6A1R"
+  ],
+  "redmi-note-9t-5g": [
+   "M2007J22G",
+   "M2007J22R"
+  ],
+  "redmi-pad-se": [
+   "23073RPBFC",
+   "23073RPBFG",
+   "23073RPBFL"
+  ],
+  "redmi-s2": [
+   "M1803E6C",
+   "M1803E6E",
+   "M1803E6G",
+   "M1803E6H",
+   "M1803E6I",
+   "M1803E6T"
+  ],
+  "redmi-turbo-3": [
+   "24069RA21C"
+  ],
+  "redmi-y1": [
+   "MDE6",
+   "MDE6S",
+   "MDG6",
+   "MDG6S",
+   "MDI6",
+   "MDI6S",
+   "MDT6",
+   "MDT6S"
+  ],
+  "galaxy-a05": [
+   "SM-A055F",
+   "SM-A055M"
+  ],
+  "galaxy-a06": [
+   "SM-A065F",
+   "SM-A065M"
+  ],
+  "galaxy-a12": [
+   "SM-A125F",
+   "SM-A125M",
+   "SM-A125U",
+   "SM-A125U1",
+   "SM-A125W",
+   "SM-A127F",
+   "SM-A127M",
+   "SM-S127DL"
+  ],
+  "galaxy-a13": [
+   "SM-A135F",
+   "SM-A135M",
+   "SM-A135N",
+   "SM-A135U",
+   "SM-A135U1",
+   "SM-A137F"
+  ],
+  "galaxy-a16": [
+   "SM-A165F",
+   "SM-A165M",
+   "SM-A165N"
+  ],
+  "galaxy-a32": [
+   "SM-A325F",
+   "SM-A325N"
+  ],
+  "galaxy-a33": [
+   "SM-A3360",
+   "SM-A336B",
+   "SM-A336E",
+   "SM-A336M",
+   "SM-A336N"
+  ],
+  "galaxy-a34": [
+   "SM-A3460",
+   "SM-A346B",
+   "SM-A346E",
+   "SM-A346M",
+   "SM-A346N"
+  ],
+  "galaxy-a52": [
+   "SM-A525F",
+   "SM-A525M"
+  ],
+  "galaxy-a55": [
+   "SM-A5560",
+   "SM-A556B",
+   "SM-A556E",
+   "SM-A556S"
+  ],
+  "galaxy-a56": [
+   "SM-A566B",
+   "SM-A566E"
+  ],
+  "galaxy-a54": [
+   "SM-A5460",
+   "SM-A546B",
+   "SM-A546E",
+   "SM-A546S",
+   "SM-A546U",
+   "SM-A546U1",
+   "SM-A546V",
+   "SM-A546W",
+   "SM-S546VL"
+  ],
+  "galaxy-m13": [
+   "SM-M135F",
+   "SM-M135FU",
+   "SM-M135M",
+   "SM-M136B"
+  ],
+  "galaxy-m53": [
+   "SM-M536B"
+  ],
+  "galaxy-note-10": [
+   "SM-N970F"
+  ],
+  "galaxy-note-20": [
+   "SM-N980F",
+   "SM-N981B",
+   "SM-N981N",
+   "SM-N981U",
+   "SM-N981U1"
+  ],
+  "galaxy-s21": [
+   "SCG09",
+   "SM-G991B",
+   "SM-G991N",
+   "SM-G991U",
+   "SM-G991U1",
+   "SM-G991W"
+  ],
+  "galaxy-s22": [
+   "SM-S9010",
+   "SM-S901B",
+   "SM-S901E",
+   "SM-S901U",
+   "SM-S901U1"
+  ],
+  "galaxy-a13-5g": [
+   "SM-A136B",
+   "SM-A136U"
+  ],
+  "galaxy-a14-5g": [
+   "SM-A146B",
+   "SM-A146M",
+   "SM-A146P",
+   "SM-A146U",
+   "SM-A146U1"
+  ],
+  "galaxy-a15-5g": [
+   "SM-A156B",
+   "SM-A156E",
+   "SM-A156M",
+   "SM-A156U",
+   "SM-A156U1",
+   "SM-A156W"
+  ],
+  "galaxy-a52-5g": [
+   "SM-A526B"
+  ],
+  "galaxy-s23": [
+   "SM-S911B",
+   "SM-S911U",
+   "SM-S911U1",
+   "SM-S911W"
+  ],
+  "galaxy-s24": [
+   "SM-S921B",
+   "SM-S921N",
+   "SM-S921U",
+   "SM-S921W"
+  ],
+  "galaxy-a32-5g": [
+   "SCG08",
+   "SM-A326B",
+   "SM-A326K",
+   "SM-A326U",
+   "SM-A326U1",
+   "SM-A326W"
+  ],
+  "galaxy-a16-5g": [
+   "SM-A166B",
+   "SM-A166E",
+   "SM-A166M",
+   "SM-A166P",
+   "SM-A166U",
+   "SM-A166U1",
+   "SM-A166W",
+   "SM-E166P",
+   "SM-M166P"
+  ],
+  "galaxy-a53": [
+   "SC-53C",
+   "SCG15",
+   "SM-A5360",
+   "SM-A536B",
+   "SM-A536E",
+   "SM-A536N",
+   "SM-A536U",
+   "SM-A536U1",
+   "SM-A536V",
+   "SM-A536W",
+   "SM-S536DL"
+  ],
+  "galaxy-m33": [
+   "SM-M336B",
+   "SM-M336BU",
+   "SM-M336K"
+  ],
+  "galaxy-z-flip-4": [
+   "SM-F7210",
+   "SM-F721B",
+   "SM-F721N"
+  ],
+  "galaxy-z-fold-4": [
+   "SM-F936B",
+   "SM-F936N",
+   "SM-F936U"
+  ],
+  "galaxy-a01": [
+   "SM-A013G",
+   "SM-A013M",
+   "SM-A015F",
+   "SM-A015G",
+   "SM-A015M",
+   "SM-A015T1"
+  ],
+  "galaxy-a02": [
+   "SM-A022F",
+   "SM-A022G",
+   "SM-A022M"
+  ],
+  "galaxy-a02s": [
+   "SM-A025",
+   "SM-A025A",
+   "SM-A025AZ",
+   "SM-A025F",
+   "SM-A025G",
+   "SM-A025M",
+   "SM-A025U",
+   "SM-S124DL"
+  ],
+  "galaxy-a03": [
+   "SM-A035F",
+   "SM-A035G",
+   "SM-A035M"
+  ],
+  "galaxy-a03-core": [
+   "SM-A032F",
+   "SM-A032M"
+  ],
+  "galaxy-a03s": [
+   "SM-A037F",
+   "SM-A037G",
+   "SM-A037M",
+   "SM-A037U",
+   "SM-A037W",
+   "SM-S134DL"
+  ],
+  "galaxy-a04": [
+   "SM-A045F",
+   "SM-A045M"
+  ],
+  "galaxy-a04e": [
+   "SM-A042F",
+   "SM-A042M"
+  ],
+  "galaxy-a04s": [
+   "SM-A047F",
+   "SM-A047M"
+  ],
+  "galaxy-a05s": [
+   "SM-A057F",
+   "SM-A057G",
+   "SM-A057M"
+  ],
+  "galaxy-a07": [
+   "SM-A075F",
+   "SM-A075M"
+  ],
+  "galaxy-a10s": [
+   "SM-A107F",
+   "SM-A107M"
+  ],
+  "galaxy-a11": [
+   "SM-A115A",
+   "SM-A115F",
+   "SM-A115M",
+   "SM-A115U",
+   "SM-A115W",
+   "SM-S115DL"
+  ],
+  "galaxy-a17-5g": [
+   "SM-A1760",
+   "SM-A176B",
+   "SM-A176U",
+   "SM-A176U1"
+  ],
+  "galaxy-a20": [
+   "SM-A205F",
+   "SM-A205G",
+   "SM-A205U"
+  ],
+  "galaxy-a20e": [
+   "SM-A202F"
+  ],
+  "galaxy-a20s": [
+   "SM-A207F",
+   "SM-A207M"
+  ],
+  "galaxy-a21s": [
+   "SM-A217F",
+   "SM-A217M",
+   "SM-A217N"
+  ],
+  "galaxy-a22": [
+   "SM-A225F",
+   "SM-A225M"
+  ],
+  "galaxy-a22-5g": [
+   "SM-A226B",
+   "SM-A226BR",
+   "SM-A226L"
+  ],
+  "galaxy-a23": [
+   "SM-A235D",
+   "SM-A235F",
+   "SM-A235M",
+   "SM-A235N"
+  ],
+  "galaxy-a23-5g": [
+   "SM-A236B",
+   "SM-A236E",
+   "SM-A236M",
+   "SM-A236U",
+   "SM-A236U1",
+   "SM-A236V",
+   "SM-S237VL"
+  ],
+  "galaxy-a24": [
+   "SM-A245F",
+   "SM-A245M",
+   "SM-A245N"
+  ],
+  "galaxy-a25": [
+   "SM-A256B",
+   "SM-A256E",
+   "SM-A256N",
+   "SM-A256U",
+   "SM-A256U1",
+   "SM-S256VL"
+  ],
+  "galaxy-a30": [
+   "SM-A305F",
+   "SM-A305FN",
+   "SM-A305G",
+   "SM-A305GN",
+   "SM-A305GT"
+  ],
+  "galaxy-a31": [
+   "SM-A315F",
+   "SM-A315G",
+   "SM-A315N"
+  ],
+  "galaxy-a35": [
+   "SM-A356B",
+   "SM-A356E",
+   "SM-A356U",
+   "SM-A356U1",
+   "SM-S356V"
+  ],
+  "galaxy-a36": [
+   "SM-A366B",
+   "SM-A366E"
+  ],
+  "galaxy-a40": [
+   "SM-A405FM",
+   "SM-A405FN"
+  ],
+  "galaxy-a41": [
+   "SM-A415F"
+  ],
+  "galaxy-a42": [
+   "SM-A4260",
+   "SM-A426B",
+   "SM-A426U",
+   "SM-A426U1"
+  ],
+  "galaxy-a50s": [
+   "5070F",
+   "SM-A5070",
+   "SM-A507FN"
+  ],
+  "galaxy-a51": [
+   "SM-A515F",
+   "SM-A515U",
+   "SM-A515U1"
+  ],
+  "galaxy-a51-5g": [
+   "SM-A516B",
+   "SM-A516N",
+   "SM-A516U",
+   "SM-A516V"
+  ],
+  "galaxy-a52s": [
+   "SM-A526U",
+   "SM-A526U1",
+   "SM-A526W",
+   "SM-A528B"
+  ],
+  "galaxy-a57": [
+   "SM-A576B"
+  ],
+  "galaxy-a7-2018": [
+   "SM-A750F",
+   "SM-A750FN",
+   "SM-A750G",
+   "SM-A750GN"
+  ],
+  "galaxy-a70": [
+   "SM-A705F",
+   "SM-A705FN",
+   "SM-A705MN"
+  ],
+  "galaxy-a71": [
+   "SM-A715F"
+  ],
+  "galaxy-a71-5g": [
+   "SM-A7160",
+   "SM-A716B",
+   "SM-A716S",
+   "SM-A716U",
+   "SM-A716V"
+  ],
+  "galaxy-a72": [
+   "SM-A725F",
+   "SM-A725M"
+  ],
+  "galaxy-a73": [
+   "SM-A736B"
+  ],
+  "galaxy-a90": [
+   "SM-A9080",
+   "SM-A908B"
+  ],
+  "galaxy-a3-2015": [
+   "SM-A3009"
+  ],
+  "galaxy-a06-5g": [
+   "SM-A066",
+   "SM-A066B",
+   "SM-A066E",
+   "SM-A066M"
+  ],
+  "galaxy-c55-5g": [
+   "SM-C5560"
+  ],
+  "galaxy-f04": [
+   "SM-E045F"
+  ],
+  "galaxy-f05-5g": [
+   "SM-E055F"
+  ],
+  "galaxy-f12": [
+   "SM-F127G"
+  ],
+  "galaxy-f14-5g": [
+   "SM-E146B"
+  ],
+  "galaxy-f15-5g": [
+   "SM-E156B"
+  ],
+  "galaxy-f22": [
+   "SM-E225F"
+  ],
+  "galaxy-f23-5g": [
+   "SM-E236B"
+  ],
+  "galaxy-f34-5g": [
+   "SM-E346B"
+  ],
+  "galaxy-f36-5g": [
+   "SM-E366B"
+  ],
+  "galaxy-f42-5g": [
+   "SM-E426B",
+   "SM-E426S"
+  ],
+  "galaxy-f55-5g": [
+   "SM-E556B"
+  ],
+  "galaxy-f62": [
+   "SM-E625F"
+  ],
+  "galaxy-j2-prime": [
+   "SM-G532M"
+  ],
+  "galaxy-j4": [
+   "SM-J400F"
+  ],
+  "galaxy-m02": [
+   "SM-M022F",
+   "SM-M022G"
+  ],
+  "galaxy-m02s": [
+   "SM-M025F"
+  ],
+  "galaxy-m04": [
+   "SM-M045F"
+  ],
+  "galaxy-m11": [
+   "SM-M115F"
+  ],
+  "galaxy-m14": [
+   "SM-M145F"
+  ],
+  "galaxy-m14-5g": [
+   "146B",
+   "SM-M146B"
+  ],
+  "galaxy-m15-5g": [
+   "SM-M156B",
+   "SM-M156S"
+  ],
+  "galaxy-m20": [
+   "SM-M205F",
+   "SM-M205FN"
+  ],
+  "galaxy-m22": [
+   "SM-M225FV"
+  ],
+  "galaxy-m23-5g": [
+   "SM-M236B",
+   "SM-M236L"
+  ],
+  "galaxy-m31": [
+   "SM-M315F"
+  ],
+  "galaxy-m31s": [
+   "SM-M317F"
+  ],
+  "galaxy-m32": [
+   "SM-M325F"
+  ],
+  "galaxy-m32-5g": [
+   "SM-M326B"
+  ],
+  "galaxy-m34-5g": [
+   "SM-M346B",
+   "SM-M346B1"
+  ],
+  "galaxy-m42-5g": [
+   "SM-M426B"
+  ],
+  "galaxy-m52-5g": [
+   "SM-M526B",
+   "SM-M526BR"
+  ],
+  "galaxy-m54-5g": [
+   "SM-M546B"
+  ],
+  "galaxy-m55-5g": [
+   "SM-M556B"
+  ],
+  "galaxy-m56-5g": [
+   "SM-M566B"
+  ],
+  "galaxy-m62": [
+   "SM-M625F"
+  ],
+  "galaxy-note-10-plus": [
+   "SM-N970F",
+   "SM-N9750",
+   "SM-N975F",
+   "SM-N975U",
+   "SM-N975U1",
+   "SM-N976B",
+   "SM-N976N"
+  ],
+  "galaxy-note-20-ultra-5g": [
+   "SM-N9860",
+   "SM-N986B",
+   "SM-N986N",
+   "SM-N986U",
+   "SM-N986U1"
+  ],
+  "galaxy-s10-lite": [
+   "SM-G770F"
+  ],
+  "galaxy-s10-plus": [
+   "SM-G973F",
+   "SM-G975F",
+   "SM-G975U"
+  ],
+  "galaxy-s10e": [
+   "SM-G970F",
+   "SM-G970U"
+  ],
+  "galaxy-s20-5g": [
+   "SM-G981B",
+   "SM-G981N",
+   "SM-G981U",
+   "SM-G981U1",
+   "SM-G981V",
+   "SM-G981W"
+  ],
+  "galaxy-s20-fe": [
+   "SM-G780F",
+   "SM-G780G",
+   "SM-G781B",
+   "SM-G781N",
+   "SM-G781U",
+   "SM-G781U1",
+   "SM-G781V",
+   "SM-G781W"
+  ],
+  "galaxy-s20-plus": [
+   "SM-G980F",
+   "SM-G985F"
+  ],
+  "galaxy-s20-plus-5g": [
+   "SM-G981B",
+   "SM-G986B",
+   "SM-G986N",
+   "SM-G986U1"
+  ],
+  "galaxy-s20-ultra-5g": [
+   "SM-G988B",
+   "SM-G988U"
+  ],
+  "galaxy-s21-fe-5g": [
+   "SM-G9900",
+   "SM-G990B",
+   "SM-G990B2",
+   "SM-G990E",
+   "SM-G990U1",
+   "SM-G990U2",
+   "SM-G990W",
+   "SM-G990W2"
+  ],
+  "galaxy-s21-plus-5g": [
+   "SM-G9960",
+   "SM-G996B",
+   "SM-G996N",
+   "SM-G996U",
+   "SM-G996U1",
+   "SM-G996W"
+  ],
+  "galaxy-s22-plus-5g": [
+   "SM-S9060",
+   "SM-S906B",
+   "SM-S906E",
+   "SM-S906N",
+   "SM-S906U",
+   "SM-S906U1",
+   "SM-S906W"
+  ],
+  "galaxy-s22-ultra-5g": [
+   "SM-S9080Z",
+   "SM-S908B",
+   "SM-S908E",
+   "SM-S908N",
+   "SM-S908U",
+   "SM-S908U1"
+  ],
+  "galaxy-s23-fe-5g": [
+   "SM-S711B",
+   "SM-S711N",
+   "SM-S711U",
+   "SM-S711U1",
+   "SM-S711W"
+  ],
+  "galaxy-s23-plus-5g": [
+   "SM-S916B",
+   "SM-S916N",
+   "SM-S916U"
+  ],
+  "galaxy-s23-ultra-5g": [
+   "SM-S9180",
+   "SM-S918B",
+   "SM-S918N",
+   "SM-S918U",
+   "SM-S918U1",
+   "SM-S918W"
+  ],
+  "galaxy-s24-fe-5g": [
+   "SM-S721B",
+   "SM-S721U"
+  ],
+  "galaxy-s24-plus": [
+   "SM-S926B",
+   "SM-S926N",
+   "SM-S926U"
+  ],
+  "galaxy-s24-ultra": [
+   "SM-S9280",
+   "SM-S928B",
+   "SM-S928N",
+   "SM-S928U",
+   "SM-S928U1",
+   "SM-S928W"
+  ],
+  "galaxy-s25": [
+   "SM-S931B",
+   "SM-S931U"
+  ],
+  "galaxy-s25-edge": [
+   "SM-S937B",
+   "SM-S937U"
+  ],
+  "galaxy-s25-plus": [
+   "SM-S936W"
+  ],
+  "galaxy-s25-ultra": [
+   "SM-S9380",
+   "SM-S938B",
+   "SM-S938U",
+   "SM-S938U1",
+   "SM-S938W"
+  ],
+  "galaxy-s26-ultra": [
+   "SM-S948B"
+  ],
+  "galaxy-s9": [
+   "SM-G960U"
+  ],
+  "galaxy-tab-a-10-1-2019": [
+   "SM-T510",
+   "SM-T515"
+  ],
+  "galaxy-tab-a-8-0-2019": [
+   "SM-T290",
+   "SM-T295",
+   "SM-T297"
+  ],
+  "galaxy-tab-a11-plus": [
+   "SM-X368"
+  ],
+  "galaxy-tab-a9": [
+   "SM-X110",
+   "SM-X216B"
+  ],
+  "galaxy-tab-a9-plus-wifi": [
+   "SM-X210",
+   "SM-X210X"
+  ],
+  "galaxy-tab-e-9-6": [
+   "SM-T560",
+   "SM-T560NU",
+   "SM-T561"
+  ],
+  "galaxy-tab-s6-lite-10-4": [
+   "SM-P610",
+   "SM-P615",
+   "SM-P615C",
+   "SM-P615N",
+   "SM-P617"
+  ],
+  "galaxy-tab-s7": [
+   "SM-T875",
+   "SM-T8750"
+  ],
+  "galaxy-tab-s8": [
+   "SM-X700",
+   "SM-X706B",
+   "SM-X706K",
+   "SM-X706N"
+  ],
+  "galaxy-tab-s8-plus-wifi": [
+   "SM-X800"
+  ],
+  "galaxy-tab-s9-fe": [
+   "SM-X516B",
+   "SM-X516U"
+  ],
+  "galaxy-tab-s9-fe-plus-5g": [
+   "SM-X616B"
+  ],
+  "galaxy-xcover-5": [
+   "SM-G525F",
+   "SM-G525N"
+  ],
+  "galaxy-xcover-6-pro-5g": [
+   "SM-G736B",
+   "SM-G736U"
+  ],
+  "galaxy-xcover-7-5g": [
+   "SM-G556B"
+  ],
+  "galaxy-xcover-pro": [
+   "SM-G715A",
+   "SM-G715FN",
+   "SM-G715U",
+   "SM-G715U1",
+   "SM-G715W"
+  ],
+  "galaxy-z-flip-3-5g": [
+   "SM-F711B",
+   "SM-F711U1"
+  ],
+  "galaxy-z-flip-5-5g": [
+   "SM-F731B"
+  ],
+  "galaxy-z-flip-6-5g": [
+   "SM-F741B",
+   "SM-F741N",
+   "SM-F741W"
+  ],
+  "galaxy-z-fold-2-5g": [
+   "SM-F986"
+  ],
+  "galaxy-z-fold-5-5g": [
+   "SM-F946B",
+   "SM-F946U",
+   "SM-F946U1"
+  ],
+  "galaxy-z-fold-6-5g": [
+   "SM-F956B"
+  ],
+  "xiaomi-12": [
+   "2201123C",
+   "2201123G"
+  ],
+  "xiaomi-12t": [
+   "22071212AG"
+  ],
+  "xiaomi-13": [
+   "2211133C",
+   "2211133G",
+   "fuxi"
+  ],
+  "xiaomi-14": [
+   "23116PN5BC",
+   "houji"
+  ],
+  "xiaomi-11t": [
+   "21081111RG"
+  ],
+  "xiaomi-11t-pro": [
+   "2107113SG",
+   "2107113SI",
+   "2107113SR"
+  ],
+  "xiaomi-12-lite": [
+   "2203129G",
+   "2203129I"
+  ],
+  "xiaomi-12-pro": [
+   "2201122C",
+   "2201122G"
+  ],
+  "xiaomi-12t-pro": [
+   "22081212R",
+   "22081212UG",
+   "22200414R",
+   "A201XM",
+   "diting"
+  ],
+  "xiaomi-12x": [
+   "2112123AC",
+   "2112123AG"
+  ],
+  "xiaomi-13-lite": [
+   "2210129SG"
+  ],
+  "xiaomi-13-pro": [
+   "2210132C",
+   "2210132G"
+  ],
+  "xiaomi-13-ultra": [
+   "2304FPN6DC",
+   "2304FPN6DG",
+   "ishtar"
+  ],
+  "xiaomi-13t": [
+   "2306EPN60G",
+   "2306EPN60R",
+   "XIG04"
+  ],
+  "xiaomi-14-pro": [
+   "23116PN5BC",
+   "shennong"
+  ],
+  "xiaomi-14-ultra": [
+   "24030PN60G",
+   "24031PN0DC",
+   "AURORA"
+  ],
+  "xiaomi-14t": [
+   "2406APNFAG"
+  ],
+  "xiaomi-15-ultra": [
+   "25010PN30G",
+   "xuanyuan"
+  ],
+  "xiaomi-black-shark-3": [
+   "KLE-A0",
+   "KLE-H0"
+  ],
+  "xiaomi-cc9": [
+   "M1904F3BC",
+   "M1904F3BG"
+  ],
+  "xiaomi-civi-4-pro": [
+   "24053PY09C"
+  ],
+  "xiaomi-k30-4g": [
+   "M1912G7BC",
+   "M1912G7BE",
+   "M1912G7BI"
+  ],
+  "xiaomi-k30-5g": [
+   "M2001G7AC",
+   "M2001G7AE"
+  ],
+  "xiaomi-mi-10": [
+   "M2001J2C",
+   "M2001J2E",
+   "M2001J2G",
+   "M2001J2I",
+   "MI 10",
+   "umi"
+  ],
+  "xiaomi-mi-10-lite": [
+   "M2002J9G",
+   "M2002J9R",
+   "M2002J9S",
+   "XIG01"
+  ],
+  "xiaomi-mi-10-pro": [
+   "M2001J1C",
+   "M2001J1E",
+   "M2001J1G",
+   "MI 10 PRO"
+  ],
+  "xiaomi-mi-10s": [
+   "M2102J2SC"
+  ],
+  "xiaomi-mi-10t-pro": [
+   "M2007J3SG",
+   "M2007J3SI",
+   "M2007J3SY"
+  ],
+  "xiaomi-mi-11": [
+   "M2011K2C",
+   "M2011K2G"
+  ],
+  "xiaomi-mi-11-lite": [
+   "2107119DC",
+   "M2101K9AG",
+   "M2101K9AI",
+   "courbet"
+  ],
+  "xiaomi-mi-11-lite-5g": [
+   "M2101K9C",
+   "M2101K9G",
+   "M2101K9R",
+   "renoir"
+  ],
+  "xiaomi-mi-11-pro": [
+   "M2102K1AC"
+  ],
+  "xiaomi-mi-11-ultra": [
+   "M2102K1C",
+   "M2102K1G"
+  ],
+  "xiaomi-mi-11i": [
+   "M2012K11C",
+   "haydn",
+   "pissarro"
+  ],
+  "xiaomi-mi-11i-5g": [
+   "M2012K11G"
+  ],
+  "xiaomi-mi-4c": [
+   "2015561",
+   "2015562",
+   "libra"
+  ],
+  "xiaomi-mi-4i": [
+   "2015015"
+  ],
+  "xiaomi-mi-4s": [
+   "2015911"
+  ],
+  "xiaomi-mi-5c": [
+   "2016089"
+  ],
+  "xiaomi-mi-5s": [
+   "2015711",
+   "capricorn"
+  ],
+  "xiaomi-mi-5s-plus": [
+   "2016070",
+   "natrium"
+  ],
+  "xiaomi-mi-6": [
+   "MCE16",
+   "MCT1",
+   "MI 6",
+   "sagit"
+  ],
+  "xiaomi-mi-6x": [
+   "M1804D2SC",
+   "M1804D2SE",
+   "M1804D2ST",
+   "MI 6X",
+   "wayne"
+  ],
+  "xiaomi-mi-8": [
+   "M1803E1A",
+   "M1803E1C",
+   "M1803E1T",
+   "MI 8",
+   "dipper"
+  ],
+  "xiaomi-mi-8-explorer-edition": [
+   "M1807E8S"
+  ],
+  "xiaomi-mi-8-lite": [
+   "M1808D2TC",
+   "M1808D2TE",
+   "M1808D2TG",
+   "M1808D2TT",
+   "MI 8 LITE",
+   "platina"
+  ],
+  "xiaomi-mi-8-pro": [
+   "M1807E8A",
+   "MI 8 PRO"
+  ],
+  "xiaomi-mi-8-se": [
+   "M1805E2A",
+   "MI 8 SE",
+   "sirius"
+  ],
+  "xiaomi-mi-9": [
+   "M1902F1A",
+   "M1902F1C",
+   "M1902F1G",
+   "M1902F1T",
+   "MI 9",
+   "cepheus"
+  ],
+  "xiaomi-mi-9-lite": [
+   "M1904F3BC",
+   "M1904F3BG",
+   "MI 9 LITE",
+   "MI CC 9"
+  ],
+  "xiaomi-mi-9-pro-5g": [
+   "M1908F1XE"
+  ],
+  "xiaomi-mi-9-se": [
+   "M1903F2A",
+   "M1903F2G",
+   "MI 9 SE"
+  ],
+  "xiaomi-mi-9t": [
+   "M1903F10A",
+   "M1903F10C",
+   "M1903F10G",
+   "M1903F10I",
+   "MI 9T"
+  ],
+  "xiaomi-mi-9t-pro": [
+   "M1903F11A",
+   "M1903F11C",
+   "M1903F11G",
+   "M1903F11I",
+   "MI 9T PRO"
+  ],
+  "xiaomi-mi-a1": [
+   "MDG2",
+   "MDI2",
+   "MI A1",
+   "TISSOT_SPROUT"
+  ],
+  "xiaomi-mi-a2": [
+   "JASMINE_SPROUT",
+   "M1804D2SG",
+   "M1804D2SI",
+   "MI A2",
+   "jasmine"
+  ],
+  "xiaomi-mi-a2-lite": [
+   "DAISY_SPROUT",
+   "M1805D1SG",
+   "MI A2 LITE"
+  ],
+  "xiaomi-mi-a3": [
+   "M1906F9SH",
+   "M1906F9SI",
+   "MI A3",
+   "laurel_sprout"
+  ],
+  "xiaomi-mi-cc9e": [
+   "M1906F9SC"
+  ],
+  "xiaomi-mi-max": [
+   "2016001",
+   "2016002",
+   "2016007",
+   "hydrogen"
+  ],
+  "xiaomi-mi-max-2": [
+   "MDE40",
+   "MDI40",
+   "MDT4",
+   "oxygen"
+  ],
+  "xiaomi-mi-max-3": [
+   "M1804E4A",
+   "M1804E4C",
+   "M1804E4T",
+   "MI MAX 3",
+   "nitrogen"
+  ],
+  "xiaomi-mi-mix": [
+   "2016080",
+   "lithium"
+  ],
+  "xiaomi-mi-mix-2": [
+   "MDE5",
+   "MDE5S",
+   "MDT5",
+   "MI MIX 2",
+   "MIX 2",
+   "chiron"
+  ],
+  "xiaomi-mi-mix-2s": [
+   "M1803D5XA",
+   "M1803D5XC",
+   "M1803D5XE",
+   "M1803D5XT",
+   "MI MIX 2S",
+   "MIX 2S",
+   "polaris"
+  ],
+  "xiaomi-mi-mix-3": [
+   "M1810E5A",
+   "M1810E5E",
+   "MI MIX 3"
+  ],
+  "xiaomi-mi-note-14-5g": [
+   "24094RAD4G"
+  ],
+  "xiaomi-mi-note-3": [
+   "MCE8",
+   "MCT8"
+  ],
+  "xiaomi-mi-play": [
+   "M1901F9E",
+   "M1901F9T",
+   "MI PLAY",
+   "lotus"
+  ],
+  "xiaomi-pad-5": [
+   "21051182C",
+   "21051182G"
+  ],
+  "xiaomi-pad-6": [
+   "23043RP34C",
+   "23043RP34G"
+  ],
+  "xiaomi-poco-c40": [
+   "220333QPG",
+   "220333QPI"
+  ],
+  "xiaomi-poco-c65": [
+   "2310FPCA4G",
+   "2310FPCA4I",
+   "gale"
+  ],
+  "xiaomi-poco-c71": [
+   "25028PC03G"
+  ],
+  "xiaomi-poco-c75-5g": [
+   "MZB0IDJIN"
+  ],
+  "xiaomi-poco-f2-pro": [
+   "M2001J11C",
+   "M2004J11G"
+  ],
+  "xiaomi-poco-f3": [
+   "M2012K11AC",
+   "M2012K11AG",
+   "M2012K11AI"
+  ],
+  "xiaomi-poco-f3-gt": [
+   "M2104K10I"
+  ],
+  "xiaomi-poco-f4": [
+   "22021211RG",
+   "22021211RI"
+  ],
+  "xiaomi-poco-f4-gt": [
+   "21121210G"
+  ],
+  "xiaomi-poco-f5": [
+   "23049PCD8G",
+   "23049PCD8I",
+   "23049RAD8C"
+  ],
+  "xiaomi-poco-f5-pro": [
+   "23013PC75G"
+  ],
+  "xiaomi-poco-f6": [
+   "24069PC21G",
+   "24069PC21I"
+  ],
+  "xiaomi-poco-f6-pro": [
+   "23113RKC6G"
+  ],
+  "xiaomi-poco-f7": [
+   "25053PC47G"
+  ],
+  "xiaomi-poco-m2-pro": [
+   "M2003J6CI"
+  ],
+  "xiaomi-poco-m3": [
+   "M2010J19CG",
+   "M2010J19CI",
+   "M2010J19CT"
+  ],
+  "xiaomi-poco-m6": [
+   "2404APC5FG"
+  ],
+  "xiaomi-poco-m7-5g": [
+   "24108PCE2I"
+  ],
+  "xiaomi-poco-x2": [
+   "M1912G7BC",
+   "M1912G7BE",
+   "M1912G7BI"
+  ],
+  "xiaomi-poco-x3": [
+   "M2007J20CI",
+   "MZB07Z0IN",
+   "MZB07Z1IN",
+   "MZB07Z2IN",
+   "MZB07Z3IN",
+   "MZB07Z4IN",
+   "MZB9965IN"
+  ],
+  "xiaomi-poco-x3-gt": [
+   "21061110AG"
+  ],
+  "xiaomi-poco-x3-nfc": [
+   "M2007J20CG",
+   "M2007J20CT"
+  ],
+  "xiaomi-poco-x3-pro": [
+   "M2102J20SG",
+   "M2102J20SI",
+   "vayu"
+  ],
+  "xiaomi-poco-x5-pro": [
+   "22101316C",
+   "22101316G",
+   "22101316I",
+   "22101320G",
+   "22101320I"
+  ],
+  "xiaomi-poco-x5-pro-5g": [
+   "22101320G",
+   "22101320I"
+  ],
+  "xiaomi-poco-x6": [
+   "23122PCD1G",
+   "23122PCD1I"
+  ],
+  "xiaomi-pocophone-f1": [
+   "M1805E10A",
+   "beryllium"
+  ],
+  "galaxy-a30s": [
+   "SM-A307G",
+   "SM-A307GN"
+  ],
+  "galaxy-a10": [
+   "SM-A105F",
+   "SM-A105FN",
+   "SM-A105G",
+   "SM-A105M"
+  ],
+  "galaxy-a25-5g": [
+   "SM-A256B",
+   "SM-A256E"
+  ],
+  "galaxy-a50": [
+   "SM-A505F",
+   "SM-A505FN"
+  ],
+  "galaxy-a11-2020": [
+   "SM-A115F",
+   "SM-A115U"
+  ],
+  "galaxy-m12": [
+   "SM-M127F"
+  ],
+  "xiaomi-mi-11t": [
+   "21081111RG",
+   "agate",
+   "amber"
+  ],
+  "xiaomi-poco-x4-gt": [
+   "MISSI",
+   "MISSI_FACTORY"
+  ],
+  "xiaomi-mi-11-lite-5g-ne": [
+   "2109119DG",
+   "lisa"
+  ],
+  "xiaomi-redmi-note-8t": [
+   "REDMI NOTE 8T",
+   "willow"
+  ],
+  "xiaomi-mi-11t-pro": [
+   "2107113SC",
+   "2107113SG",
+   "2107113SR",
+   "vili"
+  ],
+  "xiaomi-mi-11-pro-ultra": [
+   "star"
+  ],
+  "huawei-pocket-s-4g": [
+   "BENGAL FOR ARM64"
+  ],
+  "huawei-y5-2018": [
+   "DRA-L01",
+   "DRA-L21",
+   "DRA-LX2",
+   "DRA-LX3",
+   "DRA-LX5"
+  ],
+  "huawei-y6p-2020": [
+   "MED-LX9",
+   "MED-LX9N"
+  ],
+  "huawei-nova-2s-premium": [
+   "HWI-AL00",
+   "HWI-TL00"
+  ],
+  "lg-k10": [
+   "K425",
+   "K428",
+   "lm-x430"
+  ],
+  "lg-k50": [
+   "802LG",
+   "MMH4P-PR",
+   "lm-x52",
+   "lm-x520"
+  ],
+  "lg-k20": [
+   "M255",
+   "lm-x120"
+  ],
+  "lg-q60": [
+   "LM-X625",
+   "lm-x525"
+  ],
+  "lg-q51": [
+   "lm-q510n"
+  ],
+  "lg-velvet-5g": [
+   "lm-g900",
+   "lm-g900n",
+   "lm-g900tm"
+  ],
+  "lg-k8-2018": [
+   "LM-X210"
+  ],
+  "lg-k10-2017": [
+   "M250"
+  ],
+  "lg-aristo-5": [
+   "lm-k300"
+  ],
+  "lg-k62": [
+   "lm-k525"
+  ],
+  "lg-x6": [
+   "lm-x625n"
+  ],
+  "galaxy-a52s-5g": [
+   "SM-A528B"
+  ],
+  "galaxy-a15": [
+   "SM-A155F",
+   "SM-A155M"
+  ],
+  "galaxy-a34-5g": [
+   "SM-A346B",
+   "SM-A346E"
+  ],
+  "galaxy-s8": [
+   "SM-G950F",
+   "SM-G955F"
+  ],
+  "galaxy-f13": [
+   "SM-E135F"
+  ],
+  "lg-q7-plus": [
+   "lm-q610"
+  ],
+  "lg-q52": [
+   "lm-q520n"
+  ],
+  "lg-stylo-4": [
+   "LM-Q710(FGN)",
+   "Q710AL"
+  ],
+  "lg-k31": [
+   "L355DL",
+   "MDH5LM"
+  ],
+  "lg-v40-thinq": [
+   "JUDYPN",
+   "lm-v405",
+   "lm-v409n"
+  ],
+  "lg-v60-thinq": [
+   "a001lg"
+  ],
+  "lg-tribute-royal": [
+   "LM-X320"
+  ],
+  "lg-l455dl": [
+   "L455DL"
+  ],
+  "lg-style-3": [
+   "l-41a"
+  ],
+  "lg-x6-2019": [
+   "MMH4P"
+  ],
+  "lg-x4-2019": [
+   "LM-X420N",
+   "MMH4"
+  ],
+  "lg-reflect": [
+   "L555DL",
+   "MDH30LM"
+  ],
+  "huawei-p10": [
+   "VTR",
+   "VTR-AL00",
+   "VTR-L09",
+   "VTR-L29"
+  ],
+  "huawei-enjoy-7-plus": [
+   "HWTRT-Q"
+  ],
+  "huawei-nova-13i": [
+   "ctr-l91"
+  ],
+  "huawei-y7-prime-2019": [
+   "DUB-LX1",
+   "HWDUB-Q",
+   "dub-lx3"
+  ],
+  "huawei-p8-lite": [
+   "503HW",
+   "ALE-L02",
+   "ALE-L21",
+   "ALE-L23"
+  ],
+  "huawei-mediapad-m3": [
+   "BTV-DL09"
+  ],
+  "huawei-gr5": [
+   "BLL-L21",
+   "HWKII-Q"
+  ],
+  "huawei-nova-2-wimax": [
+   "PIC-LX9"
+  ],
+  "huawei-nova": [
+   "HWCAN",
+   "HWCAZ"
+  ],
+  "honor-9a": [
+   "moa-lx9n"
+  ],
+  "huawei-p-smart": [
+   "FIG-LA1",
+   "FIG-LX1",
+   "FIG-LX2",
+   "FIG-LX3",
+   "INE-LX1"
+  ],
+  "xiaomi-poco-f1": [
+   "POCO F1",
+   "POCOPHONE F1"
+  ],
+  "xiaomi-mi-5x": [
+   "tiffany"
+  ],
+  "huawei-y7-prime-2018": [
+   "HWLDN-Q",
+   "LDN-L21"
+  ],
+  "honor-4a": [
+   "HWSCL-Q"
+  ],
+  "huawei-y9-2019": [
+   "JKM-LX1",
+   "JKM-LX2",
+   "JKM-LX3"
+  ],
+  "honor-5a": [
+   "CAM-L22"
+  ],
+  "huawei-y3-2017": [
+   "CRO-L03",
+   "CRO-U00"
+  ],
+  "huawei-gx8": [
+   "HWRIO-L01"
+  ],
+  "lg-g8x-thinq": [
+   "901LG",
+   "LM-G850"
+  ],
+  "lg-x5": [
+   "LM-X510K",
+   "LM-X510L",
+   "LM-X510S",
+   "x5-lg"
+  ],
+  "lg-wing": [
+   "LM-F100",
+   "LM-F100N"
+  ],
+  "lg-stylus-3": [
+   "M400"
+  ],
+  "lg-harmony-4": [
+   "LM-K400"
+  ],
+  "lg-tribute-empire": [
+   "LM-X220PM"
+  ],
+  "lg-k10-lte": [
+   "K430"
+  ],
+  "lg-k33": [
+   "L460DL"
+  ],
+  "lg-k30": [
+   "LM-X410",
+   "LM-X410PM"
+  ],
+  "lg-g-pad-f2-8-0": [
+   "LK460"
+  ],
+  "galaxy-note-9": [
+   "SM-N960F",
+   "SM-N960N"
+  ],
+  "galaxy-s21-5g": [
+   "SM-G991B",
+   "SM-G991N",
+   "SM-G991U",
+   "SM-G991U1",
+   "SM-G996B",
+   "SM-G996U"
+  ],
+  "galaxy-a14": [
+   "SM-A145R"
+  ],
+  "galaxy-s9-plus": [
+   "SM-G960F",
+   "SM-G965F"
+  ],
+  "galaxy-note-8": [
+   "SM-N950F"
+  ],
+  "xiaomi-mi-11i-hypercharge": [
+   "pissarro"
+  ],
+  "lg-q92": [
+   "LM-Q920N"
+  ],
+  "lg-tribute-dynasty": [
+   "SP200"
+  ],
+  "lg-k40s": [
+   "MMH55LM"
+  ],
+  "lg-q-stylo-4": [
+   "lm-q710",
+   "lm-q710.fg"
+  ],
+  "lg-g7-one": [
+   "lm-q910"
+  ],
+  "huawei-nova-9": [
+   "nam-lx9"
+  ],
+  "huawei-mediapad-t3-10": [
+   "AGS-L03",
+   "AGS-L09",
+   "AGS-W09"
+  ],
+  "galaxy-s21-ultra-5g": [
+   "SM-G998B",
+   "SM-G998U",
+   "SM-G998U1"
+  ],
+  "galaxy-j7-prime": [
+   "SM-G610F",
+   "SM-G610M"
+  ],
+  "galaxy-m21": [
+   "SM-M215F"
+  ],
+  "galaxy-a17": [
+   "SM-A175F"
+  ],
+  "galaxy-note-10-lite": [
+   "SM-N770F"
+  ],
+  "galaxy-note-10-plus-5g": [
+   "SM-N971N",
+   "SM-N976B",
+   "SM-N976N"
+  ],
+  "galaxy-s23-5g": [
+   "SM-S911B",
+   "SM-S911U",
+   "SM-S916B"
+  ],
+  "lg-x-power": [
+   "K210",
+   "K220",
+   "LS755"
+  ],
+  "lg-x-charge": [
+   "M327",
+   "SP320"
+  ],
+  "lg-g5-se": [
+   "ALICEE",
+   "H840"
+  ],
+  "lg-v50s-thinq": [
+   "LM-V510N"
+  ],
+  "xiaomi-mi-12x": [
+   "2112123AC",
+   "2112123AG"
+  ],
+  "xiaomi-mi-12-lite": [
+   "2203129C",
+   "2203129G"
+  ],
+  "xiaomi-mi-note-10-lite": [
+   "MI NOTE 10 LITE",
+   "toco"
+  ],
+  "xiaomi-mi-cc9-pro": [
+   "MI NOTE 10",
+   "tucana"
+  ],
+  "xiaomi-mi-5": [
+   "gemini"
+  ],
+  "huawei-nova-lite": [
+   "PRA-LX2"
+  ],
+  "huawei-mate-9-lite": [
+   "BLL-L23"
+  ],
+  "huawei-p40-lite": [
+   "JNY-LX1"
+  ],
+  "galaxy-j7-2017": [
+   "SM-J730F"
+  ],
+  "galaxy-tab-a7-lite": [
+   "SM-T225",
+   "SM-T225N",
+   "SM-T227U"
+  ],
+  "galaxy-s10-5g": [
+   "SM-G977B",
+   "SM-G977N"
+  ],
+  "galaxy-s22-5g": [
+   "SM-S901B",
+   "SM-S901E",
+   "SM-S901U",
+   "SM-S901U1"
+  ],
+  "galaxy-j7-nxt": [
+   "SM-J701F",
+   "SM-J701M"
+  ],
+  "galaxy-f41": [
+   "SM-F415F"
+  ],
+  "galaxy-a8-plus-2018": [
+   "SM-A530F",
+   "SM-A730F"
+  ],
+  "galaxy-a73-5g": [
+   "SM-A736B"
+  ],
+  "galaxy-j5-2017": [
+   "SM-J530F"
+  ],
+  "galaxy-a10e": [
+   "SM-A102U"
+  ],
+  "lg-k10-power": [
+   "M320"
+  ],
+  "lg-w31": [
+   "LM-K315IM"
+  ],
+  "lg-g7-fit": [
+   "FALCON"
+  ],
+  "lg-stylo-4-plus": [
+   "Q710PL"
+  ],
+  "lg-w30": [
+   "LM-X440IM",
+   "lm-x440zm"
+  ],
+  "huawei-matepad-11-5-papermatte": [
+   "btk-w09"
+  ],
+  "huawei-mate-8": [
+   "NXT-AL10",
+   "NXT-L29"
+  ],
+  "huawei-ascend-p7": [
+   "P7-L10"
+  ],
+  "huawei-nova-y70": [
+   "MGA-LX3",
+   "MGA-LX9",
+   "MGA-LX9N"
+  ],
+  "huawei-honor-v9-play": [
+   "JMM-AL00",
+   "JMM-AL10"
+  ],
+  "huawei-matepad-t8": [
+   "kob2-l09",
+   "kob2-w09"
+  ],
+  "huawei-y5-ii": [
+   "CUN-L03",
+   "CUN-L21",
+   "CUN-U29"
+  ],
+  "huawei-p40-lite-5g": [
+   "CDY-NX9A"
+  ],
+  "xiaomi-mi-note-2": [
+   "scorpio"
+  ],
+  "xiaomi-civi-1s": [
+   "2109119BC"
+  ],
+  "huawei-cool-20": [
+   "K69V1_64"
+  ],
+  "huawei-y3-2018": [
+   "CAG-L03",
+   "CAG-L22"
+  ],
+  "huawei-p-smart-z": [
+   "STK-LX1"
+  ],
+  "huawei-p-smart-plus-2019": [
+   "POT-LX1T"
+  ],
+  "huawei-nova-i3": [
+   "INE-LX1r"
+  ],
+  "huawei-mediapad-m2-10-0": [
+   "M2-A01L",
+   "M2-A01W"
+  ],
+  "galaxy-j2-core": [
+   "SM-J260F",
+   "SM-J260MU"
+  ],
+  "galaxy-s7-edge": [
+   "SM-G935F"
+  ],
+  "galaxy-j7-2016": [
+   "SM-J710F",
+   "SM-J710MN"
+  ],
+  "galaxy-note-20-ultra": [
+   "SM-N985F"
+  ],
+  "galaxy-on7-prime": [
+   "SM-G611F"
+  ],
+  "lg-v20-pro": [
+   "L-01J"
+  ],
+  "lg-g-pad-5": [
+   "lm-t600"
+  ],
+  "lg-g4-stylus": [
+   "H635"
+  ],
+  "lg-q31": [
+   "LM-Q310N"
+  ],
+  "lg-q9-one": [
+   "lm-q927l"
+  ],
+  "xiaomi-redmi-y2": [
+   "REDMI Y2"
+  ],
+  "huawei-mediapad-m3-lite-8": [
+   "CPN-L09"
+  ],
+  "huawei-y3-ii": [
+   "LUA-L21",
+   "LUA-U22"
+  ],
+  "huawei-enjoy-8e-youth": [
+   "DRA-AL00"
+  ],
+  "huawei-y5": [
+   "Y560-L01",
+   "Y560-L03"
+  ],
+  "huawei-eco": [
+   "LUA-L03"
+  ],
+  "galaxy-a5-2017": [
+   "SM-A520F"
+  ],
+  "galaxy-a2-core": [
+   "SM-A260F"
+  ],
+  "galaxy-tab-a7-lite-wifi": [
+   "SM-T220"
+  ],
+  "galaxy-tab-s6-lite": [
+   "SM-P610",
+   "SM-P615"
+  ],
+  "galaxy-grand-prime": [
+   "SM-G532F",
+   "SM-G532M"
+  ],
+  "vivo-y17": [
+   "Y17"
+  ],
+  "vivo-y71": [
+   "1724",
+   "PD1731"
+  ],
+  "vivo-v67": [
+   "Y67"
+  ],
+  "vivo-y21": [
+   "v2111"
+  ],
+  "vivo-y75a": [
+   "Y75A"
+  ],
+  "vivo-pad3-pro": [
+   "PA2473"
+  ],
+  "vivo-y16": [
+   "v2204"
+  ],
+  "vivo-y91i": [
+   "1820"
+  ],
+  "vivo-v5": [
+   "1601"
+  ],
+  "vivo-y97": [
+   "Y97",
+   "v1813a"
+  ],
+  "vivo-y1s": [
+   "2015",
+   "Y1S"
+  ],
+  "vivo-y15s": [
+   "v2120"
+  ],
+  "vivo-v9-youth": [
+   "1727",
+   "MSM8953_64",
+   "PD1730BF_EX"
+  ],
+  "vivo-x100": [
+   "V2308",
+   "v2309a"
+  ],
+  "vivo-y56": [
+   "v2225"
+  ],
+  "vivo-y18s": [
+   "v2333"
+  ],
+  "xiaomi-17-ultra": [
+   "2512BPNDAC",
+   "nezha"
+  ],
+  "xiaomi-mi-mix-4": [
+   "2106118C"
+  ],
+  "xiaomi-mi-10-ultra": [
+   "M2007J1SC"
+  ],
+  "xiaomi-mi-pad-4": [
+   "clover"
+  ],
+  "xiaomi-redmi-k30s-ultra-mi-10t-pro": [
+   "apollo"
+  ],
+  "xiaomi-15-pro": [
+   "haotian"
+  ],
+  "huawei-b2015": [
+   "MSM8916_64"
+  ],
+  "huawei-y5-2017": [
+   "MYA-L11"
+  ],
+  "honor-x10-lite": [
+   "frl-an00a"
+  ],
+  "huawei-y6-pro-2016": [
+   "mrd-lx2"
+  ],
+  "vivo-iqoo-neo9-pro": [
+   "v2339a"
+  ],
+  "vivo-y15": [
+   "1901",
+   "pd1901"
+  ],
+  "vivo-y17s": [
+   "v2310"
+  ],
+  "vivo-y33s": [
+   "v2109"
+  ],
+  "vivo-y81s": [
+   "Y81S"
+  ],
+  "vivo-x100-pro": [
+   "V2309",
+   "v2324a"
+  ],
+  "vivo-v27": [
+   "v2231"
+  ],
+  "vivo-y65": [
+   "1719",
+   "PD1621BF_EX"
+  ],
+  "vivo-v27e": [
+   "v2237"
+  ],
+  "vivo-iqoo-neo8-pro": [
+   "v2302a"
+  ],
+  "vivo-v23-5g": [
+   "v2130"
+  ],
+  "vivo-y53s": [
+   "v2058"
+  ],
+  "galaxy-m05": [
+   "SM-M055F"
+  ],
+  "galaxy-j5-prime": [
+   "SM-G570F",
+   "SM-G570M"
+  ],
+  "galaxy-s7": [
+   "SM-G930F"
+  ],
+  "galaxy-j4-core": [
+   "SM-J410F"
+  ],
+  "galaxy-a26": [
+   "SM-A266B",
+   "SM-A266M"
+  ],
+  "huawei-y6ii-compact": [
+   "LYO-L01"
+  ],
+  "huawei-g-play-mini": [
+   "CHC-U01"
+  ],
+  "xiaomi-mi-max-prime": [
+   "helium"
+  ],
+  "xiaomi-mi-mix-fold": [
+   "M2011J18C"
+  ],
+  "vivo-y22": [
+   "v2207"
+  ],
+  "vivo-y21s": [
+   "v2110"
+  ],
+  "vivo-v23e": [
+   "v2116",
+   "v2126"
+  ],
+  "vivo-y27": [
+   "v2249"
+  ],
+  "vivo-y11-2019": [
+   "1902"
+  ],
+  "vivo-v25": [
+   "v2202"
+  ],
+  "vivo-y12": [
+   "1904",
+   "pd1901"
+  ],
+  "vivo-y73": [
+   "v2059"
+  ],
+  "vivo-x90": [
+   "V2218",
+   "V2241A"
+  ],
+  "vivo-y53i": [
+   "1606"
+  ],
+  "galaxy-tab-a-8-4-2020": [
+   "SM-T307U"
+  ],
+  "galaxy-j6": [
+   "SM-J600F",
+   "SM-J600G"
+  ],
+  "galaxy-xcover-4": [
+   "SM-G398FN"
+  ],
+  "huawei-gr3": [
+   "TAG-L21"
+  ],
+  "huawei-enjoy-60x": [
+   "stg-al00"
+  ],
+  "huawei-p8-max": [
+   "P8max"
+  ],
+  "huawei-p40-lite-e": [
+   "ART-L29N"
+  ],
+  "huawei-mediapad-m5-lite": [
+   "BAH2-L09"
+  ],
+  "vivo-v9-pro": [
+   "PD1730CF_EX"
+  ],
+  "vivo-y55-5g": [
+   "v2127"
+  ],
+  "vivo-y15a": [
+   "v2134"
+  ],
+  "vivo-y02t": [
+   "v2254"
+  ],
+  "vivo-t3-5g": [
+   "V2334"
+  ],
+  "vivo-y81": [
+   "1803",
+   "1808"
+  ],
+  "vivo-v7": [
+   "PD1718"
+  ],
+  "vivo-v15": [
+   "1819"
+  ],
+  "vivo-y28-5g": [
+   "V2315"
+  ],
+  "vivo-y28": [
+   "V2352"
+  ],
+  "vivo-x30": [
+   "V1938CT"
+  ],
+  "oppo-a57": [
+   "a57"
+  ],
+  "oppo-reno12-5g": [
+   "cph2625"
+  ],
+  "oppo-a5s": [
+   "cph1909"
+  ],
+  "oppo-f11-pro": [
+   "cph1969"
+  ],
+  "oppo-a3x-5g": [
+   "pkd130"
+  ],
+  "oppo-a31": [
+   "cph2015"
+  ],
+  "oppo-f15": [
+   "cph2001"
+  ],
+  "oppo-a12": [
+   "cph2083"
+  ],
+  "oppo-a1k": [
+   "cph1923"
+  ],
+  "oppo-a3i": [
+   "pkl110"
+  ],
+  "oppo-a5-pro-5g": [
+   "cph2695",
+   "pkp110"
+  ],
+  "oppo-a37": [
+   "a37m"
+  ],
+  "oppo-a6c": [
+   "PMC110"
+  ],
+  "oppo-a15": [
+   "op4f2f"
+  ],
+  "oppo-a58": [
+   "cph2577"
+  ],
+  "oppo-f11": [
+   "cph1911"
+  ],
+  "oppo-a3s": [
+   "cph1803",
+   "cph1829"
+  ],
+  "infinix-smart-7-hd": [
+   "x6516"
+  ],
+  "infinix-hot-40i": [
+   "x6528",
+   "x6528b"
+  ],
+  "infinix-hot-50-pro": [
+   "x6880",
+   "x6881"
+  ],
+  "infinix-smart-5": [
+   "x657b",
+   "x657c"
+  ],
+  "infinix-smart-6": [
+   "x6511b",
+   "x6511e",
+   "x657b"
+  ],
+  "infinix-hot-10-play": [
+   "x688b"
+  ],
+  "infinix-hot-60-pro": [
+   "x6885",
+   "x6886"
+  ],
+  "infinix-note-40-pro": [
+   "x6850"
+  ],
+  "infinix-hot-40-pro": [
+   "x6837"
+  ],
+  "infinix-note-50-pro": [
+   "x6855"
+  ],
+  "infinix-note-30": [
+   "x6833b"
+  ],
+  "infinix-smart-7-plus": [
+   "x6517"
+  ],
+  "infinix-hot-30": [
+   "x6831"
+  ],
+  "infinix-hot-50": [
+   "x6882"
+  ],
+  "infinix-hot-9-play": [
+   "x680",
+   "x680b"
+  ],
+  "infinix-zero-30": [
+   "x6731b"
+  ],
+  "oneplus-nord-n200-5g": [
+   "DE2118",
+   "N200TMO"
+  ],
+  "oneplus-nord-ce-3-lite": [
+   "cph2467"
+  ],
+  "oneplus-nord-n20-5g": [
+   "gn2200"
+  ],
+  "oneplus-nord-ce4": [
+   "CPH2613"
+  ],
+  "oneplus-6t": [
+   "6T",
+   "A6013"
+  ],
+  "oneplus-ace-5": [
+   "pkg110"
+  ],
+  "oneplus-7t": [
+   "7T",
+   "HD1901"
+  ],
+  "oneplus-5t": [
+   "5T"
+  ],
+  "oneplus-ace-3": [
+   "pje110"
+  ],
+  "oneplus-12r": [
+   "CPH2585"
+  ],
+  "oneplus-nord-n20-se": [
+   "cph2469"
+  ],
+  "vivo-v25e": [
+   "v2201"
+  ],
+  "vivo-y21a": [
+   "v2149"
+  ],
+  "vivo-x7-plus": [
+   "PD1603"
+  ],
+  "vivo-y10": [
+   "V2168A"
+  ],
+  "vivo-y81i": [
+   "1812"
+  ],
+  "vivo-y69": [
+   "1714"
+  ],
+  "galaxy-tab-active-3": [
+   "SM-T575"
+  ],
+  "galaxy-tab-a8": [
+   "SM-X200"
+  ],
+  "galaxy-tab-a7": [
+   "SM-T500",
+   "SM-T505"
+  ],
+  "huawei-p-smart-2020": [
+   "POT-LX1A"
+  ],
+  "huawei-nova-3i": [
+   "INE-LX2"
+  ],
+  "huawei-matepad-se-10-4": [
+   "ags5-w09"
+  ],
+  "vivo-v25-pro": [
+   "v2158"
+  ],
+  "vivo-y19s-pro": [
+   "V2419"
+  ],
+  "vivo-y55s": [
+   "PD1613BF_EX"
+  ],
+  "vivo-s1": [
+   "v1831a"
+  ],
+  "vivo-y19e": [
+   "V2430"
+  ],
+  "vivo-y15c": [
+   "v2147"
+  ],
+  "infinix-note-40": [
+   "x6853"
+  ],
+  "infinix-smart-9": [
+   "x6532"
+  ],
+  "infinix-smart-6-hd": [
+   "x6512"
+  ],
+  "infinix-note-11": [
+   "x663"
+  ],
+  "infinix-hot-10i": [
+   "pr652b",
+   "x659b"
+  ],
+  "infinix-hot-10": [
+   "x682b",
+   "x682c"
+  ],
+  "infinix-hot-12-play": [
+   "x6816c"
+  ],
+  "infinix-hot-50i": [
+   "x6531"
+  ],
+  "infinix-note-30-pro": [
+   "x678b"
+  ],
+  "infinix-hot-8": [
+   "x650c"
+  ],
+  "infinix-note-10": [
+   "x693"
+  ],
+  "infinix-hot-12i": [
+   "x665b"
+  ],
+  "infinix-smart-6-plus": [
+   "x6823"
+  ],
+  "infinix-hot-60i": [
+   "X6728"
+  ],
+  "infinix-note-8": [
+   "x692"
+  ],
+  "infinix-note-40-pro-5g": [
+   "x6851"
+  ],
+  "infinix-smart-4": [
+   "x653"
+  ],
+  "infinix-smart-9-hd": [
+   "x6532c"
+  ],
+  "galaxy-a21": [
+   "SM-A215U"
+  ],
+  "oneplus-ace-6": [
+   "plq110"
+  ],
+  "oneplus-nord-n30": [
+   "cph2515"
+  ],
+  "oneplus-11r": [
+   "cph2487"
+  ],
+  "oneplus-nord-ce-2-lite": [
+   "cph2381"
+  ],
+  "oneplus-ace-3-pro": [
+   "pjx110"
+  ],
+  "oneplus-13": [
+   "cph2653",
+   "pjz110"
+  ],
+  "oneplus-8-5g-uw": [
+   "IN2019"
+  ],
+  "oneplus-ace-2-pro": [
+   "pja110"
+  ],
+  "oneplus-9r": [
+   "9R",
+   "LE2101"
+  ],
+  "oneplus-5": [
+   "5"
+  ],
+  "oneplus-ace-2v": [
+   "php110"
+  ],
+  "oneplus-nord-ce-4-lite": [
+   "cph2621"
+  ],
+  "oppo-a38": [
+   "cph2579"
+  ],
+  "oppo-a3-pro": [
+   "cph2639"
+  ],
+  "oppo-a18": [
+   "cph2591"
+  ],
+  "oppo-k13x-5g": [
+   "pkv110"
+  ],
+  "oppo-a57-4g": [
+   "cph2387"
+  ],
+  "oppo-reno5-lite": [
+   "cph2205"
+  ],
+  "oppo-a6-gt": [
+   "pll110"
+  ],
+  "oppo-a5": [
+   "pbam00"
+  ],
+  "oppo-reno12-f": [
+   "cph2637"
+  ],
+  "oppo-reno-z": [
+   "cph1979"
+  ],
+  "oppo-reno2-z": [
+   "cph1945"
+  ],
+  "oppo-a17k": [
+   "cph2471"
+  ],
+  "oppo-a16s": [
+   "cph2271"
+  ],
+  "oppo-a93": [
+   "cph2121"
+  ],
+  "oppo-a91": [
+   "cph2021"
+  ],
+  "oppo-a5-2020": [
+   "cph1931"
+  ],
+  "oppo-reno2-f": [
+   "cph1989"
+  ],
+  "oppo-a55": [
+   "cph2325"
+  ],
+  "oppo-a6x": [
+   "cph2819"
+  ],
+  "oppo-a77": [
+   "cph2385"
+  ],
+  "oppo-a1-pro": [
+   "phq110"
+  ],
+  "honor-7x": [
+   "BND-L21"
+  ],
+  "infinix-smart-8-pro": [
+   "x6525b"
+  ],
+  "infinix-note-50": [
+   "x6858"
+  ],
+  "infinix-hot-20i": [
+   "x665e"
+  ],
+  "vivo-y3": [
+   "v1901a"
+  ]
+ },
+ "vsplit": {
+  "galaxy-a14-5g": [
+   {
+    "code": "SM-A146B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-A146M",
+    "frp": true,
+    "modes": [
+     "MTK",
+     "ODIN"
+    ]
+   },
+   {
+    "code": "SM-A146P",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "SM-A146U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "MTK",
+     "ODIN"
+    ]
+   }
+  ],
+  "galaxy-note-10-plus": [
+   {
+    "code": "SM-N970F",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-N975F",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-N975U",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   }
+  ],
+  "xiaomi-mi-11t-pro": [
+   {
+    "code": "2107113SC",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "2107113SG",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "vili",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "2107113SR",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-y6": [
+   {
+    "code": "HWSCC-Q",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "mrd-lx1",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "mrd-lx1f",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "mrd-lx3",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "HWSCLU-Q",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-p20-lite": [
+   {
+    "code": "ANE-LX1",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ANE-LX2",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ANE-LX2J",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ANE",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova-8i": [
+   {
+    "code": "KRYO300_A73",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "NEN-L22",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "NEN-LX1",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "NEN-LX3",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova-11i": [
+   {
+    "code": "mao-lx9",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "mao-lx9n",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-stylo-6": [
+   {
+    "code": "lm-q730",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "MDH50LM",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-k10": [
+   {
+    "code": "lm-x430",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "K425",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "K428",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-k50": [
+   {
+    "code": "802LG",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "lm-x52",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "lm-x520",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "MMH4P-PR",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-k20": [
+   {
+    "code": "lm-x120",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "M255",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-velvet-5g": [
+   {
+    "code": "lm-g900",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "lm-g900tm",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "lm-g900n",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-g6": [
+   {
+    "code": "H870",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H870DS",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H871",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H873",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "LUCYE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H872",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-s10-plus": [
+   {
+    "code": "SM-G973F",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G975F",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G975U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "lg-stylo-4": [
+   {
+    "code": "Q710AL",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "LM-Q710(FGN)",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-v20": [
+   {
+    "code": "ELSA",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H910",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "H918",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "H990",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-q6": [
+   {
+    "code": "MH",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "MHN",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "M700",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-p10": [
+   {
+    "code": "VTR-AL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "VTR-L09",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "VTR-L29",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "VTR",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova-plus": [
+   {
+    "code": "HWMLA",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "NOVA PLUS",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova-10-se": [
+   {
+    "code": "bne-lx1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "bne-lx3",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "bne-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "honor-8s": [
+   {
+    "code": "ksa-lx9",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "ksa-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-p8-lite": [
+   {
+    "code": "ALE-L02",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L21",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "503HW",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova": [
+   {
+    "code": "HWCAN",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "HWCAZ",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-9-lite": [
+   {
+    "code": "MI 9 LITE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "MI CC 9",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-y7-prime-2018": [
+   {
+    "code": "LDN-L21",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "HWLDN-Q",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-mate-50-pro": [
+   {
+    "code": "dco-lx9",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "dco-al00",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-v30-plus": [
+   {
+    "code": "H930",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H931",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "JOAN",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "L-01K",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "LS998",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "US998",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H932",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-wing": [
+   {
+    "code": "LM-F100",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "LM-F100N",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-g5": [
+   {
+    "code": "H1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H830",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "H831",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "H850",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-s21-5g": [
+   {
+    "code": "SM-G991B",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G991N",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-G991U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G991U1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G996B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-G996U",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   }
+  ],
+  "galaxy-s21-fe-5g": [
+   {
+    "code": "SM-G990B",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G990B2",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G990E",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-G990U2",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-s20-fe": [
+   {
+    "code": "SM-G780F",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G780G",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G781B",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G781U",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G781V",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   }
+  ],
+  "xiaomi-mi-11i": [
+   {
+    "code": "M2012K11C",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "haydn",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "pissarro",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "xiaomi-mi-11-lite": [
+   {
+    "code": "2107119DC",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "M2101K9AG",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "courbet",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-q-stylo-4": [
+   {
+    "code": "lm-q710",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "lm-q710.fg",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-s21-ultra-5g": [
+   {
+    "code": "SM-G998B",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G998U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-G998U1",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-a01": [
+   {
+    "code": "SM-A013G",
+    "frp": true,
+    "modes": [
+     "MTK",
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-A013M",
+    "frp": true,
+    "modes": [
+     "MTK",
+     "ODIN",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-A015F",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-A015M",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-s22-ultra-5g": [
+   {
+    "code": "SM-S908B",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "ODIN",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-S908E",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-S908N",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-S908U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-S908U1",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   }
+  ],
+  "lg-x-power": [
+   {
+    "code": "LS755",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "K210",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "K220",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-x-charge": [
+   {
+    "code": "SP320",
+    "frp": true,
+    "modes": []
+   },
+   {
+    "code": "M327",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "lg-g5-se": [
+   {
+    "code": "ALICEE",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "H840",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-12x": [
+   {
+    "code": "2112123AG",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "2112123AC",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-12-lite": [
+   {
+    "code": "2203129C",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "2203129G",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-note-10-lite": [
+   {
+    "code": "toco",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "MI NOTE 10 LITE",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-cc9-pro": [
+   {
+    "code": "tucana",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "MI NOTE 10",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "xiaomi-mi-mix-2s": [
+   {
+    "code": "MI MIX 2S",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "polaris",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "MIX 2S",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-p9-lite-smart": [
+   {
+    "code": "HWDIG-L8940",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "DIG-L03",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "huawei-nova-9-se": [
+   {
+    "code": "jln-lx3",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "jln-lx1",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "galaxy-s22-5g": [
+   {
+    "code": "SM-S901B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "MODEM",
+     "EUB"
+    ]
+   },
+   {
+    "code": "SM-S901E",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-S901U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   },
+   {
+    "code": "SM-S901U1",
+    "frp": true,
+    "modes": [
+     "EDL",
+     "MODEM"
+    ]
+   }
+  ],
+  "galaxy-s23-fe-5g": [
+   {
+    "code": "SM-S711B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-S711U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-s10e": [
+   {
+    "code": "SM-G970F",
+    "frp": true,
+    "modes": [
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-G970U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-note-20-ultra-5g": [
+   {
+    "code": "SM-N986B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-N986U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "galaxy-s24": [
+   {
+    "code": "SM-S921B",
+    "frp": true,
+    "modes": [
+     "ODIN",
+     "EUB",
+     "MODEM"
+    ]
+   },
+   {
+    "code": "SM-S921U",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EDL"
+    ]
+   }
+  ],
+  "vivo-y66": [
+   {
+    "code": "PD1621",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "PD1621B",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Y66",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-y65": [
+   {
+    "code": "PD1621BF_EX",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "1719",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "vivo-y51a": [
+   {
+    "code": "PD1510",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "Y51A",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "infinix-hot-30i": [
+   {
+    "code": "x669",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "x669c",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x669d",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   }
+  ],
+  "infinix-smart-6": [
+   {
+    "code": "x6511b",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "x6511e",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "x657b",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ],
+  "vivo-y85": [
+   {
+    "code": "1726",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "Y85",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "Y85A",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "infinix-hot-10i": [
+   {
+    "code": "pr652b",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "x659b",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   }
+  ]
  }
 }
