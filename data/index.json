@@ -32362,7 +32362,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-05-05"
+     "patch": "2026-05-05",
+     "bits": [
+      1
+     ]
     },
     {
      "mode": "ODIN / EUB",
@@ -32397,7 +32400,16 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
     },
     {
      "mode": "MTK",
@@ -32411,7 +32423,13 @@
     {
      "mode": "BROM Test Point",
      "tool": "TSM PRO",
-     "patch": "2026-02-01"
+     "patch": "2026-02-01",
+     "bits": [
+      1,
+      3,
+      7,
+      8
+     ]
     },
     {
      "mode": "ODIN / Modem / EUB",
@@ -32448,7 +32466,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     },
     {
      "mode": "MTK / ODIN / Modem",
@@ -32477,7 +32498,11 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-10-05"
+     "patch": "2026-10-05",
+     "bits": [
+      5,
+      6
+     ]
     },
     {
      "mode": "Preloader",
@@ -32491,7 +32516,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-08-05"
+     "patch": "2026-08-05",
+     "bits": [
+      2,
+      3,
+      5
+     ]
     },
     {
      "mode": "MTK / Modem",
@@ -32516,7 +32546,14 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-08-05"
+     "patch": "2026-08-05",
+     "bits": [
+      2,
+      6,
+      7,
+      8,
+      9
+     ]
     },
     {
      "mode": "Preloader",
@@ -32546,7 +32583,13 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      3,
+      5,
+      7,
+      8
+     ]
     }
    ]
   },
@@ -32557,7 +32600,15 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-07-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      9
+     ]
     },
     {
      "mode": "MTK / ODIN / Modem",
@@ -32599,7 +32650,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -32609,7 +32663,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-10-05"
+     "patch": "2026-10-05",
+     "bits": [
+      1,
+      2,
+      8
+     ]
     },
     {
      "mode": "ODIN / EUB / Modem",
@@ -32654,7 +32713,11 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      6
+     ]
     },
     {
      "mode": "ODIN / EUB / Modem",
@@ -32695,7 +32758,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ]
   },
@@ -32720,7 +32786,12 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      7,
+      8,
+      9
+     ]
     }
    ]
   },
@@ -32731,7 +32802,12 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      4,
+      5,
+      6
+     ]
     },
     {
      "mode": "EDL / Modem",
@@ -32774,7 +32850,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     },
     {
      "mode": "Preloader",
@@ -32789,7 +32868,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7
+     ]
     },
     {
      "mode": "EDL",
@@ -32804,7 +32886,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-07-01",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      3,
+      4
+     ]
     },
     {
      "mode": "EDL",
@@ -32818,7 +32904,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-08-05"
+     "patch": "2026-08-05",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -32829,7 +32918,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-07-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -32840,7 +32932,11 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2023-08-05",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4,
+      6
+     ]
     },
     {
      "mode": "EUB / Modem",
@@ -32865,7 +32961,11 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-08-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      3,
+      5
+     ]
     }
    ]
   },
@@ -32875,7 +32975,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-05-05"
+     "patch": "2026-05-05",
+     "bits": [
+      6
+     ]
     },
     {
      "mode": "Modem / EUB",
@@ -33128,7 +33231,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 2
+     "bit": 2,
+     "bits": [
+      2
+     ]
     }
    ]
   },
@@ -33139,7 +33245,11 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-10-05"
+     "patch": "2026-10-05",
+     "bits": [
+      8,
+      9
+     ]
     }
    ]
   },
@@ -33163,7 +33273,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4
+     ]
     }
    ]
   },
@@ -33175,7 +33288,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-06-05",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ]
   },
@@ -33198,7 +33314,10 @@
      "mode": null,
      "tool": "TSM PRO",
      "patch": "2026-08-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -33210,7 +33329,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     },
     {
      "mode": "Preloader",
@@ -33226,7 +33348,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -33238,7 +33363,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -34359,7 +34487,15 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-03-05"
+     "patch": "2026-03-05",
+     "bits": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+     ]
     },
     {
      "mode": "Preloader",
@@ -34375,7 +34511,16 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ]
     },
     {
      "mode": "Preloader",
@@ -34390,7 +34535,11 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      6,
+      7
+     ]
     },
     {
      "mode": "Preloader",
@@ -34406,7 +34555,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-06-05",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     },
     {
      "mode": "Preloader",
@@ -34662,7 +34814,11 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2024-08-01"
+     "patch": "2024-08-01",
+     "bits": [
+      1,
+      9
+     ]
     }
    ]
   },
@@ -34711,7 +34867,12 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2025-06-01",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      4,
+      7,
+      8
+     ]
     }
    ]
   },
@@ -34744,7 +34905,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO",
-     "patch": "2025-05-01"
+     "patch": "2025-05-01",
+     "bits": [
+      10
+     ]
     }
    ]
   },
@@ -34781,7 +34945,11 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO",
-     "patch": "2026-02-01"
+     "patch": "2026-02-01",
+     "bits": [
+      10,
+      11
+     ]
     }
    ]
   },
@@ -34796,7 +34964,11 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2026-02-01",
-     "bit": 15
+     "bit": 15,
+     "bits": [
+      14,
+      15
+     ]
     }
    ]
   },
@@ -34811,7 +34983,12 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2026-01-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      8,
+      9
+     ]
     }
    ]
   },
@@ -34850,7 +35027,13 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-08-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      7,
+      9,
+      10
+     ]
     }
    ]
   },
@@ -34889,7 +35072,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-11-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -34926,7 +35112,11 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2024-05-01",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      1,
+      9
+     ]
     }
    ]
   },
@@ -34940,7 +35130,10 @@
     {
      "mode": "Test Point",
      "tool": "TSM PRO",
-     "patch": "2025-01-01"
+     "patch": "2025-01-01",
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -34992,7 +35185,14 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-08-05"
+     "patch": "2026-08-05",
+     "bits": [
+      6,
+      8,
+      9,
+      12,
+      14
+     ]
     }
    ]
   },
@@ -35054,7 +35254,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -35101,7 +35304,11 @@
     {
      "mode": "Test Point",
      "tool": "TSM PRO",
-     "patch": "2025-01-01"
+     "patch": "2025-01-01",
+     "bits": [
+      9,
+      12
+     ]
     }
    ]
   },
@@ -35138,7 +35345,12 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-02-05"
+     "patch": "2026-02-05",
+     "bits": [
+      9,
+      11,
+      12
+     ]
     }
    ]
   },
@@ -35153,7 +35365,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      8
+     ]
     }
    ]
   },
@@ -35166,7 +35382,10 @@
     },
     {
      "mode": "Download Mode",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "bits": [
+      2
+     ]
     }
    ]
   },
@@ -35221,7 +35440,10 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2024-02-01",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -35256,7 +35478,12 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2025-03-01",
-     "bit": 12
+     "bit": 12,
+     "bits": [
+      9,
+      11,
+      12
+     ]
     }
    ]
   },
@@ -35271,7 +35498,12 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2025-02-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      14,
+      17
+     ]
     }
    ]
   },
@@ -35314,7 +35546,11 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-07-01"
+     "patch": "2026-07-01",
+     "bits": [
+      1,
+      2
+     ]
     }
    ]
   },
@@ -35382,7 +35618,11 @@
      "mode": "EUB",
      "tool": "TSM PRO",
      "patch": "2023-08-01",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      1,
+      8
+     ]
     }
    ]
   },
@@ -35417,7 +35657,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-04-01",
-     "bit": 12
+     "bit": 12,
+     "bits": [
+      12
+     ]
     }
    ]
   },
@@ -35432,7 +35675,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-06-01",
-     "bit": 11
+     "bit": 11,
+     "bits": [
+      11
+     ]
     }
    ]
   },
@@ -35488,7 +35734,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-07-05"
+     "patch": "2026-07-05",
+     "bits": [
+      1,
+      2,
+      7
+     ]
     }
    ]
   },
@@ -35507,7 +35758,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2022-12-01",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -35554,7 +35808,11 @@
      "mode": "ADB",
      "tool": "TSM PRO",
      "patch": "2024-02-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      9,
+      11
+     ]
     }
    ]
   },
@@ -35654,7 +35912,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-02-05"
+     "patch": "2026-02-05",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -35668,7 +35929,10 @@
     {
      "mode": "BROM",
      "tool": "TSM PRO",
-     "patch": "2022-07-01"
+     "patch": "2022-07-01",
+     "bits": [
+      9
+     ]
     }
    ]
   },
@@ -35709,7 +35973,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2023-11-01",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -35742,7 +36009,12 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-08-01"
+     "patch": "2026-08-01",
+     "bits": [
+      1,
+      7,
+      9
+     ]
     }
    ]
   },
@@ -35788,7 +36060,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2024-05-01"
+     "patch": "2024-05-01",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -35810,7 +36085,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2024-02-05",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4
+     ]
     }
    ]
   },
@@ -35855,7 +36133,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-02-05"
+     "patch": "2026-02-05",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -35870,7 +36151,10 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2024-11-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      9
+     ]
     }
    ]
   },
@@ -35885,7 +36169,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-05-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7
+     ]
     }
    ]
   },
@@ -35900,7 +36187,11 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2025-10-01",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4,
+      5
+     ]
     }
    ]
   },
@@ -35946,7 +36237,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2025-04-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -35960,7 +36254,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2025-08-05"
+     "patch": "2025-08-05",
+     "bits": [
+      14
+     ]
     }
    ]
   },
@@ -36009,7 +36306,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2025-03-05"
+     "patch": "2025-03-05",
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -36037,7 +36337,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2025-03-01",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      1,
+      8
+     ]
     }
    ]
   },
@@ -36096,7 +36400,12 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-06-05",
-     "bit": 2
+     "bit": 2,
+     "bits": [
+      2,
+      15,
+      16
+     ]
     }
    ]
   },
@@ -36110,7 +36419,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-01-01"
+     "patch": "2026-01-01",
+     "bits": [
+      16
+     ]
     }
    ]
   },
@@ -36129,7 +36441,12 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      2,
+      9
+     ]
     }
    ]
   },
@@ -36144,7 +36461,11 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      1,
+      9
+     ]
     }
    ]
   },
@@ -36162,7 +36483,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-06-05"
+     "patch": "2026-06-05",
+     "bits": [
+      1,
+      8,
+      9
+     ]
     }
    ]
   },
@@ -36181,7 +36507,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-03-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7,
+      9
+     ]
     }
    ]
   },
@@ -36199,7 +36529,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-09-05"
+     "patch": "2026-09-05",
+     "bits": [
+      6,
+      7,
+      8
+     ]
     }
    ]
   },
@@ -36232,7 +36567,13 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-10-05",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      6,
+      7,
+      8,
+      9
+     ]
     }
    ]
   },
@@ -36251,7 +36592,12 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1,
+      5,
+      6
+     ]
     }
    ]
   },
@@ -36266,7 +36612,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-04-01",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      1,
+      5
+     ]
     }
    ]
   },
@@ -36356,7 +36706,11 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2026-02-05"
+     "patch": "2026-02-05",
+     "bits": [
+      1,
+      6
+     ]
     }
    ]
   },
@@ -36371,7 +36725,10 @@
      "mode": "Download Mode / EUB",
      "tool": "TSM PRO",
      "patch": "2025-04-01",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7
+     ]
     }
    ]
   },
@@ -36386,7 +36743,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-08-01",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -36401,7 +36761,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-07-01",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -36415,7 +36778,10 @@
     {
      "mode": "EDL",
      "tool": "TSM PRO",
-     "patch": "2025-07-01"
+     "patch": "2025-07-01",
+     "bits": [
+      7
+     ]
     }
    ]
   },
@@ -36462,7 +36828,12 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-07-01",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      2,
+      3,
+      4
+     ]
     }
    ]
   },
@@ -36486,7 +36857,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-08-05",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8,
+      10
+     ]
     }
    ]
   },
@@ -36501,7 +36876,11 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-09-01",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7,
+      8
+     ]
     }
    ]
   },
@@ -42365,7 +42744,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -42395,7 +42777,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-04-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      9
+     ]
     },
     {
      "mode": "Modem",
@@ -42413,7 +42798,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2025-11-01"
+     "patch": "2025-11-01",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -42428,7 +42816,10 @@
      "mode": "ADB",
      "tool": "TSM PRO",
      "patch": "2024-10-05",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      9
+     ]
     },
     {
      "mode": "ADB",
@@ -42461,7 +42852,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-07-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -42509,7 +42903,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-05-05"
+     "patch": "2026-05-05",
+     "bits": [
+      9
+     ]
     }
    ]
   },
@@ -42523,7 +42920,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-05-01"
+     "patch": "2026-05-01",
+     "bits": [
+      1
+     ]
     },
     {
      "mode": "Download Mode",
@@ -42604,7 +43004,12 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2025-10-05"
+     "patch": "2025-10-05",
+     "bits": [
+      2,
+      16,
+      22
+     ]
     },
     {
      "mode": "Download Mode",
@@ -42622,7 +43027,10 @@
     {
      "mode": "ADB",
      "tool": "TSM PRO",
-     "patch": "2025-03-01"
+     "patch": "2025-03-01",
+     "bits": [
+      2
+     ]
     },
     {
      "mode": "Modem",
@@ -42641,7 +43049,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     },
     {
      "mode": "Download Mode",
@@ -42668,7 +43079,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-04-01"
+     "patch": "2026-04-01",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -42692,7 +43106,10 @@
      "mode": "ADB",
      "tool": "TSM PRO",
      "patch": "2026-05-05",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     },
     {
      "mode": null,
@@ -43236,7 +43653,10 @@
     {
      "mode": "Download Mode / ADB",
      "tool": "TSM PRO",
-     "bit": 9
+     "bit": 9,
+     "bits": [
+      9
+     ]
     }
    ]
   },
@@ -43413,7 +43833,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-01-05"
+     "patch": "2026-01-05",
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -44387,7 +44810,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2025-08-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -44956,7 +45382,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -45911,7 +46340,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2023-12-01",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ]
   },
@@ -45935,7 +46367,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-05-01",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ]
   },
@@ -46804,7 +47239,10 @@
      "mode": "MTP",
      "tool": "TSM PRO",
      "patch": "2025-09-01",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -61255,7 +61693,10 @@
     },
     {
      "mode": "Download Mode",
-     "tool": "TSM PRO"
+     "tool": "TSM PRO",
+     "bits": [
+      7
+     ]
     }
    ]
   },
@@ -61396,7 +61837,10 @@
      "mode": "BROM",
      "tool": "TSM PRO",
      "patch": "2026-06-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7
+     ]
     }
    ]
   },
@@ -61648,7 +62092,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2026-01-01",
-     "bit": 1
+     "bit": 1,
+     "bits": [
+      1
+     ]
     }
    ]
   },
@@ -61778,7 +62225,11 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-07-01",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4,
+      5
+     ]
     }
    ]
   },
@@ -62166,7 +62617,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2023-12-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -69571,7 +70025,10 @@
      "mode": "Test Point",
      "tool": "TSM PRO",
      "patch": "2025-03-01",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ]
   },
@@ -69670,7 +70127,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 8
+     "bit": 8,
+     "bits": [
+      8
+     ]
     }
    ]
   },
@@ -69681,7 +70141,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2025-07-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ]
   },
@@ -70900,7 +71363,10 @@
      "mode": null,
      "tool": "TSM PRO",
      "patch": "2026-09-05",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4
+     ]
     }
    ],
    "routeOnly": true
@@ -70912,7 +71378,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2024-11-05",
-     "bit": 6
+     "bit": 6,
+     "bits": [
+      6
+     ]
     }
    ],
    "routeOnly": true
@@ -70924,7 +71393,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2026-08-05",
-     "bit": 4
+     "bit": 4,
+     "bits": [
+      4
+     ]
     }
    ],
    "routeOnly": true
@@ -70935,7 +71407,10 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "bit": 2
+     "bit": 2,
+     "bits": [
+      2
+     ]
     }
    ],
    "routeOnly": true
@@ -70982,7 +71457,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2025-02-05",
-     "bit": 7
+     "bit": 7,
+     "bits": [
+      7
+     ]
     }
    ],
    "routeOnly": true
@@ -70994,7 +71472,10 @@
      "mode": "EDL",
      "tool": "TSM PRO",
      "patch": "2020-03-01",
-     "bit": 3
+     "bit": 3,
+     "bits": [
+      3
+     ]
     }
    ],
    "routeOnly": true
@@ -71006,7 +71487,10 @@
      "mode": "Download Mode",
      "tool": "TSM PRO",
      "patch": "2024-11-05",
-     "bit": 5
+     "bit": 5,
+     "bits": [
+      5
+     ]
     }
    ],
    "routeOnly": true
@@ -71017,7 +71501,11 @@
     {
      "mode": "Download Mode",
      "tool": "TSM PRO",
-     "patch": "2026-08-05"
+     "patch": "2026-08-05",
+     "bits": [
+      1,
+      7
+     ]
     }
    ],
    "routeOnly": true
