@@ -1,1 +1,485 @@
-{"brand":{"id":"oneplus","name":"OnePlus","series":[{"id":"number-series","name":"Number Series","models":[{"id":"oneplus-9","name":"OnePlus 9"},{"id":"oneplus-10-pro","name":"OnePlus 10 Pro"},{"id":"oneplus-11","name":"OnePlus 11"},{"id":"oneplus-12","name":"OnePlus 12"},{"id":"oneplus-6","name":"OnePlus 6"},{"id":"oneplus-8","name":"OnePlus 8"},{"id":"oneplus-8-5g","name":"OnePlus 8 5G"},{"id":"oneplus-8-pro","name":"OnePlus 8 Pro"},{"id":"oneplus-8t","name":"OnePlus 8T"},{"id":"oneplus-9-pro","name":"OnePlus 9 Pro"},{"id":"oneplus-9r","name":"OnePlus 9R"},{"id":"oneplus-9rt","name":"OnePlus 9Rt"},{"id":"oneplus-10t","name":"OnePlus 10T"}]},{"id":"nord-series","name":"Nord Series","models":[{"id":"oneplus-nord-2","name":"OnePlus Nord 2"},{"id":"oneplus-nord-3","name":"OnePlus Nord 3"},{"id":"oneplus-nord-ce-3","name":"OnePlus Nord CE 3"},{"id":"oneplus-nord","name":"OnePlus Nord"},{"id":"oneplus-nord-2t-5g-standard-edition-dual-sim-in-128gb","name":"OnePlus Nord 2T 5G Standard Edition Dual Sim In 128Gb"},{"id":"oneplus-nord-5g","name":"OnePlus Nord 5G"},{"id":"oneplus-nord-ce-5g","name":"OnePlus Nord Ce 5G"},{"id":"oneplus-nord-n10-5g","name":"OnePlus Nord N10 5G"},{"id":"oneplus-nord-n100","name":"OnePlus Nord N100"},{"id":"oneplus-nord-ce4-lite-5g","name":"OnePlus Nord CE4 Lite 5G"},{"id":"oneplus-nord-5","name":"OnePlus Nord 5"}]},{"id":"all-models","name":"All Models","models":[{"id":"oneplus-1","name":"OnePlus 1"},{"id":"oneplus-10r","name":"OnePlus 10R"},{"id":"oneplus-12r","name":"OnePlus 12R"},{"id":"oneplus-13","name":"OnePlus 13"},{"id":"oneplus-13r","name":"OnePlus 13R"},{"id":"oneplus-13s","name":"OnePlus 13S"},{"id":"oneplus-13t","name":"OnePlus 13T"},{"id":"oneplus-3","name":"Oneplus 3"},{"id":"oneplus-3t","name":"OnePlus 3T"},{"id":"oneplus-5","name":"Oneplus 5"},{"id":"oneplus-5t","name":"OnePlus 5T"},{"id":"oneplus-6t","name":"OnePlus 6T"},{"id":"oneplus-7","name":"OnePlus 7"},{"id":"oneplus-7t","name":"OnePlus 7T"},{"id":"oneplus-7t-pro","name":"OnePlus 7T Pro"},{"id":"oneplus-ace","name":"OnePlus Ace"},{"id":"oneplus-ace-2-pro","name":"OnePlus Ace 2 Pro"},{"id":"oneplus-ace-2v","name":"OnePlus Ace 2V"},{"id":"oneplus-ace-3","name":"OnePlus Ace 3"},{"id":"oneplus-ace-3-pro","name":"OnePlus Ace 3 Pro"},{"id":"oneplus-ace-3v","name":"OnePlus Ace 3V"},{"id":"oneplus-ace-5","name":"OnePlus Ace 5"},{"id":"oneplus-ace-5-pro","name":"OnePlus Ace 5 Pro"},{"id":"oneplus-ace-6","name":"OnePlus Ace 6"},{"id":"oneplus-ace-racing","name":"OnePlus Ace Racing"},{"id":"oneplus-nord-2-5g","name":"OnePlus Nord 2 5G"},{"id":"oneplus-nord-3-5g","name":"OnePlus Nord 3 5G"},{"id":"oneplus-nord-4","name":"OnePlus Nord 4"},{"id":"oneplus-nord-ce-2-5g","name":"Oneplus Nord CE 2 5G"},{"id":"oneplus-nord-ce-2-lite","name":"OnePlus Nord CE 2 Lite"},{"id":"oneplus-nord-ce-3-lite","name":"OnePlus Nord CE 3 Lite"},{"id":"oneplus-nord-ce-4","name":"OnePlus Nord CE 4"},{"id":"oneplus-nord-ce-4-lite","name":"OnePlus Nord CE 4 Lite"},{"id":"oneplus-nord-ce5","name":"OnePlus Nord CE5"},{"id":"oneplus-nord-n20-5g","name":"OnePlus Nord N20 5G"},{"id":"oneplus-nord-n20-se","name":"OnePlus Nord N20 SE"},{"id":"oneplus-nord-n200-5g","name":"OnePlus Nord N200 5G"},{"id":"oneplus-nord-n30","name":"Oneplus Nord N30"},{"id":"oneplus-nord-n30-se","name":"OnePlus Nord N30 SE"},{"id":"oneplus-nord-n300-5g","name":"OnePlus Nord N300 5G"},{"id":"oneplus-open","name":"OnePlus Open"},{"id":"oneplus-pad-2","name":"OnePlus Pad 2"},{"id":"oneplus-pad-3","name":"OnePlus Pad 3"},{"id":"oneplus-pad-pro","name":"OnePlus Pad Pro"},{"id":"oneplus-x","name":"OnePlus X"},{"id":"oneplus-11r","name":"OnePlus 11R"},{"id":"oneplus-8-5g-uw","name":"OnePlus 8 5G UW"},{"id":"oneplus-nord-ce4","name":"OnePlus Nord Ce4"},{"id":"oneplus-ace-2","name":"OnePlus Ace 2"},{"id":"oneplus-7-pro","name":"OnePlus 7 Pro"},{"id":"oneplus-ace-pro-5g","name":"OnePlus Ace Pro 5G"}]}]},"photos":{"oneplus-10-pro":{"test-point":[{"src":"photos/p047.jpg","source":"MobileRdx"},{"src":"https://egsmtool.com/testpoints/image/1395?v=5","source":"E-GSM Tool"}]},"oneplus-11":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1399?v=5","source":"E-GSM Tool"}]},"oneplus-12":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1394?v=5","source":"E-GSM Tool"}]},"oneplus-9":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1403?v=5","source":"E-GSM Tool"}]},"oneplus-6":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1401?v=5","source":"E-GSM Tool"}]},"oneplus-8":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1393?v=5","source":"E-GSM Tool"}]},"oneplus-8-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1390?v=5","source":"E-GSM Tool"}]},"oneplus-8t":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1406?v=5","source":"E-GSM Tool"}]},"oneplus-9-pro":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1396?v=5","source":"E-GSM Tool"}]},"oneplus-9rt":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1391?v=5","source":"E-GSM Tool"}]},"oneplus-nord":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1397?v=5","source":"E-GSM Tool"}]},"oneplus-nord-2t-5g-standard-edition-dual-sim-in-128gb":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1392?v=5","source":"E-GSM Tool"}]},"oneplus-nord-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1398?v=5","source":"E-GSM Tool"}]},"oneplus-nord-ce-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1400?v=5","source":"E-GSM Tool"}]},"oneplus-nord-n10-5g":{"test-point":[{"src":"https://egsmtool.com/testpoints/image/1405?v=5","source":"E-GSM Tool"}]}},"variants":{"1393":"IN2013","1405":"ONEPLUSN10METRO / ONEPLUSN10TMO","1390":"ONEPLUS8VZW","1399":"CPH2449","1395":"NE2210 / NE2211 / NE2213 / NE2215 / NE2217","1397":"BE2013","1392":"CPH2401","1400":"EB2101 / EB2103","1403":"LE2113","1396":"LE2123","1401":"A6000","1394":"CPH2581","1406":"KB2001 / KB2000 / KB2003 / KB2005","1391":"MT2110 / MT2111","1398":"AC2001"}}
+{
+ "brand": {
+  "id": "oneplus",
+  "name": "OnePlus",
+  "series": [
+   {
+    "id": "number-series",
+    "name": "Number Series",
+    "models": [
+     {
+      "id": "oneplus-9",
+      "name": "OnePlus 9"
+     },
+     {
+      "id": "oneplus-10-pro",
+      "name": "OnePlus 10 Pro"
+     },
+     {
+      "id": "oneplus-11",
+      "name": "OnePlus 11"
+     },
+     {
+      "id": "oneplus-12",
+      "name": "OnePlus 12"
+     },
+     {
+      "id": "oneplus-6",
+      "name": "OnePlus 6"
+     },
+     {
+      "id": "oneplus-8",
+      "name": "OnePlus 8"
+     },
+     {
+      "id": "oneplus-8-5g",
+      "name": "OnePlus 8 5G"
+     },
+     {
+      "id": "oneplus-8-pro",
+      "name": "OnePlus 8 Pro"
+     },
+     {
+      "id": "oneplus-8t",
+      "name": "OnePlus 8T"
+     },
+     {
+      "id": "oneplus-9-pro",
+      "name": "OnePlus 9 Pro"
+     },
+     {
+      "id": "oneplus-9r",
+      "name": "OnePlus 9R"
+     },
+     {
+      "id": "oneplus-9rt",
+      "name": "OnePlus 9Rt"
+     },
+     {
+      "id": "oneplus-10t",
+      "name": "OnePlus 10T"
+     }
+    ]
+   },
+   {
+    "id": "nord-series",
+    "name": "Nord Series",
+    "models": [
+     {
+      "id": "oneplus-nord-2",
+      "name": "OnePlus Nord 2"
+     },
+     {
+      "id": "oneplus-nord-3",
+      "name": "OnePlus Nord 3"
+     },
+     {
+      "id": "oneplus-nord-ce-3",
+      "name": "OnePlus Nord CE 3"
+     },
+     {
+      "id": "oneplus-nord",
+      "name": "OnePlus Nord"
+     },
+     {
+      "id": "oneplus-nord-2t-5g-standard-edition-dual-sim-in-128gb",
+      "name": "OnePlus Nord 2T 5G Standard Edition Dual Sim In 128Gb"
+     },
+     {
+      "id": "oneplus-nord-5g",
+      "name": "OnePlus Nord 5G"
+     },
+     {
+      "id": "oneplus-nord-ce-5g",
+      "name": "OnePlus Nord Ce 5G"
+     },
+     {
+      "id": "oneplus-nord-n10-5g",
+      "name": "OnePlus Nord N10 5G"
+     },
+     {
+      "id": "oneplus-nord-n100",
+      "name": "OnePlus Nord N100"
+     },
+     {
+      "id": "oneplus-nord-ce4-lite-5g",
+      "name": "OnePlus Nord CE4 Lite 5G"
+     },
+     {
+      "id": "oneplus-nord-5",
+      "name": "OnePlus Nord 5"
+     },
+     {
+      "id": "oneplus-nord-2t-5g",
+      "name": "OnePlus Nord 2T 5G"
+     }
+    ]
+   },
+   {
+    "id": "all-models",
+    "name": "All Models",
+    "models": [
+     {
+      "id": "oneplus-1",
+      "name": "OnePlus 1"
+     },
+     {
+      "id": "oneplus-10r",
+      "name": "OnePlus 10R"
+     },
+     {
+      "id": "oneplus-12r",
+      "name": "OnePlus 12R"
+     },
+     {
+      "id": "oneplus-13",
+      "name": "OnePlus 13"
+     },
+     {
+      "id": "oneplus-13r",
+      "name": "OnePlus 13R"
+     },
+     {
+      "id": "oneplus-13s",
+      "name": "OnePlus 13S"
+     },
+     {
+      "id": "oneplus-13t",
+      "name": "OnePlus 13T"
+     },
+     {
+      "id": "oneplus-3",
+      "name": "Oneplus 3"
+     },
+     {
+      "id": "oneplus-3t",
+      "name": "OnePlus 3T"
+     },
+     {
+      "id": "oneplus-5",
+      "name": "Oneplus 5"
+     },
+     {
+      "id": "oneplus-5t",
+      "name": "OnePlus 5T"
+     },
+     {
+      "id": "oneplus-6t",
+      "name": "OnePlus 6T"
+     },
+     {
+      "id": "oneplus-7",
+      "name": "OnePlus 7"
+     },
+     {
+      "id": "oneplus-7t",
+      "name": "OnePlus 7T"
+     },
+     {
+      "id": "oneplus-7t-pro",
+      "name": "OnePlus 7T Pro"
+     },
+     {
+      "id": "oneplus-ace",
+      "name": "OnePlus Ace"
+     },
+     {
+      "id": "oneplus-ace-2-pro",
+      "name": "OnePlus Ace 2 Pro"
+     },
+     {
+      "id": "oneplus-ace-2v",
+      "name": "OnePlus Ace 2V"
+     },
+     {
+      "id": "oneplus-ace-3",
+      "name": "OnePlus Ace 3"
+     },
+     {
+      "id": "oneplus-ace-3-pro",
+      "name": "OnePlus Ace 3 Pro"
+     },
+     {
+      "id": "oneplus-ace-3v",
+      "name": "OnePlus Ace 3V"
+     },
+     {
+      "id": "oneplus-ace-5",
+      "name": "OnePlus Ace 5"
+     },
+     {
+      "id": "oneplus-ace-5-pro",
+      "name": "OnePlus Ace 5 Pro"
+     },
+     {
+      "id": "oneplus-ace-6",
+      "name": "OnePlus Ace 6"
+     },
+     {
+      "id": "oneplus-ace-racing",
+      "name": "OnePlus Ace Racing"
+     },
+     {
+      "id": "oneplus-nord-2-5g",
+      "name": "OnePlus Nord 2 5G"
+     },
+     {
+      "id": "oneplus-nord-3-5g",
+      "name": "OnePlus Nord 3 5G"
+     },
+     {
+      "id": "oneplus-nord-4",
+      "name": "OnePlus Nord 4"
+     },
+     {
+      "id": "oneplus-nord-ce-2-5g",
+      "name": "Oneplus Nord CE 2 5G"
+     },
+     {
+      "id": "oneplus-nord-ce-2-lite",
+      "name": "OnePlus Nord CE 2 Lite"
+     },
+     {
+      "id": "oneplus-nord-ce-3-lite",
+      "name": "OnePlus Nord CE 3 Lite"
+     },
+     {
+      "id": "oneplus-nord-ce-4",
+      "name": "OnePlus Nord CE 4"
+     },
+     {
+      "id": "oneplus-nord-ce-4-lite",
+      "name": "OnePlus Nord CE 4 Lite"
+     },
+     {
+      "id": "oneplus-nord-ce5",
+      "name": "OnePlus Nord CE5"
+     },
+     {
+      "id": "oneplus-nord-n20-5g",
+      "name": "OnePlus Nord N20 5G"
+     },
+     {
+      "id": "oneplus-nord-n20-se",
+      "name": "OnePlus Nord N20 SE"
+     },
+     {
+      "id": "oneplus-nord-n200-5g",
+      "name": "OnePlus Nord N200 5G"
+     },
+     {
+      "id": "oneplus-nord-n30",
+      "name": "Oneplus Nord N30"
+     },
+     {
+      "id": "oneplus-nord-n30-se",
+      "name": "OnePlus Nord N30 SE"
+     },
+     {
+      "id": "oneplus-nord-n300-5g",
+      "name": "OnePlus Nord N300 5G"
+     },
+     {
+      "id": "oneplus-open",
+      "name": "OnePlus Open"
+     },
+     {
+      "id": "oneplus-pad-2",
+      "name": "OnePlus Pad 2"
+     },
+     {
+      "id": "oneplus-pad-3",
+      "name": "OnePlus Pad 3"
+     },
+     {
+      "id": "oneplus-pad-pro",
+      "name": "OnePlus Pad Pro"
+     },
+     {
+      "id": "oneplus-x",
+      "name": "OnePlus X"
+     },
+     {
+      "id": "oneplus-11r",
+      "name": "OnePlus 11R"
+     },
+     {
+      "id": "oneplus-8-5g-uw",
+      "name": "OnePlus 8 5G UW"
+     },
+     {
+      "id": "oneplus-nord-ce4",
+      "name": "OnePlus Nord Ce4"
+     },
+     {
+      "id": "oneplus-ace-2",
+      "name": "OnePlus Ace 2"
+     },
+     {
+      "id": "oneplus-7-pro",
+      "name": "OnePlus 7 Pro"
+     },
+     {
+      "id": "oneplus-ace-pro-5g",
+      "name": "OnePlus Ace Pro 5G"
+     },
+     {
+      "id": "oneplus-pad2",
+      "name": "OnePlus Pad2"
+     },
+     {
+      "id": "oneplus-pad",
+      "name": "OnePlus Pad"
+     },
+     {
+      "id": "oneplus-pad-go",
+      "name": "OnePlus Pad Go"
+     }
+    ]
+   }
+  ]
+ },
+ "photos": {
+  "oneplus-10-pro": {
+   "test-point": [
+    {
+     "src": "photos/p047.jpg",
+     "source": "MobileRdx"
+    },
+    {
+     "src": "https://egsmtool.com/testpoints/image/1395?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-11": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1399?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-12": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1394?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-9": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1403?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-6": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1401?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-8": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1393?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-8-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1390?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-8t": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1406?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-9-pro": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1396?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-9rt": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1391?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-nord": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1397?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-nord-2t-5g-standard-edition-dual-sim-in-128gb": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1392?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-nord-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1398?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-nord-ce-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1400?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  },
+  "oneplus-nord-n10-5g": {
+   "test-point": [
+    {
+     "src": "https://egsmtool.com/testpoints/image/1405?v=5",
+     "source": "E-GSM Tool"
+    }
+   ]
+  }
+ },
+ "variants": {
+  "1393": "IN2013",
+  "1405": "ONEPLUSN10METRO / ONEPLUSN10TMO",
+  "1390": "ONEPLUS8VZW",
+  "1399": "CPH2449",
+  "1395": "NE2210 / NE2211 / NE2213 / NE2215 / NE2217",
+  "1397": "BE2013",
+  "1392": "CPH2401",
+  "1400": "EB2101 / EB2103",
+  "1403": "LE2113",
+  "1396": "LE2123",
+  "1401": "A6000",
+  "1394": "CPH2581",
+  "1406": "KB2001 / KB2000 / KB2003 / KB2005",
+  "1391": "MT2110 / MT2111",
+  "1398": "AC2001"
+ }
+}
