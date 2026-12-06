@@ -1,9 +1,1 @@
-{
- "brand": {
-  "id": "reeder",
-  "name": "Reeder",
-  "series": []
- },
- "photos": {},
- "variants": {}
-}
+{"brand":{"id":"reeder","name":"Reeder","series":[{"id":"all-models","name":"All Models","models":[{"id":"p13-blue-max-l-2022","name":"P13 Blue Max L 2022"},{"id":"p13-blue","name":"P13 Blue"},{"id":"p13-blue-max","name":"P13 Blue Max"},{"id":"m8-go","name":"M8 Go"},{"id":"s19-max-pro","name":"S19 Max Pro"},{"id":"p13","name":"P13"},{"id":"p13-blue-2022","name":"P13 Blue 2022"},{"id":"s19-max-pro-s-zoom","name":"S19 Max Pro S Zoom"},{"id":"s19-max","name":"S19 Max"},{"id":"p13-blue-plus","name":"P13 Blue Plus"},{"id":"p13-max-blue","name":"P13 Max Blue"},{"id":"s19-max-pro-s-108mp","name":"S19 Max Pro S 108MP"},{"id":"p13-blue-max-pro-lite-2022","name":"P13 Blue Max Pro Lite 2022"},{"id":"p13-blue-max-lite-32gb","name":"P13 Blue Max Lite 32GB"},{"id":"galaxy-m10s","name":"Galaxy M10s"},{"id":"s19-max-pro-s","name":"S19 Max Pro S"},{"id":"p13-blue-maks","name":"P13 Blue Maks"}]}]},"photos":{},"variants":{}}

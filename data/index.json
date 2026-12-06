@@ -60,7 +60,7 @@
    "id": "redmi",
    "name": "Redmi",
    "series": 7,
-   "models": 131,
+   "models": 140,
    "hasTool": true,
    "hasIsp": false
   },
@@ -1377,9 +1377,9 @@
    "id": "reeder",
    "name": "Reeder",
    "count": 0,
-   "series": 0,
-   "models": 0,
-   "hasTool": false,
+   "series": 1,
+   "models": 17,
+   "hasTool": true,
    "hasIsp": false
   },
   {
@@ -1395,9 +1395,9 @@
    "id": "ruio",
    "name": "Ruio",
    "count": 0,
-   "series": 0,
-   "models": 0,
-   "hasTool": false,
+   "series": 1,
+   "models": 6,
+   "hasTool": true,
    "hasIsp": false
   }
  ],
@@ -57449,6 +57449,262 @@
    "sn": "All Models",
    "m": "v2",
    "mn": "V2"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "redmi-10a-sport",
+   "mn": "10A Sport"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "redmi-8a-dual",
+   "mn": "8A Dual"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "k-series",
+   "sn": "K Series",
+   "m": "redmi-k40-gaming",
+   "mn": "K40 Gaming"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "k-series",
+   "sn": "K Series",
+   "m": "redmi-k40s",
+   "mn": "K40S"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "redmi-note-9t",
+   "mn": "Note 9T"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "number-series",
+   "sn": "Number Series",
+   "m": "redmi-10x",
+   "mn": "10X"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "pad-series",
+   "sn": "Pad Series",
+   "m": "redmi-pad-se-8-7-4g",
+   "mn": "Pad SE 8.7 4G"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "note-series",
+   "sn": "Note Series",
+   "m": "redmi-note-11e",
+   "mn": "Note 11E"
+  },
+  {
+   "b": "redmi",
+   "bn": "Redmi",
+   "s": "k-series",
+   "sn": "K Series",
+   "m": "redmi-k30-ultra",
+   "mn": "K30 Ultra"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-max-l-2022",
+   "mn": "P13 Blue Max L 2022"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue",
+   "mn": "P13 Blue"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-max",
+   "mn": "P13 Blue Max"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "m8-go",
+   "mn": "M8 Go"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s19-max-pro",
+   "mn": "S19 Max Pro"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13",
+   "mn": "P13"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-2022",
+   "mn": "P13 Blue 2022"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s19-max-pro-s-zoom",
+   "mn": "S19 Max Pro S Zoom"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s19-max",
+   "mn": "S19 Max"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-plus",
+   "mn": "P13 Blue Plus"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-max-blue",
+   "mn": "P13 Max Blue"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s19-max-pro-s-108mp",
+   "mn": "S19 Max Pro S 108MP"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-max-pro-lite-2022",
+   "mn": "P13 Blue Max Pro Lite 2022"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-max-lite-32gb",
+   "mn": "P13 Blue Max Lite 32GB"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "galaxy-m10s",
+   "mn": "Galaxy M10s"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s19-max-pro-s",
+   "mn": "S19 Max Pro S"
+  },
+  {
+   "b": "reeder",
+   "bn": "Reeder",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "p13-blue-maks",
+   "mn": "P13 Blue Maks"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "s5521q",
+   "mn": "S5521Q"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "cola-4g",
+   "mn": "Cola 4G"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "smart",
+   "mn": "Smart"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "u9-pro",
+   "mn": "U9 Pro"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "zip",
+   "mn": "Zip"
+  },
+  {
+   "b": "ruio",
+   "bn": "Ruio",
+   "s": "all-models",
+   "sn": "All Models",
+   "m": "55h6sg",
+   "mn": "55H6SG"
   }
  ],
  "routes": {
@@ -60214,6 +60470,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66914,6 +67174,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66950,6 +67214,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66964,6 +67232,10 @@
      "mode": "Preloader",
      "tool": "TSM PRO",
      "patch": "2026-07-01"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -66973,6 +67245,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -67361,6 +67637,10 @@
     {
      "mode": "BROM",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -67498,6 +67778,10 @@
     {
      "mode": "Preloader",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
     }
    ]
   },
@@ -67650,6 +67934,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -67659,6 +67947,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -75224,6 +75516,10 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
     }
    ]
   },
@@ -91556,6 +91852,15 @@
     {
      "mode": "EDL",
      "tool": "UnlockTool"
+    },
+    {
+     "mode": "Modem",
+     "tool": "Chimera",
+     "bits": [
+      2,
+      3
+     ],
+     "bit": 3
     }
    ]
   },
@@ -103721,7 +104026,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "Modem / EUB",
+     "mode": "UNISOC",
      "tool": "Chimera",
      "bits": [
       1,
@@ -103732,7 +104037,8 @@
      ],
      "bit": 5
     }
-   ]
+   ],
+   "routeOnly": true
   },
   "galaxy-tab-a7-10-4": {
    "r": "tool",
@@ -117630,7 +117936,7 @@
    "r": "tool",
    "alts": [
     {
-     "mode": "MTK",
+     "mode": "UNISOC",
      "tool": "Chimera"
     }
    ],
@@ -133210,6 +133516,305 @@
     }
    ],
    "routeOnly": true
+  },
+  "redmi-10a-sport": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-8a-dual": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-note-13-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ]
+  },
+  "redmi-k40-gaming": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-k40s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "EDL",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-note-9t": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-10x": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-pad-se-8-7-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-note-11e": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "redmi-k30-ultra": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-max-l-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "m8-go": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s19-max-pro": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s19-max-pro-s-zoom": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s19-max": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-plus": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-max-blue": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s19-max-pro-s-108mp": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-max-pro-lite-2022": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-max-lite-32gb": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s19-max-pro-s": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "p13-blue-maks": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "MTK",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "s5521q": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "cola-4g": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "smart": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "zip": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "UNISOC",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -136233,12 +136838,14 @@
    "M2101K7AG",
    "M2101K7AI",
    "M2103K19C",
-   "MOJITO"
+   "MOJITO",
+   "SUNNY"
   ],
   "redmi-10-je": [
    "XIG02"
   ],
   "redmi-10a": [
+   "220233L2C",
    "220233L2G"
   ],
   "redmi-10c": [
@@ -136251,6 +136858,7 @@
    "22120RN86G",
    "22120RN86H",
    "22120RN86I",
+   "22126RN91Y",
    "2212ARNC4L"
   ],
   "redmi-13-4g": [
@@ -136263,11 +136871,13 @@
    "23124RN87I"
   ],
   "redmi-14c": [
+   "2409BRN2CA",
    "2409BRN2CY"
   ],
   "redmi-15": [
    "25062RN2DA",
-   "25062RN2DY"
+   "25062RN2DY",
+   "CREEK"
   ],
   "redmi-1s": [
    "2013028",
@@ -136410,6 +137020,7 @@
    "M2010J19SC",
    "M2010J19SG",
    "M2010J19SI",
+   "M2010J19SL",
    "M2010J19SR",
    "M2010J19ST"
   ],
@@ -136426,6 +137037,7 @@
    "ICE"
   ],
   "redmi-a2-plus": [
+   "23026RN54G",
    "23028RNCAG",
    "WATER"
   ],
@@ -136467,6 +137079,7 @@
    "M1912G7BI"
   ],
   "redmi-k30-pro": [
+   "LMI",
    "M2001J11C",
    "M2004J11G"
   ],
@@ -136497,6 +137110,8 @@
    "M2101K6T"
   ],
   "redmi-note-10s": [
+   "M2101K7BG",
+   "M2101K7BL",
    "M2101K7BNY",
    "ROSEMARY"
   ],
@@ -136519,6 +137134,7 @@
    "2201116SR"
   ],
   "redmi-note-11s": [
+   "2201117SG",
    "2201117SY",
    "FLEUR"
   ],
@@ -136562,26 +137178,30 @@
   ],
   "redmi-note-13-pro": [
    "23117RA68G",
-   "2312FPCA6G"
+   "2312FPCA6G",
+   "EMERALD"
   ],
   "redmi-note-13-pro-4g": [
    "23117RA68G",
    "2312FPCA6G"
   ],
   "redmi-note-13-pro-5g": [
+   "23090RA98G",
    "2312CRAD3C",
    "2312DRA50C",
    "2312DRA50G",
    "2312DRA50I"
   ],
   "redmi-note-14": [
-   "24117RN76G"
+   "24117RN76G",
+   "TANZANITE"
   ],
   "redmi-note-14-5g": [
    "24094RAD4G"
   ],
   "redmi-note-14-pro-plus": [
-   "24115RA8EG"
+   "24115RA8EG",
+   "24116RACCG"
   ],
   "redmi-note-2": [
    "2015051",
@@ -136640,6 +137260,7 @@
    "M1908C3JGG"
   ],
   "redmi-note-8-pro": [
+   "BEGONIA",
    "M1906G7E",
    "M1906G7G",
    "M1906G7I",
@@ -136650,6 +137271,7 @@
    "M1908C3XG"
   ],
   "redmi-note-9-pro": [
+   "CURTANA",
    "M2003J6B2G"
   ],
   "redmi-note-9-pro-5g": [
@@ -136658,7 +137280,8 @@
    "M2007J17I"
   ],
   "redmi-note-9-pro-max": [
-   "M2003J6B1I"
+   "M2003J6B1I",
+   "NOTE 9 PRO MAX"
   ],
   "redmi-note-9s": [
    "M2003J6A1G",
@@ -140874,6 +141497,7 @@
    "SM-J330N"
   ],
   "galaxy-m10s": [
+   "M10S",
    "SM-M107F"
   ],
   "galaxy-tab-a9-plus-5g": [
@@ -153328,9 +153952,12 @@
   ],
   "redmi-note-9": [
    "M2003J15SC",
+   "M2007J22C",
    "MERLIN"
   ],
   "redmi-note-11-pro": [
+   "2201116SG",
+   "2201116TG",
    "VIVA"
   ],
   "redmi-note-12s": [
@@ -153362,6 +153989,100 @@
   ],
   "v6": [
    "V6"
+  ],
+  "p13-blue-max-l-2022": [
+   "P13 BLUE MAXL 2022"
+  ],
+  "p13-blue": [
+   "P13_BLUE"
+  ],
+  "p13-blue-max": [
+   "P13_BLUE_MAX"
+  ],
+  "m8-go": [
+   "M8 GO"
+  ],
+  "s19-max-pro": [
+   "S19 MAX PRO"
+  ],
+  "p13": [
+   "P13"
+  ],
+  "p13-blue-2022": [
+   "P13 BLUE 2022",
+   "P13 BLUE MAX LITE 2022"
+  ],
+  "s19-max-pro-s-zoom": [
+   "S19 MAX PRO S ZOOM"
+  ],
+  "s19-max": [
+   "S19 MAX",
+   "S19_MAX"
+  ],
+  "p13-blue-plus": [
+   "P13_BLUE_PLUS"
+  ],
+  "p13-max-blue": [
+   "P13_MAX_BLUE"
+  ],
+  "s19-max-pro-s-108mp": [
+   "S19 MAX PRO S 108 MP"
+  ],
+  "p13-blue-max-pro-lite-2022": [
+   "P13 BLUE MAX PRO LITE 2022"
+  ],
+  "p13-blue-max-lite-32gb": [
+   "P13 BLUE MAX LITE 32GB"
+  ],
+  "s19-max-pro-s": [
+   "S19 MAX PRO S"
+  ],
+  "p13-blue-maks": [
+   "P13_BLUE_MAKS"
+  ],
+  "s5521q": [
+   "ORANGE KOVA ONE",
+   "S5521"
+  ],
+  "cola-4g": [
+   "M671M4"
+  ],
+  "smart": [
+   "BLITZ"
+  ],
+  "zip": [
+   "RS2503-AU"
+  ],
+  "redmi-10a-sport": [
+   "DANDELION"
+  ],
+  "redmi-8a-dual": [
+   "8A DUAL"
+  ],
+  "redmi-k40-gaming": [
+   "ARES",
+   "M2012K10C"
+  ],
+  "redmi-pad-se-8-7": [
+   "24075RP89G"
+  ],
+  "redmi-k40s": [
+   "22021211RC"
+  ],
+  "redmi-note-9t": [
+   "A001XM"
+  ],
+  "redmi-10x": [
+   "M2004J7AC"
+  ],
+  "redmi-pad-se-8-7-4g": [
+   "24076RP19G"
+  ],
+  "redmi-note-11e": [
+   "22041219C"
+  ],
+  "redmi-k30-ultra": [
+   "M2006J10C"
   ]
  },
  "vsplit": {
@@ -160802,6 +161523,23 @@
     "code": "X20",
     "frp": false,
     "modes": []
+   }
+  ],
+  "galaxy-m10s": [
+   {
+    "code": "M10S",
+    "frp": true,
+    "modes": [
+     "UNISOC"
+    ]
+   },
+   {
+    "code": "SM-M107F",
+    "frp": true,
+    "modes": [
+     "MODEM",
+     "EUB"
+    ]
    }
   ],
   "galaxy-tab-a7-10-4": [
@@ -169467,6 +170205,16 @@
     ]
    }
   ],
+  "u9-pro": [
+   {
+    "code": "T1",
+    "frp": true,
+    "modes": [
+     "MTK",
+     "UNISOC"
+    ]
+   }
+  ],
   "note-22": [
    {
     "code": "NOTE 22",
@@ -171091,7 +171839,68 @@
     ]
    }
   ],
+  "redmi-a2-plus": [
+   {
+    "code": "WATER",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "23026RN54G",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "23028RNCAG",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "redmi-12": [
+   {
+    "code": "FIRE",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "23053RN02A",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "redmi-note-11-pro": [
+   {
+    "code": "2201116TG",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "VIVA",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "2201116SG",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "redmi-note-10": [
+   {
+    "code": "M2101K7AG",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
    {
     "code": "M2103K19C",
     "frp": true,
@@ -171105,6 +171914,60 @@
     "modes": [
      "EDL"
     ]
+   },
+   {
+    "code": "SUNNY",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   }
+  ],
+  "redmi-note-11": [
+   {
+    "code": "SPES",
+    "frp": true,
+    "modes": [
+     "EDL"
+    ]
+   },
+   {
+    "code": "2201117TG",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "2201117TY",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "redmi-note-13-pro": [
+   {
+    "code": "EMERALD",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "23117RA68G",
+    "frp": false,
+    "modes": []
+   }
+  ],
+  "redmi-k40-gaming": [
+   {
+    "code": "ARES",
+    "frp": true,
+    "modes": [
+     "MTK"
+    ]
+   },
+   {
+    "code": "M2012K10C",
+    "frp": false,
+    "modes": []
    }
   ]
  },
@@ -204605,6 +205468,14 @@
    }
   },
   "galaxy-m10s": {
+   "M10S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
    "SM-M107F": {
     "chimera": {
      "frp": true,
@@ -246622,7 +247493,8 @@
     "chimera": {
      "frp": true,
      "modes": [
-      "MTK"
+      "MTK",
+      "UNISOC"
      ]
     }
    }
@@ -265735,6 +266607,22 @@
    "M2006C3LVG": {}
   },
   "redmi-note-10s": {
+   "M2101K7BG": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "M2101K7BL": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "M2101K7BNY": {},
    "ROSEMARY": {
     "chimera": {
@@ -265756,7 +266644,18 @@
    }
   },
   "redmi-a2-plus": {
-   "23028RNCAG": {},
+   "23026RN54G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "23028RNCAG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "WATER": {
     "chimera": {
      "frp": true,
@@ -265777,6 +266676,14 @@
    }
   },
   "redmi-note-8-pro": {
+   "BEGONIA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "M1906G7E": {},
    "M1906G7G": {},
    "M1906G7I": {},
@@ -265791,7 +266698,12 @@
    }
   },
   "redmi-12": {
-   "23053RN02A": {},
+   "23053RN02A": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "23053RN02I": {},
    "23053RN02L": {},
    "23053RN02Y": {},
@@ -265813,6 +266725,14 @@
      ]
     }
    },
+   "M2007J22C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "MERLIN": {
     "chimera": {
      "frp": true,
@@ -265823,6 +266743,14 @@
    }
   },
   "redmi-note-11s": {
+   "2201117SG": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "2201117SY": {},
    "FLEUR": {
     "chimera": {
@@ -265858,6 +266786,20 @@
    "M2006C3MT": {}
   },
   "redmi-note-11-pro": {
+   "2201116SG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "2201116TG": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "VIVA": {
     "chimera": {
      "frp": true,
@@ -265868,7 +266810,14 @@
    }
   },
   "redmi-note-10": {
-   "M2101K7AG": {},
+   "M2101K7AG": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
    "M2101K7AI": {},
    "M2103K19C": {
     "chimera": {
@@ -265885,13 +266834,31 @@
       "EDL"
      ]
     }
+   },
+   "SUNNY": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
    }
   },
   "redmi-note-11": {
-   "2201117TG": {},
+   "2201117TG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "2201117TI": {},
    "2201117TL": {},
-   "2201117TY": {},
+   "2201117TY": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "SPES": {
     "chimera": {
      "frp": true,
@@ -265913,7 +266880,14 @@
   },
   "redmi-note-12-pro-5g": {
    "22101316C": {},
-   "22101316G": {},
+   "22101316G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
    "22101316I": {},
    "RUBY": {
     "chimera": {
@@ -266036,6 +267010,560 @@
      "frp": true,
      "modes": [
       "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13-blue-max-l-2022": {
+   "P13 BLUE MAXL 2022": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13-blue": {
+   "P13_BLUE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "p13-blue-max": {
+   "P13_BLUE_MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "m8-go": {
+   "M8 GO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "s19-max-pro": {
+   "S19 MAX PRO": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13": {
+   "P13": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13-blue-2022": {
+   "P13 BLUE 2022": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "P13 BLUE MAX LITE 2022": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "s19-max-pro-s-zoom": {
+   "S19 MAX PRO S ZOOM": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "s19-max": {
+   "S19 MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "S19_MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "p13-blue-plus": {
+   "P13_BLUE_PLUS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "p13-max-blue": {
+   "P13_MAX_BLUE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "s19-max-pro-s-108mp": {
+   "S19 MAX PRO S 108 MP": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "p13-blue-max-pro-lite-2022": {
+   "P13 BLUE MAX PRO LITE 2022": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13-blue-max-lite-32gb": {
+   "P13 BLUE MAX LITE 32GB": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "s19-max-pro-s": {
+   "S19 MAX PRO S": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "p13-blue-maks": {
+   "P13_BLUE_MAKS": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "s5521q": {
+   "ORANGE KOVA ONE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   },
+   "S5521": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "cola-4g": {
+   "M671M4": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "smart": {
+   "BLITZ": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "zip": {
+   "RS2503-AU": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "UNISOC"
+     ]
+    }
+   }
+  },
+  "redmi-10a-sport": {
+   "DANDELION": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-10a": {
+   "220233L2C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "220233L2G": {}
+  },
+  "redmi-8a-dual": {
+   "8A DUAL": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "redmi-note-13-pro": {
+   "23117RA68G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "2312FPCA6G": {},
+   "EMERALD": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-10-pro": {
+   "M2101K6G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "M2101K6I": {},
+   "M2101K6P": {},
+   "M2101K6R": {},
+   "M2101K6T": {}
+  },
+  "redmi-k40-gaming": {
+   "ARES": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "M2012K10C": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "redmi-k30-pro": {
+   "LMI": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "M2001J11C": {},
+   "M2004J11G": {}
+  },
+  "redmi-9t": {
+   "M2010J19SC": {},
+   "M2010J19SG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "M2010J19SI": {},
+   "M2010J19SL": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "M2010J19SR": {},
+   "M2010J19ST": {}
+  },
+  "redmi-note-9-pro-max": {
+   "M2003J6B1I": {},
+   "NOTE 9 PRO MAX": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "redmi-pad-se-8-7": {
+   "24075RP89G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-10-5g": {
+   "M2103K19C": {},
+   "M2103K19G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-k40s": {
+   "22021211RC": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   }
+  },
+  "redmi-14c": {
+   "2409BRN2CA": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "2409BRN2CY": {}
+  },
+  "redmi-note-9t": {
+   "A001XM": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-10x": {
+   "M2004J7AC": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-12c": {
+   "22120RN86C": {},
+   "22120RN86G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "22120RN86H": {},
+   "22120RN86I": {},
+   "22126RN91Y": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "2212ARNC4L": {}
+  },
+  "redmi-13c": {
+   "23100RN82L": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   },
+   "23106RN0DA": {},
+   "23108RN04Y": {},
+   "2311DRN14I": {}
+  },
+  "redmi-15": {
+   "25062RN2DA": {},
+   "25062RN2DY": {},
+   "CREEK": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "redmi-10c": {
+   "220333QAG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "220333QL": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "220333QNY": {}
+  },
+  "redmi-note-13-pro-5g": {
+   "23090RA98G": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "2312CRAD3C": {},
+   "2312DRA50C": {},
+   "2312DRA50G": {},
+   "2312DRA50I": {}
+  },
+  "redmi-note-14-pro-plus": {
+   "24115RA8EG": {},
+   "24116RACCG": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "redmi-13c-5g": {
+   "23124RN87C": {},
+   "23124RN87G": {},
+   "23124RN87I": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-14": {
+   "24117RN76G": {},
+   "TANZANITE": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-9-pro": {
+   "CURTANA": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "EDL"
+     ]
+    }
+   },
+   "M2003J6B2G": {}
+  },
+  "redmi-pad-se-8-7-4g": {
+   "24076RP19G": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-11e": {
+   "22041219C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
+     ]
+    }
+   }
+  },
+  "redmi-note-10t-5g": {
+   "M2103K19I": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   }
+  },
+  "redmi-k30-ultra": {
+   "M2006J10C": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MTK"
      ]
     }
    }
@@ -266884,12 +268412,6 @@
   "lg-zero": {
    "LG-H650AR": {}
   },
-  "redmi-13c": {
-   "23100RN82L": {},
-   "23106RN0DA": {},
-   "23108RN04Y": {},
-   "2311DRN14I": {}
-  },
   "redmi-a2": {
    "23026RN54G": {},
    "23028RN4DG": {},
@@ -266910,36 +268432,9 @@
   "redmi-10-je": {
    "XIG02": {}
   },
-  "redmi-10a": {
-   "220233L2G": {}
-  },
-  "redmi-10c": {
-   "220333QAG": {},
-   "220333QL": {},
-   "220333QNY": {}
-  },
-  "redmi-12c": {
-   "22120RN86C": {},
-   "22120RN86G": {},
-   "22120RN86H": {},
-   "22120RN86I": {},
-   "2212ARNC4L": {}
-  },
   "redmi-13-4g": {
    "24040RN64Y": {},
    "2404APC5FG": {}
-  },
-  "redmi-13c-5g": {
-   "23124RN87C": {},
-   "23124RN87G": {},
-   "23124RN87I": {}
-  },
-  "redmi-14c": {
-   "2409BRN2CY": {}
-  },
-  "redmi-15": {
-   "25062RN2DA": {},
-   "25062RN2DY": {}
   },
   "redmi-1s": {
    "2013028": {},
@@ -267056,13 +268551,6 @@
   "redmi-9c-nfc": {
    "M2006C3MNG": {}
   },
-  "redmi-9t": {
-   "M2010J19SC": {},
-   "M2010J19SG": {},
-   "M2010J19SI": {},
-   "M2010J19SR": {},
-   "M2010J19ST": {}
-  },
   "redmi-a1": {
    "220733SG": {},
    "220733SH": {},
@@ -267106,10 +268594,6 @@
    "M1912G7BE": {},
    "M1912G7BI": {}
   },
-  "redmi-k30-pro": {
-   "M2001J11C": {},
-   "M2004J11G": {}
-  },
   "redmi-k40-pro": {
    "M2012K11C": {}
   },
@@ -267122,22 +268606,8 @@
   "redmi-k80": {
    "24117RK2CC": {}
   },
-  "redmi-note-10-5g": {
-   "M2103K19C": {},
-   "M2103K19G": {}
-  },
   "redmi-note-10-je": {
    "XIG02": {}
-  },
-  "redmi-note-10-pro": {
-   "M2101K6G": {},
-   "M2101K6I": {},
-   "M2101K6P": {},
-   "M2101K6R": {},
-   "M2101K6T": {}
-  },
-  "redmi-note-10t-5g": {
-   "M2103K19I": {}
   },
   "redmi-note-11-pro-4g": {
    "2201116TG": {}
@@ -267186,28 +268656,12 @@
    "2312DRAABG": {},
    "2312DRAABI": {}
   },
-  "redmi-note-13-pro": {
-   "23117RA68G": {},
-   "2312FPCA6G": {}
-  },
   "redmi-note-13-pro-4g": {
    "23117RA68G": {},
    "2312FPCA6G": {}
   },
-  "redmi-note-13-pro-5g": {
-   "2312CRAD3C": {},
-   "2312DRA50C": {},
-   "2312DRA50G": {},
-   "2312DRA50I": {}
-  },
-  "redmi-note-14": {
-   "24117RN76G": {}
-  },
   "redmi-note-14-5g": {
    "24094RAD4G": {}
-  },
-  "redmi-note-14-pro-plus": {
-   "24115RA8EG": {}
   },
   "redmi-note-2": {
    "2015051": {},
@@ -267268,16 +268722,10 @@
   "redmi-note-8t": {
    "M1908C3XG": {}
   },
-  "redmi-note-9-pro": {
-   "M2003J6B2G": {}
-  },
   "redmi-note-9-pro-5g": {
    "M2007J17C": {},
    "M2007J17G": {},
    "M2007J17I": {}
-  },
-  "redmi-note-9-pro-max": {
-   "M2003J6B1I": {}
   },
   "redmi-note-9t-5g": {
    "M2007J22G": {},
