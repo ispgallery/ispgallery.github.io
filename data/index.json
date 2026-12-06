@@ -4,7 +4,7 @@
    "id": "samsung",
    "name": "Samsung",
    "series": 11,
-   "models": 565,
+   "models": 567,
    "hasTool": true,
    "hasIsp": false
   },
@@ -36681,6 +36681,22 @@
    "sn": "Enjoy Series",
    "m": "huawei-enjoy-8e",
    "mn": "Huawei Enjoy 8e"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "s-series",
+   "sn": "S Series",
+   "m": "galaxy-s8-demo-unit",
+   "mn": "Galaxy S8+ Demo Unit"
+  },
+  {
+   "b": "samsung",
+   "bn": "Samsung",
+   "s": "tab-series",
+   "sn": "Tab Series",
+   "m": "galaxy-tab-e-7-0-2016-duos",
+   "mn": "Galaxy Tab E 7.0 2016 Duos"
   }
  ],
  "routes": {
@@ -84150,6 +84166,8 @@
       8,
       9,
       10,
+      11,
+      12,
       13
      ],
      "bit": 13
@@ -87742,6 +87760,30 @@
     }
    ],
    "routeOnly": true
+  },
+  "galaxy-s8-demo-unit": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "Modem",
+     "tool": "Chimera"
+    }
+   ],
+   "routeOnly": true
+  },
+  "galaxy-tab-e-7-0-2016-duos": {
+   "r": "tool",
+   "alts": [
+    {
+     "mode": "ODIN",
+     "tool": "Chimera",
+     "bits": [
+      0
+     ],
+     "bit": 0
+    }
+   ],
+   "routeOnly": true
   }
  },
  "codes": {
@@ -87822,6 +87864,7 @@
    "BMH-AN10"
   ],
   "honor-3c": [
+   "H30-C00",
    "H30-L01",
    "H30-L01M",
    "H30-L02",
@@ -90270,8 +90313,10 @@
    "Y635-L21"
   ],
   "huawei-y6ii": [
+   "CAM-AL00",
    "CAM-L03",
-   "CAM-L21"
+   "CAM-L21",
+   "CAM-L32"
   ],
   "huawei-y6p": [
    "MED-L49",
@@ -92526,9 +92571,11 @@
   ],
   "huawei-p8-lite": [
    "503HW",
+   "ALE-CL00",
    "ALE-L01",
    "ALE-L02",
    "ALE-L03",
+   "ALE-L04",
    "ALE-L21",
    "ALE-L22",
    "ALE-L23",
@@ -92538,8 +92585,7 @@
    "ALE-L53",
    "ALE-L62",
    "ALE-TL00",
-   "ALE-UL00",
-   "HWALE-Q"
+   "ALE-UL00"
   ],
   "huawei-mediapad-m3": [
    "BTV-DL09"
@@ -92553,6 +92599,7 @@
    "PIC-LX9"
   ],
   "huawei-nova": [
+   "CAN-L11",
    "HWCAN",
    "HWCAZ"
   ],
@@ -92575,7 +92622,9 @@
   ],
   "huawei-y7-prime-2018": [
    "HWLDN-Q",
+   "LDN-L01",
    "LDN-L21",
+   "LDN-LX3",
    "LDN-TL10"
   ],
   "honor-4a": [
@@ -92593,7 +92642,8 @@
   ],
   "honor-5a": [
    "CAM-L03E",
-   "CAM-L22"
+   "CAM-L22",
+   "CAM-L53"
   ],
   "huawei-y6-prime-2018": [
    "ATU-L42",
@@ -96538,6 +96588,11 @@
   ],
   "huawei-ascend-mate-2": [
    "MT-L05",
+   "MT2-C00",
+   "MT2-L01",
+   "MT2-L02",
+   "MT2-L03",
+   "MT2-L05",
    "MT2-U071",
    "MT2C00",
    "MT2L01",
@@ -96714,6 +96769,8 @@
    "G730-U27"
   ],
   "honor-4c": [
+   "CHM-CL00",
+   "CHM-CL10",
    "CHM-TL00",
    "CHM-TL00H",
    "CHM-TL10",
@@ -97446,6 +97503,13 @@
   ],
   "huawei-p8-lite": [
    {
+    "code": "ALE-CL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ALE-L01",
     "frp": true,
     "modes": [
@@ -97461,6 +97525,13 @@
    },
    {
     "code": "ALE-L03",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ALE-L04",
     "frp": true,
     "modes": [
      "MODEM"
@@ -97549,6 +97620,13 @@
   ],
   "huawei-nova": [
    {
+    "code": "CAN-L11",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "HWCAN",
     "frp": true,
     "modes": [
@@ -97577,7 +97655,21 @@
   ],
   "huawei-y7-prime-2018": [
    {
+    "code": "LDN-L01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "LDN-L21",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "LDN-LX3",
     "frp": true,
     "modes": [
      "MODEM"
@@ -98720,7 +98812,21 @@
   ],
   "huawei-y6-2018": [
    {
+    "code": "ATU-L21",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
     "code": "ATU-LX2",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "ATU-LX3",
     "frp": true,
     "modes": [
      "MODEM"
@@ -99921,6 +100027,11 @@
     "modes": [
      "MODEM"
     ]
+   },
+   {
+    "code": "H30-C00",
+    "frp": false,
+    "modes": []
    },
    {
     "code": "H30-T00",
@@ -102978,6 +103089,74 @@
     "modes": []
    }
   ],
+  "honor-4c": [
+   {
+    "code": "CHM-TL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-TL00H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-TL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-TL10H",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-U01",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-U23",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-UL00",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-UL10",
+    "frp": true,
+    "modes": [
+     "MODEM"
+    ]
+   },
+   {
+    "code": "CHM-CL00",
+    "frp": false,
+    "modes": []
+   },
+   {
+    "code": "CHM-CL10",
+    "frp": false,
+    "modes": []
+   }
+  ],
   "galaxy-s26-ultra": [
    {
     "code": "SM-S948U",
@@ -105277,6 +105456,14 @@
    }
   },
   "huawei-y6ii": {
+   "CAM-AL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "CAM-L03": {
     "chimera": {
      "frp": true,
@@ -105286,6 +105473,14 @@
     }
    },
    "CAM-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAM-L32": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -107886,6 +108081,14 @@
      "modes": []
     }
    },
+   "ALE-CL00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ALE-L01": {
     "chimera": {
      "frp": true,
@@ -107903,6 +108106,14 @@
     }
    },
    "ALE-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "ALE-L04": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -108134,6 +108345,14 @@
    }
   },
   "huawei-nova": {
+   "CAN-L11": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "HWCAN": {
     "chimera": {
      "frp": true,
@@ -108509,7 +108728,23 @@
      "modes": []
     }
    },
+   "LDN-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "LDN-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "LDN-LX3": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -108718,6 +108953,14 @@
     }
    },
    "CAM-L22": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "CAM-L53": {
     "chimera": {
      "frp": true,
      "modes": [
@@ -114202,7 +114445,14 @@
      "modes": []
     }
    },
-   "ATU-L21": {},
+   "ATU-L21": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "ATU-L22": {
     "chimera": {
      "frp": false,
@@ -114218,7 +114468,14 @@
      ]
     }
    },
-   "ATU-LX3": {}
+   "ATU-LX3": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   }
   },
   "huawei-matepad-11-5-papermatte": {
    "btk-w09": {
@@ -120911,6 +121168,12 @@
    }
   },
   "honor-3c": {
+   "H30-C00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "H30-L01": {
     "chimera": {
      "frp": true,
@@ -140526,6 +140789,46 @@
      ]
     }
    },
+   "MT2-C00": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MT2-L01": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MT2-L02": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MT2-L03": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
+   "MT2-L05": {
+    "chimera": {
+     "frp": true,
+     "modes": [
+      "MODEM"
+     ]
+    }
+   },
    "MT2-U071": {
     "chimera": {
      "frp": true,
@@ -142029,6 +142332,18 @@
    }
   },
   "honor-4c": {
+   "CHM-CL00": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
+   "CHM-CL10": {
+    "chimera": {
+     "frp": false,
+     "modes": []
+    }
+   },
    "CHM-TL00": {
     "chimera": {
      "frp": true,
