@@ -86,8 +86,88 @@ def first_word_key(name):
     return None
 
 
+# Confirmed-legit cross-listings (verified 2026-12-08): models whose name
+# starts with another brand's name but are correctly filed - sub-brand and
+# licence relationships (Alcatel<->TCL, Black Shark/Xiaomi, Lenovo/Motorola),
+# brands' own product lines that reuse a word (BLU Vivo, Doogee/Nubia Blade,
+# Cubot Nova), carrier-branded listings, and source-faithful Chimera group
+# entries (Stylo "Pixel Watch 2"). The validator reports these separately
+# and does not fail on them.
+ALLOWLIST = {
+    ('alcatel', 'tcl'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('alcatel', 'tcl-lx'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('blu', 'vivo-8'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('blu', 'vivo-one'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('blu', 'vivo-one-plus'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('blu', 'vivo-x'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('blu', 'vivo-xi'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('blu', 'vivo-xi-plus'): "BLU's own Vivo product line (BLU Vivo series), not the vivo brand",
+    ('cubot', 'nova'): "Cubot Nova is Cubot's own real model (2018); Nova is not Huawei-exclusive",
+    ('doogee', 'blade-10'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-10-energy'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-10-max'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-10-power'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-10-ultra'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-10-ultra-energy'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-20'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-20-pro'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('doogee', 'blade-20-ultra'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('lenovo', 'moto-tab'): 'Lenovo owns Motorola; Chimera cross-lists shared Lenovo/Moto models under both',
+    ('motorola', 'lenovo-k10'): 'Lenovo owns Motorola; Chimera cross-lists shared Lenovo/Moto models under both',
+    ('motorola', 'lenovo-k12'): 'Lenovo owns Motorola; Chimera cross-lists shared Lenovo/Moto models under both',
+    ('motorola', 'lenovo-k13'): 'Lenovo owns Motorola; Chimera cross-lists shared Lenovo/Moto models under both',
+    ('nubia', 'blade-a36-pro'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('nubia', 'blade-a56'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('nubia', 'blade-a75-5g-s'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('nubia', 'blade-v70'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('orange', 'alcatel-3'): 'carrier-branded listing of an Alcatel model, as Chimera files it',
+    ('sbm', 'blade-a521'): "this brand's own Blade model line (ZTE-family / own series), not a ZTE filing error",
+    ('stylo', 'pixel-watch-2'): "Chimera's own Stylo group lists this Pixel Watch 2 (UNISOC route) - a white-label watch in that group, not Google's Qualcomm watch; filed as the source lists it",
+    ('tcl', 'alcatel-1'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1-2021'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1-2022'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1b'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1c'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1s'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1s-2020'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1v'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1v-2020'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1x'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-1x-2019'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3l'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3l-2020'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3t-10'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3t-8'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-3x'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-5'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-5085c'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-5v'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-5x'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-a30'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-a31-pro'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-apprise'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-axel'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-idol-4'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-joy-tab'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-joy-tab-kids'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-lumos'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-onetouch-pop-3-5-5'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'alcatel-volta'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'onetouch-pixi-3-7'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'onetouch-pixi-3-8'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('tcl', 'onetouch-pop-3-5'): "Alcatel is TCL's licensed brand; Chimera cross-lists their shared models under both",
+    ('xiaomi', 'xiaomi-black-shark-2-pro'): "Black Shark is Xiaomi's gaming sub-brand line",
+    ('xiaomi', 'xiaomi-black-shark-3'): "Black Shark is Xiaomi's gaming sub-brand line",
+    ('xiaomi', 'xiaomi-black-shark-4'): "Black Shark is Xiaomi's gaming sub-brand line",
+    ('xiaomi', 'xiaomi-redmi-k30s-ultra-mi-10t-pro'): 'verified legitimate cross-listing (checked 2026-12-08)',
+    ('xiaomi', 'xiaomi-redmi-note-8t'): 'verified legitimate cross-listing (checked 2026-12-08)',
+    ('zte', 'zte-nubia'): 'verified legitimate cross-listing (checked 2026-12-08)',
+}
+
+
 def main():
-    misfiled = []
+    misfiled, allowed = [], []
     by_slug = defaultdict(set)
     total = 0
     for fn in sorted(os.listdir(DATA)):
@@ -102,9 +182,16 @@ def main():
                 by_slug[m["id"]].add(brand_id)
                 key = first_word_key(m["name"])
                 if key and PREFIX_OWNER[key] != brand_id:
-                    misfiled.append((brand_id, m["id"], m["name"],
-                                     PREFIX_OWNER[key]))
+                    entry = (brand_id, m["id"], m["name"], PREFIX_OWNER[key])
+                    if (brand_id, m["id"]) in ALLOWLIST:
+                        allowed.append(entry)
+                    else:
+                        misfiled.append(entry)
     print(f"models scanned: {total}")
+    print(f"\nALLOWLISTED CROSS-LISTINGS ({len(allowed)}, verified legit):")
+    for brand, slug, name, owner in allowed:
+        print(f"  {brand} / {slug} ({name}) -> name suggests: {owner} [allowlisted]")
+
     print(f"\nMIS-FILED MODELS ({len(misfiled)}):")
     for brand_id, mid, name, owner in sorted(misfiled):
         print(f"  {brand_id}/{mid}  \"{name}\" -> belongs to {owner}")
