@@ -568,10 +568,16 @@
         if (bp && bp.bit !== undefined && bp.bit !== null) return '<span class="route-proof">✓ ' + esc(bp.tool) + " bit " + esc(String(bp.bit)) + "</span>";
         return '<span class="route-proof listed">✓ ' + esc(fallbackTool || "") + " listed — no patch/bit proof</span>";
       }
-      function routeBadgeHtml(modelId) {
+      function liteOf(modelId, brandId) {
+        /* routes-lite keys are namespaced "<brand>/<model-slug>" (bare slugs
+           collide across brands); fall back to the bare key for safety. */
+        if (brandId && LITE[brandId + "/" + modelId]) return LITE[brandId + "/" + modelId];
+        return LITE[modelId] || null;
+      }
+      function routeBadgeHtml(modelId, brandId) {
         var r = routeOf(modelId);
         if (!r) {
-          var L = LITE[modelId];
+          var L = liteOf(modelId, brandId);
           if (!L) return "";
           if (L[0] === 2) return '<span class="route-badge isp">🔧 ISP ONLY</span>';
           var lh = '<span class="route-badge tool">⚡ ' + esc(L[1]) + "</span>";
@@ -594,16 +600,16 @@
         return h;
       }
       var routeFilter = "all";
-      function modelMatchesRoute(modelId) {
+      function modelMatchesRoute(modelId, brandId) {
         if (routeFilter === "all") return true;
         var r = routeOf(modelId);
         if (r) return r.r === routeFilter;
-        var L = LITE[modelId];
+        var L = liteOf(modelId, brandId);
         if (!L) return false;
         return routeFilter === "tool" ? L[0] === 1 : L[0] === 2;
       }
-      function seriesHasRoute(series) {
-        return series.models.some(function (m) { return modelMatchesRoute(m.id); });
+      function seriesHasRoute(series, brandId) {
+        return series.models.some(function (m) { return modelMatchesRoute(m.id, brandId); });
       }
       function brandHasRoute(brand) {
         if (!BRAND_FILES[brand.id] && brand._meta) {
@@ -611,7 +617,7 @@
           if (routeFilter === "isp") return !!brand._meta.hasIsp;
           return true;
         }
-        return brand.series.some(function (s) { return seriesHasRoute(s); });
+        return brand.series.some(function (s) { return seriesHasRoute(s, brand.id); });
       }
       function routeChipsHtml() {
         function chip(val, label, cls) {
@@ -716,7 +722,7 @@
           { label: brand.name }
         ]);
         var seriesList = brand.series.filter(function (s) {
-          return routeFilter === "all" || seriesHasRoute(s);
+          return routeFilter === "all" || seriesHasRoute(s, brand.id);
         });
         view.innerHTML = routeChipsHtml() + (seriesList.length ? folderGrid(seriesList.map(function (s) {
           return {
@@ -737,7 +743,7 @@
           { label: brand.name, href: hashFor("b", brand.id) },
           { label: series.name }
         ]);
-        var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id); });
+        var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id, brand.id); });
         view.innerHTML = routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
           var n = modelPhotoCount(m.id);
           var rt = routeOf(m.id);
@@ -750,7 +756,7 @@
               ? (first0.mode ? first0.mode + " · " + first0.tool : "Cable route · " + first0.tool) + (alts0.length > 1 ? " +" + (alts0.length - 1) + " more" : "")
               : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout"),
             href: hashFor("b", brand.id, series.id, m.id),
-            badge: routeBadgeHtml(m.id)
+            badge: routeBadgeHtml(m.id, brand.id)
           };
         })) : routeFilterEmptyHtml());
         wireRouteChips();
@@ -1051,7 +1057,8 @@
           return {
             brand: { id: e.b, name: e.bn },
             series: { id: e.s, name: e.sn },
-            model: { id: e.m, name: e.mn }
+            model: { id: e.m, name: e.mn },
+            codes: e.c || []
           };
         });
       }
@@ -1094,7 +1101,7 @@
         var q = searchInput.value.trim().toLowerCase().replace(/\s+/g, "");
         if (q.length < 2) { closeSearch(); return; }
         var hits = ALL_MODELS.filter(function (e) {
-          return modelMatchesRoute(e.model.id) &&
+          return modelMatchesRoute(e.model.id, e.brand.id) &&
                  (e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
                   e.model.id.replace(/-/g, "").indexOf(q) !== -1);
         }).slice(0, 8);
@@ -1103,7 +1110,7 @@
         } else {
           searchResults.innerHTML = hits.map(function (e, i) {
             return '<button type="button" data-hit="' + i + '"><span class="fw-semibold">' +
-              esc(e.model.name) + routeBadgeHtml(e.model.id) + '</span><span class="sr-brand">' +
+              esc(e.model.name) + routeBadgeHtml(e.model.id, e.brand.id) + '</span><span class="sr-brand">' +
               esc(e.brand.name + " · " + e.series.name) + "</span></button>";
           }).join("");
           searchResults.querySelectorAll("[data-hit]").forEach(function (btn, i) {
