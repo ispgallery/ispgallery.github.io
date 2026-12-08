@@ -164,7 +164,7 @@
         .crumbs [aria-current] { color: var(--ink-3); }
       }
       .title { font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; overflow-wrap: anywhere; }
-      .title .code { font-family: var(--mono); font-weight: 600; font-size: 0.72em; letter-spacing: 0; color: var(--accent); white-space: nowrap; }
+      .title .code { font-family: var(--mono); font-weight: 600; font-size: 0.72em; letter-spacing: 0; color: var(--accent); overflow-wrap: anywhere; }
       .sub { margin-top: 4px; font-size: 14px; color: var(--ink-2); }
       @media (min-width: 768px) { .title { font-size: 32px; } }
       .page-head { padding-bottom: 20px; }
@@ -226,6 +226,9 @@
       .empty strong { display: block; color: var(--ink); font-size: 16px; font-weight: 600; margin-bottom: 4px; }
       .empty a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 600; }
       .empty .btn { margin-top: 16px; }
+      .empty.compact { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; text-align: left; border-style: solid; border-color: var(--line); background: var(--surface); }
+      .empty.compact svg.i { width: 20px; height: 20px; margin: 1px 0 0; flex: none; }
+      .empty.compact strong { font-size: 15px; margin-bottom: 2px; }
       .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: var(--r); border: 0; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 15px; }
       .notice { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 0 0 0 14px; border: 1px solid var(--warn-line); background: var(--warn-soft); border-radius: var(--r); font-size: 14px; color: var(--ink); }
       .notice > svg { color: var(--warn); }
@@ -980,8 +983,8 @@
         var rt = routeOf(brand.id, model.id);
         if (!total && !cat0) {
           main = rt && rt.routeOnly
-            ? '<div class="empty">' + ic(I.check) + "<strong>No photos needed</strong>This model has a software route below. If an ISP fallback photo is published, it will appear here.</div>"
-            : '<div class="empty">' + ic(I.image) + "<strong>No photos yet</strong>Nothing has been published for " + esc(model.name) + " so far.</div>";
+            ? '<div class="empty compact">' + ic(I.check) + "<div><strong>No photos needed</strong>This model has a software route. If an ISP fallback photo is published, it will appear here.</div></div>"
+            : '<div class="empty compact">' + ic(I.image) + "<div><strong>No photos yet</strong>Nothing has been published for " + esc(model.name) + " so far.</div></div>";
         } else {
           /* Tabs only when there is a choice: categories with photos, plus an
              empty one when its URL was opened directly. */
