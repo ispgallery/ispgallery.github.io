@@ -267,16 +267,18 @@
       .search-results {
         position: absolute; left: 0; right: 0; top: calc(100% + 6px);
         background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-        box-shadow: 0 18px 40px rgba(0,0,0,0.45); z-index: 20; overflow: hidden;
+        box-shadow: 0 18px 40px rgba(0,0,0,0.45); z-index: 20; overflow-y: auto;
+        max-height: 60vh;
       }
-      .search-results button {
+      .search-results a {
         display: flex; justify-content: space-between; align-items: center; gap: 1rem;
         width: 100%; text-align: left; background: var(--surface); color: var(--ink); border: 0;
-        border-bottom: 1px solid var(--border);
-        padding: 0.7rem 1rem; min-height: 3rem;
+        border-bottom: 1px solid var(--border); text-decoration: none;
+        padding: 0.55rem 1rem; min-height: 3rem; max-height: 4rem;
       }
-      .search-results button:last-child { border-bottom: 0; }
-      .search-results button:hover, .search-results button:focus-visible { background: var(--surface-hover); }
+      .search-results a:last-child { border-bottom: 0; }
+      .search-results a:hover, .search-results a:focus-visible, .search-results a.active { background: var(--surface-hover); color: var(--ink); }
+      .search-more { padding: 0.6rem 1rem; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
       .search-results .sr-brand { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
       .search-none { padding: 0.85rem 1rem; color: var(--muted); }
 
@@ -381,11 +383,16 @@
           type="search"
           class="form-control form-control-lg"
           id="searchInput"
-          placeholder="Search a model — e.g. A12, Note 11, Y20"
+          placeholder="Model or code — A12, SM-A057F"
           autocomplete="off"
           aria-label="Search a model"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="searchResults"
+          aria-activedescendant=""
         />
-        <div class="search-results d-none" id="searchResults"></div>
+        <div class="search-results d-none" id="searchResults" role="listbox" aria-label="Model search results"></div>
       </div>
 
       <div id="view" class="pt-3" tabindex="-1"><div class="skel-grid" aria-hidden="true"><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div></div></div>
@@ -1162,7 +1169,71 @@
       var searchInput = document.getElementById("searchInput");
       var searchResults = document.getElementById("searchResults");
 
-      function closeSearch() { searchResults.classList.add("d-none"); searchResults.innerHTML = ""; }
+      var searchHits = [], searchActive = -1;
+      function closeSearch() {
+        searchResults.classList.add("d-none"); searchResults.innerHTML = "";
+        searchHits = []; searchActive = -1;
+        searchInput.setAttribute("aria-expanded", "false");
+        searchInput.setAttribute("aria-activedescendant", "");
+      }
+      function setSearchActive(i) {
+        searchActive = i;
+        searchResults.querySelectorAll("a[data-hit]").forEach(function (a, j) {
+          a.classList.toggle("active", j === i);
+          a.setAttribute("aria-selected", j === i ? "true" : "false");
+        });
+        if (i >= 0) {
+          searchInput.setAttribute("aria-activedescendant", "sr-" + i);
+          var el = document.getElementById("sr-" + i);
+          if (el) el.scrollIntoView({ block: "nearest" });
+        } else {
+          searchInput.setAttribute("aria-activedescendant", "");
+        }
+      }
+      /* Ranking: code exact (0) > name exact (1) > code prefix (2) > name
+         prefix (3) > word-prefix (4) > code contains (5) > name contains (6).
+         Name matching is word-prefix based, so "a12" matches the word "A12"
+         but not "Nova 12". Contains-tier name hits are only used when no
+         better tier produced a hit. Codes match case-insensitively with
+         spaces/dashes ignored. Same-brand hits sort first when the user is
+         inside a brand. */
+      function searchModels(raw) {
+        var q = raw.trim().toLowerCase();
+        var tokens = q.split(/[\s-]+/).filter(Boolean);
+        var qSquash = q.replace(/[\s-]+/g, "");
+        var qCode = raw.trim().toUpperCase().replace(/[\s-]+/g, "");
+        var curBrand = (location.hash.split("/")[2] || "");
+        var out = [];
+        ALL_MODELS.forEach(function (e) {
+          if (!modelMatchesRoute(e.model.id, e.brand.id)) return;
+          var rank = -1, matchedCode = null;
+          if (qCode.length >= 3) {
+            for (var i = 0; i < e.codes.length; i++) {
+              var c = e.codes[i].toUpperCase().replace(/[\s-]+/g, "");
+              if (c === qCode) { rank = 0; matchedCode = e.codes[i]; break; }
+              if (c.indexOf(qCode) === 0) { if (rank < 0 || rank > 2) { rank = 2; matchedCode = matchedCode || e.codes[i]; } }
+              else if (c.indexOf(qCode) !== -1 && rank < 0) { rank = 5; matchedCode = e.codes[i]; }
+            }
+          }
+          var name = e.model.name.toLowerCase();
+          var words = name.split(/[\s-]+/).filter(Boolean);
+          var nameRank = -1;
+          if (name.replace(/[\s-]+/g, "") === qSquash) nameRank = 1;
+          else if (tokens.length && tokens.every(function (t, i) { return words[i] && words[i].indexOf(t) === 0; })) nameRank = 3;
+          else if (tokens.length && tokens.every(function (t) { return words.some(function (w) { return w.indexOf(t) === 0; }); })) nameRank = 4;
+          else if (qSquash.length >= 2 && name.replace(/[\s-]+/g, "").indexOf(qSquash) !== -1) nameRank = 6;
+          if (nameRank >= 0 && (rank < 0 || nameRank < rank)) rank = nameRank;
+          if (rank >= 0) out.push({ e: e, rank: rank, matchedCode: matchedCode });
+        });
+        if (out.some(function (h) { return h.rank < 6; })) out = out.filter(function (h) { return h.rank < 6; });
+        out.sort(function (a, b) {
+          if (a.rank !== b.rank) return a.rank - b.rank;
+          var ab = a.e.brand.id === curBrand ? 0 : 1, bb = b.e.brand.id === curBrand ? 0 : 1;
+          if (ab !== bb) return ab - bb;
+          return a.e.model.name < b.e.model.name ? -1 : a.e.model.name > b.e.model.name ? 1 : 0;
+        });
+        return out;
+      }
       var searchState = 0, searchWaiters = [];
       function loadSearchData(cb) {
         if (searchState === 2) { if (cb) cb(); return; }
@@ -1186,61 +1257,65 @@
         });
       }
       searchInput.addEventListener("input", function () {
+        var raw = searchInput.value;
         if (searchState !== 2) {
-          if (searchInput.value.trim().length >= 2) {
+          if (raw.trim().length >= 2) {
             searchResults.innerHTML = '<div class="search-none">Loading search…</div>';
             searchResults.classList.remove("d-none");
+            searchInput.setAttribute("aria-expanded", "true");
           }
           loadSearchData(function () {
             searchInput.dispatchEvent(new Event("input"));
           });
           return;
         }
-        var q = searchInput.value.trim().toLowerCase().replace(/\s+/g, "");
-        if (q.length < 2) { closeSearch(); return; }
-        /* Code matching: case-insensitive, spaces and dashes ignored on both
-           sides, so "sm a055f", "SM-A055F" and "sma055f" all hit SM-A055F. */
-        var qCode = searchInput.value.trim().toUpperCase().replace(/[\s-]+/g, "");
-        function codeHit(e) {
-          if (qCode.length < 3) return null;
-          for (var i = 0; i < e.codes.length; i++) {
-            if (e.codes[i].toUpperCase().replace(/[\s-]+/g, "").indexOf(qCode) !== -1) return e.codes[i];
-          }
-          return null;
+        if (!raw.trim()) { closeSearch(); return; }
+        if (raw.trim().length === 1) {
+          searchHits = []; searchActive = -1;
+          searchResults.innerHTML = '<div class="search-none">Type 2 or more characters</div>';
+          searchResults.classList.remove("d-none");
+          searchInput.setAttribute("aria-expanded", "true");
+          return;
         }
-        var hits = ALL_MODELS.filter(function (e) {
-          if (!modelMatchesRoute(e.model.id, e.brand.id)) return false;
-          if (e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
-              e.model.id.replace(/-/g, "").indexOf(q) !== -1) { e._matchedCode = null; return true; }
-          var mc = codeHit(e);
-          e._matchedCode = mc;
-          return !!mc;
-        }).slice(0, 8);
-        if (!hits.length) {
-          searchResults.innerHTML = '<div class="search-none">No model found</div>';
+        var all = searchModels(raw);
+        searchHits = all.slice(0, 8);
+        searchActive = -1;
+        searchInput.setAttribute("aria-activedescendant", "");
+        if (!all.length) {
+          searchResults.innerHTML = '<div class="search-none">No model matches \u2018' + esc(raw.trim()) +
+            "\u2019. Try the code (for example SM-A057F) or fewer characters.</div>";
         } else {
-          searchResults.innerHTML = hits.map(function (e, i) {
-            return '<button type="button" data-hit="' + i + '"><span class="fw-semibold">' +
+          searchResults.innerHTML = searchHits.map(function (h, i) {
+            var e = h.e;
+            return '<a href="' + hashFor("b", e.brand.id, e.series.id, e.model.id) + '" role="option" id="sr-' + i +
+              '" data-hit="' + i + '" aria-selected="false"><span class="fw-semibold">' +
               esc(e.model.name) + routeBadgeHtml(e.model.id, e.brand.id) + '</span><span class="sr-brand">' +
-              esc(e.brand.name + " · " + e.series.name + (e._matchedCode ? " · " + e._matchedCode : "")) + "</span></button>";
-          }).join("");
-          searchResults.querySelectorAll("[data-hit]").forEach(function (btn, i) {
-            btn.addEventListener("click", function () {
-              var e = hits[i];
+              esc(e.brand.name + " · " + e.series.name + (h.matchedCode ? " · " + h.matchedCode : "")) + "</span></a>";
+          }).join("") + (all.length > 8 ? '<div class="search-more">Showing 8 of ' + all.length + " — keep typing</div>" : "");
+          searchResults.querySelectorAll("a[data-hit]").forEach(function (a) {
+            a.addEventListener("click", function () {
               closeSearch();
               searchInput.value = "";
-              location.hash = hashFor("b", e.brand.id, e.series.id, e.model.id);
             });
           });
         }
         searchResults.classList.remove("d-none");
+        searchInput.setAttribute("aria-expanded", "true");
       });
       searchInput.addEventListener("keydown", function (e) {
-        if (e.key === "Enter") {
-          var first = searchResults.querySelector("[data-hit]");
-          if (first) first.click();
+        var open = !searchResults.classList.contains("d-none") && searchHits.length;
+        if (e.key === "ArrowDown" && open) {
+          e.preventDefault();
+          setSearchActive((searchActive + 1) % searchHits.length);
+        } else if (e.key === "ArrowUp" && open) {
+          e.preventDefault();
+          setSearchActive((searchActive - 1 + searchHits.length) % searchHits.length);
+        } else if (e.key === "Enter") {
+          var a = searchResults.querySelector("a[data-hit='" + (searchActive >= 0 ? searchActive : 0) + "']");
+          if (open && a) { e.preventDefault(); a.click(); }
+        } else if (e.key === "Escape") {
+          closeSearch();
         }
-        if (e.key === "Escape") closeSearch();
       });
       document.addEventListener("click", function (e) {
         if (!searchWrap.contains(e.target)) closeSearch();
