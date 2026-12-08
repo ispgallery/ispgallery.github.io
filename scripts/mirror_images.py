@@ -105,14 +105,25 @@ def dry_run(by_url):
 
 
 def fetch(url):
-    """Download with up to 3 retries and exponential backoff."""
+    """Download with up to 3 retries and exponential backoff. The body is
+    read in chunks against a hard 25s deadline: a slow-drip response that
+    never finishes must fail and be logged, not hang the run."""
     import time
     last = None
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read()
+            with urllib.request.urlopen(req, timeout=15) as r:
+                chunks, got, t0 = [], 0, time.time()
+                while True:
+                    chunk = r.read(65536)
+                    if not chunk:
+                        break
+                    chunks.append(chunk)
+                    got += len(chunk)
+                    if time.time() - t0 > 25:
+                        raise TimeoutError(f"download exceeded 25s ({got} bytes)")
+                return b"".join(chunks)
         except Exception as e:  # noqa: BLE001 - retry, then report
             last = e
             if attempt < 2:
