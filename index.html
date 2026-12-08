@@ -958,6 +958,10 @@
       }
 
       function renderBrand(brand) {
+        /* Single-series brands (129 of 159, usually a generic "All Models")
+           skip the dead tier: the brand page IS the model list (2.2). The
+           series URL still resolves to the same list via renderSeries. */
+        if (brand.series.length === 1) { renderSeries(brand, brand.series[0], true); return; }
         document.title = brand.name + " - ISP Gallery";
         titleEl.textContent = brand.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
@@ -979,16 +983,38 @@
         wireRouteChips();
       }
 
-      function renderSeries(brand, series) {
-        document.title = series.name + " · " + brand.name + " - ISP Gallery";
-        titleEl.textContent = series.name;
-        subtitleEl.textContent = brand.name;
-
-        setCrumbs([
+      /* Breadcrumb chain for model-level pages; single-series brands skip
+         the series entry (Home / Brand / Model). */
+      function modelCrumbs(brand, series, model, tail) {
+        var c = [
           { label: "Home", href: "#/" },
-          { label: brand.name, href: hashFor("b", brand.id) },
-          { label: series.name }
-        ]);
+          { label: brand.name, href: hashFor("b", brand.id) }
+        ];
+        if (brand.series.length > 1) c.push({ label: series.name, href: hashFor("b", brand.id, series.id) });
+        if (model) c.push(tail ? { label: model.name, href: hashFor("b", brand.id, series.id, model.id) } : { label: model.name });
+        if (tail) c.push(tail);
+        return c;
+      }
+
+      function renderSeries(brand, series, asBrand) {
+        if (asBrand) {
+          document.title = brand.name + " - ISP Gallery";
+          titleEl.textContent = brand.name;
+          subtitleEl.textContent = "Test Point / ISP Pinout";
+          setCrumbs([
+            { label: "Home", href: "#/" },
+            { label: brand.name }
+          ]);
+        } else {
+          document.title = series.name + " · " + brand.name + " - ISP Gallery";
+          titleEl.textContent = series.name;
+          subtitleEl.textContent = brand.name;
+          setCrumbs([
+            { label: "Home", href: "#/" },
+            { label: brand.name, href: hashFor("b", brand.id) },
+            { label: series.name }
+          ]);
+        }
         var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id, brand.id); });
         view.innerHTML = noticeHtml() + routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
           var n = modelPhotoCount(brand.id, m.id);
@@ -1060,13 +1086,7 @@
         titleEl.textContent = model.name + " (" + code + ")";
         subtitleEl.textContent = brand.name;
 
-        setCrumbs([
-          { label: "Home", href: "#/" },
-          { label: brand.name, href: hashFor("b", brand.id) },
-          { label: series.name, href: hashFor("b", brand.id, series.id) },
-          { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
-          { label: code }
-        ]);
+        setCrumbs(modelCrumbs(brand, series, model, { label: code }));
         currentModelItem = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
         pushRecent(brand, series, model);
         var d = (VDETAIL[brand.id + "/" + model.id] || {})[code] || {};
@@ -1142,12 +1162,7 @@
         currentModelItem = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
         pushRecent(brand, series, model);
 
-        setCrumbs([
-          { label: "Home", href: "#/" },
-          { label: brand.name, href: hashFor("b", brand.id) },
-          { label: series.name, href: hashFor("b", brand.id, series.id) },
-          { label: model.name }
-        ]);
+        setCrumbs(modelCrumbs(brand, series, model));
         var rt = routeOf(brand.id, model.id);
         var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         var strip = "";
@@ -1199,13 +1214,7 @@
         titleEl.textContent = cat.name;
         subtitleEl.textContent = model.name;
 
-        setCrumbs([
-          { label: "Home", href: "#/" },
-          { label: brand.name, href: hashFor("b", brand.id) },
-          { label: series.name, href: hashFor("b", brand.id, series.id) },
-          { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
-          { label: cat.name }
-        ]);
+        setCrumbs(modelCrumbs(brand, series, model, { label: cat.name }));
         var photos = photosOf(brand.id, model.id, cat.id);
         if (!photos.length) {
           view.innerHTML =
