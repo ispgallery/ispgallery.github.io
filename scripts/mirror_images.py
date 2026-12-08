@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Mirror hotlinked gallery photos into the repo (Task 1b — DO NOT RUN the
-real mirror until the repo owner confirms permission to rehost egsmtool
-content; only --dry-run has been run so far).
+"""Mirror hotlinked gallery photos into the repo (Task 1b; rehost
+permission from egsmtool confirmed by the repo owner 2026-12-08).
 
 What it does (real run):
   - Scans data/<brand>.json photo objects for remote (http...) srcs.
@@ -15,7 +14,12 @@ What it does (real run):
 
 Usage:
   python3 scripts/mirror_images.py --dry-run   # count + size estimate only
-  python3 scripts/mirror_images.py             # real mirror (needs permission)
+  python3 scripts/mirror_images.py             # real mirror (all images)
+  python3 scripts/mirror_images.py --offset 0 --limit 200   # one batch slice
+
+Politeness: sequential requests (below the 2-concurrent cap), a short delay
+between downloads, and up to 3 retries with backoff per image. Only the
+photo's src changes; the source/credit field is kept as-is.
 
 Requires: Pillow (pip install pillow). Network access for downloads.
 """
@@ -100,13 +104,32 @@ def dry_run(by_url):
     return 0
 
 
-def mirror(per_file, by_url):
+def fetch(url):
+    """Download with up to 3 retries and exponential backoff."""
+    import time
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001 - retry, then report
+            last = e
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+    raise last
+
+
+def mirror(per_file, by_url, offset=0, limit=None):
     from PIL import Image
     import io
+    import time
     os.makedirs(OUT_DIR, exist_ok=True)
+    urls = sorted(by_url)
+    todo = set(urls[offset:offset + limit] if limit else urls[offset:])
     failures = []
     done = 0
-    for url in sorted(by_url):
+    for url in urls:
         name = local_name(url)
         out = os.path.join(OUT_DIR, name + ".webp")
         rel = f"photos/remote/{name}.webp"
@@ -115,26 +138,33 @@ def mirror(per_file, by_url):
                 p["src"] = rel
             done += 1
             continue
+        if url not in todo:
+            continue
         try:
-            req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                raw = r.read()
+            raw = fetch(url)
             im = Image.open(io.BytesIO(raw)).convert("RGB")
-            im.save(out, "WEBP", quality=80)
+            quality = 80
+            im.save(out, "WEBP", quality=quality)
+            while os.path.getsize(out) > 5 * 1024 * 1024 and quality > 30:
+                quality -= 15
+                im.save(out, "WEBP", quality=quality)
             for p in by_url[url]:
                 p["src"] = rel
             done += 1
         except Exception as e:  # noqa: BLE001 - log and continue
             failures.append(f"{url}\t{e}")
+        time.sleep(0.35)  # be polite to the host
     for path, photos in per_file.items():
         with open(path) as fh:
             d = json.load(fh)
         d["photos"] = photos
         with open(path, "w") as fh:
             json.dump(d, fh, separators=(",", ":"), ensure_ascii=False)
-    with open(FAIL_LOG, "w") as fh:
-        fh.write("\n".join(failures))
-    print(f"mirrored: {done} | failed: {len(failures)} (see {FAIL_LOG})")
+    with open(FAIL_LOG, "a") as fh:
+        for f in failures:
+            fh.write(f + "\n")
+    print(f"mirrored total so far: {done} | failed this run: {len(failures)} "
+          f"(see {FAIL_LOG})")
     return 0 if not failures else 1
 
 
@@ -142,7 +172,10 @@ def main():
     per_file, by_url = collect()
     if "--dry-run" in sys.argv:
         return dry_run(by_url)
-    return mirror(per_file, by_url)
+    args = sys.argv[1:]
+    offset = int(args[args.index("--offset") + 1]) if "--offset" in args else 0
+    limit = int(args[args.index("--limit") + 1]) if "--limit" in args else None
+    return mirror(per_file, by_url, offset, limit)
 
 
 if __name__ == "__main__":
