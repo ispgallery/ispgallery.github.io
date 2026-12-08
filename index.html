@@ -376,6 +376,16 @@
       }
       .toast.show { opacity: 1; transform: translateX(-50%); }
 
+      /* Variant rows (2.6) */
+      .variant-row {
+        display: flex; align-items: center; gap: 0.75rem; min-height: 48px;
+        padding: 0.3rem 0.25rem; border-bottom: 1px solid var(--border);
+        color: var(--ink); text-decoration: none;
+      }
+      .variant-row:hover { background: var(--surface-hover); color: var(--ink); }
+      .variant-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .variant-meta { flex: 1; min-width: 0; color: var(--muted); font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: right; }
+
       /* Model lists (2.3): dense rows + sticky text filter */
       .model-filter { position: sticky; top: 0; z-index: 14; background: var(--bg); padding: 0.5rem 0; }
       .model-rows { border-top: 1px solid var(--border); }
@@ -1250,7 +1260,8 @@
         var vd = VDETAIL[brand.id + "/" + model.id];
         if (!vd || !Object.keys(vd).length) return codesHtml(brand.id, model.id) + vsplitHtml(brand.id, model.id);
         var codes = Object.keys(vd).sort();
-        var items = codes.map(function (code) {
+        /* Compact rows (2.6): monospace code + one-line status + chevron. */
+        var rows = codes.map(function (code) {
           var d = vd[code] || {};
           var bits = [];
           if (d.chimera) bits.push(d.chimera.frp ? "\u2713 Chimera FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + d.chimera.modes.join(" / ") : "") : "\u2717 Chimera no FRP");
@@ -1260,9 +1271,12 @@
           var n = photosForCode(brand.id, model.id, code).length;
           if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
           if (!bits.length) bits.push("open for details");
-          return { name: code, sub: bits.join(" \u00b7 "), href: hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) };
-        });
-        return '<h2 class="var-head">Variants \u2014 pick your exact code</h2>' + folderGrid(items);
+          return '<a class="variant-row" href="' + hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) + '">' +
+            '<span class="variant-code">' + esc(code) + '</span>' +
+            '<span class="variant-meta">' + esc(bits.join(" \u00b7 ")) + "</span>" +
+            '<span class="brand-row-chev" aria-hidden="true">›</span></a>';
+        }).join("");
+        return '<h2 class="var-head">Variants \u2014 pick your exact code</h2><div class="brand-rows">' + rows + "</div>";
       }
       function renderVariant(brand, series, model, code) {
         document.title = brand.name + " " + model.name + " (" + code + ") - ISP Gallery";
@@ -1274,6 +1288,25 @@
         pushRecent(brand, series, model);
         var d = (VDETAIL[brand.id + "/" + model.id] || {})[code] || {};
         var html = favRowHtml() + '<h3 class="vsec-head">This exact code — ' + esc(code) + "</h3>";
+        var vphotos = photosForCode(brand.id, model.id, code);
+        if (vphotos.length) {
+          html += '<h3 class="vsec-head">Photos for this exact code</h3>';
+          CATEGORIES.forEach(function (c) {
+            var inCat = vphotos.filter(function (x) { return x.cat.id === c.id; });
+            if (!inCat.length) return;
+            html += '<h4 class="vsec-head">' + esc(c.name) + '</h4><div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">';
+            inCat.forEach(function (x, i) {
+              html += '<div class="col"><button type="button" class="photo-card" data-vlb="' + c.id + ":" + i + '">' +
+                '<img class="photo-thumb" loading="lazy" decoding="async" width="480" height="360" src="' + thumbOf(x.p.src) + '" data-full="' + x.p.src + '" alt="' + esc(model.name + " " + code + " " + c.name + " photo") + '">' +
+                '<span class="photo-name d-block">' + esc(photoTitle(x.p, model.name, c.name)) +
+                (inCat.length > 1 ? " — Photo " + (i + 1) + " of " + inCat.length : "") + "</span>" +
+                '<span class="photo-source d-block">Source: ' + esc(x.p.source) + "</span></button></div>";
+            });
+            html += "</div>";
+          });
+        } else {
+          html += '<p class="codes-line">No photos tagged with this exact code yet \u2014 all photos for this model are on the model page.</p>';
+        }
         if (d.chimera) {
           if (d.chimera.frp) {
             var chAlt = { mode: (d.chimera.modes || []).join(" / ") || null, tool: "Chimera" };
@@ -1307,25 +1340,6 @@
         var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         if (alts.length) {
           html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(brand.id, model.id, false) + legendHtml();
-        }
-        var vphotos = photosForCode(brand.id, model.id, code);
-        if (vphotos.length) {
-          html += '<h3 class="vsec-head">Photos for this exact code</h3>';
-          CATEGORIES.forEach(function (c) {
-            var inCat = vphotos.filter(function (x) { return x.cat.id === c.id; });
-            if (!inCat.length) return;
-            html += '<h4 class="vsec-head">' + esc(c.name) + '</h4><div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">';
-            inCat.forEach(function (x, i) {
-              html += '<div class="col"><button type="button" class="photo-card" data-vlb="' + c.id + ":" + i + '">' +
-                '<img class="photo-thumb" loading="lazy" decoding="async" width="480" height="360" src="' + thumbOf(x.p.src) + '" data-full="' + x.p.src + '" alt="' + esc(model.name + " " + code + " " + c.name + " photo") + '">' +
-                '<span class="photo-name d-block">' + esc(photoTitle(x.p, model.name, c.name)) +
-                (inCat.length > 1 ? " — Photo " + (i + 1) + " of " + inCat.length : "") + "</span>" +
-                '<span class="photo-source d-block">Source: ' + esc(x.p.source) + "</span></button></div>";
-            });
-            html += "</div>";
-          });
-        } else {
-          html += '<p class="codes-line">No photos tagged with this exact code yet \u2014 all photos for this model are on the model page.</p>';
         }
         view.innerHTML = html;
         view.querySelectorAll("[data-vlb]").forEach(function (btn) {
