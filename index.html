@@ -88,8 +88,9 @@
       .wordmark {
         position: relative;
         font-size: 1.55rem; font-weight: 800; letter-spacing: -0.01em; color: var(--accent); line-height: 1.1;
-        white-space: nowrap;
+        white-space: nowrap; text-decoration: none;
       }
+      .wordmark:hover { color: var(--accent); }
       /* Thick white bar under the title, ~45% of the title width */
       .wordmark::after {
         content: ""; position: absolute; left: 1px; bottom: -0.62rem;
@@ -1248,6 +1249,11 @@
       document.querySelector(".skip-link").addEventListener("click", function (e) {
         e.preventDefault();
         view.focus();
+      });
+
+      /* Wordmark = home link; going home also resets the route filter. */
+      document.querySelector(".wordmark").addEventListener("click", function () {
+        routeFilter = "all";
       });
 
       /* ---------- boot: load the brands-only index, then route ---------- */
