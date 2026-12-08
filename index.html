@@ -439,12 +439,16 @@
               break;
             }
           }
-          Object.keys(d.photos || {}).forEach(function (k) { PHOTOS[k] = d.photos[k]; });
+          /* Per-brand maps are keyed "<brand>/<slug>": bare slugs collide
+             across brands (147 known), so one brand's data must never be
+             visible under another brand's model. VARIANTS stays global —
+             it is keyed by unique source image id, not by model slug. */
+          Object.keys(d.photos || {}).forEach(function (k) { PHOTOS[id + "/" + k] = d.photos[k]; });
           Object.keys(d.variants || {}).forEach(function (k) { VARIANTS[k] = d.variants[k]; });
-          Object.keys(d.routes || {}).forEach(function (k) { ROUTES[k] = d.routes[k]; });
-          Object.keys(d.codes || {}).forEach(function (k) { CODES[k] = d.codes[k]; });
-          Object.keys(d.vsplit || {}).forEach(function (k) { VSPLIT[k] = d.vsplit[k]; });
-          Object.keys(d.vdetail || {}).forEach(function (k) { VDETAIL[k] = d.vdetail[k]; });
+          Object.keys(d.routes || {}).forEach(function (k) { ROUTES[id + "/" + k] = d.routes[k]; });
+          Object.keys(d.codes || {}).forEach(function (k) { CODES[id + "/" + k] = d.codes[k]; });
+          Object.keys(d.vsplit || {}).forEach(function (k) { VSPLIT[id + "/" + k] = d.vsplit[k]; });
+          Object.keys(d.vdetail || {}).forEach(function (k) { VDETAIL[id + "/" + k] = d.vdetail[k]; });
           BRAND_FILES[id] = true;
           var cbs = brandLoading[id]; delete brandLoading[id];
           cbs.forEach(function (cb) { if (cb) cb(); });
@@ -465,12 +469,12 @@
       function findSeries(brand, id) { return brand.series.filter(function (s) { return s.id === id; })[0] || null; }
       function findModel(series, id) { return series.models.filter(function (m) { return m.id === id; })[0] || null; }
       function findCategory(id) { return CATEGORIES.filter(function (c) { return c.id === id; })[0] || null; }
-      function photosOf(modelId, catId) {
-        var byModel = PHOTOS[modelId];
+      function photosOf(brandId, modelId, catId) {
+        var byModel = PHOTOS[brandId + "/" + modelId];
         return (byModel && byModel[catId]) || [];
       }
-      function modelPhotoCount(modelId) {
-        var byModel = PHOTOS[modelId], n = 0;
+      function modelPhotoCount(brandId, modelId) {
+        var byModel = PHOTOS[brandId + "/" + modelId], n = 0;
         if (byModel) Object.keys(byModel).forEach(function (k) { n += byModel[k].length; });
         return n;
       }
@@ -479,10 +483,10 @@
       }
 
       /* ---------- route helpers ---------- */
-      function routeOf(modelId) { return ROUTES[modelId] || null; }
+      function routeOf(brandId, modelId) { return ROUTES[brandId + "/" + modelId] || null; }
       var TOOL_ORDER = ["Chimera", "UnlockTool", "TSM PRO", "Pandora"];
-      function routeAlts(modelId) {
-        var r = routeOf(modelId);
+      function routeAlts(brandId, modelId) {
+        var r = routeOf(brandId, modelId);
         if (!r || r.r !== "tool") return [];
         var alts = (r.alts && r.alts.length) ? r.alts.slice() : [{ mode: r.mode || null, tool: r.tool || "" }];
         alts.sort(function (a, b) {
@@ -510,8 +514,8 @@
         else if (a.bit !== undefined && a.bit !== null) out += '<span class="proof-chip bit">BIT ' + esc(String(a.bit)) + "</span>";
         return out ? '<span class="proof-chips">' + out + "</span>" : "";
       }
-      function bestProof(modelId) {
-        var alts = routeAlts(modelId), best = null;
+      function bestProof(brandId, modelId) {
+        var alts = routeAlts(brandId, modelId), best = null;
         alts.forEach(function (a) {
           if (a.patch && (!best || a.patch > best.patch)) best = a;
         });
@@ -522,9 +526,9 @@
       }
       var LITE = {};
       var DOOR_PRIORITY = { "download mode": 0, "edl": 1, "eub": 2, "brom": 3, "brom test point": 3, "preloader": 4, "mtk": 5, "unisoc": 6, "adb": 7, "mtp": 8, "test point": 9, "diag": 10 };
-      function doorGroups(modelId) {
+      function doorGroups(brandId, modelId) {
         var groups = [], byDoor = {};
-        routeAlts(modelId).forEach(function (a) {
+        routeAlts(brandId, modelId).forEach(function (a) {
           var door = a.mode || "Cable route";
           if (!byDoor[door]) { byDoor[door] = { door: door, alts: [] }; groups.push(byDoor[door]); }
           byDoor[door].alts.push(a);
@@ -559,8 +563,8 @@
           (text ? "<span>" + text + "</span>" : "") +
           (alt ? proofChips(alt) + (altHasProof(alt) ? "" : ' <span class="listed-note">LISTED — no patch/bit proof</span>') : "") + "</div>";
       }
-      function doorStripsHtml(modelId, firstNote) {
-        return doorGroups(modelId).map(function (g, gi) {
+      function doorStripsHtml(brandId, modelId, firstNote) {
+        return doorGroups(brandId, modelId).map(function (g, gi) {
           var rows = g.alts.map(function (a) { return toolRowHtml(a.tool, "", a); }).join("");
           return '<div class="route-strip tool"><div class="strip-head">⚡ <span class="door-name">' + esc(g.door.toUpperCase()) + "</span>" +
             (gi === 0 ? '<span class="start-tag">START HERE</span>' : "") + '</div><div class="strip-tools">' + rows + "</div>" +
@@ -580,7 +584,7 @@
         return LITE[modelId] || null;
       }
       function routeBadgeHtml(modelId, brandId) {
-        var r = routeOf(modelId);
+        var r = routeOf(brandId, modelId);
         if (!r) {
           var L = liteOf(modelId, brandId);
           if (!L) return "";
@@ -595,19 +599,19 @@
         }
         if (r.r === "isp") return '<span class="route-badge isp">🔧 ISP ONLY</span>';
         if (r.r !== "tool") return "";
-        var groups = doorGroups(modelId);
+        var groups = doorGroups(brandId, modelId);
         if (!groups.length) return "";
         var h = '<span class="route-badge tool">⚡ ' + esc(groups[0].door) + (groups.length > 1 ? " +" + (groups.length - 1) : "") + "</span>";
-        h += proofLineHtml(bestProof(modelId), groups[0].alts[0].tool);
+        h += proofLineHtml(bestProof(brandId, modelId), groups[0].alts[0].tool);
         var tools = {};
-        routeAlts(modelId).forEach(function (a) { tools[a.tool] = true; });
+        routeAlts(brandId, modelId).forEach(function (a) { tools[a.tool] = true; });
         if (tools["TSM PRO"] && !tools["Chimera"]) h += '<span class="route-badge warn">TSM ONLY — NO CHIMERA</span>';
         return h;
       }
       var routeFilter = "all";
       function modelMatchesRoute(modelId, brandId) {
         if (routeFilter === "all") return true;
-        var r = routeOf(modelId);
+        var r = routeOf(brandId, modelId);
         if (r) return r.r === routeFilter;
         var L = liteOf(modelId, brandId);
         if (!L) return false;
@@ -775,10 +779,10 @@
         ]);
         var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id, brand.id); });
         view.innerHTML = routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
-          var n = modelPhotoCount(m.id);
-          var rt = routeOf(m.id);
+          var n = modelPhotoCount(brand.id, m.id);
+          var rt = routeOf(brand.id, m.id);
           var routeOnly = !!rt && !!rt.routeOnly && n === 0;
-          var alts0 = routeAlts(m.id);
+          var alts0 = routeAlts(brand.id, m.id);
           var first0 = alts0[0] || { mode: rt ? rt.mode : null, tool: rt ? rt.tool : "" };
           return {
             name: m.name,
@@ -792,13 +796,13 @@
         wireRouteChips();
       }
 
-      function codesHtml(modelId) {
-        var codes = CODES[modelId];
+      function codesHtml(brandId, modelId) {
+        var codes = CODES[brandId + "/" + modelId];
         if (!codes || !codes.length) return "";
         return '<p class="codes-line">Codes covered: <b>' + codes.map(esc).join(' · ') + "</b></p>";
       }
-      function vsplitHtml(modelId) {
-        var rows = VSPLIT[modelId];
+      function vsplitHtml(brandId, modelId) {
+        var rows = VSPLIT[brandId + "/" + modelId];
         if (!rows || !rows.length) return "";
         var h = '<div class="vsplit"><h3>⚠ Variants differ on this model — Chimera result per exact code:</h3>';
         rows.forEach(function (r) {
@@ -810,10 +814,10 @@
       }
 
       function normCode(c) { return (c || "").toUpperCase().replace(/\s+/g, ""); }
-      function photosForCode(modelId, code) {
+      function photosForCode(brandId, modelId, code) {
         var out = [];
         CATEGORIES.forEach(function (c) {
-          photosOf(modelId, c.id).forEach(function (p) {
+          photosOf(brandId, modelId, c.id).forEach(function (p) {
             var m = /\/image\/(\d+)/.exec(p.src || "");
             var vc = m ? VARIANTS[m[1]] : null;
             if (vc && normCode(vc) === normCode(code)) out.push({ cat: c, p: p });
@@ -822,8 +826,8 @@
         return out;
       }
       function variantFoldersHtml(brand, series, model) {
-        var vd = VDETAIL[model.id];
-        if (!vd || !Object.keys(vd).length) return codesHtml(model.id) + vsplitHtml(model.id);
+        var vd = VDETAIL[brand.id + "/" + model.id];
+        if (!vd || !Object.keys(vd).length) return codesHtml(brand.id, model.id) + vsplitHtml(brand.id, model.id);
         var codes = Object.keys(vd).sort();
         var items = codes.map(function (code) {
           var d = vd[code] || {};
@@ -832,7 +836,7 @@
           if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " \u00b7 patch " + d.tsm.patch.slice(0, 7) : ""));
           if (d.tsm && !(d.chimera && d.chimera.frp)) bits.push("⚠ TSM only");
           if (d.isp) bits.push("🔧 ISP only");
-          var n = photosForCode(model.id, code).length;
+          var n = photosForCode(brand.id, model.id, code).length;
           if (n) bits.push(n + (n === 1 ? " photo" : " photos"));
           if (!bits.length) bits.push("open for details");
           return { name: code, sub: bits.join(" \u00b7 "), href: hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) };
@@ -851,7 +855,7 @@
           { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
           { label: code }
         ]);
-        var d = (VDETAIL[model.id] || {})[code] || {};
+        var d = (VDETAIL[brand.id + "/" + model.id] || {})[code] || {};
         var html = '<h3 class="vsec-head">This exact code — ' + esc(code) + "</h3>";
         if (d.chimera) {
           if (d.chimera.frp) {
@@ -882,12 +886,12 @@
         if (!d.chimera && !d.tsm && !d.isp && !d.comm) {
           html += '<p class="codes-line">No per-code tool result recorded for this code yet \u2014 the model-level routes below cover the family.</p>';
         }
-        var rt = routeOf(model.id);
-        var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
+        var rt = routeOf(brand.id, model.id);
+        var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         if (alts.length) {
-          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(model.id, false);
+          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(brand.id, model.id, false);
         }
-        var vphotos = photosForCode(model.id, code);
+        var vphotos = photosForCode(brand.id, model.id, code);
         if (vphotos.length) {
           html += '<h3 class="vsec-head">Photos for this exact code</h3>';
           CATEGORIES.forEach(function (c) {
@@ -910,7 +914,7 @@
           btn.addEventListener("click", function () {
             var parts2 = btn.getAttribute("data-vlb").split(":");
             var cat = findCategory(parts2[0]);
-            var inCat = photosForCode(model.id, code).filter(function (x) { return x.cat.id === cat.id; }).map(function (x) { return x.p; });
+            var inCat = photosForCode(brand.id, model.id, code).filter(function (x) { return x.cat.id === cat.id; }).map(function (x) { return x.p; });
             lbList = inCat; lbModelName = model.name + " (" + code + ")"; lbCatName = cat.name;
             openLightbox(parseInt(parts2[1], 10));
           });
@@ -927,17 +931,17 @@
           { label: series.name, href: hashFor("b", brand.id, series.id) },
           { label: model.name }
         ]);
-        var rt = routeOf(model.id);
-        var alts = (rt && rt.r === "tool") ? routeAlts(model.id) : [];
+        var rt = routeOf(brand.id, model.id);
+        var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         var strip = "";
         if (alts.length) {
-          strip = doorStripsHtml(model.id, true);
+          strip = doorStripsHtml(brand.id, model.id, true);
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
         }
         /* Route-only models with no photos: the strip is the whole page — the
            category folders stay hidden until a photo exists for the model. */
-        if (rt && rt.routeOnly && modelPhotoCount(model.id) === 0) {
+        if (rt && rt.routeOnly && modelPhotoCount(brand.id, model.id) === 0) {
           view.innerHTML = strip + variantFoldersHtml(brand, series, model) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
@@ -951,7 +955,7 @@
           });
         }
         view.innerHTML = strip + variantFoldersHtml(brand, series, model) + folderGrid(cats.map(function (c) {
-          var n = photosOf(model.id, c.id).length;
+          var n = photosOf(brand.id, model.id, c.id).length;
           return {
             name: c.name,
             sub: n > 0 ? n + (n === 1 ? " photo" : " photos") : c.name,
@@ -974,7 +978,7 @@
           { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
           { label: cat.name }
         ]);
-        var photos = photosOf(model.id, cat.id);
+        var photos = photosOf(brand.id, model.id, cat.id);
         if (!photos.length) {
           view.innerHTML =
             '<div class="empty-state">' + FOLDER_SVG +
