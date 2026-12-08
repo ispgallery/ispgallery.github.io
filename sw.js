@@ -2,10 +2,10 @@
    - Shell + core data precached at install (versioned cache names).
    - Brand data files: stale-while-revalidate.
    - Photos: cache-first, capped at the most recent 400 entries.
-   - A separate "ispg-saved" cache is managed by the page itself
-     (Save brand for offline, UX 3.3); caches.match() below searches
-     every cache, so saved photos are served from here too. */
-var VERSION = "ispg-v1";
+   - "ispg-saved" (from the retired Save-brand-for-offline feature) is
+     left alone on activate so existing saves keep serving; caches.match()
+     below searches every cache. */
+var VERSION = "ispg-v2";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
@@ -15,7 +15,6 @@ var PRECACHE = [
   "./index.html",
   "./404.html",
   "./manifest.webmanifest",
-  "./assets/bootstrap-lite.css",
   "./assets/favicon.svg",
   "./assets/apple-touch-icon.png",
   "./assets/img-unavailable.svg",
