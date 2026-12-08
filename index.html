@@ -619,16 +619,28 @@
         }
         return brand.series.some(function (s) { return seriesHasRoute(s, brand.id); });
       }
+      function anyIspModels() {
+        /* Data-driven: the ISP-only chip exists only while at least one model
+           actually qualifies (brand meta flag, a routes-lite [2] entry, or a
+           loaded brand route with r:"isp"). Reappears automatically when
+           ISP-only data lands. */
+        for (var i = 0; i < CATALOG.length; i++) {
+          if (CATALOG[i]._meta && CATALOG[i]._meta.hasIsp) return true;
+        }
+        for (var k in LITE) { if (LITE[k] && LITE[k][0] === 2) return true; }
+        for (var m in ROUTES) { if (ROUTES[m] && ROUTES[m].r === "isp") return true; }
+        return false;
+      }
       function routeChipsHtml() {
         function chip(val, label, cls) {
           return '<button type="button" class="route-chip ' + (cls || "") +
             (routeFilter === val ? " active" : "") + '" data-route-filter="' + val + '">' +
             label + "</button>";
         }
-        return '<div class="route-chips" role="group" aria-label="Filter by route">' +
+        return '<div class="route-chips" id="routeChips" role="group" aria-label="Filter by route">' +
           chip("all", "All") +
           chip("tool", "⚡ Tool route") +
-          chip("isp", "🔧 ISP only", "chip-isp") +
+          (anyIspModels() ? chip("isp", "🔧 ISP only", "chip-isp") : "") +
           "</div>";
       }
       function wireRouteChips() {
@@ -638,6 +650,14 @@
             route();
           });
         });
+      }
+      function refreshRouteChips() {
+        var el = document.getElementById("routeChips");
+        if (!el) return;
+        var tmp = document.createElement("div");
+        tmp.innerHTML = routeChipsHtml();
+        el.replaceWith(tmp.firstChild);
+        wireRouteChips();
       }
       function routeFilterEmptyHtml() {
         if (routeFilter === "isp") return '<p class="filter-empty">No ISP-only models classified yet.</p>';
@@ -1079,6 +1099,7 @@
           buildSearchIndex(res[0].models || []);
           LITE = res[1] || {};
           searchState = 2;
+          refreshRouteChips();
           var w = searchWaiters; searchWaiters = [];
           w.forEach(function (f) { f(); });
         }).catch(function () {
