@@ -40,6 +40,7 @@
       html { background: #000; overflow-x: clip; }
       body { overflow-x: clip; }
       img, svg { max-width: 100%; }
+      .img-broken { object-fit: contain !important; background: #0d0d0d; }
       body {
         background-color: #000;
         /* Pure-CSS star field: layered radial-gradient dot tiles, two star sizes, static */
@@ -384,6 +385,19 @@
 
     <script>
       "use strict";
+
+      /* Broken-image fallback: any gallery photo that fails to load (hotlinked
+         source down, 404, blocked) is swapped for a local placeholder, never a
+         blank box. Capture phase, because img error events do not bubble. */
+      document.addEventListener("error", function (e) {
+        var t = e.target;
+        if (!t || t.tagName !== "IMG" || t.dataset.fb) return;
+        if (!/\b(photo-thumb|lb-img)\b/.test(t.className || "")) return;
+        t.dataset.fb = "1";
+        t.classList.add("img-broken");
+        t.alt = (t.alt || "Photo") + " — image unavailable";
+        t.src = "assets/img-unavailable.svg";
+      }, true);
 
       var CATEGORIES = [
         { id: "isp-pinout", name: "ISP Pinout" },
