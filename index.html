@@ -265,6 +265,43 @@
       .load-error { padding: 1rem 0 2rem; color: var(--muted); }
       .load-error p { margin-bottom: 1rem; }
 
+      /* Home (2.1): compact brand rows, A-Z jump strip, recents/favourites */
+      .home-h { font-size: 1.05rem; font-weight: 750; margin: 1rem 0 0.35rem; }
+      .brand-rows { border-top: 1px solid var(--border); }
+      .brand-row {
+        display: flex; align-items: center; gap: 0.75rem; min-height: 44px;
+        padding: 0.35rem 0.25rem; border-bottom: 1px solid var(--border);
+        color: var(--ink); text-decoration: none;
+      }
+      .brand-row:hover { background: var(--surface-hover); color: var(--ink); }
+      .brand-row-name { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .brand-row-meta { margin-left: auto; color: var(--muted); font-size: 0.8rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .brand-row-chev { color: var(--muted); font-size: 1.2rem; line-height: 1; }
+      .az-strip {
+        position: sticky; top: 0; z-index: 15; display: flex; gap: 0.15rem; overflow-x: auto;
+        background: var(--bg); padding: 0.25rem 0; margin: 0.6rem 0 0.2rem; scrollbar-width: none;
+      }
+      .az-strip::-webkit-scrollbar { display: none; }
+      .az-strip button {
+        flex: none; min-width: 44px; min-height: 44px; border: 0; border-radius: 8px;
+        background: transparent; color: var(--muted); font-weight: 700; cursor: pointer;
+      }
+      .az-strip button:hover { background: var(--surface-hover); color: var(--accent); }
+      .az-head { font-size: 0.95rem; font-weight: 750; color: var(--muted); margin: 0.55rem 0 0.1rem; scroll-margin-top: 64px; }
+      .fav-row { display: flex; justify-content: flex-end; margin-bottom: 0.75rem; }
+      .fav-btn {
+        min-height: 44px; padding: 0.4rem 1rem; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 650;
+      }
+      .fav-btn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+      .sr-row { display: flex; align-items: stretch; border-bottom: 1px solid var(--border); }
+      .sr-row a { flex: 1; border-bottom: 0 !important; }
+      .sr-star {
+        flex: none; width: 48px; border: 0; background: var(--surface); color: var(--muted);
+        font-size: 1.15rem; cursor: pointer;
+      }
+      .sr-star[aria-pressed="true"] { color: var(--accent); }
+
       /* Search */
       .search-wrap { position: relative; max-width: 600px; }
       .form-control {
@@ -822,27 +859,102 @@
         return html + "</div>";
       }
 
+      /* ---- Recents + favourites (localStorage, 2.1) ---- */
+      function lsGet(key, dflt) { try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : dflt; } catch (e) { return dflt; } }
+      function lsSet(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+      function getRecents() { var r = lsGet("ispg.recent", []); return Array.isArray(r) ? r : []; }
+      function pushRecent(brand, series, model) {
+        var item = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
+        var list = getRecents().filter(function (x) { return !(x.b === item.b && x.m === item.m); });
+        list.unshift(item);
+        lsSet("ispg.recent", list.slice(0, 8));
+      }
+      function getFavs() { var f = lsGet("ispg.fav", []); return Array.isArray(f) ? f : []; }
+      function isFav(b, m) { return getFavs().some(function (x) { return x.b === b && x.m === m; }); }
+      function toggleFav(item) {
+        var list = getFavs();
+        var i = -1;
+        list.forEach(function (x, j) { if (x.b === item.b && x.m === item.m) i = j; });
+        if (i >= 0) list.splice(i, 1); else list.unshift(item);
+        lsSet("ispg.fav", list);
+        return i < 0;
+      }
+      var BRAND_PHOTO_COUNT = {};
+      var currentModelItem = null;
+      function favRowHtml() {
+        if (!currentModelItem) return "";
+        var on = isFav(currentModelItem.b, currentModelItem.m);
+        return '<div class="fav-row"><button type="button" class="fav-btn" data-fav-toggle aria-pressed="' + on + '">' +
+          (on ? "★ Favourited" : "☆ Save to favourites") + "</button></div>";
+      }
+
+      function brandRowHtml(b) {
+        var mc = BRAND_FILES[b.id] ? brandModelCount(b) : b._meta.models;
+        var pc = BRAND_PHOTO_COUNT[b.id];
+        var meta = mc + (mc === 1 ? " model" : " models") + (pc ? " · " + pc + " with photos" : "");
+        return '<a class="brand-row" href="' + hashFor("b", b.id) + '"><span class="brand-row-name">' + esc(b.name) +
+          '</span><span class="brand-row-meta">' + meta + '</span><span class="brand-row-chev" aria-hidden="true">›</span></a>';
+      }
+      function modelRowHtml(item, star) {
+        return '<a class="brand-row" href="' + hashFor("b", item.b, item.s, item.m) + '"><span class="brand-row-name">' +
+          (star ? "★ " : "") + esc(item.n) + '</span><span class="brand-row-meta">' + esc(item.bn) +
+          '</span><span class="brand-row-chev" aria-hidden="true">›</span></a>';
+      }
+
+      var homeAutofocused = false;
       function renderHome() {
         document.title = "Test Point / ISP Pinout Gallery";
         titleEl.textContent = "Test Point / ISP Pinout";
         subtitleEl.textContent = "Test Point + ISP Pinout";
         searchWrap.classList.remove("d-none");
         setCrumbs([{ label: "Home" }]);
+        currentModelItem = null;
         var brands = CATALOG.filter(function (b) {
           var n = BRAND_FILES[b.id] ? brandModelCount(b) : (b._meta ? b._meta.models : 0);
           if (!n) return false; /* hide brands with 0 models */
           return routeFilter === "all" || brandHasRoute(b);
         });
-        view.innerHTML = noticeHtml() + routeChipsHtml() + (brands.length ? folderGrid(brands.map(function (b) {
-          var sc = BRAND_FILES[b.id] ? b.series.length : b._meta.series;
-          var mc = BRAND_FILES[b.id] ? brandModelCount(b) : b._meta.models;
-          return {
-            name: b.name,
-            sub: sc + " series · " + mc + (mc === 1 ? " model" : " models"),
-            href: hashFor("b", b.id)
-          };
-        })) : routeFilterEmptyHtml());
+        var html = noticeHtml() + routeChipsHtml();
+        if (routeFilter === "all") {
+          var recents = getRecents();
+          if (recents.length) {
+            html += '<h2 class="home-h">Recently viewed</h2><div class="brand-rows">' +
+              recents.map(function (x) { return modelRowHtml(x, false); }).join("") + "</div>";
+          }
+          var favs = getFavs();
+          if (favs.length) {
+            html += '<h2 class="home-h">Favourites</h2><div class="brand-rows">' +
+              favs.map(function (x) { return modelRowHtml(x, true); }).join("") + "</div>";
+          }
+        }
+        if (!brands.length) {
+          html += routeFilterEmptyHtml();
+        } else {
+          if (routeFilter === "all") {
+            html += '<h2 class="home-h">Popular</h2><div class="brand-rows">' +
+              brands.slice(0, 12).map(brandRowHtml).join("") + "</div>";
+          }
+          var sorted = brands.slice().sort(function (a, b) { return a.name < b.name ? -1 : a.name > b.name ? 1 : 0; });
+          var letters = [];
+          var byLetter = {};
+          sorted.forEach(function (b) {
+            var L = (b.name[0] || "#").toUpperCase();
+            if (!byLetter[L]) { byLetter[L] = []; letters.push(L); }
+            byLetter[L].push(b);
+          });
+          html += '<h2 class="home-h">All brands A–Z</h2><nav class="az-strip" aria-label="Jump to brand letter">' +
+            letters.map(function (L) { return '<button type="button" data-az="' + L + '">' + L + "</button>"; }).join("") + "</nav>";
+          letters.forEach(function (L) {
+            html += '<h3 class="az-head" id="az-' + L + '">' + L + '</h3><div class="brand-rows">' +
+              byLetter[L].map(brandRowHtml).join("") + "</div>";
+          });
+        }
+        view.innerHTML = html;
         wireRouteChips();
+        if (!homeAutofocused && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+          homeAutofocused = true;
+          searchInput.focus({ preventScroll: true });
+        }
       }
 
       function renderBrand(brand) {
@@ -955,8 +1067,10 @@
           { label: model.name, href: hashFor("b", brand.id, series.id, model.id) },
           { label: code }
         ]);
+        currentModelItem = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
+        pushRecent(brand, series, model);
         var d = (VDETAIL[brand.id + "/" + model.id] || {})[code] || {};
-        var html = '<h3 class="vsec-head">This exact code — ' + esc(code) + "</h3>";
+        var html = favRowHtml() + '<h3 class="vsec-head">This exact code — ' + esc(code) + "</h3>";
         if (d.chimera) {
           if (d.chimera.frp) {
             var chAlt = { mode: (d.chimera.modes || []).join(" / ") || null, tool: "Chimera" };
@@ -1025,6 +1139,8 @@
         document.title = brand.name + " " + model.name + " - ISP Gallery";
         titleEl.textContent = model.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
+        currentModelItem = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
+        pushRecent(brand, series, model);
 
         setCrumbs([
           { label: "Home", href: "#/" },
@@ -1043,7 +1159,7 @@
         /* Route-only models with no photos: the strip is the whole page — the
            category folders stay hidden until a photo exists for the model. */
         if (rt && rt.routeOnly && modelPhotoCount(brand.id, model.id) === 0) {
-          view.innerHTML = noticeHtml() + strip + variantFoldersHtml(brand, series, model) +
+          view.innerHTML = noticeHtml() + favRowHtml() + strip + variantFoldersHtml(brand, series, model) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
@@ -1067,7 +1183,7 @@
             : emptyNames[0];
           emptyLine = '<p class="filter-empty">No ' + esc(joined) + " photos yet</p>";
         }
-        view.innerHTML = noticeHtml() + strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
+        view.innerHTML = noticeHtml() + favRowHtml() + strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
           return {
             name: w.c.name,
             sub: w.n + (w.n === 1 ? " photo" : " photos"),
@@ -1339,6 +1455,14 @@
           LITE = res[1] || {};
           PLITE = res[2] || {};
           PLITE_BRANDS = new Set(Object.keys(PLITE).map(function (k) { return k.split("/")[0]; }));
+          BRAND_PHOTO_COUNT = {};
+          Object.keys(PLITE).forEach(function (k) {
+            var b = k.split("/")[0];
+            BRAND_PHOTO_COUNT[b] = (BRAND_PHOTO_COUNT[b] || 0) + 1;
+          });
+          /* Photo counts for the home brand rows arrive with this data;
+             refresh a pristine home view so they show. */
+          if ((!location.hash || location.hash === "#/" || location.hash === "#") && window.scrollY < 10) renderHome();
           searchState = 2;
           refreshRouteChips();
           var w = searchWaiters; searchWaiters = [];
@@ -1380,15 +1504,26 @@
         } else {
           searchResults.innerHTML = searchHits.map(function (h, i) {
             var e = h.e;
-            return '<a href="' + hashFor("b", e.brand.id, e.series.id, e.model.id) + '" role="option" id="sr-' + i +
+            var fav = isFav(e.brand.id, e.model.id);
+            return '<div class="sr-row"><a href="' + hashFor("b", e.brand.id, e.series.id, e.model.id) + '" role="option" id="sr-' + i +
               '" data-hit="' + i + '" aria-selected="false"><span class="fw-semibold">' +
               esc(e.model.name) + routeBadgeHtml(e.model.id, e.brand.id) + '</span><span class="sr-brand">' +
-              esc(e.brand.name + " · " + e.series.name + (h.matchedCode ? " · " + h.matchedCode : "")) + "</span></a>";
+              esc(e.brand.name + " · " + e.series.name + (h.matchedCode ? " · " + h.matchedCode : "")) + '</span></a>' +
+              '<button type="button" class="sr-star" data-fav-hit="' + i + '" aria-pressed="' + fav + '" aria-label="Save ' +
+              esc(e.model.name) + ' to favourites">' + (fav ? "★" : "☆") + "</button></div>";
           }).join("") + (all.length > 8 ? '<div class="search-more">Showing 8 of ' + all.length + " — keep typing</div>" : "");
           searchResults.querySelectorAll("a[data-hit]").forEach(function (a) {
             a.addEventListener("click", function () {
               closeSearch();
               searchInput.value = "";
+            });
+          });
+          searchResults.querySelectorAll(".sr-star").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              var e = searchHits[parseInt(btn.getAttribute("data-fav-hit"), 10)].e;
+              var on = toggleFav({ b: e.brand.id, s: e.series.id, m: e.model.id, n: e.model.name, bn: e.brand.name });
+              btn.setAttribute("aria-pressed", on ? "true" : "false");
+              btn.textContent = on ? "★" : "☆";
             });
           });
         }
@@ -1424,6 +1559,19 @@
       /* Delegated handlers for the invalid-route notice and the brand-load
          error panel (their markup is re-rendered with #view). */
       view.addEventListener("click", function (e) {
+        var az = e.target.closest("[data-az]");
+        if (az) {
+          var head = document.getElementById("az-" + az.getAttribute("data-az"));
+          if (head) head.scrollIntoView({ block: "start" });
+          return;
+        }
+        var favBtn = e.target.closest("[data-fav-toggle]");
+        if (favBtn && currentModelItem) {
+          var on = toggleFav(currentModelItem);
+          favBtn.setAttribute("aria-pressed", on ? "true" : "false");
+          favBtn.textContent = on ? "★ Favourited" : "☆ Save to favourites";
+          return;
+        }
         var close = e.target.closest("[data-notice-close]");
         if (close) { var n = close.closest(".route-notice"); if (n) n.remove(); return; }
         var retry = e.target.closest("[data-retry-brand]");
