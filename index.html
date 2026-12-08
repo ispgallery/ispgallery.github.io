@@ -252,6 +252,18 @@
         font-size: 0.8rem; font-weight: 750; letter-spacing: 0.03em; vertical-align: middle; white-space: nowrap;
       }
       .filter-empty { color: var(--muted); padding: 0.5rem 0 2rem; }
+      .route-notice {
+        display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+        background: var(--surface); border: 1px solid var(--border-strong); color: var(--ink);
+        border-radius: 12px; padding: 0.5rem 0.5rem 0.5rem 1rem; margin-bottom: 1rem;
+      }
+      .notice-close {
+        flex: none; min-width: 44px; min-height: 44px; border: 0; border-radius: 8px;
+        background: transparent; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer;
+      }
+      .notice-close:hover { color: var(--ink); background: var(--surface-hover); }
+      .load-error { padding: 1rem 0 2rem; color: var(--muted); }
+      .load-error p { margin-bottom: 1rem; }
 
       /* Search */
       .search-wrap { position: relative; max-width: 600px; }
@@ -821,7 +833,7 @@
           if (!n) return false; /* hide brands with 0 models */
           return routeFilter === "all" || brandHasRoute(b);
         });
-        view.innerHTML = routeChipsHtml() + (brands.length ? folderGrid(brands.map(function (b) {
+        view.innerHTML = noticeHtml() + routeChipsHtml() + (brands.length ? folderGrid(brands.map(function (b) {
           var sc = BRAND_FILES[b.id] ? b.series.length : b._meta.series;
           var mc = BRAND_FILES[b.id] ? brandModelCount(b) : b._meta.models;
           return {
@@ -845,7 +857,7 @@
         var seriesList = brand.series.filter(function (s) {
           return routeFilter === "all" || seriesHasRoute(s, brand.id);
         });
-        view.innerHTML = routeChipsHtml() + (seriesList.length ? folderGrid(seriesList.map(function (s) {
+        view.innerHTML = noticeHtml() + routeChipsHtml() + (seriesList.length ? folderGrid(seriesList.map(function (s) {
           return {
             name: s.name,
             sub: s.models.length + (s.models.length === 1 ? " model" : " models"),
@@ -866,7 +878,7 @@
           { label: series.name }
         ]);
         var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id, brand.id); });
-        view.innerHTML = routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
+        view.innerHTML = noticeHtml() + routeChipsHtml() + (modelList.length ? folderGrid(modelList.map(function (m) {
           var n = modelPhotoCount(brand.id, m.id);
           var rt = routeOf(brand.id, m.id);
           var routeOnly = !!rt && !!rt.routeOnly && n === 0;
@@ -1031,7 +1043,7 @@
         /* Route-only models with no photos: the strip is the whole page — the
            category folders stay hidden until a photo exists for the model. */
         if (rt && rt.routeOnly && modelPhotoCount(brand.id, model.id) === 0) {
-          view.innerHTML = strip + variantFoldersHtml(brand, series, model) +
+          view.innerHTML = noticeHtml() + strip + variantFoldersHtml(brand, series, model) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
@@ -1055,7 +1067,7 @@
             : emptyNames[0];
           emptyLine = '<p class="filter-empty">No ' + esc(joined) + " photos yet</p>";
         }
-        view.innerHTML = strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
+        view.innerHTML = noticeHtml() + strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
           return {
             name: w.c.name,
             sub: w.n + (w.n === 1 ? " photo" : " photos"),
@@ -1183,14 +1195,36 @@
         return '<div class="skel-grid" aria-hidden="true">' + tile + tile + tile + tile + tile + tile + "</div>";
       }
 
+      /* Invalid-route notice: route() sets this when a slug is unknown and a
+         parent page is rendered instead; the renderer prepends (and
+         consumes) it. Dismissible via the delegated click handler below. */
+      var routeNotice = "";
+      function noticeHtml() {
+        if (!routeNotice) return "";
+        var h = '<div class="route-notice" role="status"><span>' + esc(routeNotice) +
+          '</span><button type="button" class="notice-close" data-notice-close aria-label="Dismiss">×</button></div>';
+        routeNotice = "";
+        return h;
+      }
+      function renderBrandError(brand) {
+        document.title = brand.name + " - ISP Gallery";
+        titleEl.textContent = brand.name;
+        subtitleEl.textContent = "Brand";
+        setCrumbs([{ label: "Home", href: "#/" }, { label: brand.name }]);
+        view.innerHTML = '<div class="load-error" role="alert"><p>Couldn\u2019t load ' + esc(brand.name) +
+          ' data. Check your connection and try again.</p>' +
+          '<button type="button" class="route-chip" data-retry-brand="' + brand.id + '">Retry</button></div>';
+      }
+
       function route() {
         var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
         window.scrollTo(0, 0);
+        routeNotice = "";
         if (!parts.length) return renderHome();
-        if (parts[0] !== "b") return renderHome();
+        if (parts[0] !== "b") { routeNotice = "We couldn\u2019t find that page — showing Home"; return renderHome(); }
         var brand = findBrand(parts[1]);
-        if (!brand) return renderHome();
-        if (FAILED_BRANDS[brand.id]) return renderHome();
+        if (!brand) { routeNotice = "We couldn\u2019t find \u2018" + parts[1] + "\u2019 — showing Home"; return renderHome(); }
+        if (FAILED_BRANDS[brand.id]) return renderBrandError(brand);
         if (!BRAND_FILES[brand.id]) {
           view.innerHTML = skeletonHtml();
           loadBrandData(brand.id, route);
@@ -1198,14 +1232,14 @@
         }
         if (parts.length === 2) return renderBrand(brand);
         var series = findSeries(brand, parts[2]);
-        if (!series) return renderBrand(brand);
+        if (!series) { routeNotice = "We couldn\u2019t find \u2018" + parts[2] + "\u2019 — showing " + brand.name; return renderBrand(brand); }
         if (parts.length === 3) return renderSeries(brand, series);
         var model = findModel(series, parts[3]);
-        if (!model) return renderSeries(brand, series);
+        if (!model) { routeNotice = "We couldn\u2019t find \u2018" + parts[3] + "\u2019 — showing " + series.name; return renderSeries(brand, series); }
         if (parts.length === 4) return renderModel(brand, series, model);
         if (parts.length === 6 && parts[4] === "v") return renderVariant(brand, series, model, decodeURIComponent(parts[5]));
         var cat = findCategory(parts[4]);
-        if (!cat) return renderModel(brand, series, model);
+        if (!cat) { routeNotice = "We couldn\u2019t find \u2018" + parts[4] + "\u2019 — showing " + model.name; return renderModel(brand, series, model); }
         return renderCategory(brand, series, model, cat);
       }
       window.addEventListener("hashchange", route);
@@ -1385,6 +1419,20 @@
       document.querySelector(".skip-link").addEventListener("click", function (e) {
         e.preventDefault();
         view.focus();
+      });
+
+      /* Delegated handlers for the invalid-route notice and the brand-load
+         error panel (their markup is re-rendered with #view). */
+      view.addEventListener("click", function (e) {
+        var close = e.target.closest("[data-notice-close]");
+        if (close) { var n = close.closest(".route-notice"); if (n) n.remove(); return; }
+        var retry = e.target.closest("[data-retry-brand]");
+        if (retry) {
+          var id = retry.getAttribute("data-retry-brand");
+          delete FAILED_BRANDS[id];
+          view.innerHTML = skeletonHtml();
+          loadBrandData(id, route);
+        }
       });
 
       /* Wordmark = home link; going home also resets the route filter. */
