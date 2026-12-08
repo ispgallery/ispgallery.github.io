@@ -100,14 +100,23 @@ self.addEventListener("fetch", function (e) {
     return;
   }
 
-  /* Shell, assets, core data: cache-first; navigations fall back to the
-     cached 404 page (which redirects path URLs to their hash route). */
+  /* Shell + core data: stale-while-revalidate, so a deploy is picked up
+     on the next load while offline visits still render instantly.
+     Navigations fall back to the cached 404 page (which redirects path
+     URLs to their hash route). */
   e.respondWith(
-    caches.match(e.request).then(function (hit) {
-      if (hit) return hit;
-      return fetch(e.request).catch(function () {
-        if (e.request.mode === "navigate") return caches.match("./404.html");
-        return Response.error();
+    caches.open(CORE).then(function (cache) {
+      return cache.match(e.request).then(function (hit) {
+        var net = fetch(e.request).then(function (r) {
+          if (r.ok) cache.put(e.request, r.clone());
+          return r;
+        }).catch(function () { return null; });
+        if (hit) return hit;
+        return net.then(function (r) {
+          if (r) return r;
+          if (e.request.mode === "navigate") return caches.match("./404.html");
+          return Response.error();
+        });
       });
     })
   );

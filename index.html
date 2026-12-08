@@ -433,6 +433,16 @@
         padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem;
         backdrop-filter: blur(6px); white-space: nowrap;
       }
+      /* Save brand for offline (3.3) */
+      .offline-save {
+        display: flex; align-items: center; gap: 1rem; justify-content: space-between;
+        border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+        padding: 0.8rem 1rem; margin-bottom: 1rem; flex-wrap: wrap;
+      }
+      .offline-save .os-title { font-weight: 700; }
+      .offline-save .os-sub { color: var(--muted); font-size: 0.85rem; }
+      .save-progress { height: 10px; border-radius: 999px; background: var(--surface-hover); overflow: hidden; margin-bottom: 1rem; }
+      .save-progress-bar { height: 100%; background: var(--accent); width: 0%; transition: width 160ms ease; }
 
       /* Variant rows (2.6) */
       .variant-row {
@@ -1215,7 +1225,7 @@
         var seriesList = brand.series.filter(function (s) {
           return routeFilter === "all" || seriesHasRoute(s, brand.id);
         });
-        view.innerHTML = noticeHtml() + routeChipsHtml() + (seriesList.length ? folderGrid(seriesList.map(function (s) {
+        view.innerHTML = noticeHtml() + routeChipsHtml() + offlineSaveHtml(brand) + (seriesList.length ? folderGrid(seriesList.map(function (s) {
           return {
             name: s.name,
             sub: s.models.length + (s.models.length === 1 ? " model" : " models"),
@@ -1223,6 +1233,7 @@
           };
         })) : routeFilterEmptyHtml());
         wireRouteChips();
+        wireOfflineSave(brand);
       }
 
       /* Breadcrumb chain for model-level pages; single-series brands skip
@@ -1260,7 +1271,7 @@
         var modelList = series.models.filter(function (m) { return modelMatchesRoute(m.id, brand.id); });
         var fkey = brand.id + "/" + series.id;
         var savedFilter = modelFilters[fkey] || "";
-        view.innerHTML = noticeHtml() + routeChipsHtml() +
+        view.innerHTML = noticeHtml() + routeChipsHtml() + offlineSaveHtml(brand) +
           '<div class="model-filter"><input type="search" class="form-control" id="modelFilter" placeholder="Filter models — name or code" aria-label="Filter models" value="' + esc(savedFilter) + '"></div>' +
           (modelList.length ? '<div class="model-rows">' + modelList.map(function (m) {
             return seriesModelRowHtml(brand, series, m);
@@ -1274,6 +1285,7 @@
           });
           if (savedFilter) applyModelFilter(savedFilter);
         }
+        wireOfflineSave(brand);
       }
 
       var modelFilters = {};
@@ -2111,6 +2123,123 @@
         console.error("Gallery data failed to load", e);
         view.innerHTML = '<p class="filter-empty">Could not load gallery data.</p>';
       });
+
+      /* ---- Save brand for offline (3.3) ---- */
+      function brandPhotoSrcs(brandId) {
+        var seen = {}, out = [];
+        Object.keys(PHOTOS).forEach(function (k) {
+          if (k.indexOf(brandId + "/") !== 0) return;
+          var cats = PHOTOS[k];
+          Object.keys(cats).forEach(function (c) {
+            cats[c].forEach(function (p) { if (!seen[p.src]) { seen[p.src] = 1; out.push(p.src); } });
+          });
+        });
+        return out;
+      }
+      function savedBrands() { var s = lsGet("ispg.saved", {}); return s && typeof s === "object" ? s : {}; }
+      function offlineSaveHtml(brand) {
+        var n = brandPhotoSrcs(brand.id).length;
+        if (!n) return "";
+        var saved = savedBrands()[brand.id];
+        var estMb = Math.max(1, Math.round(n * 0.3));
+        return '<div class="offline-save"><div><div class="os-title">' +
+          (saved ? "✓ Saved for offline" : "Save " + esc(brand.name) + " for offline") + '</div>' +
+          '<div class="os-sub">' + n + " photos" + (saved ? "" : " · about " + estMb + " MB") +
+          ' <span data-os-storage></span></div></div>' +
+          (saved
+            ? '<button type="button" class="route-chip" data-remove-brand="' + brand.id + '">Remove saved data</button>'
+            : '<button type="button" class="route-chip" data-save-brand="' + brand.id + '">Save for offline</button>') +
+          "</div>" +
+          '<div class="save-progress d-none" data-save-progress><div class="save-progress-bar"></div></div>';
+      }
+      function refreshStorageLine() {
+        var el = view.querySelector("[data-os-storage]");
+        if (!el || !navigator.storage || !navigator.storage.estimate) return;
+        navigator.storage.estimate().then(function (est) {
+          if (est && typeof est.usage === "number") {
+            el.textContent = "· storage used: " + (est.usage / 1048576).toFixed(1) + " MB";
+          }
+        }).catch(function () {});
+      }
+      var saveJobs = {};
+      function wireOfflineSave(brand) {
+        refreshStorageLine();
+        var saveBtn = view.querySelector("[data-save-brand]");
+        var removeBtn = view.querySelector("[data-remove-brand]");
+        if (saveBtn) saveBtn.addEventListener("click", function () {
+          var job = saveJobs[brand.id];
+          if (job) { job.cancelled = true; return; }
+          startBrandSave(brand);
+        });
+        if (removeBtn) removeBtn.addEventListener("click", function () { removeBrandSave(brand); });
+      }
+      function startBrandSave(brand) {
+        var srcs = brandPhotoSrcs(brand.id);
+        var estMb = Math.max(1, Math.round(srcs.length * 0.3));
+        if (!window.confirm("Save " + srcs.length + " photos for " + brand.name + " (about " + estMb + " MB)?\nOn a metered connection this counts against your data.")) return;
+        var urls = [];
+        srcs.forEach(function (s) { urls.push(s); urls.push(thumbOf(s)); });
+        urls.push("data/" + brand.id + ".json");
+        var job = { cancelled: false, done: 0, bytes: 0, total: urls.length };
+        saveJobs[brand.id] = job;
+        var bar = view.querySelector("[data-save-progress]");
+        var fill = bar ? bar.querySelector(".save-progress-bar") : null;
+        var btn = view.querySelector("[data-save-brand]");
+        if (bar) bar.classList.remove("d-none");
+        if (btn) { btn.textContent = "Cancel"; btn.setAttribute("data-cancel-save", brand.id); }
+        caches.open("ispg-saved").then(function (cache) {
+          var idx = 0;
+          function worker() {
+            if (job.cancelled || idx >= urls.length) return Promise.resolve();
+            var u = urls[idx++];
+            return fetch(u).then(function (r) {
+              if (r.ok) {
+                var len = parseInt(r.headers.get("content-length") || "0", 10);
+                job.bytes += len || 0;
+                return cache.put(u, r);
+              }
+            }).catch(function () {}).then(function () {
+              job.done++;
+              if (fill) fill.style.width = Math.round(job.done / job.total * 100) + "%";
+              if (btn && !job.cancelled) btn.textContent = "Saving " + job.done + "/" + job.total + " — Cancel";
+              return worker();
+            });
+          }
+          var workers = [];
+          for (var w = 0; w < 3; w++) workers.push(worker());
+          return Promise.all(workers);
+        }).then(function () {
+          delete saveJobs[brand.id];
+          if (!job.cancelled) {
+            var all = savedBrands();
+            all[brand.id] = { n: srcs.length, bytes: job.bytes, at: new Date().toISOString().slice(0, 10) };
+            lsSet("ispg.saved", all);
+            showToast(brand.name + " saved for offline");
+          } else {
+            showToast("Save stopped — photos saved so far stay available");
+          }
+          route();
+        }).catch(function () {
+          delete saveJobs[brand.id];
+          showToast("Save failed — check your connection");
+          route();
+        });
+      }
+      function removeBrandSave(brand) {
+        var srcs = brandPhotoSrcs(brand.id);
+        var urls = [];
+        srcs.forEach(function (s) { urls.push(s); urls.push(thumbOf(s)); });
+        urls.push("data/" + brand.id + ".json");
+        caches.open("ispg-saved").then(function (cache) {
+          return Promise.all(urls.map(function (u) { return cache.delete(u); }));
+        }).then(function () {
+          var all = savedBrands();
+          delete all[brand.id];
+          lsSet("ispg.saved", all);
+          showToast(brand.name + " offline data removed");
+          route();
+        });
+      }
 
       /* Service worker + offline banner (3.2). */
       if ("serviceWorker" in navigator) {
