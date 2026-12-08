@@ -427,6 +427,12 @@
         transition: opacity 180ms ease, transform 180ms ease;
       }
       .toast.show { opacity: 1; transform: translateX(-50%); }
+      .offline-bar {
+        position: fixed; top: 64px; left: 50%; transform: translateX(-50%); z-index: 1040;
+        background: var(--warn-bg); color: var(--warn-text); border: 1px solid var(--warn-border);
+        padding: 0.45rem 1rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem;
+        backdrop-filter: blur(6px); white-space: nowrap;
+      }
 
       /* Variant rows (2.6) */
       .variant-row {
@@ -658,6 +664,7 @@
       </div>
     </div>
 
+    <div id="offlineBar" class="offline-bar d-none" role="status">Offline — showing saved pages</div>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script>
@@ -2104,6 +2111,22 @@
         console.error("Gallery data failed to load", e);
         view.innerHTML = '<p class="filter-empty">Could not load gallery data.</p>';
       });
+
+      /* Service worker + offline banner (3.2). */
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("sw.js").catch(function (e) {
+            console.warn("Service worker registration failed", e);
+          });
+        });
+      }
+      var offlineBar = document.getElementById("offlineBar");
+      function syncOnlineBar() {
+        if (offlineBar) offlineBar.classList.toggle("d-none", navigator.onLine);
+      }
+      window.addEventListener("online", syncOnlineBar);
+      window.addEventListener("offline", syncOnlineBar);
+      syncOnlineBar();
     </script>
   </body>
 </html>
