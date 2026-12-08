@@ -363,7 +363,7 @@
       }
       .az-strip button:hover { background: var(--surface-hover); color: var(--accent); }
       .az-head { font-size: 0.95rem; font-weight: 750; color: var(--muted); margin: 0.55rem 0 0.1rem; scroll-margin-top: 64px; }
-      .fav-row { display: flex; justify-content: flex-end; margin-bottom: 0.75rem; }
+      .fav-row { display: flex; justify-content: flex-end; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; }
       .fav-btn {
         min-height: 44px; padding: 0.4rem 1rem; border-radius: 999px; cursor: pointer;
         border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 650;
@@ -443,6 +443,20 @@
       .offline-save .os-sub { color: var(--muted); font-size: 0.85rem; }
       .save-progress { height: 10px; border-radius: 999px; background: var(--surface-hover); overflow: hidden; margin-bottom: 1rem; }
       .save-progress-bar { height: 100%; background: var(--accent); width: 0%; transition: width 160ms ease; }
+      /* Back-to-top + share (3.4) */
+      .to-top {
+        position: fixed; right: 1rem; bottom: 1rem; z-index: 1035;
+        min-width: 48px; min-height: 48px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink);
+        font-size: 1.25rem; line-height: 1; opacity: 0; pointer-events: none; transition: opacity 160ms ease;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      }
+      .to-top.show { opacity: 1; pointer-events: auto; }
+      .share-btn {
+        flex: none; min-width: 44px; min-height: 44px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: 1.05rem; line-height: 1;
+      }
+      .share-btn:hover { color: var(--accent); border-color: var(--accent); }
 
       /* Variant rows (2.6) */
       .variant-row {
@@ -674,6 +688,7 @@
       </div>
     </div>
 
+    <button type="button" id="toTop" class="to-top" aria-label="Back to top">↑</button>
     <div id="offlineBar" class="offline-bar d-none" role="status">Offline — showing saved pages</div>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
@@ -958,6 +973,11 @@
         return h;
       }
       var routeFilter = "all";
+      /* The route filter chip choice survives navigation for the session (3.4). */
+      try {
+        var savedFilter = sessionStorage.getItem("ispg.filter");
+        if (["all", "tool", "photos", "isp"].indexOf(savedFilter) !== -1) routeFilter = savedFilter;
+      } catch (e) {}
       function modelMatchesRoute(modelId, brandId) {
         if (routeFilter === "all") return true;
         if (routeFilter === "photos") {
@@ -1015,6 +1035,7 @@
         view.querySelectorAll("[data-route-filter]").forEach(function (btn) {
           btn.addEventListener("click", function () {
             routeFilter = btn.getAttribute("data-route-filter");
+            try { sessionStorage.setItem("ispg.filter", routeFilter); } catch (e) {}
             route();
           });
         });
@@ -1116,7 +1137,18 @@
           (on ? "★ Favourited" : "☆ Save to favourites") + "</button>";
       }
       function favRowHtml() {
-        return '<div class="fav-row">' + favBtnHtml() + "</div>";
+        return '<div class="fav-row">' + shareBtnHtml() + favBtnHtml() + "</div>";
+      }
+      function shareBtnHtml() {
+        return '<button type="button" class="share-btn" data-share aria-label="Copy link to this page">🔗</button>';
+      }
+      function sharePage() {
+        var url = location.href;
+        if (navigator.share) {
+          navigator.share({ title: document.title, url: url }).catch(function () {});
+        } else {
+          copyText(url, "link");
+        }
       }
       var toastTimer = null;
       function showToast(msg) {
@@ -1475,7 +1507,7 @@
           ? '<span class="code-chips-tail d-none">' + codes.slice(4).map(chip).join("") + "</span>" +
             '<button type="button" class="code-more" data-codes-more aria-expanded="false">+' + (codes.length - 4) + " more</button>"
           : "";
-        return '<div class="title-row"><div class="code-chips">' + head + tail + "</div>" + favBtnHtml(true) + "</div>";
+        return '<div class="title-row"><div class="code-chips">' + head + tail + '</div><span class="d-flex gap-2">' + shareBtnHtml() + favBtnHtml(true) + "</span></div>";
       }
 
       function renderModel(brand, series, model) { renderModelTabs(brand, series, model, null); }
@@ -2073,6 +2105,7 @@
         }
         var copyBtn = e.target.closest("[data-copy]");
         if (copyBtn) { copyText(copyBtn.getAttribute("data-copy")); return; }
+        if (e.target.closest("[data-share]")) { sharePage(); return; }
         var moreBtn = e.target.closest("[data-codes-more]");
         if (moreBtn) {
           var tailEl = moreBtn.parentElement.querySelector(".code-chips-tail");
@@ -2107,6 +2140,7 @@
       /* Wordmark = home link; going home also resets the route filter. */
       document.querySelector(".wordmark").addEventListener("click", function () {
         routeFilter = "all";
+        try { sessionStorage.setItem("ispg.filter", "all"); } catch (e) {}
       });
 
       /* ---------- boot: load the brands-only index, then route ---------- */
@@ -2247,6 +2281,17 @@
           navigator.serviceWorker.register("sw.js").catch(function (e) {
             console.warn("Service worker registration failed", e);
           });
+        });
+      }
+      /* Back-to-top (3.4): appears after about three screens of scrolling. */
+      var toTop = document.getElementById("toTop");
+      if (toTop) {
+        window.addEventListener("scroll", function () {
+          toTop.classList.toggle("show", window.scrollY > 2500);
+        }, { passive: true });
+        toTop.addEventListener("click", function () {
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
         });
       }
       var offlineBar = document.getElementById("offlineBar");
