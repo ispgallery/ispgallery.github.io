@@ -736,7 +736,7 @@
       function renderBrand(brand) {
         titleEl.textContent = brand.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
-        searchWrap.classList.add("d-none");
+
         setCrumbs([
           { label: "Home", href: "#/" },
           { label: brand.name }
@@ -757,7 +757,7 @@
       function renderSeries(brand, series) {
         titleEl.textContent = series.name;
         subtitleEl.textContent = brand.name;
-        searchWrap.classList.add("d-none");
+
         setCrumbs([
           { label: "Home", href: "#/" },
           { label: brand.name, href: hashFor("b", brand.id) },
@@ -832,7 +832,7 @@
       function renderVariant(brand, series, model, code) {
         titleEl.textContent = model.name + " (" + code + ")";
         subtitleEl.textContent = brand.name;
-        searchWrap.classList.add("d-none");
+
         setCrumbs([
           { label: "Home", href: "#/" },
           { label: brand.name, href: hashFor("b", brand.id) },
@@ -908,7 +908,7 @@
       function renderModel(brand, series, model) {
         titleEl.textContent = model.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
-        searchWrap.classList.add("d-none");
+
         setCrumbs([
           { label: "Home", href: "#/" },
           { label: brand.name, href: hashFor("b", brand.id) },
@@ -953,7 +953,7 @@
       function renderCategory(brand, series, model, cat) {
         titleEl.textContent = cat.name;
         subtitleEl.textContent = model.name;
-        searchWrap.classList.add("d-none");
+
         setCrumbs([
           { label: "Home", href: "#/" },
           { label: brand.name, href: hashFor("b", brand.id) },
@@ -1121,10 +1121,23 @@
         }
         var q = searchInput.value.trim().toLowerCase().replace(/\s+/g, "");
         if (q.length < 2) { closeSearch(); return; }
+        /* Code matching: case-insensitive, spaces and dashes ignored on both
+           sides, so "sm a055f", "SM-A055F" and "sma055f" all hit SM-A055F. */
+        var qCode = searchInput.value.trim().toUpperCase().replace(/[\s-]+/g, "");
+        function codeHit(e) {
+          if (qCode.length < 3) return null;
+          for (var i = 0; i < e.codes.length; i++) {
+            if (e.codes[i].toUpperCase().replace(/[\s-]+/g, "").indexOf(qCode) !== -1) return e.codes[i];
+          }
+          return null;
+        }
         var hits = ALL_MODELS.filter(function (e) {
-          return modelMatchesRoute(e.model.id, e.brand.id) &&
-                 (e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
-                  e.model.id.replace(/-/g, "").indexOf(q) !== -1);
+          if (!modelMatchesRoute(e.model.id, e.brand.id)) return false;
+          if (e.model.name.toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1 ||
+              e.model.id.replace(/-/g, "").indexOf(q) !== -1) { e._matchedCode = null; return true; }
+          var mc = codeHit(e);
+          e._matchedCode = mc;
+          return !!mc;
         }).slice(0, 8);
         if (!hits.length) {
           searchResults.innerHTML = '<div class="search-none">No model found</div>';
@@ -1132,7 +1145,7 @@
           searchResults.innerHTML = hits.map(function (e, i) {
             return '<button type="button" data-hit="' + i + '"><span class="fw-semibold">' +
               esc(e.model.name) + routeBadgeHtml(e.model.id, e.brand.id) + '</span><span class="sr-brand">' +
-              esc(e.brand.name + " · " + e.series.name) + "</span></button>";
+              esc(e.brand.name + " · " + e.series.name + (e._matchedCode ? " · " + e._matchedCode : "")) + "</span></button>";
           }).join("");
           searchResults.querySelectorAll("[data-hit]").forEach(function (btn, i) {
             btn.addEventListener("click", function () {
