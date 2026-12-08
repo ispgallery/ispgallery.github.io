@@ -3,13 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#000000" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
     <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <title>Test Point / ISP Pinout Gallery</title>
     <link href="assets/bootstrap-lite.css" rel="stylesheet" />
+    <script>
+      /* Set the theme before first paint (no flash of the wrong theme). */
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem("ispg.theme") || '"auto"');
+          var t = p === "auto"
+            ? (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+            : p;
+          document.documentElement.setAttribute("data-theme", t);
+          if (t === "light") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#f6f7f4");
+        } catch (e) { document.documentElement.setAttribute("data-theme", "dark"); }
+      })();
+    </script>
     <style>
       :root {
         --bg: #000000;
@@ -38,27 +52,51 @@
         --warn-text: #fbbf24;
         --folder-green: #7fae4c;
         --folder-green-dark: #679a38;
+        --on-accent: #052a05;
+        --header-bg: rgba(0, 0, 0, 0.92);
+        --row-bg: rgba(255, 255, 255, 0.03);
+        --bar: #ffffff;
         color-scheme: dark;
       }
+      /* Light theme (2.9): same tokens, bench-readable in bright light. */
+      :root[data-theme="light"] {
+        --bg: #f6f7f4;
+        --surface: #ffffff;
+        --surface-hover: #eef0eb;
+        --border: #d5d9d0;
+        --border-strong: #aeb4a6;
+        --accent: #15803d;
+        --accent-dim: rgba(21, 128, 61, 0.12);
+        --ink: #111611;
+        --muted: #4b5448;
+        --muted-2: #5f6a5c;
+        --tool-bg: rgba(22, 101, 52, 0.10);
+        --tool-border: rgba(22, 101, 52, 0.38);
+        --tool-text: #166534;
+        --tool-solid: #15803d;
+        --ok-solid: #15803d;
+        --isp-bg: rgba(15, 118, 110, 0.10);
+        --isp-border: rgba(15, 118, 110, 0.42);
+        --isp-text: #0f766e;
+        --isp-solid: #0f766e;
+        --warn-bg: rgba(146, 64, 14, 0.10);
+        --warn-border: rgba(146, 64, 14, 0.42);
+        --warn-text: #92400e;
+        --folder-green: #5c8a34;
+        --folder-green-dark: #4c7329;
+        --on-accent: #ffffff;
+        --header-bg: rgba(246, 247, 244, 0.92);
+        --row-bg: rgba(17, 22, 17, 0.04);
+        --bar: #111611;
+        color-scheme: light;
+      }
       * { box-sizing: border-box; }
-      html { background: #000; overflow-x: clip; }
+      html { background: var(--bg); overflow-x: clip; }
       body { overflow-x: clip; }
       img, svg { max-width: 100%; }
-      .img-broken { object-fit: contain !important; background: #0d0d0d; }
+      .img-broken { object-fit: contain !important; background: var(--surface); }
       body {
-        background-color: #000;
-        /* Pure-CSS star field: layered radial-gradient dot tiles, two star sizes, static */
-        background-image:
-          radial-gradient(1.5px 1.5px at 24px 38px, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(1px 1px at 130px 90px, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(1px 1px at 70px 150px, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(2px 2px at 180px 190px, rgba(255,255,255,0.75) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(1px 1px at 42px 120px, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(1.5px 1.5px at 210px 40px, rgba(255,255,255,0.65) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(1px 1px at 300px 210px, rgba(255,255,255,0.55) 50%, rgba(255,255,255,0) 51%),
-          radial-gradient(2.5px 2.5px at 350px 120px, rgba(255,255,255,0.9) 50%, rgba(255,255,255,0) 51%);
-        background-size: 240px 240px, 300px 300px, 200px 200px, 420px 420px, 340px 340px, 520px 520px, 460px 460px, 640px 640px;
-        background-repeat: repeat;
+        background-color: var(--bg);
         color: var(--ink);
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         -webkit-font-smoothing: antialiased;
@@ -80,7 +118,7 @@
       /* Slim sticky header */
       .site-header {
         position: sticky; top: 0; z-index: 1030;
-        background: rgba(0, 0, 0, 0.92);
+        background: var(--header-bg);
         border-bottom: 1px solid var(--border);
         backdrop-filter: blur(10px);
         -webkit-backdrop-filter: blur(10px);
@@ -100,7 +138,7 @@
       /* Thick white bar under the title, ~45% of the title width */
       .wordmark::after {
         content: ""; position: absolute; left: 1px; bottom: -0.42rem;
-        width: 46%; height: 5px; border-radius: 999px; background: #ffffff;
+        width: 46%; height: 5px; border-radius: 999px; background: var(--bar);
       }
       .wordmark-sub {
         font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
@@ -111,9 +149,13 @@
       .site-header .search-wrap .form-control { min-height: 44px; }
       /* On phones the search takes the whole row while it is being used. */
       @media (max-width: 639px) {
-        .site-header.searching .wordmark, .site-header.searching .wordmark-sub, .site-header.searching #themeSlot { display: none; }
+        .site-header.searching .wordmark, .site-header.searching .wordmark-sub, .site-header.searching #themeToggle { display: none; }
       }
       .site-footer a { color: var(--muted); }
+      .theme-btn {
+        flex: none; min-width: 44px; min-height: 44px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--border); background: var(--surface); color: var(--ink); font-size: 1.1rem; line-height: 1;
+      }
 
       .page-title {
         font-size: clamp(1.85rem, 4.5vw, 2.65rem);
@@ -205,7 +247,7 @@
       .proof-chips { display: inline-flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; vertical-align: middle; margin: 0.1rem 0 0.1rem 0.45rem; }
       .strip-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
       .strip-tools { margin-top: 0.55rem; display: flex; flex-direction: column; gap: 0.55rem; }
-      .strip-tool { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; border-radius: 10px; padding: 0.45rem 0.6rem; border: 1px solid var(--border); background: rgba(255,255,255,0.03); }
+      .strip-tool { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; border-radius: 10px; padding: 0.45rem 0.6rem; border: 1px solid var(--border); background: var(--row-bg); }
       /* Semantic status (2.5): green edge = proven, neutral edge = listed.
          Colour never carries the meaning alone — the ✓ Proven / LISTED
          text next to it says the same thing in words. */
@@ -228,7 +270,7 @@
       .strip-tool.tool-unlocktool { background: rgba(249, 115, 22, 0.10); border-color: rgba(249, 115, 22, 0.40); }
       .strip-tool.tool-tsmpro { background: rgba(59, 130, 246, 0.11); border-color: rgba(59, 130, 246, 0.40); }
       .strip-tool.tool-pandora { background: rgba(168, 85, 247, 0.10); border-color: rgba(168, 85, 247, 0.38); }
-      .st-tool { font-weight: 750; flex: 0 0 7.4rem; color: #fff; display: inline-flex; align-items: center; gap: 0.45rem; }
+      .st-tool { font-weight: 750; flex: 0 0 7.4rem; color: var(--ink); display: inline-flex; align-items: center; gap: 0.45rem; }
       .tool-logo { width: 26px; height: 26px; object-fit: contain; border-radius: 7px; background: #fff; padding: 2px; flex: 0 0 auto; }
       .strip-note { margin-top: 0.5rem; color: var(--muted); font-size: 0.85rem; font-weight: 600; }
       .proof-chip {
@@ -255,13 +297,13 @@
       .codes-line { margin: 0 0 0.9rem; font-size: 0.92rem; color: var(--muted, #9ca3af); }
       .var-head { font-size: 1.05rem; margin: 0.2rem 0 0.6rem; color: var(--accent); }
       .vstrip-no { border: 1px solid #7f1d1d; background: #1c0505; color: #fca5a5; border-radius: 0.75rem; padding: 0.65rem 0.9rem; margin: 0 0 0.6rem; font-size: 0.95rem; }
-      .vsec-head { font-size: 1rem; margin: 1.1rem 0 0.5rem; color: #fff; }
+      .vsec-head { font-size: 1rem; margin: 1.1rem 0 0.5rem; color: var(--ink); }
       .codes-line b { color: var(--accent); letter-spacing: 0.02em; }
       .vsplit { border: 1px solid #854d0e; background: #1c1503; border-radius: 0.75rem; padding: 0.8rem 1rem; margin: 0 0 1rem; }
       .vsplit h3 { font-size: 1rem; margin: 0 0 0.55rem; color: #fde68a; }
       .vsplit .vrow { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-top: 1px solid #3a2c07; font-size: 0.95rem; flex-wrap: wrap; }
       .vsplit .vrow:first-of-type { border-top: none; }
-      .vsplit .vcode { font-weight: 700; color: #fff; }
+      .vsplit .vcode { font-weight: 700; color: var(--ink); }
       .vsplit .vyes { color: var(--accent); }
       .vsplit .vno { color: #fca5a5; }
       .route-only-note { color: var(--muted); font-size: 1rem; line-height: 1.6; padding: 0.25rem 0 2rem; max-width: 62ch; }
@@ -274,7 +316,7 @@
       }
       .route-chip:hover { background: var(--surface-hover); color: var(--ink); border-color: var(--border-strong); }
       .route-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-      .route-chip.active { background: var(--accent); border-color: var(--accent); color: #052a05; }
+      .route-chip.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
       .route-chips .route-chip:nth-child(2).active { background: var(--tool-solid); border-color: var(--tool-solid); color: #fff; }
       .route-chip.chip-isp.active { background: var(--isp-solid); border-color: var(--isp-solid); color: #fff; }
       /* Tool chip active keeps the green semantic when it is the second chip and active via generic rule override below */
@@ -367,7 +409,7 @@
         color: var(--muted); text-decoration: none; font-weight: 650; background: var(--surface);
       }
       .cat-tab:hover { color: var(--ink); }
-      .cat-tab.active { background: var(--accent); border-color: var(--accent); color: #052a05; }
+      .cat-tab.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
       .cat-tab.disabled { opacity: 0.55; border-style: dashed; background: transparent; }
       .tab-count { font-size: 0.8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
       .hero-photo { display: block; width: 100%; max-width: 720px; padding: 0; border: 0; background: none; cursor: zoom-in; }
@@ -488,7 +530,7 @@
       .lb-overlay.open { display: flex; }
       .lb-topbar { display: flex; align-items: center; gap: 0.5rem; padding: 0.35rem 0.6rem; color: #fff; flex: none; }
       .lb-counter { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 3.2rem; }
-      .lb-full { color: var(--accent); margin-left: auto; min-height: 44px; display: inline-flex; align-items: center; padding: 0 0.4rem; }
+      .lb-full { color: #4fe34e; margin-left: auto; min-height: 44px; display: inline-flex; align-items: center; padding: 0 0.4rem; }
       .lb-stage { flex: 1; min-height: 0; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
       #lbImgSlot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
       .lb-img {
@@ -499,13 +541,13 @@
       .lb-img.loading { filter: blur(14px); }
       .lb-spinner {
         position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px;
-        border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.25); border-top-color: var(--accent);
+        border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.25); border-top-color: #4fe34e;
         display: none; animation: lbSpin 0.8s linear infinite; pointer-events: none;
       }
       .lb-spinner.on { display: block; }
       @keyframes lbSpin { to { transform: rotate(360deg); } }
       .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.5rem 0.6rem; color: #fff; flex: none; flex-wrap: wrap; }
-      .lb-bar #lbSource { color: var(--muted) !important; }
+      .lb-bar #lbSource { color: #a8a8a8 !important; }
       .lb-zoom { display: flex; gap: 0.4rem; align-items: center; }
       .lb-zoom .lb-nav { font-size: 1.05rem; font-weight: 700; padding: 0 0.7rem; }
       .lb-nav {
@@ -569,7 +611,7 @@
           />
           <div class="search-results d-none" id="searchResults" role="listbox" aria-label="Model search results"></div>
         </div>
-        <span id="themeSlot"></span>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Change theme">☾</button>
       </div>
     </header>
     <main class="container py-3" style="max-width: 1180px;">
@@ -1874,6 +1916,40 @@
           w.forEach(function (f) { f(); });
         });
       }
+      /* Theme toggle (2.9): cycles dark -> light -> auto; the resolved
+         theme lives on <html data-theme>, the preference in ispg.theme. */
+      var themePref = lsGet("ispg.theme", "auto");
+      if (["dark", "light", "auto"].indexOf(themePref) === -1) themePref = "auto";
+      var themeToggle = document.getElementById("themeToggle");
+      function resolvedTheme() {
+        return themePref === "auto"
+          ? (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : themePref;
+      }
+      function applyTheme() {
+        var t = resolvedTheme();
+        document.documentElement.setAttribute("data-theme", t);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", t === "light" ? "#f6f7f4" : "#000000");
+        if (themeToggle) {
+          themeToggle.textContent = t === "light" ? "☀" : "☾";
+          themeToggle.setAttribute("aria-label", "Theme: " + themePref + " (showing " + t + ") — activate to change");
+        }
+      }
+      if (themeToggle) {
+        themeToggle.addEventListener("click", function () {
+          var order = ["dark", "light", "auto"];
+          themePref = order[(order.indexOf(themePref) + 1) % order.length];
+          lsSet("ispg.theme", themePref);
+          applyTheme();
+          showToast("Theme: " + themePref);
+        });
+      }
+      window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", function () {
+        if (themePref === "auto") applyTheme();
+      });
+      applyTheme();
+
       /* Mobile: while the header search is in use it takes the whole row. */
       var siteHeader = document.querySelector(".site-header");
       searchInput.addEventListener("focus", function () {
