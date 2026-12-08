@@ -202,7 +202,14 @@
         outline: none;
       }
       .folder-tile:hover::before, .folder-tile:focus-visible::before { opacity: 1; }
-      .folder-tile:active { background: #1c1c1c; transform: translateY(0); }
+      .folder-tile:active { background: var(--surface-2); transform: translateY(0); }
+      /* Global keyboard focus ring (final-testing fix). Folder tiles keep
+         their own glow via their higher-specificity rule above. */
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .form-control:focus {
+        color: var(--ink); background-color: var(--surface); border-color: var(--accent);
+        box-shadow: 0 0 0 0.25rem var(--accent-dim);
+      }
       .folder-icon { flex: 0 0 auto; width: 68px; height: 54px; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.35)); }
       .folder-tile > span { flex: 1 1 auto; min-width: 0; }
       @media (max-width: 400px) { .folder-icon { width: 56px; height: 44px; } .folder-tile { gap: 0.7rem; padding: 0.9rem 0.75rem; } }
@@ -1674,7 +1681,9 @@
         lbOverlay.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
         if (!lbPushed) { try { history.pushState({ lb: 1 }, ""); lbPushed = true; } catch (e) {} }
-        lbCloseBtn.focus();
+        /* Deferred one tick: focusing Close synchronously can let the
+           same Enter keyup that opened the viewer land on it. */
+        setTimeout(function () { if (lbOverlay.classList.contains("open")) lbCloseBtn.focus(); }, 0);
       }
       function closeLightbox(fromPop) {
         if (!lbOverlay.classList.contains("open")) return;
