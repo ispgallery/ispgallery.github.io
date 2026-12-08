@@ -1202,6 +1202,13 @@
         if (!searchWrap.contains(e.target)) closeSearch();
       });
 
+      /* Skip link: move focus to the content without touching location.hash
+         (a "#view" hash would be read by the router as a route change). */
+      document.querySelector(".skip-link").addEventListener("click", function (e) {
+        e.preventDefault();
+        view.focus();
+      });
+
       /* ---------- boot: load the brands-only index, then route ---------- */
       fetch("data/index.json").then(function (r) { return r.json(); }).then(function (idx) {
         CATALOG = (idx.brands || []).map(function (b) {
