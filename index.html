@@ -61,6 +61,12 @@
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       .d-none { display: none !important; }
       .invisible { visibility: hidden !important; }
+      .skip-link {
+        position: absolute; left: -9999px; top: 0; z-index: 2000;
+        background: var(--accent); color: #04140a; font-weight: 700;
+        padding: 0.6rem 1rem; border-radius: 0 0 10px 0; text-decoration: none;
+      }
+      .skip-link:focus { left: 0; }
       a { color: var(--accent); }
 
       /* Slim sticky header */
@@ -329,6 +335,7 @@
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#view">Skip to content</a>
     <header class="site-header">
       <div class="site-header-inner">
         <span class="wordmark">ISP Gallery</span>
@@ -355,7 +362,7 @@
         <div class="search-results d-none" id="searchResults"></div>
       </div>
 
-      <div id="view" class="pt-3"></div>
+      <div id="view" class="pt-3" tabindex="-1"></div>
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
@@ -713,6 +720,7 @@
       }
 
       function renderHome() {
+        document.title = "Test Point / ISP Pinout Gallery";
         titleEl.textContent = "Test Point / ISP Pinout";
         subtitleEl.textContent = "Test Point+ISP Pinout";
         searchWrap.classList.remove("d-none");
@@ -733,6 +741,7 @@
       }
 
       function renderBrand(brand) {
+        document.title = brand.name + " - ISP Gallery";
         titleEl.textContent = brand.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
 
@@ -754,6 +763,7 @@
       }
 
       function renderSeries(brand, series) {
+        document.title = series.name + " · " + brand.name + " - ISP Gallery";
         titleEl.textContent = series.name;
         subtitleEl.textContent = brand.name;
 
@@ -829,6 +839,7 @@
         return '<h2 class="var-head">Variants \u2014 pick your exact code</h2>' + folderGrid(items);
       }
       function renderVariant(brand, series, model, code) {
+        document.title = brand.name + " " + model.name + " (" + code + ") - ISP Gallery";
         titleEl.textContent = model.name + " (" + code + ")";
         subtitleEl.textContent = brand.name;
 
@@ -905,6 +916,7 @@
         });
       }
       function renderModel(brand, series, model) {
+        document.title = brand.name + " " + model.name + " - ISP Gallery";
         titleEl.textContent = model.name;
         subtitleEl.textContent = "Test Point / ISP Pinout";
 
@@ -950,6 +962,7 @@
 
       var lbList = [], lbIndex = 0, lbModelName = "", lbCatName = "";
       function renderCategory(brand, series, model, cat) {
+        document.title = brand.name + " " + model.name + " " + cat.name + " - ISP Gallery";
         titleEl.textContent = cat.name;
         subtitleEl.textContent = model.name;
 
@@ -1012,18 +1025,23 @@
         lbPrev.classList.toggle("invisible", !multi);
         lbNext.classList.toggle("invisible", !multi);
       }
+      var lbReturnFocus = null;
       function openLightbox(i) {
         lbIndex = i;
+        lbReturnFocus = document.activeElement;
         showLbPhoto();
         lbOverlay.classList.add("open");
         lbOverlay.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
+        lbCloseBtn.focus();
       }
       function closeLightbox() {
         lbOverlay.classList.remove("open");
         lbOverlay.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
         if (lbImg) { lbImg.remove(); lbImg = null; }
+        if (lbReturnFocus && document.contains(lbReturnFocus)) lbReturnFocus.focus();
+        lbReturnFocus = null;
       }
       lbPrev.addEventListener("click", function () {
         lbIndex = (lbIndex - 1 + lbList.length) % lbList.length; showLbPhoto();
@@ -1040,6 +1058,17 @@
         if (e.key === "ArrowLeft") lbPrev.click();
         if (e.key === "ArrowRight") lbNext.click();
         if (e.key === "Escape") closeLightbox();
+        if (e.key === "Tab") {
+          /* Focus trap: cycle Tab / Shift+Tab among the lightbox controls. */
+          var focusables = [lbCloseBtn, lbPrev, lbNext].filter(function (el) {
+            return !el.classList.contains("invisible");
+          });
+          if (!focusables.length) return;
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+          else if (focusables.indexOf(document.activeElement) === -1) { e.preventDefault(); first.focus(); }
+        }
       });
 
       /* ---------- router ---------- */
