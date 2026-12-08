@@ -7,8 +7,10 @@
     <meta name="theme-color" content="#090a09" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
     <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+    <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
     <link rel="manifest" href="manifest.webmanifest" />
     <title>Test Point / ISP Pinout Gallery</title>
     <script>
@@ -323,6 +325,7 @@
       /* ===== Footer ===== */
       .ftr { border-top: 1px solid var(--line); padding-bottom: var(--sab); }
       .ftr-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; font-size: 13px; color: var(--ink-3); }
+      .ftr-legal { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; line-height: 1.4; }
       .ftr a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 2px; color: var(--ink-2); }
       .ftr a:hover { color: var(--ink); }
 
@@ -388,7 +391,7 @@
     </main>
     <footer class="ftr">
       <div class="wrap ftr-in">
-        <span>Photos credited to their sources</span>
+        <span class="ftr-legal"><span>Board photos © E-GSM Tool, used with permission</span><span>Site code: MIT license</span></span>
         <a href="https://github.com/ispgallery/ispgallery.github.io" target="_blank" rel="noopener">GitHub<svg class="i sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
       </div>
     </footer>
@@ -896,20 +899,23 @@
             g.alts.map(function (a) { return toolHtml(a.tool, "", proofHtml(a)); }).join("") + "</div>";
         }).join("");
       }
-      /* Legend. Only labels whose meaning follows from this site's own data
-         rules are explained; tool and mode jargon waits for the owner's
-         wording (TODO markers, listed in the PR). */
+      /* Legend. Mode names follow their standard meanings (Qualcomm EDL,
+         MediaTek BROM, Samsung Odin download mode). Patch/Bits follow how
+         Chimera and TSM PRO list support ("up to <date> security patch",
+         "BIT" = Samsung bootloader binary, 5th character from the right of
+         the firmware version). */
+
       var KEY = [
         ["Start here", "The route with the strongest and newest proof on record. Try it first."],
-        ["Proven", "A patch date or bit number is on record for this tool."],
+        ["Proven", "On record with bit numbers for this tool, but no patch date."],
         ["Listed", "The tool lists this model, but no patch or bit proof is on record."],
         ["TSM only", "Only TSM PRO lists this model; Chimera does not."],
-        ["EDL", null],        /* TODO(owner): definition of EDL */
-        ["BROM", null],       /* TODO(owner): definition of BROM */
-        ["Download Mode", null], /* TODO(owner): definition of Download Mode */
-        ["MTK", null],        /* TODO(owner): definition of MTK */
-        ["Patch", null],      /* TODO(owner): what a patch date proves */
-        ["Bits", null]        /* TODO(owner): what bit numbers mean */
+        ["EDL", "Qualcomm Emergency Download mode (USB 9008). A low-level mode that tools use for flashing and FRP work; if the phone can't boot, it is entered by shorting a test point on the board."],
+        ["BROM", "MediaTek Boot ROM mode. The chip's built-in first-stage mode, which runs before anything on the phone's storage."],
+        ["Download Mode", "Samsung's firmware download mode (Odin mode), where the phone accepts firmware from a PC tool such as Odin."],
+        ["MTK", "MediaTek. A route listed only as \"MTK\" does not say which MediaTek mode (such as BROM or Preloader) it uses."],
+        ["Patch", "The newest security-patch level the tool lists support for on this model. Later patches may not be supported."],
+        ["Bits", "Samsung bootloader binary (the 5th character from the right in the firmware version). The bit numbers listed are the ones the tool supports."]
       ];
       function keyHtml() {
         return '<details class="key"><summary>' + ic(I.info, "sm") + "What do these labels mean?" + ic(I.chevR, "sm chev") + "</summary><dl>" +

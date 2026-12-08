@@ -70,4 +70,7 @@ series list) can be edited directly in `data/<brand>.json` — run
 
 ## License
 
-TODO: license type to be chosen by the repo owner — see `LICENSE`.
+Site code (HTML/CSS/JS and `scripts/`) is MIT, © 2026 Muhammad Abdul Qayyum
+(ISP Gallery). The board photos and test-point images in `photos/` are
+© E-GSM Tool (egsmtool), used with permission, and are **not** covered by the
+MIT license. See `LICENSE`.

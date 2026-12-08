@@ -5,7 +5,7 @@
    - "ispg-saved" (from the retired Save-brand-for-offline feature) is
      left alone on activate so existing saves keep serving; caches.match()
      below searches every cache. */
-var VERSION = "ispg-v2";
+var VERSION = "ispg-v3";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
@@ -16,6 +16,8 @@ var PRECACHE = [
   "./404.html",
   "./manifest.webmanifest",
   "./assets/favicon.svg",
+  "./assets/favicon.ico",
+  "./assets/favicon-32.png",
   "./assets/apple-touch-icon.png",
   "./assets/img-unavailable.svg",
   "./assets/logo-chimera.png",
@@ -23,6 +25,7 @@ var PRECACHE = [
   "./assets/logo-unlocktool.png",
   "./assets/icon-192.png",
   "./assets/icon-512.png",
+  "./assets/icon-maskable-512.png",
   "./data/index.json",
   "./data/search.json",
   "./data/routes-lite.json",
