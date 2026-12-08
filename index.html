@@ -460,9 +460,18 @@
         });
       }
 
+      /* The source image id of a photo: mirrored files are
+         photos/remote/<id>.webp; the pre-mirror hotlink form was
+         egsmtool.com/testpoints/image/<id> (kept as a fallback). The id
+         keys the VARIANTS map (image id -> model code). */
+      function photoIdOf(src) {
+        var m = /photos\/remote\/(\d+)\.webp/.exec(src || "") || /\/image\/(\d+)/.exec(src || "");
+        return m ? m[1] : null;
+      }
+
       function photoTitle(p, modelName, catName) {
-        var m = /^https:\/\/egsmtool\.com\/testpoints\/image\/(\d+)/.exec(p.src);
-        var v = m ? VARIANTS[m[1]] : "";
+        var id = photoIdOf(p.src);
+        var v = id ? VARIANTS[id] : "";
         return v ? modelName + " (" + v + ") \u2014 " + catName : modelName + " \u2014 " + catName;
       }
 
@@ -820,8 +829,8 @@
         var out = [];
         CATEGORIES.forEach(function (c) {
           photosOf(brandId, modelId, c.id).forEach(function (p) {
-            var m = /\/image\/(\d+)/.exec(p.src || "");
-            var vc = m ? VARIANTS[m[1]] : null;
+            var id = photoIdOf(p.src);
+            var vc = id ? VARIANTS[id] : null;
             if (vc && normCode(vc) === normCode(code)) out.push({ cat: c, p: p });
           });
         });
