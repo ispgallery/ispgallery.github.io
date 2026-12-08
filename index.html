@@ -721,6 +721,8 @@
         searchWrap.classList.remove("d-none");
         setCrumbs([{ label: "Home" }]);
         var brands = CATALOG.filter(function (b) {
+          var n = BRAND_FILES[b.id] ? brandModelCount(b) : (b._meta ? b._meta.models : 0);
+          if (!n) return false; /* hide brands with 0 models */
           return routeFilter === "all" || brandHasRoute(b);
         });
         view.innerHTML = routeChipsHtml() + (brands.length ? folderGrid(brands.map(function (b) {
