@@ -294,6 +294,11 @@
         border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 650;
       }
       .fav-btn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+      .fav-star {
+        flex: none; min-width: 44px; min-height: 44px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--border); background: var(--surface); color: var(--muted); font-size: 1.25rem; line-height: 1;
+      }
+      .fav-star[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
       .sr-row { display: flex; align-items: stretch; border-bottom: 1px solid var(--border); }
       .sr-row a { flex: 1; border-bottom: 0 !important; }
       .sr-star {
@@ -301,6 +306,52 @@
         font-size: 1.15rem; cursor: pointer;
       }
       .sr-star[aria-pressed="true"] { color: var(--accent); }
+
+      /* Model page (2.4): title row with code chips, category tabs, hero photo */
+      .title-row { display: flex; gap: 0.75rem; align-items: flex-start; justify-content: space-between; margin-bottom: 0.9rem; }
+      .code-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .code-chip {
+        display: inline-flex; align-items: center; gap: 0.1rem;
+        border: 1px solid var(--border); border-radius: 999px; padding-left: 0.7rem;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem;
+      }
+      .code-copy {
+        min-width: 44px; min-height: 44px; border: 0; border-radius: 999px; cursor: pointer;
+        background: transparent; color: var(--muted); font-size: 0.95rem;
+      }
+      .code-copy:hover { color: var(--accent); background: var(--surface-hover); }
+      .code-chips-tail { display: contents; }
+      .code-chips-tail.d-none { display: none; }
+      .code-more {
+        min-height: 44px; padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer;
+        border: 1px dashed var(--border-strong); background: transparent; color: var(--muted); font-weight: 650;
+      }
+      .cat-tabs { display: flex; gap: 0.4rem; flex-wrap: nowrap; overflow-x: auto; margin-bottom: 0.9rem; scrollbar-width: none; }
+      .cat-tabs::-webkit-scrollbar { display: none; }
+      .cat-tab {
+        flex: none; white-space: nowrap;
+        min-height: 44px; display: inline-flex; align-items: center; gap: 0.45rem;
+        padding: 0.4rem 0.95rem; border-radius: 999px; border: 1px solid var(--border);
+        color: var(--muted); text-decoration: none; font-weight: 650; background: var(--surface);
+      }
+      .cat-tab:hover { color: var(--ink); }
+      .cat-tab.active { background: var(--accent); border-color: var(--accent); color: #052a05; }
+      .cat-tab.disabled { opacity: 0.55; border-style: dashed; background: transparent; }
+      .tab-count { font-size: 0.8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .hero-photo { display: block; width: 100%; max-width: 720px; padding: 0; border: 0; background: none; cursor: zoom-in; }
+      .hero-img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-hover); }
+      .tab-thumbs { display: flex; gap: 0.5rem; margin-top: 0.6rem; flex-wrap: wrap; }
+      .tab-thumb { width: 84px; height: 64px; padding: 0; border-radius: 10px; overflow: hidden; border: 2px solid var(--border); background: var(--surface-hover); cursor: pointer; }
+      .tab-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .tab-thumb.active { border-color: var(--accent); }
+      .toast {
+        position: fixed; left: 50%; bottom: 1.2rem; z-index: 1200; pointer-events: none;
+        transform: translateX(-50%) translateY(16px); opacity: 0;
+        background: var(--ink); color: var(--bg); font-weight: 650;
+        padding: 0.6rem 1.1rem; border-radius: 999px;
+        transition: opacity 180ms ease, transform 180ms ease;
+      }
+      .toast.show { opacity: 1; transform: translateX(-50%); }
 
       /* Model lists (2.3): dense rows + sticky text filter */
       .model-filter { position: sticky; top: 0; z-index: 14; background: var(--bg); padding: 0.5rem 0; }
@@ -493,6 +544,8 @@
         </div>
       </div>
     </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script>
       "use strict";
@@ -906,11 +959,39 @@
       }
       var BRAND_PHOTO_COUNT = {};
       var currentModelItem = null;
-      function favRowHtml() {
+      function favBtnHtml(compact) {
         if (!currentModelItem) return "";
         var on = isFav(currentModelItem.b, currentModelItem.m);
-        return '<div class="fav-row"><button type="button" class="fav-btn" data-fav-toggle aria-pressed="' + on + '">' +
-          (on ? "★ Favourited" : "☆ Save to favourites") + "</button></div>";
+        if (compact) {
+          return '<button type="button" class="fav-star" data-fav-toggle aria-pressed="' + on + '" aria-label="' +
+            (on ? "Remove from favourites" : "Save to favourites") + '">' + (on ? "★" : "☆") + "</button>";
+        }
+        return '<button type="button" class="fav-btn" data-fav-toggle aria-pressed="' + on + '">' +
+          (on ? "★ Favourited" : "☆ Save to favourites") + "</button>";
+      }
+      function favRowHtml() {
+        return '<div class="fav-row">' + favBtnHtml() + "</div>";
+      }
+      var toastTimer = null;
+      function showToast(msg) {
+        var t = document.getElementById("toast");
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+      }
+      function copyText(text, label) {
+        function done() { showToast("Copied " + (label || text)); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { showToast("Copy failed — " + text); });
+        } else {
+          var ta = document.createElement("textarea");
+          ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy"); done(); } catch (e) { showToast("Copy failed — " + text); }
+          ta.remove();
+        }
       }
 
       function brandRowHtml(b) {
@@ -1046,7 +1127,7 @@
         view.innerHTML = noticeHtml() + routeChipsHtml() +
           '<div class="model-filter"><input type="search" class="form-control" id="modelFilter" placeholder="Filter models — name or code" aria-label="Filter models" value="' + esc(savedFilter) + '"></div>' +
           (modelList.length ? '<div class="model-rows">' + modelList.map(function (m) {
-            return modelRowHtml(brand, series, m);
+            return seriesModelRowHtml(brand, series, m);
           }).join("") + '</div><p class="filter-empty d-none" id="modelFilterEmpty">No models match that filter.</p>' : routeFilterEmptyHtml());
         wireRouteChips();
         var mf = document.getElementById("modelFilter");
@@ -1060,7 +1141,7 @@
       }
 
       var modelFilters = {};
-      function modelRowHtml(brand, series, m) {
+      function seriesModelRowHtml(brand, series, m) {
         var n = modelPhotoCount(brand.id, m.id);
         var codes = CODES[brand.id + "/" + m.id] || [];
         var alts = routeAlts(brand.id, m.id);
@@ -1218,14 +1299,39 @@
           });
         });
       }
-      function renderModel(brand, series, model) {
-        document.title = brand.name + " " + model.name + " - ISP Gallery";
-        titleEl.textContent = model.name;
-        subtitleEl.textContent = "Test Point / ISP Pinout";
+      /* Model page (2.4): title row (code chips with copy buttons +
+         favourite star), category tabs, hero photo, route strips, variants.
+         The category hash renders the same view with that tab selected. */
+      var TAB_ORDER = ["test-point", "isp-pinout", "ufs-isp-pinout"];
+      function modelCodes(brandId, modelId) {
+        var out = [], seen = {};
+        (CODES[brandId + "/" + modelId] || []).forEach(function (c) { if (!seen[c]) { seen[c] = 1; out.push(c); } });
+        Object.keys(VDETAIL[brandId + "/" + modelId] || {}).forEach(function (c) { if (!seen[c]) { seen[c] = 1; out.push(c); } });
+        return out;
+      }
+      function titleRowHtml(brandId, modelId) {
+        /* Cap the visible code chips: models like Galaxy A12 carry 15+
+           codes, which would push the photo below the fold. The rest sit
+           behind a "+N more" toggle (still copyable once expanded). */
+        var codes = modelCodes(brandId, modelId);
+        var chip = function (c) {
+          return '<span class="code-chip"><span class="code-txt">' + esc(c) + '</span>' +
+            '<button type="button" class="code-copy" data-copy="' + esc(c) + '" aria-label="Copy ' + esc(c) + '">⧉</button></span>';
+        };
+        var head = codes.slice(0, 4).map(chip).join("");
+        var tail = codes.length > 4
+          ? '<span class="code-chips-tail d-none">' + codes.slice(4).map(chip).join("") + "</span>" +
+            '<button type="button" class="code-more" data-codes-more aria-expanded="false">+' + (codes.length - 4) + " more</button>"
+          : "";
+        return '<div class="title-row"><div class="code-chips">' + head + tail + "</div>" + favBtnHtml(true) + "</div>";
+      }
+
+      function renderModel(brand, series, model) { renderModelTabs(brand, series, model, null); }
+      function renderCategory(brand, series, model, cat) { renderModelTabs(brand, series, model, cat.id); }
+
+      function renderModelTabs(brand, series, model, activeCat) {
         currentModelItem = { b: brand.id, s: series.id, m: model.id, n: model.name, bn: brand.name };
         pushRecent(brand, series, model);
-
-        setCrumbs(modelCrumbs(brand, series, model));
         var rt = routeOf(brand.id, model.id);
         var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         var strip = "";
@@ -1234,69 +1340,52 @@
         } else if (rt && rt.r === "isp") {
           strip = '<div class="route-strip isp">🔧 ISP only — no tool route known</div>';
         }
-        /* Route-only models with no photos: the strip is the whole page — the
-           category folders stay hidden until a photo exists for the model. */
+        var cat0 = activeCat ? findCategory(activeCat) : null;
+        document.title = brand.name + " " + model.name + (cat0 ? " " + cat0.name : "") + " - ISP Gallery";
+        titleEl.textContent = model.name;
+        subtitleEl.textContent = brand.name + " · Test Point / ISP Pinout";
+        setCrumbs(cat0 ? modelCrumbs(brand, series, model, { label: cat0.name }) : modelCrumbs(brand, series, model));
+
+        /* Route-only models with no photos: the strip is the whole page. */
         if (rt && rt.routeOnly && modelPhotoCount(brand.id, model.id) === 0) {
-          view.innerHTML = noticeHtml() + favRowHtml() + strip + variantFoldersHtml(brand, series, model) +
+          view.innerHTML = noticeHtml() + titleRowHtml(brand.id, model.id) + strip + variantFoldersHtml(brand, series, model) +
             '<p class="route-only-note">No pinout photos — none needed for this model. ' +
             "If an ISP fallback photo is ever published, it will appear here.</p>";
           return;
         }
-        var tpFirst = alts.some(function (a) { return !!a.mode && a.mode.indexOf("Test Point") !== -1; });
-        /* Only categories that actually have photos get a folder tile,
-           ordered by photo count; the empty ones collapse into one muted
-           line. Their hash URLs still work (renderCategory shows the
-           empty state). */
-        var withPhotos = [], emptyNames = [];
-        CATEGORIES.forEach(function (c) {
-          var n = photosOf(brand.id, model.id, c.id).length;
-          if (n > 0) withPhotos.push({ c: c, n: n });
-          else emptyNames.push(c.name);
-        });
-        withPhotos.sort(function (a, b) { return b.n - a.n; });
-        var emptyLine = "";
-        if (emptyNames.length) {
-          var joined = emptyNames.length > 1
-            ? emptyNames.slice(0, -1).join(", ") + " or " + emptyNames[emptyNames.length - 1]
-            : emptyNames[0];
-          emptyLine = '<p class="filter-empty">No ' + esc(joined) + " photos yet</p>";
-        }
-        view.innerHTML = noticeHtml() + favRowHtml() + strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
-          return {
-            name: w.c.name,
-            sub: w.n + (w.n === 1 ? " photo" : " photos"),
-            href: hashFor("b", brand.id, series.id, model.id, w.c.id),
-            tag: (tpFirst && w.c.id === "test-point") ? '<span class="start-tag">★ Start here</span>' : ""
-          };
-        })) : "") + emptyLine;
-      }
-
-      var lbList = [], lbIndex = 0, lbModelName = "", lbCatName = "";
-      function renderCategory(brand, series, model, cat) {
-        document.title = brand.name + " " + model.name + " " + cat.name + " - ISP Gallery";
-        titleEl.textContent = cat.name;
-        subtitleEl.textContent = model.name;
-
-        setCrumbs(modelCrumbs(brand, series, model, { label: cat.name }));
-        var photos = photosOf(brand.id, model.id, cat.id);
+        var counts = {};
+        TAB_ORDER.forEach(function (id) { counts[id] = photosOf(brand.id, model.id, id).length; });
+        var active = activeCat && TAB_ORDER.indexOf(activeCat) !== -1
+          ? activeCat
+          : (TAB_ORDER.filter(function (id) { return counts[id] > 0; })[0] || "test-point");
+        var cat = findCategory(active);
+        var tabsHtml = '<div class="cat-tabs" role="tablist" aria-label="Photo categories">' + TAB_ORDER.map(function (id) {
+          var c = findCategory(id), n = counts[id], sel = id === active;
+          if (!n) return '<span class="cat-tab disabled" role="tab" aria-selected="false" aria-disabled="true">' + esc(c.name) + ' <span class="tab-count">none yet</span></span>';
+          return '<a class="cat-tab' + (sel ? " active" : "") + '" role="tab" id="tab-' + id + '" aria-selected="' + sel +
+            '" aria-controls="catPanel" href="' + hashFor("b", brand.id, series.id, model.id, id) + '">' + esc(c.name) +
+            ' <span class="tab-count">' + n + "</span></a>";
+        }).join("") + "</div>";
+        var photos = photosOf(brand.id, model.id, active);
+        var panel;
         if (!photos.length) {
-          view.innerHTML =
-            '<div class="empty-state">' + FOLDER_SVG +
-            '<div class="fs-5 mt-3">No photos yet</div></div>';
-          return;
+          panel = '<div class="empty-state">' + FOLDER_SVG + '<div class="fs-5 mt-3">No ' + esc(cat.name) + " photos yet</div></div>";
+        } else {
+          var hero = photos[0];
+          panel = '<button type="button" class="hero-photo" data-lb="0"><img class="hero-img" src="' + hero.src + '" alt="' +
+            esc(model.name + " " + cat.name + " photo") + '"></button>' +
+            '<span class="photo-name d-block">' + esc(photoTitle(hero, model.name, cat.name)) +
+            (photos.length > 1 ? " — Photo 1 of " + photos.length : "") + "</span>" +
+            '<span class="photo-source d-block">Source: ' + esc(hero.source) + "</span>";
+          if (photos.length > 1) {
+            panel += '<div class="tab-thumbs">' + photos.map(function (p, i) {
+              return '<button type="button" class="tab-thumb' + (i === 0 ? " active" : "") + '" data-lb="' + i + '" aria-label="Photo ' + (i + 1) + '">' +
+                '<img loading="lazy" decoding="async" src="' + thumbOf(p.src) + '" data-full="' + p.src + '" alt=""></button>';
+            }).join("") + "</div>";
+          }
         }
-        var html = '<div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-md-4">';
-        photos.forEach(function (p, i) {
-          html +=
-            '<div class="col"><button type="button" class="photo-card" data-lb="' + i + '">' +
-            '<img class="photo-thumb" loading="lazy" decoding="async" width="480" height="360" src="' + thumbOf(p.src) + '" data-full="' + p.src + '" alt="' +
-            esc(model.name + " " + cat.name + " photo") + '">' +
-            '<span class="photo-name d-block">' + esc(photoTitle(p, model.name, cat.name)) +
-            (photos.length > 1 ? " — Photo " + (i + 1) + " of " + photos.length : "") + "</span>" +
-            '<span class="photo-source d-block">Source: ' + esc(p.source) + "</span>" +
-            "</button></div>";
-        });
-        view.innerHTML = html + "</div>";
+        panel = '<div id="catPanel" role="tabpanel"' + (photos.length ? ' aria-labelledby="tab-' + active + '"' : "") + ">" + panel + "</div>";
+        view.innerHTML = noticeHtml() + titleRowHtml(brand.id, model.id) + tabsHtml + panel + strip + variantFoldersHtml(brand, series, model);
         lbList = photos; lbModelName = model.name; lbCatName = cat.name;
         view.querySelectorAll("[data-lb]").forEach(function (btn) {
           btn.addEventListener("click", function () {
@@ -1304,6 +1393,8 @@
           });
         });
       }
+
+      var lbList = [], lbIndex = 0, lbModelName = "", lbCatName = "";
 
       /* ---------- lightbox ---------- */
       var lbOverlay = document.getElementById("lightbox");
@@ -1637,11 +1728,26 @@
           if (head) head.scrollIntoView({ block: "start" });
           return;
         }
+        var copyBtn = e.target.closest("[data-copy]");
+        if (copyBtn) { copyText(copyBtn.getAttribute("data-copy")); return; }
+        var moreBtn = e.target.closest("[data-codes-more]");
+        if (moreBtn) {
+          var tailEl = moreBtn.parentElement.querySelector(".code-chips-tail");
+          if (tailEl) tailEl.classList.remove("d-none");
+          moreBtn.remove();
+          return;
+        }
         var favBtn = e.target.closest("[data-fav-toggle]");
         if (favBtn && currentModelItem) {
           var on = toggleFav(currentModelItem);
           favBtn.setAttribute("aria-pressed", on ? "true" : "false");
-          favBtn.textContent = on ? "★ Favourited" : "☆ Save to favourites";
+          if (favBtn.classList.contains("fav-star")) {
+            favBtn.textContent = on ? "★" : "☆";
+            favBtn.setAttribute("aria-label", on ? "Remove from favourites" : "Save to favourites");
+          } else {
+            favBtn.textContent = on ? "★ Favourited" : "☆ Save to favourites";
+          }
+          showToast(on ? "Saved to favourites" : "Removed from favourites");
           return;
         }
         var close = e.target.closest("[data-notice-close]");
@@ -1670,7 +1776,8 @@
         route();
         /* Warm the search data in the background so search feels instant. */
         setTimeout(function () { loadSearchData(null); }, 1200);
-      }).catch(function () {
+      }).catch(function (e) {
+        console.error("Gallery data failed to load", e);
         view.innerHTML = '<p class="filter-empty">Could not load gallery data.</p>';
       });
     </script>
