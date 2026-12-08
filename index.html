@@ -1071,6 +1071,8 @@
         var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
         closeLightbox(true);
         closeSearch();
+        /* A query typed before navigating (e.g. then pressing Back) is stale. */
+        if (searchInput.value) { searchInput.value = ""; searchField.classList.remove("has-value"); }
         var home = !parts.length || parts[0] !== "b" || !findBrand(parts[1]);
         document.documentElement.classList.toggle("is-home", home);
         if (!home) placeSearch(false);
