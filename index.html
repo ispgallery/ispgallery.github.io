@@ -568,6 +568,8 @@
         return best;
       }
       var LITE = {};
+      var PLITE = {};
+      var PLITE_BRANDS = new Set();
       var DOOR_PRIORITY = { "download mode": 0, "edl": 1, "eub": 2, "brom": 3, "brom test point": 3, "preloader": 4, "mtk": 5, "unisoc": 6, "adb": 7, "mtp": 8, "test point": 9, "diag": 10 };
       function doorGroups(brandId, modelId) {
         var groups = [], byDoor = {};
@@ -654,6 +656,9 @@
       var routeFilter = "all";
       function modelMatchesRoute(modelId, brandId) {
         if (routeFilter === "all") return true;
+        if (routeFilter === "photos") {
+          return modelPhotoCount(brandId, modelId) > 0 || (PLITE[brandId + "/" + modelId] || 0) > 0;
+        }
         var r = routeOf(brandId, modelId);
         if (r) return r.r === routeFilter;
         var L = liteOf(modelId, brandId);
@@ -664,6 +669,12 @@
         return series.models.some(function (m) { return modelMatchesRoute(m.id, brandId); });
       }
       function brandHasRoute(brand) {
+        if (routeFilter === "photos") {
+          if (BRAND_FILES[brand.id]) {
+            return brand.series.some(function (s) { return s.models.some(function (m) { return modelPhotoCount(brand.id, m.id) > 0; }); });
+          }
+          return PLITE_BRANDS.has(brand.id);
+        }
         if (!BRAND_FILES[brand.id] && brand._meta) {
           if (routeFilter === "tool") return !!brand._meta.hasTool;
           if (routeFilter === "isp") return !!brand._meta.hasIsp;
@@ -692,6 +703,7 @@
         return '<div class="route-chips" id="routeChips" role="group" aria-label="Filter by route">' +
           chip("all", "All") +
           chip("tool", "⚡ Tool route") +
+          chip("photos", "📷 Has photos") +
           (anyIspModels() ? chip("isp", "🔧 ISP only", "chip-isp") : "") +
           "</div>";
       }
@@ -833,7 +845,7 @@
             name: m.name,
             sub: routeOnly
               ? (first0.mode ? first0.mode + " · " + first0.tool : "Cable route · " + first0.tool) + (alts0.length > 1 ? " +" + (alts0.length - 1) + " more" : "")
-              : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point + ISP Pinout"),
+              : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "No photos yet"),
             href: hashFor("b", brand.id, series.id, m.id),
             badge: routeBadgeHtml(m.id, brand.id)
           };
@@ -993,21 +1005,32 @@
           return;
         }
         var tpFirst = alts.some(function (a) { return !!a.mode && a.mode.indexOf("Test Point") !== -1; });
-        var cats = CATEGORIES.slice();
-        if (tpFirst) {
-          cats.sort(function (a, b) {
-            return (a.id === "test-point" ? 0 : 1) - (b.id === "test-point" ? 0 : 1);
-          });
-        }
-        view.innerHTML = strip + variantFoldersHtml(brand, series, model) + folderGrid(cats.map(function (c) {
+        /* Only categories that actually have photos get a folder tile,
+           ordered by photo count; the empty ones collapse into one muted
+           line. Their hash URLs still work (renderCategory shows the
+           empty state). */
+        var withPhotos = [], emptyNames = [];
+        CATEGORIES.forEach(function (c) {
           var n = photosOf(brand.id, model.id, c.id).length;
+          if (n > 0) withPhotos.push({ c: c, n: n });
+          else emptyNames.push(c.name);
+        });
+        withPhotos.sort(function (a, b) { return b.n - a.n; });
+        var emptyLine = "";
+        if (emptyNames.length) {
+          var joined = emptyNames.length > 1
+            ? emptyNames.slice(0, -1).join(", ") + " or " + emptyNames[emptyNames.length - 1]
+            : emptyNames[0];
+          emptyLine = '<p class="filter-empty">No ' + esc(joined) + " photos yet</p>";
+        }
+        view.innerHTML = strip + variantFoldersHtml(brand, series, model) + (withPhotos.length ? folderGrid(withPhotos.map(function (w) {
           return {
-            name: c.name,
-            sub: n > 0 ? n + (n === 1 ? " photo" : " photos") : c.name,
-            href: hashFor("b", brand.id, series.id, model.id, c.id),
-            tag: (tpFirst && c.id === "test-point") ? '<span class="start-tag">★ Start here</span>' : ""
+            name: w.c.name,
+            sub: w.n + (w.n === 1 ? " photo" : " photos"),
+            href: hashFor("b", brand.id, series.id, model.id, w.c.id),
+            tag: (tpFirst && w.c.id === "test-point") ? '<span class="start-tag">★ Start here</span>' : ""
           };
-        }));
+        })) : "") + emptyLine;
       }
 
       var lbList = [], lbIndex = 0, lbModelName = "", lbCatName = "";
@@ -1242,10 +1265,13 @@
         searchState = 1;
         Promise.all([
           fetch("data/search.json").then(function (r) { return r.json(); }),
-          fetch("data/routes-lite.json").then(function (r) { return r.json(); })
+          fetch("data/routes-lite.json").then(function (r) { return r.json(); }),
+          fetch("data/photos-lite.json").then(function (r) { return r.json(); }).catch(function () { return {}; })
         ]).then(function (res) {
           buildSearchIndex(res[0].models || []);
           LITE = res[1] || {};
+          PLITE = res[2] || {};
+          PLITE_BRANDS = new Set(Object.keys(PLITE).map(function (k) { return k.split("/")[0]; }));
           searchState = 2;
           refreshRouteChips();
           var w = searchWaiters; searchWaiters = [];
