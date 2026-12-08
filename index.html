@@ -85,26 +85,35 @@
         backdrop-filter: blur(10px);
         -webkit-backdrop-filter: blur(10px);
       }
+      /* Compact sticky header (2.8): one row — wordmark, search, theme slot */
       .site-header-inner {
-        max-width: 1180px; margin: 0 auto; padding: 0.7rem 1rem 1.2rem;
-        display: flex; align-items: baseline; gap: 0.85rem; flex-wrap: wrap;
+        max-width: 1180px; margin: 0 auto; padding: 0.3rem 1rem;
+        display: flex; align-items: center; gap: 0.85rem; min-height: 56px;
       }
       @media (min-width: 768px) { .site-header-inner { padding-left: 1.5rem; padding-right: 1.5rem; } }
       .wordmark {
-        position: relative;
-        font-size: 1.55rem; font-weight: 800; letter-spacing: -0.01em; color: var(--accent); line-height: 1.1;
+        position: relative; flex: none;
+        font-size: 1.3rem; font-weight: 800; letter-spacing: -0.01em; color: var(--accent); line-height: 1.1;
         white-space: nowrap; text-decoration: none;
       }
       .wordmark:hover { color: var(--accent); }
       /* Thick white bar under the title, ~45% of the title width */
       .wordmark::after {
-        content: ""; position: absolute; left: 1px; bottom: -0.62rem;
-        width: 46%; height: 7px; border-radius: 999px; background: #ffffff;
+        content: ""; position: absolute; left: 1px; bottom: -0.42rem;
+        width: 46%; height: 5px; border-radius: 999px; background: #ffffff;
       }
       .wordmark-sub {
         font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
         white-space: nowrap;
       }
+      @media (max-width: 899px) { .wordmark-sub { display: none; } }
+      .site-header .search-wrap { flex: 1; min-width: 0; margin: 0; max-width: none; }
+      .site-header .search-wrap .form-control { min-height: 44px; }
+      /* On phones the search takes the whole row while it is being used. */
+      @media (max-width: 639px) {
+        .site-header.searching .wordmark, .site-header.searching .wordmark-sub, .site-header.searching #themeSlot { display: none; }
+      }
+      .site-footer a { color: var(--muted); }
 
       .page-title {
         font-size: clamp(1.85rem, 4.5vw, 2.65rem);
@@ -528,7 +537,6 @@
       @media (max-width: 480px) {
         .wordmark { font-size: 1.3rem; }
         .wordmark-sub { white-space: normal; font-size: 0.8rem; letter-spacing: 0.1em; line-height: 1.5; }
-        .site-header-inner { padding-bottom: 1rem; }
         .route-chip { padding: 0.34rem 0.8rem; font-size: 0.84rem; }
         .photo-name { font-size: 0.86rem; }
         main.container { padding-left: 0.85rem; padding-right: 0.85rem; }
@@ -545,39 +553,39 @@
       <div class="site-header-inner">
         <a class="wordmark" href="#/" aria-label="ISP Gallery home">ISP Gallery</a>
         <span class="wordmark-sub">Test Point &middot; ISP Pinout &middot; UFS ISP</span>
+        <div class="search-wrap" id="searchWrap">
+          <input
+            type="search"
+            class="form-control"
+            id="searchInput"
+            placeholder="Model or code — A12, SM-A057F"
+            autocomplete="off"
+            aria-label="Search a model"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="searchResults"
+            aria-activedescendant=""
+          />
+          <div class="search-results d-none" id="searchResults" role="listbox" aria-label="Model search results"></div>
+        </div>
+        <span id="themeSlot"></span>
       </div>
     </header>
-    <main class="container py-4 py-md-4" style="max-width: 1180px;">
+    <main class="container py-3" style="max-width: 1180px;">
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb mb-2" id="crumbs"></ol>
       </nav>
 
       <h1 class="page-title mb-1" id="pageTitle">Test Point / ISP Pinout</h1>
-      <p class="page-subtitle mb-4" id="pageSubtitle">Test Point + ISP Pinout</p>
+      <p class="page-subtitle mb-3" id="pageSubtitle">Test Point + ISP Pinout</p>
 
-      <div class="search-wrap mb-2" id="searchWrap">
-        <input
-          type="search"
-          class="form-control form-control-lg"
-          id="searchInput"
-          placeholder="Model or code — A12, SM-A057F"
-          autocomplete="off"
-          aria-label="Search a model"
-          role="combobox"
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-controls="searchResults"
-          aria-activedescendant=""
-        />
-        <div class="search-results d-none" id="searchResults" role="listbox" aria-label="Model search results"></div>
-      </div>
-
-      <div id="view" class="pt-3" tabindex="-1"><div class="skel-grid" aria-hidden="true"><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div></div></div>
+      <div id="view" class="pt-2" tabindex="-1"><div class="skel-grid" aria-hidden="true"><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div></div></div>
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
-        <span><strong>ISP Gallery</strong> &mdash; Test Point &middot; ISP Pinout &middot; UFS ISP</span>
-        <span>Test Point / ISP Pinout Gallery</span>
+        <span><strong>ISP Gallery</strong> &mdash; photos credited to their sources on each page</span>
+        <span><a href="https://github.com/ispgallery/ispgallery.github.io" target="_blank" rel="noopener">GitHub</a></span>
       </div>
     </footer>
 
@@ -1866,6 +1874,15 @@
           w.forEach(function (f) { f(); });
         });
       }
+      /* Mobile: while the header search is in use it takes the whole row. */
+      var siteHeader = document.querySelector(".site-header");
+      searchInput.addEventListener("focus", function () {
+        siteHeader.classList.add("searching");
+        loadSearchData(null);
+      });
+      searchInput.addEventListener("blur", function () {
+        setTimeout(function () { siteHeader.classList.remove("searching"); }, 180);
+      });
       searchInput.addEventListener("input", function () {
         var raw = searchInput.value;
         if (searchState !== 2) {
