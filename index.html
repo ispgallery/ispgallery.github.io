@@ -6,7 +6,8 @@
     <meta name="color-scheme" content="dark" />
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
     <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <title>Test Point / ISP Pinout Gallery</title>
     <link href="assets/bootstrap-lite.css" rel="stylesheet" />
     <style>
@@ -348,7 +349,7 @@
       </nav>
 
       <h1 class="page-title mb-1" id="pageTitle">Test Point / ISP Pinout</h1>
-      <p class="page-subtitle mb-4" id="pageSubtitle">Test Point+ISP Pinout</p>
+      <p class="page-subtitle mb-4" id="pageSubtitle">Test Point + ISP Pinout</p>
 
       <div class="search-wrap mb-2" id="searchWrap">
         <input
@@ -406,7 +407,7 @@
       var CATEGORIES = [
         { id: "isp-pinout", name: "ISP Pinout" },
         { id: "test-point", name: "Test Point" },
-        { id: "ufs-isp-pinout", name: "UFS ISP PINOUT" }
+        { id: "ufs-isp-pinout", name: "UFS ISP Pinout" }
       ];
 
       function M(id, name) { return { id: id, name: name }; }
@@ -722,7 +723,7 @@
       function renderHome() {
         document.title = "Test Point / ISP Pinout Gallery";
         titleEl.textContent = "Test Point / ISP Pinout";
-        subtitleEl.textContent = "Test Point+ISP Pinout";
+        subtitleEl.textContent = "Test Point + ISP Pinout";
         searchWrap.classList.remove("d-none");
         setCrumbs([{ label: "Home" }]);
         var brands = CATALOG.filter(function (b) {
@@ -783,7 +784,7 @@
             name: m.name,
             sub: routeOnly
               ? (first0.mode ? first0.mode + " · " + first0.tool : "Cable route · " + first0.tool) + (alts0.length > 1 ? " +" + (alts0.length - 1) + " more" : "")
-              : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point+ISP Pinout"),
+              : (n > 0 ? n + (n === 1 ? " photo" : " photos") : "Test Point + ISP Pinout"),
             href: hashFor("b", brand.id, series.id, m.id),
             badge: routeBadgeHtml(m.id, brand.id)
           };
