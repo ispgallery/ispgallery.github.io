@@ -420,6 +420,7 @@
       var ROUTES = {};
       var CODES = {}, VSPLIT = {}, VDETAIL = {};
       var BRAND_FILES = {};
+      var FAILED_BRANDS = {}; // brandId -> true when its data file failed to load
       var brandLoading = {};
 
       /* Brand data lives in data/<brand>.json (structure, photos, and that
@@ -453,6 +454,7 @@
           var cbs = brandLoading[id]; delete brandLoading[id];
           cbs.forEach(function (cb) { if (cb) cb(); });
         }).catch(function () {
+          FAILED_BRANDS[id] = true;
           var cbs = brandLoading[id] || []; delete brandLoading[id];
           cbs.forEach(function (cb) { if (cb) cb(); });
         });
@@ -1084,6 +1086,7 @@
         if (parts[0] !== "b") return renderHome();
         var brand = findBrand(parts[1]);
         if (!brand) return renderHome();
+        if (FAILED_BRANDS[brand.id]) return renderHome();
         if (!BRAND_FILES[brand.id]) {
           view.innerHTML = '<p class="filter-empty">Loading\u2026</p>';
           loadBrandData(brand.id, route);
