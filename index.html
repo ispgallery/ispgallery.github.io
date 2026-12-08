@@ -279,7 +279,27 @@
         max-width: 1180px; margin: 0 auto; padding: 0 1rem 2rem;
         color: var(--muted-2); font-size: 0.82rem; letter-spacing: 0.04em;
         border-top: 1px solid transparent;
+        min-height: 6.5rem;
       }
+
+      /* Reserved space for JS-rendered header pieces (kills layout shift):
+         these min-heights match the rendered sizes at phone width. */
+      #crumbs { min-height: 1.25rem; }
+      #pageTitle { min-height: 2rem; }
+      #pageSubtitle { min-height: 1.25rem; }
+      #routeChips { min-height: 2.25rem; }
+
+      /* Loading skeletons (shown in #view until data renders) */
+      .skel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; }
+      .skel-tile {
+        min-height: 7.5rem; border-radius: 0.9rem; border: 1px solid var(--border);
+        background: var(--surface); padding: 1rem;
+      }
+      .skel-line { height: 0.8rem; border-radius: 0.4rem; background: var(--surface-hover); margin-bottom: 0.6rem; }
+      .skel-line.w60 { width: 60%; } .skel-line.w40 { width: 40%; }
+      .skel-pulse { animation: skelPulse 1.2s ease-in-out infinite; }
+      @keyframes skelPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+      @media (prefers-reduced-motion: reduce) { .skel-pulse { animation: none; } }
       @media (min-width: 768px) { .site-footer { padding-left: 1.5rem; padding-right: 1.5rem; } }
       .site-footer-inner { border-top: 1px solid var(--border); padding-top: 1.1rem; display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: space-between; }
       .site-footer strong { color: var(--muted); font-weight: 700; }
@@ -363,7 +383,7 @@
         <div class="search-results d-none" id="searchResults"></div>
       </div>
 
-      <div id="view" class="pt-3" tabindex="-1"></div>
+      <div id="view" class="pt-3" tabindex="-1"><div class="skel-grid" aria-hidden="true"><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div><div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div></div></div>
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
@@ -1088,6 +1108,11 @@
       });
 
       /* ---------- router ---------- */
+      function skeletonHtml() {
+        var tile = '<div class="skel-tile skel-pulse"><div class="skel-line w60"></div><div class="skel-line w40"></div></div>';
+        return '<div class="skel-grid" aria-hidden="true">' + tile + tile + tile + tile + tile + tile + "</div>";
+      }
+
       function route() {
         var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
         window.scrollTo(0, 0);
@@ -1097,7 +1122,7 @@
         if (!brand) return renderHome();
         if (FAILED_BRANDS[brand.id]) return renderHome();
         if (!BRAND_FILES[brand.id]) {
-          view.innerHTML = '<p class="filter-empty">Loading\u2026</p>';
+          view.innerHTML = skeletonHtml();
           loadBrandData(brand.id, route);
           return;
         }
