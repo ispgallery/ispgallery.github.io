@@ -16,7 +16,8 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SKIP_FILES = {"index.json", "search.json", "routes-lite.json"}
+SKIP_FILES = {"index.json", "search.json", "routes-lite.json",
+              "photos-lite.json", "duplicates.json"}
 
 # Model-name prefix -> brand id that owns that line. Only prefixes that
 # unambiguously belong to one brand are listed.
