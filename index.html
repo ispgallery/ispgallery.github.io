@@ -27,10 +27,15 @@
         --tool-text: #4ade80;
         --tool-solid: #15803d;
         --ok-solid: #15803d;
-        --isp-bg: rgba(249, 115, 22, 0.13);
-        --isp-border: rgba(249, 115, 22, 0.40);
-        --isp-text: #fb923c;
-        --isp-solid: #ea580c;
+        /* ISP gets teal (2.5) — orange belongs to UnlockTool alone. */
+        --isp-bg: rgba(45, 212, 191, 0.12);
+        --isp-border: rgba(45, 212, 191, 0.40);
+        --isp-text: #2dd4bf;
+        --isp-solid: #0f766e;
+        /* Amber = caution (TSM-only warnings), separate from ISP teal. */
+        --warn-bg: rgba(251, 191, 36, 0.12);
+        --warn-border: rgba(251, 191, 36, 0.42);
+        --warn-text: #fbbf24;
         --folder-green: #7fae4c;
         --folder-green-dark: #679a38;
         color-scheme: dark;
@@ -192,6 +197,24 @@
       .strip-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
       .strip-tools { margin-top: 0.55rem; display: flex; flex-direction: column; gap: 0.55rem; }
       .strip-tool { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; border-radius: 10px; padding: 0.45rem 0.6rem; border: 1px solid var(--border); background: rgba(255,255,255,0.03); }
+      /* Semantic status (2.5): green edge = proven, neutral edge = listed.
+         Colour never carries the meaning alone — the ✓ Proven / LISTED
+         text next to it says the same thing in words. */
+      .strip-tool.proven { border-left: 4px solid var(--ok, #4ade80); }
+      .strip-tool.listed { border-left: 4px solid var(--border-strong); }
+      .status-chip {
+        font-size: 0.8rem; font-weight: 700; border-radius: 999px; padding: 0.12rem 0.55rem;
+        border: 1px solid var(--tool-border); color: var(--tool-text); background: var(--tool-bg);
+      }
+      /* Legend (2.5) */
+      .legend { margin-top: 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+      .legend summary {
+        min-height: 44px; display: flex; align-items: center; padding: 0.5rem 1rem;
+        cursor: pointer; font-weight: 700; color: var(--ink); list-style-position: inside;
+      }
+      .legend dl { padding: 0 1rem 1rem; margin: 0; }
+      .legend dt { font-weight: 700; margin-top: 0.7rem; color: var(--ink); }
+      .legend dd { margin: 0.15rem 0 0; color: var(--muted); }
       .strip-tool.tool-chimera { background: rgba(234, 179, 8, 0.10); border-color: rgba(234, 179, 8, 0.38); }
       .strip-tool.tool-unlocktool { background: rgba(249, 115, 22, 0.10); border-color: rgba(249, 115, 22, 0.40); }
       .strip-tool.tool-tsmpro { background: rgba(59, 130, 246, 0.11); border-color: rgba(59, 130, 246, 0.40); }
@@ -207,9 +230,9 @@
       }
       .proof-chip.bit { color: #052a05; background: var(--accent); border-color: var(--accent); }
       .route-badge.isp { background: var(--isp-bg); color: var(--isp-text); border: 1px solid var(--isp-border); }
-      .route-badge.warn { background: var(--isp-bg); color: var(--isp-text); border: 1px solid var(--isp-border); }
+      .route-badge.warn { background: var(--warn-bg); color: var(--warn-text); border: 1px solid var(--warn-border); }
       .route-proof.listed { color: var(--muted); }
-      .route-strip.warn { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
+      .route-strip.warn { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--ink); }
       .door-name { font-weight: 800; letter-spacing: 0.02em; }
       .listed-note { color: var(--muted); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.03em; }
       .route-strip {
@@ -219,7 +242,7 @@
         overflow-wrap: break-word; min-width: 0;
       }
       .route-strip.tool { background: var(--tool-bg); border: 1px solid var(--tool-border); color: #bbf7d0; }
-      .route-strip.isp { background: var(--isp-bg); border: 1px solid var(--isp-border); color: #fed7aa; }
+      .route-strip.isp { background: var(--isp-bg); border: 1px solid var(--isp-border); color: var(--ink); }
       .codes-line { margin: 0 0 0.9rem; font-size: 0.92rem; color: var(--muted, #9ca3af); }
       .var-head { font-size: 1.05rem; margin: 0.2rem 0 0.6rem; color: var(--accent); }
       .vstrip-no { border: 1px solid #7f1d1d; background: #1c0505; color: #fca5a5; border-radius: 0.75rem; padding: 0.65rem 0.9rem; margin: 0 0 0.6rem; font-size: 0.95rem; }
@@ -762,9 +785,25 @@
       function toolRowHtml(tool, text, alt) {
         var logo = TOOL_LOGOS[tool] ? '<img class="tool-logo" src="' + TOOL_LOGOS[tool] + '" alt="" loading="lazy">' : "";
         var tcls = "tool-" + tool.toLowerCase().replace(/[^a-z0-9]/g, "");
-        return '<div class="strip-tool ' + tcls + '"><span class="st-tool">' + logo + esc(tool) + "</span>" +
+        var status = alt ? (altHasProof(alt) ? " proven" : " listed") : "";
+        return '<div class="strip-tool ' + tcls + status + '"><span class="st-tool">' + logo + esc(tool) + "</span>" +
           (text ? "<span>" + text + "</span>" : "") +
-          (alt ? proofChips(alt) + (altHasProof(alt) ? "" : ' <span class="listed-note">LISTED — no patch/bit proof</span>') : "") + "</div>";
+          (alt ? (altHasProof(alt) ? ' <span class="status-chip">✓ Proven</span>' + proofChips(alt) : proofChips(alt) + ' <span class="listed-note">LISTED — no patch/bit proof</span>') : "") + "</div>";
+      }
+      /* Legend wording follows this project's bench usage; flagged in the
+         upgrade report for the owner's wording pass. */
+      function legendHtml() {
+        return '<details class="legend"><summary>What do these mean?</summary><dl>' +
+          "<dt>EDL</dt><dd>Qualcomm Emergency Download mode (often USB 9008). A low-level door for flashing and FRP work on Qualcomm phones.</dd>" +
+          "<dt>BROM</dt><dd>MediaTek Boot ROM mode. The first-stage door on MediaTek phones, reached by a button combo or a test point.</dd>" +
+          "<dt>Download Mode</dt><dd>Samsung's Odin door, entered with a key combo on most Galaxy models.</dd>" +
+          "<dt>MTK</dt><dd>MediaTek chipset family. Routes marked MTK run through MediaTek doors such as BROM or Preloader.</dd>" +
+          "<dt>Test Point</dt><dd>A pad on the board that you short to ground to force EDL or BROM when buttons don't work.</dd>" +
+          "<dt>Patch date</dt><dd>The security patch level the route was proven on. A proof at a patch covers that patch and older ones.</dd>" +
+          "<dt>Bits</dt><dd>Samsung bootloader revision. A route proven at a bit covers that bit; a higher bit can block it.</dd>" +
+          "<dt>Listed — no proof</dt><dd>The tool lists this model, but there is no dated success log behind it yet.</dd>" +
+          "<dt>TSM only — no Chimera</dt><dd>Only TSM PRO has a proof for this model. Chimera does not list an FRP route for it.</dd>" +
+          "</dl></details>";
       }
       function doorStripsHtml(brandId, modelId, firstNote) {
         return doorGroups(brandId, modelId).map(function (g, gi) {
@@ -1267,7 +1306,7 @@
         var rt = routeOf(brand.id, model.id);
         var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
         if (alts.length) {
-          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(brand.id, model.id, false);
+          html += '<h3 class="vsec-head">Model-level routes (whole family)</h3><p class="codes-line">Family-wide routes — for this phone, trust the exact-code proof above.</p>' + doorStripsHtml(brand.id, model.id, false) + legendHtml();
         }
         var vphotos = photosForCode(brand.id, model.id, code);
         if (vphotos.length) {
@@ -1385,7 +1424,7 @@
           }
         }
         panel = '<div id="catPanel" role="tabpanel"' + (photos.length ? ' aria-labelledby="tab-' + active + '"' : "") + ">" + panel + "</div>";
-        view.innerHTML = noticeHtml() + titleRowHtml(brand.id, model.id) + tabsHtml + panel + strip + variantFoldersHtml(brand, series, model);
+        view.innerHTML = noticeHtml() + titleRowHtml(brand.id, model.id) + tabsHtml + panel + strip + (strip ? legendHtml() : "") + variantFoldersHtml(brand, series, model);
         lbList = photos; lbModelName = model.name; lbCatName = cat.name;
         view.querySelectorAll("[data-lb]").forEach(function (btn) {
           btn.addEventListener("click", function () {
