@@ -910,6 +910,7 @@
         ["Proven", "On record with bit numbers for this tool, but no patch date."],
         ["Listed", "The tool lists this model, but no patch or bit proof is on record."],
         ["TSM only", "Only TSM PRO lists this model; Chimera does not."],
+        ["EUB bootloader", "Chimera lists Unlock / Relock Bootloader in EUB mode for this exact Exynos code. EUB works at chip level, so it does not need Settings or the OEM-unlock switch and can run while the phone is stuck in FRP. Unlocking wipes the phone and trips Knox."],
         ["EDL", "Qualcomm Emergency Download mode (USB 9008). A low-level mode that tools use for flashing and FRP work; if the phone can't boot, it is entered by shorting a test point on the board."],
         ["BROM", "MediaTek Boot ROM mode. The chip's built-in first-stage mode, which runs before anything on the phone's storage."],
         ["Download Mode", "Samsung's firmware download mode (Odin mode), where the phone accepts firmware from a PC tool such as Odin."],
@@ -940,6 +941,22 @@
         }
         return "";
       }
+      /* Chimera EUB bootloader unlock (Exynos): per-code stamp in vdetail.
+         Model page shows the badge card; the exact code page shows the tool row. */
+      function eubCodes(brandId, modelId) {
+        var vd = VDETAIL[brandId + "/" + modelId] || {};
+        return Object.keys(vd).filter(function (c) { return vd[c] && vd[c].eub; }).sort();
+      }
+      function bootloaderCardHtml(brand, model) {
+        var codes = eubCodes(brand.id, model.id);
+        if (!codes.length) return "";
+        return '<div class="sec"><h2>Bootloader unlock</h2></div><div class="card"><div class="door">' +
+          '<div class="door-head">EUB<span class="tag ok">Exynos</span></div>' +
+          '<div class="door-note">Works at chip level \u2014 no Settings or OEM-unlock switch needed, even in FRP. Wipes the phone, trips Knox.</div>' +
+          toolHtml("Chimera", "Unlock / Relock Bootloader",
+            '<div class="tool-proof"><span class="ok">' + ic(I.check, "sm") + "Listed for " + plural(codes.length, "code") + "</span><span>Pick your exact code under Variants</span></div>") +
+          "</div></div>";
+      }
       function variantsHtml(brand, series, model) {
         var vd = VDETAIL[brand.id + "/" + model.id];
         if (vd && Object.keys(vd).length) {
@@ -950,6 +967,7 @@
             if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " " + esc(d.tsm.patch.slice(0, 7)) : ""));
             if (d.tsm && !(d.chimera && d.chimera.frp)) bits.push('<span class="warn">TSM only</span>');
             if (d.isp) bits.push('<span class="isp">ISP only</span>');
+            if (d.eub) bits.push('<span class="ok">EUB bootloader</span>');
             var n = photosForCode(brand.id, model.id, code).length;
             return '<a class="row" href="' + hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) + '">' +
               '<span class="row-main"><span class="row-title mono">' + esc(code) + '</span><span class="row-sub">' + (bits.join(" \u00b7 ") || "Details") + "</span></span>" +
@@ -1012,7 +1030,7 @@
                 "Nothing has been published for " + esc(model.name) + " so far.") + "</div>";
           }
         }
-        var side = routesCardHtml(brand, model) + variantsHtml(brand, series, model);
+        var side = routesCardHtml(brand, model) + bootloaderCardHtml(brand, model) + variantsHtml(brand, series, model);
         view.innerHTML = head + '<div class="model-grid"><div class="main-col">' + main + "</div>" + (side ? '<aside class="side">' + side + "</aside>" : "") + "</div>";
       }
 
@@ -1047,6 +1065,10 @@
         }
         if (d.tsm) {
           res += toolHtml("TSM PRO", esc(d.tsm.mode || "FRP"), proofHtml({ patch: d.tsm.patch || null, bit: d.tsm.bit === undefined ? null : d.tsm.bit }));
+        }
+        if (d.eub) {
+          res += toolHtml("Chimera", "Bootloader unlock \u00b7 EUB",
+            '<div class="tool-proof"><span class="ok">' + ic(I.check, "sm") + "Listed for this code</span><span>Exynos \u00b7 works even in FRP \u00b7 wipes phone, trips Knox</span></div>");
         }
         (d.comm || []).forEach(function (cm) {
           res += toolHtml(cm.tool, "FRP" + (cm.mode ? " \u00b7 " + esc(cm.mode) : "") + (cm.build ? " \u00b7 build " + esc(cm.build) : ""),
