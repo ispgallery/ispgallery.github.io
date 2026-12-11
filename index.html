@@ -622,6 +622,7 @@
         var r = routeOf(brandId, modelId);
         if (r) {
           if (r.r === "isp") return { cls: "isp", text: "ISP only" };
+          if (r.r === "auth") return { cls: "isp", text: "Auth only" };
           var g = doorGroups(brandId, modelId);
           if (!g.length) return null;
           var tools = [];
@@ -631,6 +632,7 @@
         var L = liteOf(modelId, brandId);
         if (!L) return null;
         if (L[0] === 2) return { cls: "isp", text: "ISP only" };
+        if (L[0] === 3) return { cls: "isp", text: "Auth only" };
         return { cls: (L[3] || L[4] !== null && L[4] !== undefined || L[5]) ? "ok" : "", text: L[1] + (L[2] ? " \u00b7 " + L[2] : "") };
       }
 
@@ -910,6 +912,7 @@
         ["Proven", "On record with bit numbers for this tool, but no patch date."],
         ["Listed", "The tool lists this model, but no patch or bit proof is on record."],
         ["TSM only", "Only TSM PRO lists this model; Chimera does not."],
+        ["Auth only", "No free route in the lab tools (TSM PRO, UnlockTool, Chimera, DFT Pro, MDM Fix Tool). FRP/Mi Account needs sideload or EDL auth credits, temp-root credits, a paid server service, or F64 ISP/chip-off."],
         ["EUB bootloader", "Chimera lists Unlock / Relock Bootloader in EUB mode for this exact Exynos code. EUB works at chip level, so it does not need Settings or the OEM-unlock switch and can run while the phone is stuck in FRP. Unlocking wipes the phone and trips Knox."],
         ["EDL", "Qualcomm Emergency Download mode (USB 9008). A low-level mode that tools use for flashing and FRP work; if the phone can't boot, it is entered by shorting a test point on the board."],
         ["BROM", "MediaTek Boot ROM mode. The chip's built-in first-stage mode, which runs before anything on the phone's storage."],
@@ -938,6 +941,11 @@
         if (rt && rt.r === "isp") {
           return '<div class="sec"><h2>Tool routes</h2></div><div class="card"><div class="note isp" style="border-top:0">' + ic(I.chip) +
             "<span><b>ISP only</b> \u2014 no tool route known.</span></div></div>";
+        }
+        if (rt && rt.r === "auth") {
+          return '<div class="sec"><h2>Tool routes</h2></div><div class="card"><div class="note isp" style="border-top:0">' + ic(I.chip) +
+            "<span><b>Auth only</b> \u2014 no free tool route in TSM PRO, UnlockTool, Chimera, DFT Pro or MDM Fix Tool. Doors: sideload/auth credits, temp-root credits, server Mi Account, or F64 ISP/chip-off." +
+            (rt.note ? " " + esc(rt.note) : "") + "</span></div>" + keyHtml() + "</div>";
         }
         return "";
       }
