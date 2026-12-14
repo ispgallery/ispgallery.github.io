@@ -17,7 +17,7 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SKIP_FILES = {"index.json", "search.json", "routes-lite.json",
-              "photos-lite.json", "duplicates.json"}
+              "photos-lite.json", "duplicates.json", "chips.json"}
 
 # Model-name prefix -> brand id that owns that line. Only prefixes that
 # unambiguously belong to one brand are listed.
@@ -167,6 +167,64 @@ ALLOWLIST = {
 }
 
 
+def check_index_counts():
+    """index.json model/series totals must match the brand files.
+
+    Home and the brand tiles read these numbers before a brand file is
+    opened. The external splitter has shipped stale totals (home said
+    7,033 while the brand files held 7,076).
+    """
+    with open(os.path.join(DATA, "index.json")) as fh:
+        idx = json.load(fh)
+    problems = []
+    listed = set()
+    for b in idx.get("brands") or []:
+        bid = b.get("id")
+        listed.add(bid)
+        path = os.path.join(DATA, bid + ".json")
+        if not os.path.isfile(path):
+            problems.append(f"{bid}: listed in index.json but data/{bid}.json is missing")
+            continue
+        with open(path) as fh:
+            d = json.load(fh)
+        series = d["brand"]["series"]
+        n = sum(len(s["models"]) for s in series)
+        if b.get("models") != n:
+            problems.append(f"{bid}: index models {b.get('models')} != {n} in data/{bid}.json")
+        if b.get("series") != len(series):
+            problems.append(f"{bid}: index series {b.get('series')} != {len(series)} in data/{bid}.json")
+    for fn in sorted(os.listdir(DATA)):
+        if not fn.endswith(".json") or fn in SKIP_FILES:
+            continue
+        bid = fn[:-5]
+        if bid not in listed:
+            problems.append(f"{bid}: data/{fn} is not listed in index.json")
+    return problems
+
+
+def check_mids():
+    """Every referenced photo needs the mid-size file the model page requests."""
+    missing = []
+    for fn in sorted(os.listdir(DATA)):
+        if not fn.endswith(".json") or fn in SKIP_FILES:
+            continue
+        with open(os.path.join(DATA, fn)) as fh:
+            d = json.load(fh)
+        for cats in (d.get("photos") or {}).values():
+            for arr in cats.values():
+                for ph in arr:
+                    src = ph.get("src") or ""
+                    stem = os.path.splitext(os.path.basename(src))[0]
+                    if not stem:
+                        continue
+                    mid = os.path.join(ROOT, "photos", "mid", stem + ".webp")
+                    if not os.path.isfile(mid):
+                        missing.append(src)
+    # Same file can be referenced twice; report unique stems.
+    uniq = sorted(set(missing))
+    return uniq
+
+
 def main():
     misfiled, allowed = [], []
     by_slug = defaultdict(set)
@@ -200,7 +258,20 @@ def main():
     print(f"\nSLUG COLLISIONS ({len(collisions)} slugs in >1 brand):")
     for slug in sorted(collisions):
         print(f"  {slug}: {', '.join(sorted(collisions[slug]))}")
-    return 1 if misfiled else 0
+
+    count_problems = check_index_counts()
+    print(f"\nINDEX COUNTS ({len(count_problems)} mismatches):")
+    for line in count_problems:
+        print(f"  {line}")
+
+    missing_mids = check_mids()
+    print(f"\nMISSING MIDS ({len(missing_mids)}):")
+    for src in missing_mids[:20]:
+        print(f"  {src}")
+    if len(missing_mids) > 20:
+        print(f"  … and {len(missing_mids) - 20} more")
+
+    return 1 if (misfiled or count_problems or missing_mids) else 0
 
 
 if __name__ == "__main__":

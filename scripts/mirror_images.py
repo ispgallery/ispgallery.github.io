@@ -34,7 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT_DIR = os.path.join(ROOT, "photos", "remote")
 FAIL_LOG = os.path.join(ROOT, "scripts", "mirror-failures.log")
-SKIP_FILES = {"index.json", "search.json", "routes-lite.json"}
+SKIP_FILES = {"index.json", "search.json", "routes-lite.json", "photos-lite.json", "duplicates.json", "chips.json"}
 UA = {"User-Agent": "Mozilla/5.0 (isp-gallery mirror script)"}
 
 
