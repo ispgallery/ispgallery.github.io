@@ -1,15 +1,19 @@
-/* ISP Gallery service worker (UX 3.2).
+/* ISP Gallery service worker.
    - Shell + core data precached at install (versioned cache names).
-   - Brand data files: stale-while-revalidate.
-   - Photos: cache-first, capped at the most recent 400 entries.
-   - "ispg-saved" (from the retired Save-brand-for-offline feature) is
-     left alone on activate so existing saves keep serving; caches.match()
-     below searches every cache. */
-var VERSION = "ispg-v3";
+   - Brand JSON: network-first, with a short timeout that falls back to
+     cache so a data merge is visible on the next online load and a slow
+     or failed network still renders. Version bump drops the previous
+     stale-while-revalidate cache.
+   - Photos: cache-first, capped at the most recent 400 runtime entries.
+   - Explicit "Save for offline" writes to "ispg-saved", which is never
+     evicted here and is left alone across version bumps. Fetches tagged
+     X-ISPG-Save skip the runtime caches so a save is stored once. */
+var VERSION = "ispg-v4";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
 var PHOTO_CAP = 400;
+var BRAND_TIMEOUT = 2500;
 var PRECACHE = [
   "./",
   "./index.html",
@@ -30,7 +34,8 @@ var PRECACHE = [
   "./data/search.json",
   "./data/routes-lite.json",
   "./data/photos-lite.json",
-  "./data/duplicates.json"
+  "./data/duplicates.json",
+  "./data/chips.json"
 ];
 
 self.addEventListener("install", function (e) {
@@ -60,25 +65,46 @@ function trimPhotos(cache) {
   });
 }
 
+/* Network first. If the network is slow, a cached copy (any cache, including
+   an explicit save) is returned and the network response still refreshes
+   DATA when it lands. Offline, the cache is the only answer. */
+function networkFirst(request) {
+  return caches.open(DATA).then(function (cache) {
+    return new Promise(function (resolve) {
+      var done = false;
+      function finish(r) { if (!done) { done = true; resolve(r); } }
+      var timer = setTimeout(function () {
+        caches.match(request).then(function (hit) { if (hit) finish(hit); });
+      }, BRAND_TIMEOUT);
+      fetch(request).then(function (r) {
+        clearTimeout(timer);
+        if (r && r.ok) cache.put(request, r.clone());
+        finish(r);
+      }).catch(function () {
+        clearTimeout(timer);
+        caches.match(request).then(function (hit) { finish(hit || Response.error()); });
+      });
+    });
+  });
+}
+
 self.addEventListener("fetch", function (e) {
   var url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== self.location.origin) return;
   var path = url.pathname;
 
-  /* Brand data: stale-while-revalidate. */
+  /* The page stores these itself in ispg-saved. Don't also copy them into
+     the runtime photo/data caches. */
+  if (e.request.headers.get("X-ISPG-Save") === "1") {
+    e.respondWith(fetch(e.request));
+    return;
+  }
+
+  /* Brand data, and any other per-brand JSON. Core data files are excluded
+     so they stay on the shell's network-first path below. */
   if (/\/data\/[a-z0-9-]+\.json$/.test(path) &&
-      !/(index|search|routes-lite|photos-lite|duplicates)\.json$/.test(path)) {
-    e.respondWith(
-      caches.open(DATA).then(function (cache) {
-        return cache.match(e.request).then(function (hit) {
-          var net = fetch(e.request).then(function (r) {
-            if (r.ok) cache.put(e.request, r.clone());
-            return r;
-          }).catch(function () { return null; });
-          return hit || net.then(function (r) { return r || Response.error(); });
-        });
-      })
-    );
+      !/(index|search|routes-lite|photos-lite|duplicates|chips)\.json$/.test(path)) {
+    e.respondWith(networkFirst(e.request));
     return;
   }
 

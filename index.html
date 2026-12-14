@@ -15,10 +15,49 @@
     <title>Test Point / ISP Pinout Gallery</title>
     <script>
       /* Home renders its search in the page hero, not the header. Mark the
-         home route before first paint so the header never flashes a field. */
+         home route before first paint so the header never flashes a field.
+         A model URL also starts its brand file now, in parallel with the
+         shell, so the photo is not stuck behind the chipset index. */
       (function () {
         var h = location.hash;
         if (!h || h === "#" || h === "#/") document.documentElement.classList.add("is-home");
+        var p = (h || "").replace(/^#\/?/, "").split("/").filter(Boolean);
+        if (p[0] === "b" && /^[a-z0-9-]+$/.test(p[1] || "")) {
+          window.__brandPrefetch = {
+            id: p[1],
+            p: fetch("data/" + p[1] + ".json").then(function (r) {
+              if (!r.ok) throw new Error("HTTP " + r.status);
+              return r.json();
+            }).then(function (d) {
+              /* The hero photo is only known once the brand file arrives.
+                 Preload it now, before the rest of the script runs, so the
+                 model page is not waiting on JavaScript to discover the image. */
+              var mid = p.length >= 4 ? p[3] : "";
+              var photos = mid && d.photos ? d.photos[mid] : null;
+              if (photos) {
+                var order = ["test-point", "isp-pinout", "ufs-isp-pinout"];
+                if (p[4] && p[4] !== "v" && photos[p[4]]) order = [p[4]].concat(order);
+                var src = "";
+                for (var i = 0; i < order.length && !src; i++) {
+                  if (photos[order[i]] && photos[order[i]][0]) src = photos[order[i]][0].src;
+                }
+                if (src) {
+                  var stem = src.split("/").pop().replace(/\.[a-z0-9]+$/i, "");
+                  ["photos/thumb/" + stem + ".webp", "photos/mid/" + stem + ".webp"].forEach(function (href) {
+                    var link = document.createElement("link");
+                    link.rel = "preload";
+                    link.as = "image";
+                    link.href = href;
+                    link.setAttribute("fetchpriority", "high");
+                    document.head.appendChild(link);
+                  });
+                }
+              }
+              return d;
+            })
+          };
+        }
+        window.__chipsPrefetch = fetch("data/chips.json").then(function (r) { return r.ok ? r.json() : null; });
       })();
     </script>
     <style>
@@ -60,6 +99,7 @@
 
       /* ===== Base ===== */
       *, *::before, *::after { box-sizing: border-box; }
+      [hidden] { display: none !important; }
       html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--bg); }
       body {
         margin: 0; background: var(--bg); color: var(--ink);
@@ -165,6 +205,13 @@
         .crumbs .back { margin-left: 0; }
         .crumbs [aria-current] { color: var(--ink-3); }
       }
+      .title-row { display: flex; align-items: center; gap: 8px; }
+      .title-row .title { flex: 1; min-width: 0; }
+      .title-acts { display: flex; flex: none; margin-right: -8px; }
+      .iconbtn { width: 44px; height: 44px; flex: none; border: 0; background: none; color: var(--ink-2); border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+      .iconbtn:hover { color: var(--ink); background: var(--surface-2); }
+      .iconbtn[aria-pressed="true"] { color: var(--accent); }
+      .iconbtn[aria-pressed="true"] .star { fill: currentColor; }
       .title { font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; overflow-wrap: anywhere; }
       .title .code { font-family: var(--mono); font-weight: 600; font-size: 0.72em; letter-spacing: 0; color: var(--accent); overflow-wrap: anywhere; }
       .sub { margin-top: 4px; font-size: 14px; color: var(--ink-2); }
@@ -186,6 +233,9 @@
       .chips::-webkit-scrollbar { display: none; }
       .chip { flex: none; display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 14px; font-weight: 550; white-space: nowrap; transition: border-color 0.15s, background 0.15s; }
       .chip:hover { border-color: var(--line-2); background: var(--surface-2); }
+      button.chip { appearance: none; -webkit-appearance: none; font: inherit; color: inherit; }
+      .chip[aria-pressed="true"], .chip[aria-current="page"] { border-color: var(--accent-line); background: var(--accent-soft); color: var(--ink); }
+      .chip.mono { font-family: var(--mono); font-weight: 550; letter-spacing: 0; }
       .chip small { font-size: 13px; color: var(--ink-3); font-weight: 400; margin-left: 6px; }
       .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
       @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -219,6 +269,12 @@
       .seg button[aria-pressed="true"] { color: var(--ink); }
       .seg button[aria-pressed="true"] span { background: var(--surface-3); box-shadow: inset 0 0 0 1px var(--line-2); }
       @media (min-width: 768px) { .toolbar .field { flex: 0 1 360px; } .seg { flex: 0 0 auto; } .seg button { flex: none; } }
+      .toolbar .chipf { flex: 1 1 100%; margin: 0; padding-left: 0; padding-right: 0; }
+      .list-key { margin: 0 0 12px; }
+      .list-key .key { border-top: 0; }
+      .row.row-split { padding: 0 4px 0 0; }
+      .row-split .row-hit { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; height: 52px; padding-left: 16px; color: inherit; }
+      .row-split:hover { background: var(--surface-2); }
       .list-status { font-size: 13px; color: var(--ink-3); margin: -4px 0 8px; min-height: 0; }
       .list-status:empty { display: none; }
 
@@ -242,8 +298,14 @@
       .codes .more { font-family: var(--font); min-height: 44px; margin: -10px 0; }
       .model-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
       .model-grid > * { min-width: 0; }
-      @media (min-width: 820px) { .model-grid { grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; } .side { position: sticky; top: calc(var(--hdr) + var(--sat) + 16px); } }
-      @media (min-width: 1024px) { .model-grid { grid-template-columns: minmax(0, 1fr) 380px; gap: 32px; } }
+      @media (min-width: 820px) {
+        .model-grid:has(aside) { grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
+        .model-grid:not(:has(aside)) { grid-template-columns: minmax(0, 720px); }
+        .side { position: sticky; top: calc(var(--hdr) + var(--sat) + 16px); }
+      }
+      @media (min-width: 1024px) {
+        .model-grid:has(aside) { grid-template-columns: minmax(0, 1fr) 380px; gap: 32px; }
+      }
       .tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--line); margin-bottom: 12px; overflow-x: auto; scrollbar-width: none; }
       .tabs::-webkit-scrollbar { display: none; }
       .tab { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 44px; color: var(--ink-2); font-weight: 600; font-size: 15px; white-space: nowrap; }
@@ -311,6 +373,17 @@
       .key dt { font-weight: 600; color: var(--ink); white-space: nowrap; }
       .key dd { color: var(--ink-2); }
       .key dd.todo { color: var(--ink-3); font-style: italic; }
+      .answer { margin: 0 0 16px; }
+      .savebox { margin: 0 0 16px; }
+      .save-line { display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 16px; min-height: 64px; }
+      .save-line .save-copy { flex: 1; min-width: 0; }
+      .save-line strong { display: block; font-size: 15px; font-weight: 650; line-height: 1.3; }
+      .save-line p { margin: 0; font-size: 13px; color: var(--ink-3); }
+      .save-actions { display: flex; flex: none; gap: 8px; }
+      .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+      .save-bar { height: 4px; margin-top: 8px; border-radius: 999px; background: var(--surface-3); overflow: hidden; }
+      .save-bar > span { display: block; height: 100%; width: 0; background: var(--accent); }
+      .save-run[hidden] { display: none; }
 
       /* ===== Skeleton ===== */
       .skel { display: block; background: var(--surface); border-radius: var(--r); position: relative; overflow: hidden; }
@@ -352,6 +425,9 @@
       .lb-spin.on { display: block; }
       @keyframes spin { to { transform: rotate(360deg); } }
       @media (max-width: 479px) { .lb-zoom { display: none; } }
+      /* Zoomed, the prev/next bar would sit on the photo. Hide it; swipe and
+         arrow keys still move between photos once the view is back at 1x. */
+      .lb.is-zoomed .lb-bot { opacity: 0; visibility: hidden; pointer-events: none; }
 
       /* ===== Toast / offline ===== */
       .toast { position: fixed; left: 50%; bottom: calc(20px + var(--sab)); z-index: 120; transform: translate(-50%, 16px); opacity: 0; pointer-events: none; padding: 10px 16px; border-radius: 999px; background: var(--surface-3); border: 1px solid var(--line-2); font-size: 14px; font-weight: 600; transition: opacity 0.2s, transform 0.2s var(--ease); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
@@ -451,7 +527,10 @@
         zoom: '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>',
         info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.1"/>',
         search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
-        wifi: '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M12 19v.1"/>'
+        wifi: '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M12 19v.1"/>',
+        star: '<path d="m12 3.2 2.2 4.6 5 .7-3.6 3.5.9 5.1L12 14.7 7.5 17.1l.9-5.1L4.8 8.5l5-.7z"/>',
+        copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M6 16H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+        share: '<circle cx="6" cy="12" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="17" cy="18" r="2"/><path d="m8 11 7-4M8 13l7 4"/>'
       };
 
       var CATEGORIES = [
@@ -472,6 +551,10 @@
       var DUPES = new Set();
       var LITE = {}, PLITE = {};
       var TOTAL_MODELS = 0;
+      /* data/chips.json from scripts/build_chips.py. Null until it loads. */
+      var CHIPS = null;
+      var COUNT_BY = null;
+      var COUNT_TOTAL = 0;
 
       /* Brand data lives in data/<brand>.json and loads on demand. Per-brand
          maps are keyed "<brand>/<slug>": bare slugs collide across brands
@@ -481,10 +564,13 @@
         if (BRAND_FILES[id]) { if (done) done(); return; }
         if (brandLoading[id]) { brandLoading[id].push(done); return; }
         brandLoading[id] = done ? [done] : [];
-        fetch("data/" + id + ".json").then(function (r) {
+        var pre = window.__brandPrefetch;
+        var pending = (pre && pre.id === id) ? pre.p : fetch("data/" + id + ".json").then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
           return r.json();
-        }).then(function (d) {
+        });
+        if (pre && pre.id === id) window.__brandPrefetch = null;
+        pending.then(function (d) {
           for (var i = 0; i < CATALOG.length; i++) {
             if (CATALOG[i].id === id) {
               var meta = CATALOG[i]._meta;
@@ -666,6 +752,133 @@
         lsSet("ispg.recent", list.slice(0, 8));
       }
 
+      /* ---------- favourites (localStorage ispg.fav) ---------- */
+      function getFavs() { var r = lsGet("ispg.fav", []); return Array.isArray(r) ? r : []; }
+      function isFav(brandId, modelId) {
+        return getFavs().some(function (x) { return x.b === brandId && x.m === modelId; });
+      }
+      function toggleFav(btn) {
+        var item = { b: btn.getAttribute("data-b"), s: btn.getAttribute("data-s"), m: btn.getAttribute("data-m"), n: btn.getAttribute("data-n"), bn: btn.getAttribute("data-bn") };
+        var list = getFavs().filter(function (x) { return !(x.b === item.b && x.m === item.m); });
+        var on = btn.getAttribute("aria-pressed") !== "true";
+        if (on) list.unshift(item);
+        lsSet("ispg.fav", list.slice(0, 24));
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        btn.setAttribute("aria-label", (on ? "Unpin " : "Pin ") + item.n);
+        showToast(on ? "Pinned " + item.n : "Unpinned " + item.n);
+      }
+      function titleActs(brand, series, model, code) {
+        var on = isFav(brand.id, model.id);
+        var h = '<div class="title-acts">';
+        if (code) h += '<button type="button" class="iconbtn" data-copy="' + esc(code) + '" aria-label="Copy ' + esc(code) + '">' + ic(I.copy) + "</button>";
+        h += '<button type="button" class="iconbtn" data-fav data-b="' + esc(brand.id) + '" data-s="' + esc(series.id) + '" data-m="' + esc(model.id) + '" data-n="' + esc(model.name) + '" data-bn="' + esc(brand.name) + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + (on ? "Unpin " : "Pin ") + esc(model.name) + '">' + ic(I.star, "star") + "</button>";
+        h += '<button type="button" class="iconbtn" data-share aria-label="Share link">' + ic(I.share) + "</button></div>";
+        return h;
+      }
+      function copyText(text) {
+        function done() { showToast("Copied " + text); }
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+          return;
+        }
+        fallback();
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.left = "-999px";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); done(); } catch (e) { showToast("Couldn’t copy"); }
+          ta.remove();
+        }
+      }
+      function shareLink() {
+        var url = location.href;
+        if (navigator.share) {
+          navigator.share({ title: document.title, url: url }).catch(function (e) {
+            if (e && e.name === "AbortError") return;
+            copyText(url);
+          });
+          return;
+        }
+        copyText(url);
+      }
+
+      /* ---------- chipset (data/chips.json) ---------- */
+      function familyName(id) {
+        var list = (CHIPS && CHIPS.families) || [];
+        for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i].name;
+        return id;
+      }
+      function chipFamily(brandId, modelId, code) {
+        if (!CHIPS) return "";
+        var key = brandId + "/" + modelId;
+        if (code && CHIPS.codes && CHIPS.codes[key]) {
+          var map = CHIPS.codes[key];
+          if (map[code]) return map[code];
+          var want = normCode(code), hit = "";
+          Object.keys(map).forEach(function (c) { if (!hit && normCode(c) === want) hit = map[c]; });
+          if (hit) return hit;
+        }
+        return (CHIPS.models && CHIPS.models[key]) || "";
+      }
+      function chipLabel(brandId, modelId, code) {
+        var f = chipFamily(brandId, modelId, code);
+        if (!f) return "";
+        var fam = familyName(f);
+        var key = brandId + "/" + modelId;
+        var name = CHIPS.names && CHIPS.models && CHIPS.models[key] === f ? (CHIPS.names[key] || "") : "";
+        if (!name) return fam;
+        if (name.toLowerCase().indexOf(fam.toLowerCase()) === 0) return name;
+        return fam + " " + name;
+      }
+      function modelCodes(brandId, modelId) {
+        var vd = VDETAIL[brandId + "/" + modelId];
+        if (vd && Object.keys(vd).length) return Object.keys(vd).sort();
+        return (CODES[brandId + "/" + modelId] || []).slice();
+      }
+      function answerChipsHtml(brandId, modelId, code) {
+        var bits = [];
+        if (!CHIPS) {
+          bits.push('<a class="chip" id="chipSlot" hidden data-b="' + esc(brandId) + '" data-m="' + esc(modelId) + '"' + (code ? ' data-c="' + esc(code) + '"' : "") + "></a>");
+        } else {
+          var f = chipFamily(brandId, modelId, code);
+          var label = chipLabel(brandId, modelId, code);
+          if (f && label) bits.push('<a class="chip" href="' + hashFor("chip", f) + '">' + esc(label) + "</a>");
+        }
+        if (!code) {
+          modelCodes(brandId, modelId).forEach(function (c) {
+            bits.push('<button type="button" class="chip mono" data-copy="' + esc(c) + '" aria-label="Copy ' + esc(c) + '">' + esc(c) + "</button>");
+          });
+        }
+        if (!bits.length) return "";
+        if (bits.length === 1 && bits[0].indexOf("hidden") !== -1) return '<div class="chips soc">' + bits[0] + "</div>";
+        return '<div class="chips soc">' + bits.join("") + "</div>";
+      }
+      function hydrateChipBadge() {
+        var slot = document.getElementById("chipSlot");
+        if (!slot || !CHIPS) return;
+        var label = chipLabel(slot.getAttribute("data-b"), slot.getAttribute("data-m"), slot.getAttribute("data-c"));
+        var f = chipFamily(slot.getAttribute("data-b"), slot.getAttribute("data-m"), slot.getAttribute("data-c"));
+        if (!f || !label) { slot.remove(); return; }
+        var a = document.createElement("a");
+        a.className = "chip";
+        a.href = hashFor("chip", f);
+        a.textContent = label;
+        slot.replaceWith(a);
+      }
+      function modelsForFamily(fid) {
+        if (!CHIPS || !CHIPS.models) return [];
+        return Object.keys(CHIPS.models).filter(function (k) { return CHIPS.models[k] === fid; });
+      }
+      function familyById(fid) {
+        var list = (CHIPS && CHIPS.families) || [];
+        for (var i = 0; i < list.length; i++) if (list[i].id === fid) return list[i];
+        return null;
+      }
+
       /* ---------- page chrome ---------- */
       var view = document.getElementById("view");
       var routeNotice = "";
@@ -678,7 +891,8 @@
       }
       /* Breadcrumb + title. On phones only the parent shows, as a back link;
          from 768px the full trail shows. */
-      function headHtml(crumbs, titleHtml, sub) {
+      function headHtml(crumbs, titleHtml, sub, opts) {
+        opts = opts || {};
         var c = "";
         if (crumbs && crumbs.length) {
           c = '<nav class="crumbs" aria-label="Breadcrumb"><ol>' + crumbs.map(function (it, i) {
@@ -688,23 +902,50 @@
               (parent ? ic(I.chevL, "sm") : "") + esc(it.label) + "</a></li>";
           }).join("") + "</ol></nav>";
         }
-        return noticeHtml() + c + '<div class="page-head"><h1 class="title">' + titleHtml + "</h1>" +
-          (sub ? '<p class="sub">' + sub + "</p>" : "") + "</div>";
+        return noticeHtml() + c + '<div class="page-head"><div class="title-row"><h1 class="title">' + titleHtml + "</h1>" + (opts.actions || "") + "</div>" +
+          (sub ? '<p class="sub">' + sub + "</p>" : "") + (opts.below || "") + "</div>";
       }
       function setTitle(t) { document.title = t ? t + " - ISP Gallery" : "Test Point / ISP Pinout Gallery"; }
 
       /* ---------- Home ---------- */
+      function shownModelCount(b) {
+        if (BRAND_FILES[b.id]) return brandModelCount(b);
+        if (COUNT_BY && COUNT_BY[b.id] != null) return COUNT_BY[b.id];
+        return b._meta ? b._meta.models : 0;
+      }
+      function shownTotal() {
+        if (COUNT_TOTAL) return COUNT_TOTAL;
+        return TOTAL_MODELS;
+      }
       function brandTileHtml(b) {
-        var n = BRAND_FILES[b.id] ? brandModelCount(b) : (b._meta ? b._meta.models : 0);
+        var n = shownModelCount(b);
         return '<a class="tile" href="' + hashFor("b", b.id) + '"><span class="tile-name">' + esc(b.name) +
-          '</span><span class="tile-count">' + n.toLocaleString("en-US") + "</span></a>";
+          '</span><span class="tile-count" data-brand-count="' + esc(b.id) + '">' + n.toLocaleString("en-US") + "</span></a>";
+      }
+      function chipsetRowHtml() {
+        if (!CHIPS || !CHIPS.families || !CHIPS.families.length) return "";
+        var chips = CHIPS.families.map(function (f) {
+          var n = modelsForFamily(f.id).length;
+          if (!n) return "";
+          return '<a class="chip" href="' + hashFor("chip", f.id) + '">' + esc(f.name) + '<small class="num">' + n.toLocaleString("en-US") + "</small></a>";
+        }).join("");
+        if (!chips) return "";
+        return '<div class="sec"><h2>Browse by chipset</h2></div><div class="chips">' + chips + "</div>";
+      }
+      function favChipsHtml() {
+        var favs = getFavs();
+        if (!favs.length) return "";
+        return '<div class="sec"><h2>Favourites</h2></div><div class="chips">' + favs.map(function (x) {
+          return '<a class="chip" href="' + hashFor("b", x.b, x.s, x.m) + '">' + esc(x.n) + "<small>" + esc(x.bn) + "</small></a>";
+        }).join("") + "</div>";
       }
       function renderHome() {
         setTitle("");
-        var brands = CATALOG.filter(function (b) { return (BRAND_FILES[b.id] ? brandModelCount(b) : (b._meta ? b._meta.models : 0)) > 0; });
+        var brands = CATALOG.filter(function (b) { return shownModelCount(b) > 0; });
         var html = noticeHtml() + '<section class="hero"><h1>Test points &amp; ISP pinouts</h1>' +
-          "<p>Board photos and tool routes for " + TOTAL_MODELS.toLocaleString("en-US") + " models. Search by name or model code.</p>" +
+          '<p>Board photos and tool routes for <span id="modelTotal">' + shownTotal().toLocaleString("en-US") + "</span> models. Search by name or model code.</p>" +
           '<div class="hero-search" id="heroSearch"></div></section>';
+        html += favChipsHtml();
         var recents = getRecents();
         if (recents.length) {
           html += '<div class="sec"><h2>Recent</h2><button type="button" class="linkbtn" data-clear-recent>Clear</button></div>' +
@@ -712,6 +953,8 @@
               return '<a class="chip" href="' + hashFor("b", x.b, x.s, x.m) + '">' + esc(x.n) + "<small>" + esc(x.bn) + "</small></a>";
             }).join("") + "</div>";
         }
+        html += chipsetRowHtml();
+        html += saveBoxHtml("all", "");
         html += '<div class="sec"><h2>Popular brands</h2></div><div class="grid">' + brands.slice(0, 12).map(brandTileHtml).join("") + "</div>";
         var sorted = brands.slice().sort(function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
         html += '<div class="sec"><h2>All brands</h2><span class="aside num">' + sorted.length + '</span></div><div class="grid">' + sorted.map(brandTileHtml).join("") + "</div>";
@@ -734,11 +977,14 @@
             '<span class="row-end">' + ic(I.chevR, "sm") + "</span></a>";
         }).join("");
         view.innerHTML = headHtml(crumbsBrand(brand), esc(brand.name), plural(brand.series.length, "series", "series") + " \u00b7 " + plural(total, "model")) +
+          saveBoxHtml("brand", brand.id) +
           '<div class="list">' + rows + "</div>";
       }
 
       var listFilter = "all";
       try { var sf = sessionStorage.getItem("ispg.filter"); if (["all", "photos", "tool"].indexOf(sf) !== -1) listFilter = sf; } catch (e) {}
+      var chipFilter = "";
+      try { chipFilter = sessionStorage.getItem("ispg.chip") || ""; } catch (e) {}
       var modelFilters = {};
       function modelRowHtml(brand, series, m) {
         var n = modelPhotoCount(brand.id, m.id);
@@ -747,8 +993,9 @@
         var sub = rs ? '<span class="' + rs.cls + '">' + esc(rs.text) + "</span>"
           : (codes.length ? '<span class="mono">' + esc(codes.slice(0, 3).join("  ")) + "</span>" : "");
         var hasTool = !!(rs && rs.cls !== "isp");
+        var chip = chipFamily(brand.id, m.id);
         return '<a class="row" href="' + hashFor("b", brand.id, series.id, m.id) + '" data-name="' + esc(m.name.toLowerCase()) +
-          '" data-codes="' + esc(codes.map(normCode).join(" ")) + '" data-photos="' + (n > 0 ? 1 : 0) + '" data-tool="' + (hasTool ? 1 : 0) + '">' +
+          '" data-codes="' + esc(codes.map(normCode).join(" ")) + '" data-photos="' + (n > 0 ? 1 : 0) + '" data-tool="' + (hasTool ? 1 : 0) + '" data-chip="' + esc(chip) + '">' +
           '<span class="row-main"><span class="row-title">' + esc(m.name) + "</span>" + (sub ? '<span class="row-sub">' + sub + "</span>" : "") + "</span>" +
           '<span class="row-end">' + (n ? '<span class="pc" aria-label="' + plural(n, "photo") + '">' + ic(I.image, "sm") + n + "</span>" : "") + ic(I.chevR, "sm") + "</span></a>";
       }
@@ -764,23 +1011,59 @@
           title = esc(series.name); sub = esc(brand.name) + " \u00b7 " + plural(total, "model");
         }
         var fkey = brand.id + "/" + series.id;
+        var rows = series.models.map(function (m) { return { series: series, model: m }; });
+        view.innerHTML = headHtml(crumbs, title, sub) +
+          saveBoxHtml("brand", brand.id) +
+          listToolsHtml(fkey, chipIdsIn(brand.id, series.models)) +
+          '<div class="list" id="modelList">' + rows.map(function (it) { return modelRowHtml(brand, it.series, it.model); }).join("") + "</div>" +
+          '<div class="empty" id="listEmpty" hidden>' + ic(I.search) + "<strong>No models match</strong>Try fewer characters or another filter.</div>";
+        mountList(fkey);
+      }
+      function chipIdsIn(brandId, models) {
+        if (!CHIPS || !CHIPS.families) return [];
+        var seen = {};
+        models.forEach(function (m) {
+          var f = chipFamily(brandId, m.id);
+          if (f) seen[f] = 1;
+        });
+        return CHIPS.families.map(function (f) { return f.id; }).filter(function (id) { return seen[id]; });
+      }
+      function listToolsHtml(fkey, chipIds) {
         var seg = function (val, label) {
           return '<button type="button" data-list-filter="' + val + '" aria-pressed="' + (listFilter === val) + '"><span>' + label + "</span></button>";
         };
-        view.innerHTML = headHtml(crumbs, title, sub) +
-          '<div class="toolbar"><label class="field">' + ic(I.search) +
+        var activeChip = chipIds.indexOf(chipFilter) !== -1 ? chipFilter : "";
+        var chips = chipIds.map(function (id) {
+          return '<button type="button" class="chip" data-chip-filter="' + id + '" aria-pressed="' + (activeChip === id) + '">' + esc(familyName(id)) + "</button>";
+        }).join("");
+        return '<div class="toolbar"><label class="field">' + ic(I.search) +
           '<input type="search" id="modelFilter" placeholder="Filter by name or code" aria-label="Filter models by name or code" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" value="' + esc(modelFilters[fkey] || "") + '"></label>' +
-          '<div class="seg" role="group" aria-label="Show">' + seg("all", "All") + seg("photos", "With photos") + seg("tool", "Tool route") + "</div></div>" +
-          '<p class="list-status" id="listStatus" aria-live="polite"></p>' +
-          '<div class="list" id="modelList">' + series.models.map(function (m) { return modelRowHtml(brand, series, m); }).join("") + "</div>" +
-          '<div class="empty" id="listEmpty" hidden>' + ic(I.search) + "<strong>No models match</strong>Try fewer characters or another filter.</div>";
+          '<div class="seg" role="group" aria-label="Show">' + seg("all", "All") + seg("photos", "With photos") + seg("tool", "Tool route") + "</div>" +
+          (chips ? '<div class="chips chipf" role="group" aria-label="Chipset">' + chips + "</div>" : "") +
+          "</div>" +
+          '<div class="card list-key">' + keyHtml() + "</div>" +
+          '<p class="list-status" id="listStatus" aria-live="polite"></p>';
+      }
+      function mountList(fkey) {
         var mf = document.getElementById("modelFilter");
+        if (!mf) return;
         mf.addEventListener("input", function () { modelFilters[fkey] = mf.value; applyListFilter(); });
         view.querySelectorAll("[data-list-filter]").forEach(function (b) {
           b.addEventListener("click", function () {
             listFilter = b.getAttribute("data-list-filter");
             try { sessionStorage.setItem("ispg.filter", listFilter); } catch (e) {}
             view.querySelectorAll("[data-list-filter]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+            applyListFilter();
+          });
+        });
+        view.querySelectorAll("[data-chip-filter]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-chip-filter");
+            chipFilter = chipFilter === id ? "" : id;
+            try { sessionStorage.setItem("ispg.chip", chipFilter); } catch (e) {}
+            view.querySelectorAll("[data-chip-filter]").forEach(function (x) {
+              x.setAttribute("aria-pressed", x.getAttribute("data-chip-filter") === chipFilter ? "true" : "false");
+            });
             applyListFilter();
           });
         });
@@ -799,9 +1082,12 @@
         var mf = document.getElementById("modelFilter");
         if (!mf) return;
         var rows = view.querySelectorAll("#modelList .row"), vis = 0;
+        var chipOn = "";
+        view.querySelectorAll("[data-chip-filter][aria-pressed='true']").forEach(function (b) { chipOn = b.getAttribute("data-chip-filter"); });
         rows.forEach(function (r) {
           var ok = rowMatchesText(r, mf.value) &&
-            (listFilter === "all" || (listFilter === "photos" ? r.getAttribute("data-photos") === "1" : r.getAttribute("data-tool") === "1"));
+            (listFilter === "all" || (listFilter === "photos" ? r.getAttribute("data-photos") === "1" : r.getAttribute("data-tool") === "1")) &&
+            (!chipOn || r.getAttribute("data-chip") === chipOn);
           r.hidden = !ok;
           if (ok) vis++;
         });
@@ -894,10 +1180,11 @@
         return '<div class="tool">' + toolLogo(tool) + '<div class="tool-main"><div class="tool-name">' + esc(tool) +
           (modeText ? ' <span class="mode">\u00b7 ' + modeText + "</span>" : "") + "</div>" + proof + "</div></div>";
       }
-      function doorsHtml(brandId, modelId, firstNote) {
-        return doorGroups(brandId, modelId).map(function (g, gi) {
-          return '<div class="door"><div class="door-head">' + esc(g.door) + (gi === 0 ? '<span class="tag ok">Start here</span>' : "") + "</div>" +
-            (gi === 0 && firstNote ? '<div class="door-note">No soldering, no drill</div>' : "") +
+      function doorsHtml(groups, firstNote, markFirst) {
+        return groups.map(function (g, gi) {
+          var lead = markFirst && gi === 0;
+          return '<div class="door"><div class="door-head">' + esc(g.door) + (lead ? '<span class="tag ok">Start here</span>' : "") + "</div>" +
+            (lead && firstNote ? '<div class="door-note">No soldering, no drill</div>' : "") +
             g.alts.map(function (a) { return toolHtml(a.tool, "", proofHtml(a)); }).join("") + "</div>";
         }).join("");
       }
@@ -930,20 +1217,29 @@
       function routesCardHtml(brand, model, opts) {
         opts = opts || {};
         var rt = routeOf(brand.id, model.id);
-        var alts = (rt && rt.r === "tool") ? routeAlts(brand.id, model.id) : [];
-        if (alts.length) {
-          return '<div class="sec"><h2>' + (opts.title || "Tool routes") + "</h2></div>" +
-            (opts.lead ? '<p class="sub" style="margin:-4px 0 10px">' + opts.lead + "</p>" : "") +
-            '<div class="card">' + doorsHtml(brand.id, model.id, !opts.family) +
-            (tsmOnly(brand.id, model.id) ? '<div class="note warn">' + ic(I.alert) + "<span><b>TSM only</b> \u2014 Chimera has no route for this model.</span></div>" : "") +
-            keyHtml() + "</div>";
+        var all = (rt && rt.r === "tool") ? doorGroups(brand.id, model.id) : [];
+        var groups = all;
+        if (opts.part === "best") groups = all.slice(0, 1);
+        else if (opts.part === "rest") groups = all.slice(1);
+        if (groups.length) {
+          var title = opts.title || (opts.part === "best" ? "" : (opts.part === "rest" ? "Other routes" : "Tool routes"));
+          var head = title ? '<div class="sec"><h2>' + title + "</h2></div>" : "";
+          var legend = opts.part === "rest" ? "" : keyHtml();
+          var tsm = (opts.part !== "rest" && tsmOnly(brand.id, model.id))
+            ? '<div class="note warn">' + ic(I.alert) + "<span><b>TSM only</b> \u2014 Chimera has no route for this model.</span></div>" : "";
+          var more = (opts.part === "best" && all.length > 1)
+            ? '<div class="note"><span>' + (all.length - 1) + " more " + (all.length - 1 === 1 ? "route" : "routes") + " below</span></div>" : "";
+          return head + (opts.lead ? '<p class="sub" style="margin:-4px 0 10px">' + opts.lead + "</p>" : "") +
+            '<div class="card' + (opts.part === "best" ? " answer" : "") + '">' +
+            doorsHtml(groups, !opts.family && opts.part !== "rest", opts.part !== "rest") + more + tsm + legend + "</div>";
         }
+        if (opts.part === "rest") return "";
         if (rt && rt.r === "isp") {
-          return '<div class="sec"><h2>Tool routes</h2></div><div class="card"><div class="note isp" style="border-top:0">' + ic(I.chip) +
+          return '<div class="card answer"><div class="note isp" style="border-top:0">' + ic(I.chip) +
             "<span><b>ISP only</b> \u2014 no tool route known.</span></div></div>";
         }
         if (rt && rt.r === "auth") {
-          return '<div class="sec"><h2>Tool routes</h2></div><div class="card"><div class="note isp" style="border-top:0">' + ic(I.chip) +
+          return '<div class="card answer"><div class="note isp" style="border-top:0">' + ic(I.chip) +
             "<span><b>Auth only</b> \u2014 no free tool route in TSM PRO, UnlockTool, Chimera, DFT Pro or MDM Fix Tool. Doors: sideload/auth credits, temp-root credits, server Mi Account, or F64 ISP/chip-off." +
             (rt.note ? " " + esc(rt.note) : "") + "</span></div>" + keyHtml() + "</div>";
         }
@@ -977,30 +1273,23 @@
             if (d.isp) bits.push('<span class="isp">ISP only</span>');
             if (d.eub) bits.push('<span class="ok">EUB bootloader</span>');
             var n = photosForCode(brand.id, model.id, code).length;
-            return '<a class="row" href="' + hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) + '">' +
+            return '<div class="row row-split"><a class="row-hit" href="' + hashFor("b", brand.id, series.id, model.id, "v", encodeURIComponent(code)) + '">' +
               '<span class="row-main"><span class="row-title mono">' + esc(code) + '</span><span class="row-sub">' + (bits.join(" \u00b7 ") || "Details") + "</span></span>" +
-              '<span class="row-end">' + (n ? '<span class="pc" aria-label="' + plural(n, "photo") + '">' + ic(I.image, "sm") + n + "</span>" : "") + ic(I.chevR, "sm") + "</span></a>";
+              '<span class="row-end">' + (n ? '<span class="pc" aria-label="' + plural(n, "photo") + '">' + ic(I.image, "sm") + n + "</span>" : "") + ic(I.chevR, "sm") + "</span></a>" +
+              '<button type="button" class="iconbtn" data-copy="' + esc(code) + '" aria-label="Copy ' + esc(code) + '">' + ic(I.copy) + "</button></div>";
           }).join("") + "</div>";
         }
         var rows = VSPLIT[brand.id + "/" + model.id];
         if (rows && rows.length) {
           return '<div class="sec"><h2>Variants differ</h2><span class="aside">Chimera result per code</span></div><div class="list">' + rows.map(function (r) {
-            return '<div class="row"><span class="row-main"><span class="row-title mono">' + esc(r.code.toUpperCase()) + '</span><span class="row-sub">' +
-              (r.frp ? '<span class="ok">FRP</span>' + (r.modes && r.modes.length ? " \u00b7 " + esc(r.modes.join(" / ")) : "") : '<span class="warn">No FRP</span>') + "</span></span></div>";
+            var code = r.code.toUpperCase();
+            return '<div class="row row-split"><span class="row-hit"><span class="row-main"><span class="row-title mono">' + esc(code) + '</span><span class="row-sub">' +
+              (r.frp ? '<span class="ok">FRP</span>' + (r.modes && r.modes.length ? " \u00b7 " + esc(r.modes.join(" / ")) : "") : '<span class="warn">No FRP</span>') + "</span></span></span>" +
+              '<button type="button" class="iconbtn" data-copy="' + esc(code) + '" aria-label="Copy ' + esc(code) + '">' + ic(I.copy) + "</button></div>";
           }).join("") + "</div>";
         }
         return "";
       }
-      function codesLineHtml(brandId, modelId) {
-        if (VDETAIL[brandId + "/" + modelId] && Object.keys(VDETAIL[brandId + "/" + modelId]).length) return "";
-        var codes = CODES[brandId + "/" + modelId] || [];
-        if (!codes.length) return "";
-        var head = codes.slice(0, 6), rest = codes.slice(6);
-        return '<div class="codes" aria-label="Model codes">' + head.map(function (c) { return "<span>" + esc(c) + "</span>"; }).join("") +
-          (rest.length ? '<span class="codes-rest" hidden>' + rest.map(function (c) { return "<span>" + esc(c) + "</span>"; }).join(" ") + "</span>" +
-            '<button type="button" class="linkbtn more" data-codes-more aria-expanded="false">+' + rest.length + " more</button>" : "") + "</div>";
-      }
-
       function renderModel(brand, series, model, activeCat) {
         pushRecent(brand, series, model);
         var cat0 = activeCat ? findCategory(activeCat) : null;
@@ -1010,11 +1299,16 @@
         var total = counts["test-point"] + counts["isp-pinout"] + counts["ufs-isp-pinout"];
         var active = cat0 ? cat0.id : (TAB_ORDER.filter(function (id) { return counts[id] > 0; })[0] || null);
         var head = headHtml(cat0 ? modelCrumbs(brand, series, model, { label: cat0.name }) : modelCrumbs(brand, series, model),
-          esc(model.name), modelSub(brand, series)).replace(/<\/div>$/, codesLineHtml(brand.id, model.id) + "</div>");
-        var main = "";
+          esc(model.name), modelSub(brand, series), {
+            actions: titleActs(brand, series, model),
+            below: answerChipsHtml(brand.id, model.id)
+          });
+        /* Answer first: chip badge and the single best method, then the photo,
+           then variants. Other doors stay below so the first screen is the method. */
+        var main = routesCardHtml(brand, model, { part: "best" });
         var rt = routeOf(brand.id, model.id);
         if (!total && !cat0) {
-          main = rt && rt.routeOnly
+          main += rt && rt.routeOnly
             ? '<div class="empty compact">' + ic(I.check) + "<div><strong>No photos needed</strong>This model has a software route. If an ISP fallback photo is published, it will appear here.</div></div>"
             : '<div class="empty compact">' + ic(I.image) + "<div><strong>No photos yet</strong>Nothing has been published for " + esc(model.name) + " so far.</div></div>";
         } else {
@@ -1038,7 +1332,8 @@
                 "Nothing has been published for " + esc(model.name) + " so far.") + "</div>";
           }
         }
-        var side = routesCardHtml(brand, model) + bootloaderCardHtml(brand, model) + variantsHtml(brand, series, model);
+        main += variantsHtml(brand, series, model);
+        var side = bootloaderCardHtml(brand, model) + routesCardHtml(brand, model, { part: "rest" });
         view.innerHTML = head + '<div class="model-grid"><div class="main-col">' + main + "</div>" + (side ? '<aside class="side">' + side + "</aside>" : "") + "</div>";
       }
 
@@ -1046,11 +1341,14 @@
         pushRecent(brand, series, model);
         setTitle(brand.name + " " + model.name + " (" + code + ")");
         var head = headHtml(modelCrumbs(brand, series, model, { label: code }),
-          esc(model.name) + ' <span class="code">' + esc(code) + "</span>", modelSub(brand, series) + " \u00b7 exact code");
+          esc(model.name) + ' <span class="code">' + esc(code) + "</span>", modelSub(brand, series) + " \u00b7 exact code", {
+            actions: titleActs(brand, series, model, code),
+            below: answerChipsHtml(brand.id, model.id, code)
+          });
         var vphotos = photosForCode(brand.id, model.id, code);
-        var main;
+        var main = "";
         if (vphotos.length) {
-          main = stageHtml(vphotos.map(function (x) { return { p: x.p, cat: x.cat, title: photoTitle(x.p, model.name, x.cat.name) }; }));
+          main += stageHtml(vphotos.map(function (x) { return { p: x.p, cat: x.cat, title: photoTitle(x.p, model.name, x.cat.name) }; }));
         } else {
           /* No photo tagged with this exact code: show the model's photos
              rather than a dead end, and say so. */
@@ -1086,12 +1384,18 @@
         if (d.tsm && !(d.chimera && d.chimera.frp)) notes += '<div class="note warn">' + ic(I.alert) + "<span><b>TSM only</b> \u2014 no Chimera support for " + esc(code) + ".</span></div>";
         if (d.isp) notes += '<div class="note isp">' + ic(I.chip) + "<span><b>ISP only</b> on this code \u2014 no software FRP route proven in any tool" +
           (d.isp.tool ? " \u00b7 ISP job proven by " + esc(d.isp.tool) : "") + (d.isp.patch ? " \u00b7 patch " + esc(d.isp.patch) : "") + ".</span></div>";
-        var side = '<div class="sec"><h2>Result for <span class="mono">' + esc(code) + "</span></h2></div>";
-        if (res || notes) side += '<div class="card">' + (res ? '<div class="door">' + res.replace('class="tool"', 'class="tool" style="margin-top:0"') + "</div>" : "") +
-          (res ? notes : notes.replace('class="note', 'style="border-top:0" class="note')) + "</div>";
-        else side += '<div class="empty" style="padding:20px">No per-code result recorded yet. The family routes below cover this model.</div>';
-        side += routesCardHtml(brand, model, { title: "Family routes", lead: "Cover every code of this model. For this phone, trust the result above.", family: true });
-        view.innerHTML = head + '<div class="model-grid"><div class="main-col">' + main + '</div><aside class="side">' + side + "</aside></div>";
+        var answer = '<div class="card answer">';
+        if (res || notes) {
+          answer += '<div class="door"><div class="door-head">Result for <span class="mono">' + esc(code) + '</span><span class="tag ok">This code</span></div>' +
+            (res ? res.replace('class="tool"', 'class="tool" style="margin-top:12px"') : "") + "</div>" +
+            (res ? notes : notes.replace('class="note', 'style="border-top:0" class="note'));
+        } else {
+          answer += '<div class="note" style="border-top:0"><span>No per-code result recorded yet. The family routes cover this model.</span></div>';
+        }
+        answer += "</div>";
+        main = answer + main;
+        var side = routesCardHtml(brand, model, { title: "Family routes", lead: "Cover every code of this model. For this phone, trust the result above.", family: true });
+        view.innerHTML = head + '<div class="model-grid"><div class="main-col">' + main + "</div>" + (side ? '<aside class="side">' + side + "</aside>" : "") + "</div>";
       }
 
       function renderBrandError(brand) {
@@ -1101,45 +1405,158 @@
           '<br><button type="button" class="btn" data-retry-brand="' + esc(brand.id) + '">Retry</button></div>';
       }
 
+      /* ---------- chipset views ---------- */
+      function renderChipFamily(fid) {
+        var fam = familyById(fid);
+        var name = fam.name;
+        setTitle(name);
+        var keys = modelsForFamily(fid);
+        var byBrand = {};
+        keys.forEach(function (k) {
+          var b = k.split("/")[0];
+          byBrand[b] = (byBrand[b] || 0) + 1;
+        });
+        var brands = CATALOG.filter(function (b) { return byBrand[b.id]; }).sort(function (a, b) {
+          return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1;
+        });
+        var rows = brands.map(function (b) {
+          return '<a class="row" href="' + hashFor("chip", fid, b.id) + '"><span class="row-main"><span class="row-title">' + esc(b.name) +
+            '</span><span class="row-sub">' + plural(byBrand[b.id], "model") + "</span></span><span class=\"row-end\">" + ic(I.chevR, "sm") + "</span></a>";
+        }).join("");
+        view.innerHTML = headHtml([{ label: "Home", href: "#/" }, { label: name }], esc(name),
+          plural(keys.length, "model") + " \u00b7 " + plural(brands.length, "brand")) +
+          (rows ? '<div class="list">' + rows + "</div>" : '<div class="empty">' + ic(I.chip) + "<strong>No models</strong>Nothing in the data maps to " + esc(name) + ".</div>");
+      }
+      function renderChipBrand(fid, brand) {
+        var name = familyName(fid);
+        setTitle(brand.name + " \u00b7 " + name);
+        var items = [];
+        brand.series.forEach(function (s) {
+          s.models.forEach(function (m) {
+            if (chipFamily(brand.id, m.id) === fid) items.push({ series: s, model: m });
+          });
+        });
+        var others = chipIdsIn(brand.id, brand.series.reduce(function (a, s) { return a.concat(s.models); }, []));
+        var switcher = others.length > 1 ? '<div class="chips chipf" style="margin:0 0 12px">' + others.map(function (id) {
+          return '<a class="chip" href="' + hashFor("chip", id, brand.id) + '"' + (id === fid ? ' aria-current="page"' : "") + ">" + esc(familyName(id)) + "</a>";
+        }).join("") + "</div>" : "";
+        var fkey = "chip/" + fid + "/" + brand.id;
+        view.innerHTML = headHtml(
+          [{ label: "Home", href: "#/" }, { label: name, href: hashFor("chip", fid) }, { label: brand.name }],
+          esc(brand.name), name + " \u00b7 " + plural(items.length, "model")) +
+          switcher +
+          listToolsHtml(fkey, []) +
+          '<div class="list" id="modelList">' + items.map(function (it) { return modelRowHtml(brand, it.series, it.model); }).join("") + "</div>" +
+          '<div class="empty" id="listEmpty" hidden>' + ic(I.search) + "<strong>No models match</strong>Try fewer characters or another filter.</div>";
+        mountList(fkey);
+      }
+
       /* ---------- router ---------- */
       var lastModelKey = "";
+      function replaceHash(hash) {
+        var cur = location.hash || "#/";
+        if (cur === hash) return;
+        try { history.replaceState(history.state, "", hash); } catch (e) {}
+      }
       function route() {
+        if (saveRun) cancelSave(true);
         var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
         closeLightbox(true);
         closeSearch();
         /* A query typed before navigating (e.g. then pressing Back) is stale. */
         if (searchInput.value) { searchInput.value = ""; searchField.classList.remove("has-value"); }
-        var home = !parts.length || parts[0] !== "b" || !findBrand(parts[1]);
+        var knownTop = !parts.length || parts[0] === "b" || parts[0] === "chip";
+        var home = !parts.length || !knownTop || (parts[0] === "b" && !findBrand(parts[1]));
         document.documentElement.classList.toggle("is-home", home);
         if (!home) placeSearch(false);
         var key = parts.slice(0, 4).join("/");
         /* Switching photo tabs on the same model keeps the scroll position. */
-        if (!(parts.length >= 4 && key === lastModelKey)) window.scrollTo(0, 0);
-        lastModelKey = parts.length >= 4 ? key : "";
+        if (!(parts.length >= 4 && parts[0] === "b" && key === lastModelKey)) window.scrollTo(0, 0);
+        lastModelKey = parts.length >= 4 && parts[0] === "b" ? key : "";
         routeNotice = "";
         if (!parts.length) return renderHome();
-        if (parts[0] !== "b") { routeNotice = "We couldn\u2019t find that page \u2014 showing Home"; return renderHome(); }
+        if (parts[0] === "chip") {
+          if (!CHIPS) {
+            routeNotice = "Chipset data isn\u2019t available \u2014 showing Home";
+            replaceHash("#/");
+            document.documentElement.classList.add("is-home");
+            return renderHome();
+          }
+          var fam = familyById(parts[1]);
+          if (!fam) {
+            routeNotice = "We couldn\u2019t find \u2018" + (parts[1] || "that chipset") + "\u2019 \u2014 showing Home";
+            replaceHash("#/");
+            document.documentElement.classList.add("is-home");
+            return renderHome();
+          }
+          if (parts.length === 2) return renderChipFamily(fam.id);
+          var chipBrand = findBrand(parts[2]);
+          if (!chipBrand) {
+            routeNotice = "We couldn\u2019t find \u2018" + parts[2] + "\u2019 \u2014 showing " + fam.name;
+            replaceHash("#/chip/" + fam.id);
+            return renderChipFamily(fam.id);
+          }
+          if (FAILED_BRANDS[chipBrand.id]) return renderBrandError(chipBrand);
+          if (!BRAND_FILES[chipBrand.id]) { loadBrandData(chipBrand.id, route); return; }
+          if (parts.length > 3) {
+            routeNotice = "We couldn\u2019t find \u2018" + parts.slice(3).join("/") + "\u2019 \u2014 showing " + chipBrand.name;
+            replaceHash("#/chip/" + fam.id + "/" + chipBrand.id);
+          }
+          return renderChipBrand(fam.id, chipBrand);
+        }
+        if (parts[0] !== "b") {
+          routeNotice = "We couldn\u2019t find that page \u2014 showing Home";
+          replaceHash("#/");
+          document.documentElement.classList.add("is-home");
+          return renderHome();
+        }
         var brand = findBrand(parts[1]);
-        if (!brand) { routeNotice = "We couldn\u2019t find \u2018" + parts[1] + "\u2019 \u2014 showing Home"; return renderHome(); }
+        if (!brand) {
+          routeNotice = "We couldn\u2019t find \u2018" + parts[1] + "\u2019 \u2014 showing Home";
+          replaceHash("#/");
+          document.documentElement.classList.add("is-home");
+          return renderHome();
+        }
         if (FAILED_BRANDS[brand.id]) return renderBrandError(brand);
         if (!BRAND_FILES[brand.id]) { loadBrandData(brand.id, route); return; }
         if (parts.length === 2) return renderBrand(brand);
         var series = findSeries(brand, parts[2]);
-        if (!series) { routeNotice = "We couldn\u2019t find \u2018" + parts[2] + "\u2019 \u2014 showing " + brand.name; return renderBrand(brand); }
+        if (!series) {
+          routeNotice = "We couldn\u2019t find \u2018" + parts[2] + "\u2019 \u2014 showing " + brand.name;
+          replaceHash("#/b/" + brand.id);
+          return renderBrand(brand);
+        }
         if (parts.length === 3) return renderSeries(brand, series, brand.series.length === 1);
         var model = findModel(series, parts[3]);
-        if (!model) { routeNotice = "We couldn\u2019t find \u2018" + parts[3] + "\u2019 \u2014 showing " + (brand.series.length === 1 ? brand.name : series.name); return renderSeries(brand, series, brand.series.length === 1); }
+        if (!model) {
+          routeNotice = "We couldn\u2019t find \u2018" + parts[3] + "\u2019 \u2014 showing " + (brand.series.length === 1 ? brand.name : series.name);
+          replaceHash("#/b/" + brand.id + "/" + series.id);
+          return renderSeries(brand, series, brand.series.length === 1);
+        }
+        var modelHash = "#/b/" + brand.id + "/" + series.id + "/" + model.id;
         if (parts.length === 4) return renderModel(brand, series, model, null);
         if (parts[4] === "v" && parts.length >= 6) {
           var raw = parts[5];
           try { raw = decodeURIComponent(raw); } catch (e) {}
           var code = knownCode(brand.id, model.id, raw);
-          if (code) return renderVariant(brand, series, model, code);
+          if (code) {
+            if (parts.length > 6) replaceHash(modelHash + "/v/" + encodeURIComponent(code));
+            return renderVariant(brand, series, model, code);
+          }
           routeNotice = "We couldn\u2019t find \u2018" + raw + "\u2019 \u2014 showing " + model.name;
+          replaceHash(modelHash);
           return renderModel(brand, series, model, null);
         }
         var cat = findCategory(parts[4]);
-        if (!cat) { routeNotice = "We couldn\u2019t find \u2018" + parts[4] + "\u2019 \u2014 showing " + model.name; return renderModel(brand, series, model, null); }
+        if (!cat) {
+          routeNotice = "We couldn\u2019t find \u2018" + parts[4] + "\u2019 \u2014 showing " + model.name;
+          replaceHash(modelHash);
+          return renderModel(brand, series, model, null);
+        }
+        if (parts.length > 5) {
+          routeNotice = "We couldn\u2019t find \u2018" + parts.slice(5).join("/") + "\u2019 \u2014 showing " + model.name;
+          replaceHash(modelHash + "/" + cat.id);
+        }
         return renderModel(brand, series, model, cat.id);
       }
       window.addEventListener("hashchange", route);
@@ -1160,7 +1577,10 @@
       var lbZ = { scale: 1, tx: 0, ty: 0 };
       var MAX_ZOOM = 6;
 
-      function lbApply() { if (lbImg) lbImg.style.transform = "translate3d(" + lbZ.tx + "px," + lbZ.ty + "px,0) scale(" + lbZ.scale + ")"; }
+      function lbApply() {
+        if (lbImg) lbImg.style.transform = "translate3d(" + lbZ.tx + "px," + lbZ.ty + "px,0) scale(" + lbZ.scale + ")";
+        lbOverlay.classList.toggle("is-zoomed", lbZ.scale > 1.01);
+      }
       /* Size the image to fit the whole screen at 1x; zoom is a transform. */
       function lbFit() {
         if (!lbImg) return;
@@ -1238,7 +1658,7 @@
         if (!lbOverlay.classList.contains("open")) return;
         if (!fromPop && lbPushed) { lbPushed = false; history.back(); }
         lbPushed = false;
-        lbOverlay.classList.remove("open");
+        lbOverlay.classList.remove("open", "is-zoomed");
         lbOverlay.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
         lbSpin.classList.remove("on");
@@ -1389,14 +1809,21 @@
          prefix (3) > word prefix (4) > code contains (5) > name contains (6).
          Names match on word prefixes ("a12" matches "A12", not "Nova 12").
          Contains-tier hits (5, 6) are only used when nothing better matched,
-         so "a12" no longer returns htc_a12ul or Nokia 2.4. Same-brand hits
-         sort first inside a brand. */
+         so "a12" no longer returns htc_a12ul or Nokia 2.4. On a brand page,
+         a same-brand hit at word-prefix or better outranks other brands, so
+         "a05s" on Samsung lists Galaxy A05s above itel's exact "A05s". */
+      function currentBrandId() {
+        var segs = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+        if (segs[0] === "b") return segs[1] || "";
+        if (segs[0] === "chip") return segs[2] || "";
+        return "";
+      }
       function searchModels(raw) {
         var q = raw.trim().toLowerCase();
         var tokens = q.split(/[\s-]+/).filter(Boolean);
         var qSquash = q.replace(/[\s-]+/g, "");
         var qCode = normCode(raw);
-        var curBrand = location.hash.split("/")[2] || "";
+        var curBrand = currentBrandId();
         var out = [];
         ALL_MODELS.forEach(function (e) {
           var rank = -1, matchedCode = null;
@@ -1420,6 +1847,9 @@
         });
         if (out.some(function (h) { return h.rank < 5; })) out = out.filter(function (h) { return h.rank < 5; });
         out.sort(function (a, b) {
+          var aBoost = curBrand && a.e.brand.id === curBrand && a.rank <= 4 ? 0 : 1;
+          var bBoost = curBrand && b.e.brand.id === curBrand && b.rank <= 4 ? 0 : 1;
+          if (aBoost !== bBoost) return aBoost - bBoost;
           if (a.rank !== b.rank) return a.rank - b.rank;
           var ab = a.e.brand.id === curBrand ? 0 : 1, bb = b.e.brand.id === curBrand ? 0 : 1;
           if (ab !== bb) return ab - bb;
@@ -1443,7 +1873,14 @@
           });
           LITE = res[1] || {};
           PLITE = res[2] || {};
+          COUNT_BY = {};
+          COUNT_TOTAL = 0;
+          ALL_MODELS.forEach(function (e) {
+            COUNT_BY[e.brand.id] = (COUNT_BY[e.brand.id] || 0) + 1;
+            COUNT_TOTAL++;
+          });
           searchState = 2;
+          applyLiveCounts();
           var w = searchWaiters; searchWaiters = [];
           w.forEach(function (f) { f(); });
         }).catch(function () {
@@ -1530,6 +1967,15 @@
           return;
         }
         if (t.closest("[data-clear-recent]")) { lsSet("ispg.recent", []); renderHome(); return; }
+        var copyBtn = t.closest("[data-copy]");
+        if (copyBtn) { copyText(copyBtn.getAttribute("data-copy")); return; }
+        var favBtn = t.closest("[data-fav]");
+        if (favBtn) { toggleFav(favBtn); return; }
+        if (t.closest("[data-share]")) { shareLink(); return; }
+        if (t.closest("[data-save-start]")) { beginSave(t.closest(".savebox")); return; }
+        if (t.closest("[data-save-go]")) { confirmSave(); return; }
+        if (t.closest("[data-save-cancel]")) { cancelSave(true); refreshSaveBox(); return; }
+        if (t.closest("[data-save-remove]")) { removeSaved(t.closest(".savebox")); return; }
         var close = t.closest("[data-notice-close]");
         if (close) { var n = close.closest(".notice"); if (n) n.remove(); return; }
         var retry = t.closest("[data-retry-brand]");
@@ -1539,7 +1985,321 @@
         }
       });
 
+      function applyLiveCounts() {
+        var el = document.getElementById("modelTotal");
+        if (el && COUNT_TOTAL) el.textContent = COUNT_TOTAL.toLocaleString("en-US");
+        if (!COUNT_BY) return;
+        view.querySelectorAll("[data-brand-count]").forEach(function (n) {
+          var id = n.getAttribute("data-brand-count");
+          if (COUNT_BY[id] != null && !BRAND_FILES[id]) n.textContent = COUNT_BY[id].toLocaleString("en-US");
+        });
+      }
+
+      /* ---------- offline save (Cache Storage "ispg-saved") ----------
+         Averages from the 14 Dec 2026 review: thumb 32 KB, mid 73 KB,
+         original about 250 KB. The figure shown before a download is an
+         estimate; the finished row shows bytes actually stored. */
+      var SAVE_KEY = "ispg.offline";
+      var PHOTO_EST = (32 + 73 + 250) * 1024;
+      var saveRun = null;
+      function fmtBytes(n) {
+        n = n || 0;
+        if (n < 1048576) return Math.max(1, Math.round(n / 1024)) + " KB";
+        var mb = n / 1048576;
+        return (mb >= 10 ? mb.toFixed(0) : mb.toFixed(1)) + " MB";
+      }
+      function offlineState() {
+        var s = lsGet(SAVE_KEY, null);
+        if (!s || typeof s !== "object") s = {};
+        if (!s.brands || typeof s.brands !== "object") s.brands = {};
+        return s;
+      }
+      function absUrl(u) { return new URL(u, location.href).href; }
+      function brandPhotoUrls(brandId) {
+        var urls = ["data/" + brandId + ".json"];
+        var seen = {}, n = 0;
+        Object.keys(PHOTOS).forEach(function (k) {
+          if (k.indexOf(brandId + "/") !== 0) return;
+          var cats = PHOTOS[k] || {};
+          Object.keys(cats).forEach(function (c) {
+            (cats[c] || []).forEach(function (p) {
+              if (!p.src || seen[p.src]) return;
+              seen[p.src] = 1;
+              n++;
+              urls.push(p.src, thumbOf(p.src), midOf(p.src));
+            });
+          });
+        });
+        return { urls: urls, photos: n };
+      }
+      function urlsFromBrandJson(brandId, d) {
+        var urls = ["data/" + brandId + ".json"];
+        var seen = {}, n = 0;
+        var photos = (d && d.photos) || {};
+        Object.keys(photos).forEach(function (mid) {
+          var cats = photos[mid] || {};
+          Object.keys(cats).forEach(function (c) {
+            (cats[c] || []).forEach(function (p) {
+              if (!p.src || seen[p.src]) return;
+              seen[p.src] = 1;
+              n++;
+              urls.push(p.src, thumbOf(p.src), midOf(p.src));
+            });
+          });
+        });
+        return { urls: urls, photos: n };
+      }
+      function saveBoxHtml(kind, id) {
+        if (!("caches" in window)) return "";
+        var st = offlineState();
+        var saved = kind === "all" ? st.all : st.brands[id];
+        var title, note, btn;
+        if (saved && !saved.partial) {
+          title = kind === "all" ? "Everything saved" : "Saved for offline";
+          note = (saved.label ? saved.label + " · " : "") + fmtBytes(saved.bytes || 0);
+          btn = '<button type="button" class="btn ghost" data-save-remove>Remove</button>';
+        } else {
+          title = kind === "all" ? "Save everything" : "Save for offline";
+          if (kind === "brand") {
+            var pack = brandPhotoUrls(id);
+            var brand = findBrand(id);
+            note = "About " + fmtBytes(pack.photos * PHOTO_EST + 80 * 1024) + " · " + pack.photos + " photos, plus thumbs and mid-size. Best on Wi-Fi.";
+            if (brand) note = brand.name + " · " + note;
+          } else {
+            note = "Every brand, photo, thumb and mid-size image. The size is shown before it downloads. Best on Wi-Fi.";
+          }
+          if (saved && saved.partial) note = "Storage filled up. " + fmtBytes(saved.bytes || 0) + " was saved. Remove it or free some space, then try again.";
+          btn = (saved && saved.partial ? '<button type="button" class="btn ghost" data-save-remove>Remove</button>' : "") +
+            '<button type="button" class="btn" data-save-start>' + (kind === "all" ? "Save everything" : "Save") + "</button>";
+        }
+        return '<div class="card savebox" data-save-kind="' + kind + '" data-save-id="' + esc(id || "") + '">' +
+          '<div class="save-line" data-save-idle><div class="save-copy"><strong>' + title + "</strong><p>" + esc(note) + "</p></div>" +
+          '<div class="save-actions">' + btn + "</div></div>" +
+          '<div class="save-run" hidden><div class="save-line"><div class="save-copy"><strong data-save-title>Saving</strong>' +
+          '<p data-save-status aria-live="polite">Starting\u2026</p><div class="save-bar" aria-hidden="true"><span data-save-bar></span></div></div>' +
+          '<div class="save-actions"><button type="button" class="btn" data-save-go hidden>Start</button>' +
+          '<button type="button" class="btn ghost" data-save-cancel>Cancel</button></div></div></div></div>';
+      }
+      function refreshSaveBox() {
+        var box = view.querySelector(".savebox");
+        if (!box) return;
+        var kind = box.getAttribute("data-save-kind");
+        var id = box.getAttribute("data-save-id") || "";
+        var wrap = document.createElement("div");
+        wrap.innerHTML = saveBoxHtml(kind, id);
+        if (wrap.firstChild) box.replaceWith(wrap.firstChild);
+      }
+      function saveStatus(text, pct) {
+        var p = view.querySelector("[data-save-status]");
+        var bar = view.querySelector("[data-save-bar]");
+        var title = view.querySelector("[data-save-title]");
+        if (p) p.textContent = text;
+        if (bar && pct != null) bar.style.width = pct + "%";
+        if (title && pct != null) title.textContent = "Saving";
+      }
+      function cancelSave(rollback) {
+        var job = saveRun;
+        if (!job) return;
+        saveRun = null;
+        job.dead = true;
+        try { job.ac.abort(); } catch (e) {}
+        if (rollback && job.stored.length) dropUrls(job.stored);
+      }
+      function dropUrls(urls) {
+        return caches.keys().then(function (keys) {
+          var names = keys.filter(function (k) {
+            return k === "ispg-saved" || k.indexOf("-photos") !== -1 || k.indexOf("-data") !== -1;
+          });
+          return Promise.all(names.map(function (n) { return caches.open(n); })).then(function (opened) {
+            return Promise.all(urls.map(function (u) {
+              var abs = absUrl(u);
+              return Promise.all(opened.map(function (c) { return c.delete(abs); }));
+            }));
+          });
+        }).catch(function () {});
+      }
+      function beginSave(box) {
+        if (!box || saveRun) return;
+        var kind = box.getAttribute("data-save-kind");
+        var id = box.getAttribute("data-save-id") || "";
+        var idle = box.querySelector("[data-save-idle]");
+        var run = box.querySelector(".save-run");
+        if (idle) idle.hidden = true;
+        if (run) run.hidden = false;
+        var job = { ac: new AbortController(), dead: false, stored: [], bytes: 0, done: 0, skipped: 0, quota: false, kind: kind, id: id, urls: null };
+        saveRun = job;
+        if (kind === "brand") {
+          var pack = brandPhotoUrls(id);
+          job.urls = pack.urls;
+          job.photos = pack.photos;
+          job.label = (findBrand(id) || {}).name || id;
+          downloadJob(job);
+          return;
+        }
+        saveStatus("Checking size\u2026", 0);
+        prepareEverything(job);
+      }
+      function prepareEverything(job) {
+        var shell = ["index.html", "404.html", "manifest.webmanifest", "sw.js",
+          "assets/favicon.svg", "assets/favicon.ico", "assets/favicon-32.png", "assets/apple-touch-icon.png",
+          "assets/img-unavailable.svg", "assets/logo-chimera.png", "assets/logo-tsm.png", "assets/logo-unlocktool.png",
+          "assets/icon-192.png", "assets/icon-512.png", "assets/icon-maskable-512.png",
+          "data/index.json", "data/search.json", "data/routes-lite.json", "data/photos-lite.json", "data/duplicates.json", "data/chips.json"];
+        fetch("data/index.json", { signal: job.ac.signal, headers: { "X-ISPG-Save": "1" } }).then(function (r) { return r.json(); }).then(function (idx) {
+          var brands = idx.brands || [];
+          var urls = shell.slice();
+          var photos = 0;
+          var i = 0;
+          function next() {
+            if (job.dead || saveRun !== job) return;
+            if (i >= brands.length) {
+              job.urls = urls;
+              job.photos = photos;
+              job.label = "Everything";
+              saveStatus("About " + fmtBytes(photos * PHOTO_EST + brands.length * 40 * 1024) + " · " + photos.toLocaleString("en-US") + " photos. This uses a lot of storage.", 0);
+              var go = view.querySelector("[data-save-go]");
+              var title = view.querySelector("[data-save-title]");
+              if (title) title.textContent = "Ready to save";
+              if (go) go.hidden = false;
+              return;
+            }
+            var id = brands[i].id;
+            saveStatus("Checking " + (i + 1) + " of " + brands.length, Math.round(100 * i / brands.length));
+            i++;
+            fetch("data/" + id + ".json", { signal: job.ac.signal, headers: { "X-ISPG-Save": "1" } }).then(function (r) {
+              if (!r.ok) throw new Error("skip");
+              return r.json();
+            }).then(function (d) {
+              var part = urlsFromBrandJson(id, d);
+              urls = urls.concat(part.urls);
+              photos += part.photos;
+              next();
+            }).catch(function (e) {
+              if (job.dead || (e && e.name === "AbortError")) return;
+              next();
+            });
+          }
+          next();
+        }).catch(function (e) {
+          if (job.dead || (e && e.name === "AbortError")) return;
+          saveRun = null;
+          showToast("Couldn’t check the download size");
+          refreshSaveBox();
+        });
+      }
+      function confirmSave() {
+        var job = saveRun;
+        if (!job || !job.urls) return;
+        var go = view.querySelector("[data-save-go]");
+        if (go) go.hidden = true;
+        var title = view.querySelector("[data-save-title]");
+        if (title) title.textContent = "Saving";
+        downloadJob(job);
+      }
+      function downloadJob(job) {
+        var urls = job.urls || [];
+        caches.open("ispg-saved").then(function (cache) {
+          var i = 0;
+          function update() {
+            if (job.dead || saveRun !== job) return;
+            var pct = urls.length ? Math.round(100 * job.done / urls.length) : 100;
+            saveStatus(job.done + " / " + urls.length + " · " + fmtBytes(job.bytes), pct);
+          }
+          function worker() {
+            if (job.dead || job.quota || i >= urls.length) return Promise.resolve();
+            var u = urls[i++];
+            return fetch(u, { signal: job.ac.signal, headers: { "X-ISPG-Save": "1" } }).then(function (res) {
+              if (!res.ok) { job.done++; job.skipped++; update(); return worker(); }
+              return res.blob().then(function (blob) {
+                if (job.dead) return;
+                return cache.put(absUrl(u), new Response(blob, {
+                  status: 200,
+                  headers: { "Content-Type": res.headers.get("Content-Type") || "application/octet-stream" }
+                })).then(function () {
+                  job.stored.push(u);
+                  job.bytes += blob.size;
+                  job.done++;
+                  update();
+                  return worker();
+                });
+              });
+            }).catch(function (e) {
+              if (job.dead || (e && e.name === "AbortError")) return;
+              if (e && (e.name === "QuotaExceededError" || /quota/i.test(String(e.name || "") + (e.message || "")))) {
+                job.quota = true;
+                return;
+              }
+              job.done++;
+              job.skipped++;
+              update();
+              return worker();
+            });
+          }
+          var workers = [];
+          for (var n = 0; n < 4; n++) workers.push(worker());
+          return Promise.all(workers);
+        }).then(function () {
+          if (job.dead || saveRun !== job) return;
+          saveRun = null;
+          var st = offlineState();
+          var rec = { bytes: job.bytes, files: job.stored.length, photos: job.photos || 0, at: Date.now(), label: job.label || "", urls: job.stored, partial: !!job.quota };
+          if (job.kind === "all") st.all = rec;
+          else st.brands[job.id] = rec;
+          try { lsSet(SAVE_KEY, st); } catch (e) { showToast("Saved, but this browser blocked the saved-state note"); }
+          if (job.quota) showToast("Not enough space — saved " + fmtBytes(job.bytes));
+          else showToast("Saved " + fmtBytes(job.bytes));
+          refreshSaveBox();
+        }).catch(function (e) {
+          if (job.dead) return;
+          saveRun = null;
+          showToast("Couldn’t save — " + ((e && e.message) || "storage error"));
+          refreshSaveBox();
+        });
+      }
+      function removeSaved(box) {
+        if (!box || saveRun) return;
+        var kind = box.getAttribute("data-save-kind");
+        var id = box.getAttribute("data-save-id") || "";
+        var st = offlineState();
+        var rec = kind === "all" ? st.all : st.brands[id];
+        var urls = (rec && rec.urls) || [];
+        if (kind === "all") {
+          st.all = null;
+          st.brands = {};
+          caches.delete("ispg-saved").catch(function () {});
+        } else {
+          delete st.brands[id];
+          if (st.all) st.all = null;
+        }
+        lsSet(SAVE_KEY, st);
+        dropUrls(urls).then(function () { showToast("Removed saved data"); });
+        refreshSaveBox();
+      }
+
       /* ---------- boot ---------- */
+      /* Chipset data is started from <head> so it overlaps the shell. Home and
+         #/chip wait for it (the row is part of the first paint). A model URL
+         does not: the brand file was prefetched, and the badge is filled in
+         when the index arrives without moving the photo. */
+      var booted = false;
+      var waitForChips = false;
+      function onChips(d) {
+        CHIPS = d || { families: [], models: {}, names: {}, codes: {} };
+        if (!booted) return;
+        if (waitForChips) {
+          waitForChips = false;
+          route();
+          setTimeout(function () { loadSearchData(null); }, 1500);
+          return;
+        }
+        hydrateChipBadge();
+        if (saveRun) return;
+        if (document.getElementById("modelList") && !view.querySelector("[data-chip-filter]")) {
+          var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+          if (parts[0] === "b" || parts[0] === "chip") route();
+        }
+      }
+      (window.__chipsPrefetch || Promise.resolve(null)).then(onChips).catch(function () { onChips(null); });
       Promise.all([
         fetch("data/index.json").then(function (r) { return r.json(); }),
         fetch("data/duplicates.json").then(function (r) { return r.json(); }).catch(function () { return {}; })
@@ -1550,7 +2310,11 @@
           TOTAL_MODELS += b.models || 0;
           return { id: b.id, name: b.name, series: [], _meta: { series: b.series, models: b.models, hasTool: b.hasTool, hasIsp: b.hasIsp } };
         });
+        booted = true;
+        var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+        if ((!parts.length || parts[0] === "chip") && !CHIPS) { waitForChips = true; return; }
         route();
+        hydrateChipBadge();
         /* Warm the search data in the background so search feels instant. */
         setTimeout(function () { loadSearchData(null); }, 1500);
       }).catch(function (e) {
