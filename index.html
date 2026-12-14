@@ -942,7 +942,7 @@
       function renderHome() {
         setTitle("");
         var brands = CATALOG.filter(function (b) { return shownModelCount(b) > 0; });
-        var html = noticeHtml() + '<section class="hero"><h1>Test points &amp; ISP pinouts</h1>' +
+        var html = noticeHtml() + '<section class="hero"><h1>Every board, mapped.</h1>' +
           '<p>Board photos and tool routes for <span id="modelTotal">' + shownTotal().toLocaleString("en-US") + "</span> models. Search by name or model code.</p>" +
           '<div class="hero-search" id="heroSearch"></div></section>';
         html += favChipsHtml();
