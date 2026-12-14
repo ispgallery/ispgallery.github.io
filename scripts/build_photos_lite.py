@@ -14,7 +14,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SKIP = {"index.json", "search.json", "routes-lite.json", "photos-lite.json", "duplicates.json"}
+SKIP = {"index.json", "search.json", "routes-lite.json", "photos-lite.json", "duplicates.json", "chips.json"}
 
 
 def main():
