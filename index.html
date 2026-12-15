@@ -231,6 +231,7 @@
       @media (min-width: 768px) { .hero { padding: 72px 0 12px; } .hero h1 { font-size: 44px; } .hero p { font-size: 17px; } }
       .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--pad)); padding: 2px var(--pad) 4px; }
       .chips::-webkit-scrollbar { display: none; }
+      .chips.wrap { flex-wrap: wrap; overflow-x: visible; margin: 0 0 12px; padding: 2px 0 4px; }
       .chip { flex: none; display: inline-flex; align-items: center; height: 44px; padding: 0 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 14px; font-weight: 550; white-space: nowrap; transition: border-color 0.15s, background 0.15s; }
       .chip:hover { border-color: var(--line-2); background: var(--surface-2); }
       button.chip { appearance: none; -webkit-appearance: none; font: inherit; color: inherit; }
@@ -930,7 +931,7 @@
           return '<a class="chip" href="' + hashFor("chip", f.id) + '">' + esc(f.name) + '<small class="num">' + n.toLocaleString("en-US") + "</small></a>";
         }).join("");
         if (!chips) return "";
-        return '<div class="sec"><h2>Browse by chipset</h2></div><div class="chips">' + chips + "</div>";
+        return '<div class="sec"><h2>Browse by chipset</h2></div><div class="chips wrap">' + chips + "</div>";
       }
       function favChipsHtml() {
         var favs = getFavs();
@@ -2089,13 +2090,13 @@
         wrap.innerHTML = saveBoxHtml(kind, id);
         if (wrap.firstChild) box.replaceWith(wrap.firstChild);
       }
-      function saveStatus(text, pct) {
+      function saveStatus(text, pct, titleText) {
         var p = view.querySelector("[data-save-status]");
         var bar = view.querySelector("[data-save-bar]");
         var title = view.querySelector("[data-save-title]");
         if (p) p.textContent = text;
         if (bar && pct != null) bar.style.width = pct + "%";
-        if (title && pct != null) title.textContent = "Saving";
+        if (title && pct != null) title.textContent = titleText || "Saving";
       }
       function cancelSave(rollback) {
         var job = saveRun;
@@ -2136,7 +2137,7 @@
           downloadJob(job);
           return;
         }
-        saveStatus("Checking size\u2026", 0);
+        saveStatus("Checking size\u2026", 0, "Checking download size\u2026");
         prepareEverything(job);
       }
       function prepareEverything(job) {
@@ -2156,7 +2157,7 @@
               job.urls = urls;
               job.photos = photos;
               job.label = "Everything";
-              saveStatus("About " + fmtBytes(photos * PHOTO_EST + brands.length * 40 * 1024) + " · " + photos.toLocaleString("en-US") + " photos. This uses a lot of storage.", 0);
+              saveStatus("About " + fmtBytes(photos * PHOTO_EST + brands.length * 40 * 1024) + " · " + photos.toLocaleString("en-US") + " photos. This uses a lot of storage.", 0, "Ready to save");
               var go = view.querySelector("[data-save-go]");
               var title = view.querySelector("[data-save-title]");
               if (title) title.textContent = "Ready to save";
@@ -2164,7 +2165,7 @@
               return;
             }
             var id = brands[i].id;
-            saveStatus("Checking " + (i + 1) + " of " + brands.length, Math.round(100 * i / brands.length));
+            saveStatus("Checking " + (i + 1) + " of " + brands.length, Math.round(100 * i / brands.length), "Checking download size\u2026");
             i++;
             fetch("data/" + id + ".json", { signal: job.ac.signal, headers: { "X-ISPG-Save": "1" } }).then(function (r) {
               if (!r.ok) throw new Error("skip");
