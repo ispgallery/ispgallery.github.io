@@ -7,15 +7,27 @@ A mode is read as a list of words. These words are unambiguous, and they
 match the legend in index.html (EDL/Diag/Firehose = Qualcomm emergency
 download, BROM/Preloader/MTK/Meta = MediaTek, UNISOC = Unisoc, EUB = Exynos):
 
-    edl, diag, firehose -> qualcomm
+    edl, firehose -> qualcomm
     brom, preloader, mtk, meta -> mediatek
     unisoc -> unisoc
     eub -> exynos
+
+"Diag" is NOT a family signal on its own. UnlockTool uses "Diag" for Unisoc
+phones as well as Qualcomm ones, so a model whose only signal is "Diag" has no
+badge. It still sits next to EDL or Firehose on Qualcomm models, where it adds
+nothing the stronger word has not already said.
 
 Anything else (Download Mode, Test Point, Modem, Fastboot, ADB, …) assigns
 no family. A mode string that names two families ("EDL / MTK", "UNISOC / MTK")
 is mixed. A model whose modes resolve to zero families or to more than one
 is unknown: it gets no badge and matches no chipset filter.
+
+When the codes outvote the model-level label (it is not among the most common
+families the codes point to), the label is contradicted by the codes. The
+codes then decide: a family held by a strict majority of the codes that have a signal
+wins; with no such majority the model is unknown. A label that is one of the
+top families among the codes (including a tie) is kept: the differing codes are
+stored as per-code splits, as for Galaxy A12.
 
 Exact chip names are NOT guessed and NOT looked up from memory. The only
 names written here are literal names found in route notes in this repo:
@@ -27,9 +39,9 @@ names written here are literal names found in route notes in this repo:
 Per-code families come from vdetail (chimera.modes, tsm.mode, eub, comm.mode).
 The model family stays what the model-level modes say. A code is stored only
 when its own modes resolve to a different family (Galaxy A12 is MediaTek, but
-SM-A127F / SM-A127M are Exynos). Codes are not allowed to overturn a clean
-model-level family. If the model-level modes have no signal and do not
-conflict, and every code that has a signal agrees, the model takes that
+SM-A127F / SM-A127M are Exynos). Codes overturn a clean model-level family
+only in the contradiction case above. If the model-level modes have no signal
+and do not conflict, and every code that has a signal agrees, the model takes that
 family. A model-level mix ("EDL" and "BROM", or "EDL / MTK") stays unknown.
 
     python3 scripts/build_chips.py
@@ -51,7 +63,6 @@ SKIP = {
 # Whole-word signals only. "modem" must not match "meta"; "download" is not a family.
 TOKEN = {
     "edl": "qualcomm",
-    "diag": "qualcomm",
     "firehose": "qualcomm",
     "brom": "mediatek",
     "preloader": "mediatek",
@@ -60,6 +71,17 @@ TOKEN = {
     "unisoc": "unisoc",
     "eub": "exynos",
 }
+
+# Models whose family is forced to unknown because the source data is known to
+# be wrong for them (checked by hand against the real phone).
+FORCE_UNKNOWN = {
+    # Fujitsu Disney Mobile F-08D (Qualcomm). The route and its BLAZE code
+    # (MTK + UNISOC) belong to a different, mismatched phone.
+    "qsmart/disney-mobile-f-08d",
+}
+
+# Words that are read but never decide a family alone (see the module docstring).
+WEAK = {"diag"}
 
 # Display order. A family is omitted from the file when nothing maps to it
 # (Kirin has no unambiguous mode, so it is not invented here).
@@ -150,6 +172,9 @@ def main():
         "named": 0,
         "code_entries": 0,
         "models_with_code_split": 0,
+        "code_override": 0,
+        "code_conflict_unknown": 0,
+        "tie_kept_label": 0,
     }
     by_family = {fid: 0 for fid, _ in FAMILY_ORDER}
 
@@ -199,9 +224,33 @@ def main():
                         if cf:
                             code_f[code] = cf
                 known_codes = set(code_f.values())
+                if model_f and not named and code_f:
+                    tally = {}
+                    for f in code_f.values():
+                        tally[f] = tally.get(f, 0) + 1
+                    best = max(tally.values())
+                    leaders = [f for f, n in tally.items() if n == best]
+                    if model_f not in leaders:
+                        # The codes outvote the model-level label. A family
+                        # held by more than half of the codes that have a
+                        # signal wins; otherwise there is no clear answer.
+                        if len(leaders) == 1 and best * 2 > len(code_f):
+                            model_f = leaders[0]
+                            stats["code_override"] += 1
+                        else:
+                            model_f = None
+                            model_mixed = True
+                            stats["code_conflict_unknown"] += 1
+                    elif len(leaders) > 1:
+                        stats["tie_kept_label"] += 1
                 if not model_f and not model_mixed and len(known_codes) == 1:
                     # No model-level signal at all; the codes agree.
                     model_f = next(iter(known_codes))
+
+                if key in FORCE_UNKNOWN:
+                    model_f = None
+                    model_mixed = False
+                    code_f = {}
 
                 if model_f:
                     models[key] = model_f
@@ -248,6 +297,9 @@ def main():
     print(f"family known: {stats['family']} ({100.0 * stats['family'] / max(stats['models'], 1):.1f}%)")
     print(f"unknown, no signal: {stats['unknown_no_signal']}")
     print(f"unknown, mixed: {stats['unknown_mixed']}")
+    print(f"label overturned by code majority: {stats['code_override']}")
+    print(f"label contradicted by codes, no majority -> unknown: {stats['code_conflict_unknown']}")
+    print(f"label tied with another family among codes (label kept): {stats['tie_kept_label']}")
     print(f"exact names (from route notes): {stats['named']}")
     print(f"per-code families stored: {stats['code_entries']} codes on {stats['models_with_code_split']} models")
     print("by family (model-level):")
