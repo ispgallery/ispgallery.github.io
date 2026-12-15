@@ -432,6 +432,15 @@
 
       /* ===== Toast / offline ===== */
       .toast { position: fixed; left: 50%; bottom: calc(20px + var(--sab)); z-index: 120; transform: translate(-50%, 16px); opacity: 0; pointer-events: none; padding: 10px 16px; border-radius: 999px; background: var(--surface-3); border: 1px solid var(--line-2); font-size: 14px; font-weight: 600; transition: opacity 0.2s, transform 0.2s var(--ease); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+      .new-badge { display: inline-flex; align-items: center; height: 18px; padding: 0 7px; margin-left: 8px; border-radius: 999px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: 2px; white-space: nowrap; }
+      .install { position: fixed; left: 12px; right: 12px; bottom: calc(12px + var(--sab)); z-index: 90; max-width: 520px; margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 10px 6px 10px 16px; border-radius: var(--r); background: var(--surface-3); border: 1px solid var(--line-2); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55); }
+      .install[hidden] { display: none; }
+      .install p { flex: 1; min-width: 0; font-size: 14px; line-height: 1.35; color: var(--ink-2); }
+      .install p b { display: block; color: var(--ink); font-weight: 650; }
+      .install .btn { height: 40px; padding: 0 16px; font-size: 14px; }
+      .lb-btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent-line); }
+      .lb.enhance .lb-img { filter: brightness(1.3) contrast(1.35); }
+      .lb.enhance .lb-img.loading { filter: blur(6px) brightness(1.3) contrast(1.35); }
       .toast.show { opacity: 1; transform: translate(-50%, 0); }
       .offline { position: fixed; left: 50%; bottom: calc(16px + var(--sab)); transform: translateX(-50%); z-index: 50; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--surface-3); border: 1px solid var(--warn-line); font-size: 13px; font-weight: 600; white-space: nowrap; }
       .offline[hidden] { display: none; }
@@ -473,6 +482,12 @@
       </div>
     </footer>
 
+    <div class="install" id="installHint" role="region" aria-label="Install app" hidden>
+      <p><b>Install ISP Gallery</b><span id="installText"></span></p>
+      <button type="button" class="btn" id="installGo" hidden>Install</button>
+      <button type="button" class="iconbtn" id="installX" aria-label="Dismiss"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+
     <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
       <div class="lb-stage" id="lbStage"><div id="lbSpin" class="lb-spin" aria-hidden="true"></div></div>
       <div class="lb-bar lb-top">
@@ -481,6 +496,7 @@
         <button type="button" class="lb-btn lb-zoom" id="lbZoomOut" aria-label="Zoom out"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
         <button type="button" class="lb-btn lb-zoom" id="lbZoomIn" aria-label="Zoom in"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <a class="lb-btn" id="lbOpenFull" href="#" target="_blank" rel="noopener" aria-label="Open full-size image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+        <button type="button" class="lb-btn" id="lbEnhance" aria-pressed="false" aria-label="Enhance: brighter, higher contrast"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
         <button type="button" class="lb-btn" id="lbClose" aria-label="Close viewer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </div>
       <div class="lb-bar lb-bot">
@@ -531,6 +547,7 @@
         wifi: '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><path d="M12 19v.1"/>',
         star: '<path d="m12 3.2 2.2 4.6 5 .7-3.6 3.5.9 5.1L12 14.7 7.5 17.1l.9-5.1L4.8 8.5l5-.7z"/>',
         copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M6 16H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+        sun: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/>',
         share: '<circle cx="6" cy="12" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="17" cy="18" r="2"/><path d="m8 11 7-4M8 13l7 4"/>'
       };
 
@@ -773,6 +790,7 @@
         var h = '<div class="title-acts">';
         if (code) h += '<button type="button" class="iconbtn" data-copy="' + esc(code) + '" aria-label="Copy ' + esc(code) + '">' + ic(I.copy) + "</button>";
         h += '<button type="button" class="iconbtn" data-fav data-b="' + esc(brand.id) + '" data-s="' + esc(series.id) + '" data-m="' + esc(model.id) + '" data-n="' + esc(model.name) + '" data-bn="' + esc(brand.name) + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + (on ? "Unpin " : "Pin ") + esc(model.name) + '">' + ic(I.star, "star") + "</button>";
+        if (wakeSupported()) h += '<button type="button" class="iconbtn" data-wake aria-pressed="' + (wakeWanted ? "true" : "false") + '" aria-label="Keep screen awake">' + ic(I.sun) + "</button>";
         h += '<button type="button" class="iconbtn" data-share aria-label="Share link">' + ic(I.share) + "</button></div>";
         return h;
       }
@@ -954,6 +972,7 @@
               return '<a class="chip" href="' + hashFor("b", x.b, x.s, x.m) + '">' + esc(x.n) + "<small>" + esc(x.bn) + "</small></a>";
             }).join("") + "</div>";
         }
+        html += '<div id="newWrap">' + newRowHtml() + "</div>";
         html += chipsetRowHtml();
         html += saveBoxHtml("all", "");
         html += '<div class="sec"><h2>Popular brands</h2></div><div class="grid">' + brands.slice(0, 12).map(brandTileHtml).join("") + "</div>";
@@ -997,7 +1016,7 @@
         var chip = chipFamily(brand.id, m.id);
         return '<a class="row" href="' + hashFor("b", brand.id, series.id, m.id) + '" data-name="' + esc(m.name.toLowerCase()) +
           '" data-codes="' + esc(codes.map(normCode).join(" ")) + '" data-photos="' + (n > 0 ? 1 : 0) + '" data-tool="' + (hasTool ? 1 : 0) + '" data-chip="' + esc(chip) + '">' +
-          '<span class="row-main"><span class="row-title">' + esc(m.name) + "</span>" + (sub ? '<span class="row-sub">' + sub + "</span>" : "") + "</span>" +
+          '<span class="row-main"><span class="row-title">' + esc(m.name) + newBadge(brand.id, m.id) + "</span>" + (sub ? '<span class="row-sub">' + sub + "</span>" : "") + "</span>" +
           '<span class="row-end">' + (n ? '<span class="pc" aria-label="' + plural(n, "photo") + '">' + ic(I.image, "sm") + n + "</span>" : "") + ic(I.chevR, "sm") + "</span></a>";
       }
       function renderSeries(brand, series, asBrand) {
@@ -1076,7 +1095,9 @@
         var tokens = q.split(/[\s-]+/).filter(Boolean);
         var words = row.getAttribute("data-name").split(/[\s-]+/);
         if (tokens.length && tokens.every(function (t) { return words.some(function (w) { return w.indexOf(t) === 0; }); })) return true;
-        var qc = normCode(raw);
+        var qs = sq(raw);
+        if (qs.length >= 2 && nameSuffixes(row.getAttribute("data-name")).some(function (x) { return x.indexOf(qs) === 0; })) return true;
+        var qc = raw.toUpperCase().replace(/[^A-Z0-9]+/g, "");
         return qc.length >= 2 && row.getAttribute("data-codes").split(" ").some(function (c) { return c.indexOf(qc) === 0; });
       }
       function applyListFilter() {
@@ -1462,6 +1483,7 @@
       function route() {
         if (saveRun) cancelSave(true);
         var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+        wakeSync(parts[0] === "b" && parts.length >= 4);
         closeLightbox(true);
         closeSearch();
         /* A query typed before navigating (e.g. then pressing Back) is stale. */
@@ -1672,6 +1694,14 @@
       lbPrev.addEventListener("click", function () { lbStep(-1); });
       lbNext.addEventListener("click", function () { lbStep(1); });
       lbCloseBtn.addEventListener("click", function () { closeLightbox(false); });
+      var lbEnhanceBtn = document.getElementById("lbEnhance");
+      function setEnhance(on, save) {
+        lbOverlay.classList.toggle("enhance", on);
+        lbEnhanceBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        if (save) lsSet("ispg.enhance", on ? 1 : 0);
+      }
+      setEnhance(lsGet("ispg.enhance", 0) === 1, false);
+      lbEnhanceBtn.addEventListener("click", function () { setEnhance(lbEnhanceBtn.getAttribute("aria-pressed") !== "true", true); });
       document.getElementById("lbZoomIn").addEventListener("click", function () { lbZoomCenter(1.6); });
       document.getElementById("lbZoomOut").addEventListener("click", function () { lbZoomCenter(1 / 1.6); });
 
@@ -1754,6 +1784,7 @@
         else if (e.key === "+" || e.key === "=") lbZoomCenter(1.5);
         else if (e.key === "-" || e.key === "_") lbZoomCenter(1 / 1.5);
         else if (e.key === "0") lbResetZoom();
+        else if (e.key === "e" || e.key === "E") setEnhance(lbEnhanceBtn.getAttribute("aria-pressed") !== "true", true);
         else if (e.key === "Escape") closeLightbox(false);
         else if (e.key === "Tab") {
           var f = Array.prototype.filter.call(lbOverlay.querySelectorAll("button, a[href]"), function (el) { return !el.hidden && el.offsetParent !== null; });
@@ -1819,34 +1850,80 @@
         if (segs[0] === "chip") return segs[2] || "";
         return "";
       }
+      /* Forgiving match: case, spaces, hyphens, dots and other punctuation are
+         ignored. Names are squashed to one string, plus one suffix per word
+         start, so "a 12" / "a-12" / "A12" all hit "Galaxy A12" and "a12"
+         does not hit "Nova 12". Codes are squashed too ("sm a057" = SM-A057F).
+         Ranks: 0 code exact, 1 name exact, 2 code prefix, 3 name prefix,
+         4 word prefix, 5 code contains, 6 name contains, 7 one typo (only
+         when nothing else matched). Everything is precomputed once. */
+      function sq(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, ""); }
+      function nameSuffixes(name) {
+        var w = String(name || "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean), out = [];
+        for (var i = 0; i < w.length; i++) out.push(w.slice(i).join(""));
+        return out;
+      }
+      function within1(a, b) {
+        var la = a.length, lb = b.length;
+        if (la - lb > 1 || lb - la > 1) return false;
+        var i = 0;
+        while (i < la && i < lb && a.charCodeAt(i) === b.charCodeAt(i)) i++;
+        if (i === la && i === lb) return true;
+        if (la === lb) {
+          if (a.slice(i + 1) === b.slice(i + 1)) return true;
+          return i + 1 < la && a.charAt(i) === b.charAt(i + 1) && a.charAt(i + 1) === b.charAt(i) && a.slice(i + 2) === b.slice(i + 2);
+        }
+        return la > lb ? a.slice(i + 1) === b.slice(i) : b.slice(i + 1) === a.slice(i);
+      }
+      function prepModel(e) {
+        var suf = nameSuffixes(e.model.name);
+        e.nm = suf[0] || "";
+        e.suf = suf.slice(1);
+        e.words = String(e.model.name).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+        e.sc = e.codes.map(sq);
+        return e;
+      }
       function searchModels(raw) {
-        var q = raw.trim().toLowerCase();
-        var tokens = q.split(/[\s-]+/).filter(Boolean);
-        var qSquash = q.replace(/[\s-]+/g, "");
-        var qCode = normCode(raw);
+        var qs = sq(raw);
+        var tokens = String(raw).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
         var curBrand = currentBrandId();
         var out = [];
+        if (!qs) return out;
+        var codeOk = qs.length >= 3;
         ALL_MODELS.forEach(function (e) {
-          var rank = -1, matchedCode = null;
-          if (qCode.length >= 3) {
-            for (var i = 0; i < e.codes.length; i++) {
-              var c = normCode(e.codes[i]);
-              if (c === qCode) { rank = 0; matchedCode = e.codes[i]; break; }
-              if (c.indexOf(qCode) === 0) { if (rank < 0 || rank > 2) { rank = 2; matchedCode = e.codes[i]; } }
-              else if (c.indexOf(qCode) !== -1 && rank < 0) { rank = 5; matchedCode = e.codes[i]; }
+          var rank = -1, matchedCode = null, i, c;
+          if (codeOk) {
+            for (i = 0; i < e.sc.length; i++) {
+              c = e.sc[i];
+              if (c === qs) { rank = 0; matchedCode = e.codes[i]; break; }
+              var at = c.indexOf(qs);
+              if (at === 0) { if (rank < 0 || rank > 2) { rank = 2; matchedCode = e.codes[i]; } }
+              else if (at > 0 && rank < 0) { rank = 5; matchedCode = e.codes[i]; }
             }
           }
-          var name = e.model.name.toLowerCase();
-          var words = name.split(/[\s-]+/).filter(Boolean);
           var nameRank = -1;
-          if (name.replace(/[\s-]+/g, "") === qSquash) nameRank = 1;
-          else if (tokens.length && tokens.every(function (t, i) { return words[i] && words[i].indexOf(t) === 0; })) nameRank = 3;
-          else if (tokens.length && tokens.every(function (t) { return words.some(function (w) { return w.indexOf(t) === 0; }); })) nameRank = 4;
-          else if (qSquash.length >= 2 && name.replace(/[\s-]+/g, "").indexOf(qSquash) !== -1) nameRank = 6;
+          if (e.nm === qs) nameRank = 1;
+          else if (e.nm.indexOf(qs) === 0) nameRank = 3;
+          else {
+            for (i = 0; i < e.suf.length; i++) if (e.suf[i].indexOf(qs) === 0) { nameRank = 4; break; }
+            if (nameRank < 0 && tokens.length > 1 && tokens.every(function (t) { return e.words.some(function (w) { return w.indexOf(t) === 0; }); })) nameRank = 4.5;
+            if (nameRank < 0 && qs.length >= 2 && e.nm.indexOf(qs) !== -1) nameRank = 6;
+          }
           if (nameRank >= 0 && (rank < 0 || nameRank < rank)) { rank = nameRank; matchedCode = null; }
           if (rank >= 0) out.push({ e: e, rank: rank, matchedCode: matchedCode });
         });
         if (out.some(function (h) { return h.rank < 5; })) out = out.filter(function (h) { return h.rank < 5; });
+        if (!out.length && qs.length >= 4) {
+          var L = qs.length;
+          ALL_MODELS.forEach(function (e) {
+            var hit = within1(qs, e.nm.slice(0, L)) || within1(qs, e.nm.slice(0, L + 1)) || within1(qs, e.nm.slice(0, L - 1)), mc = null, i;
+            for (i = 0; !hit && i < e.suf.length; i++) hit = within1(qs, e.suf[i].slice(0, L)) || within1(qs, e.suf[i].slice(0, L + 1));
+            for (i = 0; !hit && i < e.sc.length; i++) {
+              if (within1(qs, e.sc[i].slice(0, L)) || within1(qs, e.sc[i].slice(0, L + 1))) { hit = true; mc = e.codes[i]; }
+            }
+            if (hit) out.push({ e: e, rank: 7, matchedCode: mc });
+          });
+        }
         out.sort(function (a, b) {
           var aBoost = curBrand && a.e.brand.id === curBrand && a.rank <= 4 ? 0 : 1;
           var bBoost = curBrand && b.e.brand.id === curBrand && b.rank <= 4 ? 0 : 1;
@@ -1870,7 +1947,7 @@
           fetch("data/photos-lite.json").then(function (r) { return r.json(); }).catch(function () { return {}; })
         ]).then(function (res) {
           ALL_MODELS = (res[0].models || []).map(function (e) {
-            return { brand: { id: e.b, name: e.bn }, series: { id: e.s, name: e.sn }, model: { id: e.m, name: e.mn }, codes: e.c || [] };
+            return prepModel({ brand: { id: e.b, name: e.bn }, series: { id: e.s, name: e.sn }, model: { id: e.m, name: e.mn }, codes: e.c || [] });
           });
           LITE = res[1] || {};
           PLITE = res[2] || {};
@@ -1882,6 +1959,7 @@
           });
           searchState = 2;
           applyLiveCounts();
+          computeNew();
           var w = searchWaiters; searchWaiters = [];
           w.forEach(function (f) { f(); });
         }).catch(function () {
@@ -1895,7 +1973,7 @@
         var meta = esc(e.brand.name) + (e.series.name && e.series.name !== "All Models" ? " \u00b7 " + esc(e.series.name) : "") +
           (h.matchedCode ? ' \u00b7 <span class="mono">' + esc(h.matchedCode) + "</span>" : "");
         return '<a class="hit" href="' + hashFor("b", e.brand.id, e.series.id, e.model.id) + '" role="option" id="sr-' + i + '" data-hit="' + i + '" aria-selected="false">' +
-          '<span class="hit-main"><span class="hit-name">' + esc(e.model.name) + '</span><span class="hit-meta">' + meta + "</span></span>" +
+          '<span class="hit-main"><span class="hit-name">' + esc(e.model.name) + newBadge(e.brand.id, e.model.id) + '</span><span class="hit-meta">' + meta + "</span></span>" +
           (n ? '<span class="pc" aria-label="Has photos">' + ic(I.image, "sm") + "</span>" : "") + '<span class="chev">' + ic(I.chevR, "sm") + "</span></a>";
       }
       function runSearch() {
@@ -1972,6 +2050,8 @@
         if (copyBtn) { copyText(copyBtn.getAttribute("data-copy")); return; }
         var favBtn = t.closest("[data-fav]");
         if (favBtn) { toggleFav(favBtn); return; }
+        if (t.closest("[data-wake]")) { toggleWake(); return; }
+        if (t.closest("[data-new-hide]")) { ssSet("ispg.newhide", "1"); refreshNew(); return; }
         if (t.closest("[data-share]")) { shareLink(); return; }
         if (t.closest("[data-save-start]")) { beginSave(t.closest(".savebox")); return; }
         if (t.closest("[data-save-go]")) { confirmSave(); return; }
@@ -2277,6 +2357,152 @@
         refreshSaveBox();
       }
 
+      /* ---------- keep screen awake (Screen Wake Lock) ---------- */
+      var wakeSentinel = null, wakeWanted = false;
+      function wakeSupported() { return "wakeLock" in navigator && !!navigator.wakeLock && typeof navigator.wakeLock.request === "function"; }
+      function wakeButtons() {
+        view.querySelectorAll("[data-wake]").forEach(function (b) { b.setAttribute("aria-pressed", wakeWanted ? "true" : "false"); });
+      }
+      function wakeAcquire() {
+        if (!wakeWanted || wakeSentinel || !wakeSupported() || document.visibilityState !== "visible") return;
+        try {
+          navigator.wakeLock.request("screen").then(function (s) {
+            if (!wakeWanted || wakeSentinel) { s.release().catch(function () {}); return; }
+            wakeSentinel = s;
+            s.addEventListener("release", function () { if (wakeSentinel === s) wakeSentinel = null; });
+          }).catch(function () {});
+        } catch (e) {}
+      }
+      function wakeRelease() {
+        var s = wakeSentinel;
+        wakeSentinel = null;
+        if (s) { try { s.release().catch(function () {}); } catch (e) {} }
+      }
+      /* Called by route(): on a model page keep the screen on (unless switched
+         off, remembered in localStorage); anywhere else let it sleep. */
+      function wakeSync(onModelPage) {
+        wakeWanted = !!onModelPage && wakeSupported() && lsGet("ispg.wake", 1) !== 0;
+        if (wakeWanted) wakeAcquire(); else wakeRelease();
+      }
+      function toggleWake() {
+        var on = lsGet("ispg.wake", 1) === 0;
+        lsSet("ispg.wake", on ? 1 : 0);
+        wakeWanted = on;
+        if (on) wakeAcquire(); else wakeRelease();
+        wakeButtons();
+        showToast(on ? "Screen stays on" : "Screen can sleep");
+      }
+      document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") wakeAcquire(); });
+
+      /* ---------- "New since your last visit" (client side) ----------
+         The model list comes from data/search.json, which the external builder
+         rewrites. Each visit stores a short hash of every model id in
+         localStorage (ispg.seen). A model not in that set was added since the
+         previous visit. The result is frozen in sessionStorage so the row and
+         badges stay for the whole visit, then the stored set is refreshed.
+         First visit: nothing is new. More than NEW_MAX new ids at once means a
+         rebuild or an id change, not real additions, so nothing is flagged. */
+      var NEW = {}, NEW_LIST = [], NEW_READY = false, NEW_MAX = 1500, NEW_SHOW = 8;
+      function fnv(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(36); }
+      function ssGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+      function ssSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+      function newBadge(b, m) { return NEW[b + "/" + m] ? '<span class="new-badge">New</span>' : ""; }
+      function computeNew() {
+        if (NEW_READY || !ALL_MODELS.length) return;
+        NEW_READY = true;
+        var ids = ALL_MODELS.map(function (e) { return e.brand.id + "/" + e.model.id; });
+        var snap = ssGet("ispg.newsnap");
+        var fresh = [];
+        if (snap !== null) {
+          fresh = snap ? snap.split(",") : [];
+        } else {
+          var base = null;
+          try { base = localStorage.getItem("ispg.seen"); } catch (e) {}
+          if (base) {
+            var have = {};
+            base.split(",").forEach(function (h) { have[h] = 1; });
+            ids.forEach(function (id) { if (!have[fnv(id)]) fresh.push(id); });
+            if (fresh.length > NEW_MAX) fresh = [];
+          }
+          ssSet("ispg.newsnap", fresh.join(","));
+          try { localStorage.setItem("ispg.seen", ids.map(fnv).join(",")); } catch (e) {}
+        }
+        var byId = {};
+        ALL_MODELS.forEach(function (e) { byId[e.brand.id + "/" + e.model.id] = e; });
+        fresh.forEach(function (id) { if (byId[id]) { NEW[id] = 1; NEW_LIST.push(byId[id]); } });
+        view.querySelectorAll("a.row[href^='#/b/']").forEach(function (a) {
+          var p = a.getAttribute("href").split("/");
+          var t = a.querySelector(".row-title");
+          if (t && p.length >= 5 && NEW[p[2] + "/" + p[4]] && !t.querySelector(".new-badge")) t.insertAdjacentHTML("beforeend", '<span class="new-badge">New</span>');
+        });
+        refreshNew();
+      }
+      function newRowHtml() {
+        if (!NEW_LIST.length || ssGet("ispg.newhide") === "1") return "";
+        var rows = NEW_LIST.slice(0, NEW_SHOW).map(function (e) {
+          return '<a class="row" href="' + hashFor("b", e.brand.id, e.series.id, e.model.id) + '"><span class="row-main"><span class="row-title">' + esc(e.model.name) +
+            '<span class="new-badge">New</span></span><span class="row-sub">' + esc(e.brand.name) + (e.series.name && e.series.name !== "All Models" ? " \u00b7 " + esc(e.series.name) : "") +
+            '</span></span><span class="row-end">' + ic(I.chevR, "sm") + "</span></a>";
+        }).join("");
+        var more = NEW_LIST.length > NEW_SHOW ? '<p class="aside" style="margin-top:8px">+ ' + (NEW_LIST.length - NEW_SHOW).toLocaleString("en-US") + " more. Search any model to find it.</p>" : "";
+        return '<div class="sec"><h2>New since your last visit</h2><button type="button" class="linkbtn" data-new-hide>Hide</button></div><div class="list">' + rows + "</div>" + more;
+      }
+      function refreshNew() {
+        var w = document.getElementById("newWrap");
+        if (w) w.innerHTML = newRowHtml();
+      }
+
+      /* ---------- install hint ---------- */
+      var installEvt = null;
+      var installVisits = (function () {
+        if (ssGet("ispg.sess")) return +lsGet("ispg.visits", 1) || 1;
+        ssSet("ispg.sess", "1");
+        var n = (+lsGet("ispg.visits", 0) || 0) + 1;
+        lsSet("ispg.visits", n);
+        return n;
+      })();
+      function isStandalone() {
+        return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+      }
+      function isIosSafari() {
+        var ua = navigator.userAgent || "";
+        var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        return ios && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(ua);
+      }
+      var installTimer = null;
+      function syncInstall() {
+        var el = document.getElementById("installHint");
+        if (!el) return;
+        var mode = installEvt ? "prompt" : (isIosSafari() ? "ios" : "");
+        var ok = mode && !isStandalone() && !lsGet("ispg.install", "") &&
+          document.documentElement.classList.contains("is-home") &&
+          (installVisits >= 2 || getRecents().length > 0);
+        clearTimeout(installTimer);
+        if (!ok) { el.hidden = true; return; }
+        if (!el.hidden && el.getAttribute("data-mode") === mode) return;
+        installTimer = setTimeout(function () {
+          document.getElementById("installText").textContent = mode === "prompt"
+            ? "Add it to your home screen for one-tap access and offline use."
+            : "Tap Share, then Add to Home Screen.";
+          document.getElementById("installGo").hidden = mode !== "prompt";
+          el.setAttribute("data-mode", mode);
+          el.hidden = false;
+        }, 1200);
+      }
+      window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvt = e; syncInstall(); });
+      window.addEventListener("appinstalled", function () { installEvt = null; lsSet("ispg.install", "done"); syncInstall(); });
+      window.addEventListener("hashchange", syncInstall);
+      document.getElementById("installX").addEventListener("click", function () { lsSet("ispg.install", "dismissed"); syncInstall(); });
+      document.getElementById("installGo").addEventListener("click", function () {
+        var ev = installEvt;
+        if (!ev) return;
+        installEvt = null;
+        try {
+          ev.prompt();
+          ev.userChoice.then(function (c) { lsSet("ispg.install", c && c.outcome === "accepted" ? "done" : "dismissed"); syncInstall(); }).catch(function () { syncInstall(); });
+        } catch (e) { syncInstall(); }
+      });
+
       /* ---------- boot ---------- */
       /* Chipset data is started from <head> so it overlaps the shell. Home and
          #/chip wait for it (the row is part of the first paint). A model URL
@@ -2316,6 +2542,7 @@
         if ((!parts.length || parts[0] === "chip") && !CHIPS) { waitForChips = true; return; }
         route();
         hydrateChipBadge();
+        syncInstall();
         /* Warm the search data in the background so search feels instant. */
         setTimeout(function () { loadSearchData(null); }, 1500);
       }).catch(function (e) {
