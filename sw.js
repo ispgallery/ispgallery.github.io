@@ -8,7 +8,7 @@
    - Explicit "Save for offline" writes to "ispg-saved", which is never
      evicted here and is left alone across version bumps. Fetches tagged
      X-ISPG-Save skip the runtime caches so a save is stored once. */
-var VERSION = "ispg-v5";
+var VERSION = "ispg-v6";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
