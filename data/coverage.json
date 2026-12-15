@@ -1,0 +1,56 @@
+{
+ "generated": "2026-12-16",
+ "base_head": "731c8ef",
+ "branch": "schema-161",
+ "definitions": {
+  "proven": "tool changelog/support list names exact code + patch",
+  "listed": "tool support list names code, no patch",
+  "claim": "vendor/seller claim, not tool-confirmed",
+  "community": "forum/FB/YouTube report, must carry link",
+  "bench": "tested ourselves"
+ },
+ "best_rank": "exact code > family; proven > listed > bench > community > claim; newest patch; lowest effort (door priority)",
+ "audit_baseline": {
+  "brands": 159,
+  "models": 7076,
+  "codes": 10417,
+  "codeless_models": 1823,
+  "tool_route_models": 6565,
+  "auth_only": 17,
+  "vivo_empty_alts": 120,
+  "alts": 8159,
+  "alts_with_patch": 778,
+  "alts_with_patch_pct": 9.5,
+  "src_known": 0,
+  "checked_known": 0
+ },
+ "after_schema": {
+  "models": 7079,
+  "codes": 10420,
+  "alts": 8162,
+  "stamps": 18479,
+  "levels": {
+   "listed": 16733,
+   "proven": 1305,
+   "claim": 352,
+   "community": 88,
+   "bench": 1
+  },
+  "src_known": 359,
+  "src_known_pct": 1.94,
+  "checked_known": 359,
+  "checked_known_pct": 1.94,
+  "code_best": 10004,
+  "code_best_exact": 8291,
+  "model_best": 6448,
+  "honor_unconfirmed_alts": 79,
+  "honor_unconfirmed_vdetail": 273,
+  "vivo_empty_alts_kept": 120,
+  "vivo_mdm_community_added": 3
+ },
+ "notes": [
+  "Unknown src/checked stay null, never guessed",
+  "Community stamps without link: src null, backfill queue",
+  "Honor 79 relabelled unconfirmed, level claim, checked 2026-12-10 catalogue sweep"
+ ]
+}

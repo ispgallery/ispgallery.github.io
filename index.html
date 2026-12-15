@@ -358,6 +358,7 @@
       .tool-proof { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
       .tool-proof .ok { color: var(--accent); display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
       .tool-proof .bad { color: var(--bad); font-weight: 600; }
+      .tool-proof .warn { color: var(--warn); font-weight: 600; }
       .tool-proof .mono { color: var(--ink-2); }
       .note { display: flex; align-items: flex-start; gap: 10px; padding: 12px 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-2); }
       .note svg.i { margin-top: 1px; }
@@ -1190,6 +1191,7 @@
         return '<span class="tool-logo' + (tool === "Chimera" ? " fill" : "") + '" aria-hidden="true">' + (src ? '<img src="' + src + '" alt="" width="22" height="22" loading="lazy" decoding="async">' : esc((tool || "?").charAt(0))) + "</span>";
       }
       function proofHtml(a) {
+        if (a.unconfirmed) return '<div class="tool-proof"><span class="warn">Unconfirmed \u00b7 not in Chimera catalogue for this code</span></div>';
         var out = [];
         if (a.patch) out.push('<span class="ok">' + ic(I.check, "sm") + "Patch " + esc(a.patch) + "</span>");
         if (a.bits && a.bits.length > 1) out.push('<span class="num">Bits ' + esc(bitRuns(a.bits)) + "</span>");
@@ -1220,6 +1222,7 @@
         ["Start here", "The route with the strongest and newest proof on record. Try it first."],
         ["Proven", "On record with bit numbers for this tool, but no patch date."],
         ["Listed", "The tool lists this model, but no patch or bit proof is on record."],
+        ["Unconfirmed", "Badge kept from older listing; Chimera's current catalogue has no FRP procedure for this exact code. Try only if the phone is already on the bench."],
         ["TSM only", "Only TSM PRO lists this model; Chimera does not."],
         ["Auth only", "No free route in the lab tools (TSM PRO, UnlockTool, Chimera, DFT Pro, MDM Fix Tool). FRP/Mi Account needs sideload or EDL auth credits, temp-root credits, a paid server service, or F64 ISP/chip-off."],
         ["EUB bootloader", "Chimera lists Unlock / Relock Bootloader in EUB mode for this exact Exynos code. EUB works at chip level, so it does not need Settings or the OEM-unlock switch and can run while the phone is stuck in FRP. Unlocking wipes the phone and trips Knox."],
@@ -1289,7 +1292,7 @@
           var codes = Object.keys(vd).sort();
           return '<div class="sec"><h2>Variants</h2><span class="aside">Pick your exact code</span></div><div class="list">' + codes.map(function (code) {
             var d = vd[code] || {}, bits = [];
-            if (d.chimera) bits.push(d.chimera.frp ? '<span class="ok">Chimera</span>' + (d.chimera.modes && d.chimera.modes.length ? " " + esc(d.chimera.modes.join(" / ")) : "") : "No Chimera");
+            if (d.chimera) bits.push(d.chimera.frp ? (d.chimera.unconfirmed ? '<span class="warn">Chimera unconfirmed</span>' : '<span class="ok">Chimera</span>' + (d.chimera.modes && d.chimera.modes.length ? " " + esc(d.chimera.modes.join(" / ")) : "")) : "No Chimera");
             if (d.tsm) bits.push("TSM" + (d.tsm.patch ? " " + esc(d.tsm.patch.slice(0, 7)) : ""));
             if (d.tsm && !(d.chimera && d.chimera.frp)) bits.push('<span class="warn">TSM only</span>');
             if (d.isp) bits.push('<span class="isp">ISP only</span>');
@@ -1384,7 +1387,7 @@
         var res = "";
         if (d.chimera) {
           if (d.chimera.frp) {
-            var ch = { patch: null };
+            var ch = { patch: null, unconfirmed: !!d.chimera.unconfirmed };
             if (d.chimera.bits && d.chimera.bits.length) { ch.bits = d.chimera.bits; ch.bit = Math.max.apply(null, d.chimera.bits); }
             res += toolHtml("Chimera", "FRP" + (d.chimera.modes && d.chimera.modes.length ? " \u00b7 " + esc(d.chimera.modes.join(" / ")) : ""), proofHtml(ch));
           } else {
