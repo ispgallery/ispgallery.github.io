@@ -1196,6 +1196,9 @@
         if (a.patch) out.push('<span class="ok">' + ic(I.check, "sm") + "Patch " + esc(a.patch) + "</span>");
         if (a.bits && a.bits.length > 1) out.push('<span class="num">Bits ' + esc(bitRuns(a.bits)) + "</span>");
         else if (hasBit(a)) out.push('<span class="num">Bit ' + esc(String(a.bit)) + "</span>");
+        [["Base", a.base], ["Loader", a.loader], ["Menu", a.menu], ["Port", a.port], ["Android", a.android], ["Build", a.build]].forEach(function (f) {
+          if (f[1]) out.push("<span>" + f[0] + " " + esc(f[1]) + "</span>");
+        });
         if (!a.patch && out.length) out.unshift('<span class="ok">' + ic(I.check, "sm") + "Proven</span>");
         if (!out.length) out.push("<span>Listed \u00b7 no patch or bit proof</span>");
         return '<div class="tool-proof">' + out.join("") + "</div>";
@@ -1395,7 +1398,7 @@
           }
         }
         if (d.tsm) {
-          res += toolHtml("TSM PRO", esc(d.tsm.mode || "FRP"), proofHtml({ patch: d.tsm.patch || null, bit: d.tsm.bit === undefined ? null : d.tsm.bit }));
+          res += toolHtml("TSM PRO", esc(d.tsm.mode || "FRP"), proofHtml({ patch: d.tsm.patch || null, bit: d.tsm.bit === undefined ? null : d.tsm.bit, base: d.tsm.base, loader: d.tsm.loader, menu: d.tsm.menu, port: d.tsm.port, android: d.tsm.android, build: d.tsm.build }));
         }
         if (d.eub) {
           res += toolHtml("Chimera", "Bootloader unlock \u00b7 EUB",
