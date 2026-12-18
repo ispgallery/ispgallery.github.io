@@ -1015,7 +1015,7 @@
           : (codes.length ? '<span class="mono">' + esc(codes.slice(0, 3).join("  ")) + "</span>" : "");
         var hasTool = !!(rs && rs.cls !== "isp");
         var chip = chipFamily(brand.id, m.id);
-        return '<a class="row" href="' + hashFor("b", brand.id, series.id, m.id) + '" data-name="' + esc(m.name.toLowerCase()) +
+        return '<a class="row" href="' + hashFor("b", brand.id, series.id, m.id) + '" data-name="' + esc((brand.name + " " + series.name + " " + m.name).toLowerCase()) +
           '" data-codes="' + esc(codes.map(normCode).join(" ")) + '" data-photos="' + (n > 0 ? 1 : 0) + '" data-tool="' + (hasTool ? 1 : 0) + '" data-chip="' + esc(chip) + '">' +
           '<span class="row-main"><span class="row-title">' + esc(m.name) + newBadge(brand.id, m.id) + "</span>" + (sub ? '<span class="row-sub">' + sub + "</span>" : "") + "</span>" +
           '<span class="row-end">' + (n ? '<span class="pc" aria-label="' + plural(n, "photo") + '">' + ic(I.image, "sm") + n + "</span>" : "") + ic(I.chevR, "sm") + "</span></a>";
@@ -1093,8 +1093,8 @@
       function rowMatchesText(row, raw) {
         var q = raw.trim().toLowerCase();
         if (!q) return true;
-        var tokens = q.split(/[\s-]+/).filter(Boolean);
-        var words = row.getAttribute("data-name").split(/[\s-]+/);
+        var tokens = searchWords(raw);
+        var words = searchWords(row.getAttribute("data-name"));
         if (tokens.length && tokens.every(function (t) { return words.some(function (w) { return w.indexOf(t) === 0; }); })) return true;
         var qs = sq(raw);
         if (qs.length >= 2 && nameSuffixes(row.getAttribute("data-name")).some(function (x) { return x.indexOf(qs) === 0; })) return true;
@@ -1863,9 +1863,10 @@
          Ranks: 0 code exact, 1 name exact, 2 code prefix, 3 name prefix,
          4 word prefix, 5 code contains, 6 name contains, 7 one typo (only
          when nothing else matched). Everything is precomputed once. */
-      function sq(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, ""); }
+      function sq(s) { return String(s || "").toLowerCase().replace(/\+/g, "plus").replace(/[^a-z0-9]+/g, ""); }
+      function searchWords(s) { return String(s || "").toLowerCase().replace(/\+/g, " plus ").split(/[^a-z0-9]+/).filter(Boolean); }
       function nameSuffixes(name) {
-        var w = String(name || "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean), out = [];
+        var w = searchWords(name), out = [];
         for (var i = 0; i < w.length; i++) out.push(w.slice(i).join(""));
         return out;
       }
@@ -1885,13 +1886,17 @@
         var suf = nameSuffixes(e.model.name);
         e.nm = suf[0] || "";
         e.suf = suf.slice(1);
-        e.words = String(e.model.name).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+        /* Brand/series are searchable too: "Samsung A12" and
+           "Redmi Note 13 Pro 5G" must hit even when the brand is not
+           repeated in the model name. */
+        e.alt = [sq(e.brand.name + " " + e.model.name), sq(e.series.name + " " + e.model.name)];
+        e.words = searchWords(e.brand.name + " " + e.series.name + " " + e.model.name);
         e.sc = e.codes.map(sq);
         return e;
       }
       function searchModels(raw) {
         var qs = sq(raw);
-        var tokens = String(raw).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+        var tokens = searchWords(raw);
         var curBrand = currentBrandId();
         var out = [];
         if (!qs) return out;
@@ -1908,8 +1913,8 @@
             }
           }
           var nameRank = -1;
-          if (e.nm === qs) nameRank = 1;
-          else if (e.nm.indexOf(qs) === 0) nameRank = 3;
+          if (e.nm === qs || e.alt.indexOf(qs) !== -1) nameRank = 1;
+          else if (e.nm.indexOf(qs) === 0 || e.alt.some(function (x) { return x.indexOf(qs) === 0; })) nameRank = 3;
           else {
             for (i = 0; i < e.suf.length; i++) if (e.suf[i].indexOf(qs) === 0) { nameRank = 4; break; }
             if (nameRank < 0 && tokens.length > 1 && tokens.every(function (t) { return e.words.some(function (w) { return w.indexOf(t) === 0; }); })) nameRank = 4.5;
@@ -1920,12 +1925,13 @@
         });
         if (out.some(function (h) { return h.rank < 5; })) out = out.filter(function (h) { return h.rank < 5; });
         if (!out.length && qs.length >= 4) {
-          var L = qs.length;
+          var L = qs.length, qDigits = qs.replace(/[^0-9]/g, "");
+          var digitOk = function (x) { return !qDigits || x.replace(/[^0-9]/g, "").indexOf(qDigits) !== -1; };
           ALL_MODELS.forEach(function (e) {
-            var hit = within1(qs, e.nm.slice(0, L)) || within1(qs, e.nm.slice(0, L + 1)) || within1(qs, e.nm.slice(0, L - 1)), mc = null, i;
-            for (i = 0; !hit && i < e.suf.length; i++) hit = within1(qs, e.suf[i].slice(0, L)) || within1(qs, e.suf[i].slice(0, L + 1));
+            var hit = digitOk(e.nm) && (within1(qs, e.nm.slice(0, L)) || within1(qs, e.nm.slice(0, L + 1)) || within1(qs, e.nm.slice(0, L - 1))), mc = null, i;
+            for (i = 0; !hit && i < e.suf.length; i++) hit = digitOk(e.suf[i]) && (within1(qs, e.suf[i].slice(0, L)) || within1(qs, e.suf[i].slice(0, L + 1)));
             for (i = 0; !hit && i < e.sc.length; i++) {
-              if (within1(qs, e.sc[i].slice(0, L)) || within1(qs, e.sc[i].slice(0, L + 1))) { hit = true; mc = e.codes[i]; }
+              if (digitOk(e.sc[i]) && (within1(qs, e.sc[i].slice(0, L)) || within1(qs, e.sc[i].slice(0, L + 1)))) { hit = true; mc = e.codes[i]; }
             }
             if (hit) out.push({ e: e, rank: 7, matchedCode: mc });
           });

@@ -8,7 +8,7 @@
    - Explicit "Save for offline" writes to "ispg-saved", which is never
      evicted here and is left alone across version bumps. Fetches tagged
      X-ISPG-Save skip the runtime caches so a save is stored once. */
-var VERSION = "ispg-v6";
+var VERSION = "ispg-v7";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
@@ -41,7 +41,12 @@ var PRECACHE = [
 self.addEventListener("install", function (e) {
   e.waitUntil(
     caches.open(CORE)
-      .then(function (c) { return c.addAll(PRECACHE); })
+      .then(function (c) {
+        /* One missing asset must not fail the whole install. */
+        return Promise.all(PRECACHE.map(function (u) {
+          return c.add(u).catch(function () {});
+        }));
+      })
       .then(function () { return self.skipWaiting(); })
   );
 });
@@ -78,8 +83,8 @@ function networkFirst(request) {
       }, BRAND_TIMEOUT);
       fetch(request).then(function (r) {
         clearTimeout(timer);
-        if (r && r.ok) cache.put(request, r.clone());
-        finish(r);
+        if (r && r.ok) { cache.put(request, r.clone()); finish(r); return; }
+        caches.match(request).then(function (hit) { finish(hit || r); });
       }).catch(function () {
         clearTimeout(timer);
         caches.match(request).then(function (hit) { finish(hit || Response.error()); });
@@ -134,15 +139,23 @@ self.addEventListener("fetch", function (e) {
      (which redirects path URLs to their hash route). */
   e.respondWith(
     caches.open(CORE).then(function (cache) {
-      return fetch(e.request).then(function (r) {
-        if (r.ok) cache.put(e.request, r.clone());
-        return r;
-      }).catch(function () {
-        return cache.match(e.request).then(function (hit) {
-          if (hit) return hit;
-          if (e.request.mode === "navigate") return caches.match("./404.html");
-          return Response.error();
-        });
+      return new Promise(function (resolve) {
+        var done = false;
+        function finish(r) { if (!done) { done = true; resolve(r); } }
+        function fallback(r) {
+          cache.match(e.request).then(function (hit) {
+            if (hit) finish(hit);
+            else if (r) finish(r);
+            else if (e.request.mode === "navigate") caches.match("./404.html").then(finish);
+            else finish(Response.error());
+          });
+        }
+        var timer = setTimeout(function () { fallback(null); }, BRAND_TIMEOUT);
+        fetch(e.request).then(function (r) {
+          clearTimeout(timer);
+          if (r.ok) { cache.put(e.request, r.clone()); finish(r); }
+          else fallback(r);
+        }).catch(function () { clearTimeout(timer); fallback(null); });
       });
     })
   );
