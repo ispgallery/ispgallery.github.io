@@ -1,19 +1,18 @@
 /* ISP Gallery service worker.
    - Shell + core data precached at install (versioned cache names).
-   - Brand JSON: network-first, with a short timeout that falls back to
-     cache so a data merge is visible on the next online load and a slow
-     or failed network still renders. Version bump drops the previous
-     stale-while-revalidate cache.
-   - Photos: cache-first, capped at the most recent 400 runtime entries.
+   - Brand JSON: network-first, cache fallback only after a network
+     failure or non-auth error. A password-gate 401/503 is never replaced
+     by a cached file. Version bump drops the previous cache.
+   - Photos: network-first, cache fallback offline, capped at the most
+     recent 400 runtime entries. Only r.ok responses are cached.
    - Explicit "Save for offline" writes to "ispg-saved", which is never
      evicted here and is left alone across version bumps. Fetches tagged
      X-ISPG-Save skip the runtime caches so a save is stored once. */
-var VERSION = "ispg-v8";
+var VERSION = "ispg-v9";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
 var PHOTO_CAP = 400;
-var BRAND_TIMEOUT = 2500;
 var PRECACHE = [
   "./",
   "./index.html",
@@ -90,15 +89,17 @@ function networkFirst(request) {
     return new Promise(function (resolve) {
       var done = false;
       function finish(r) { if (!done) { done = true; resolve(r); } }
-      var timer = setTimeout(function () {
-        caches.match(request).then(function (hit) { if (hit) finish(hit); });
-      }, BRAND_TIMEOUT);
+      /* Do not race a timeout into the cache while the request is in
+         flight: a slow 401 from the password gate must win over a
+         previously cached brand file. Cache is used only after the
+         network fails or returns a non-auth error. */
       fetch(request).then(function (r) {
-        clearTimeout(timer);
         if (r && r.ok) { cache.put(request, r.clone()); finish(r); return; }
+        /* 401/503 from the password gate must not fall back to a cached
+           brand file — that would leak gated JSON after logout/expiry. */
+        if (r && (r.status === 401 || r.status === 503)) { finish(r); return; }
         caches.match(request).then(function (hit) { finish(hit || r); });
       }).catch(function () {
-        clearTimeout(timer);
         caches.match(request).then(function (hit) { finish(hit || Response.error()); });
       });
     });
@@ -125,21 +126,24 @@ self.addEventListener("fetch", function (e) {
     return;
   }
 
-  /* Photos: cache-first (any cache, including ispg-saved), cap runtime. */
+  /* Photos: network-first so a password-gate 401/503 is never hidden by
+     a cached image. Offline, fall back to any cache (including ispg-saved).
+     Only r.ok responses are written to the runtime photo cache. */
   if (path.indexOf("/photos/") !== -1) {
     e.respondWith(
-      caches.match(e.request).then(function (hit) {
-        if (hit) return hit;
-        return fetch(e.request).then(function (r) {
-          if (r.ok) {
-            var copy = r.clone();
-            caches.open(PHOTOS).then(function (cache) {
-              cache.put(e.request, copy);
-              trimPhotos(cache);
-            });
-          }
+      fetch(e.request).then(function (r) {
+        if (r && (r.status === 401 || r.status === 503)) return r;
+        if (r && r.ok) {
+          var copy = r.clone();
+          caches.open(PHOTOS).then(function (cache) {
+            cache.put(e.request, copy);
+            trimPhotos(cache);
+          });
           return r;
-        });
+        }
+        return caches.match(e.request).then(function (hit) { return hit || r; });
+      }).catch(function () {
+        return caches.match(e.request).then(function (hit) { return hit || Response.error(); });
       })
     );
     return;
@@ -162,12 +166,15 @@ self.addEventListener("fetch", function (e) {
             else finish(Response.error());
           });
         }
-        var timer = setTimeout(function () { fallback(null); }, BRAND_TIMEOUT);
+        /* Wait for the network so a password-gate 401/503 cannot lose a
+           race with the cached shell. Offline still falls back to cache. */
         fetch(e.request).then(function (r) {
-          clearTimeout(timer);
           if (r.ok) { cache.put(e.request, r.clone()); finish(r); }
+          /* Password-gate 401/503 must reach the page. Falling back to a
+             cached shell would keep the gallery open after logout. */
+          else if (r && (r.status === 401 || r.status === 503)) finish(r);
           else fallback(r);
-        }).catch(function () { clearTimeout(timer); fallback(null); });
+        }).catch(function () { fallback(null); });
       });
     })
   );
