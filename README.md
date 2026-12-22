@@ -6,9 +6,11 @@ proof for FRP work (which tool, which mode, proven security patch / bit).
 
 Live site: https://ispgallery.github.io/
 
-Plain HTML/CSS/JS — no framework, no build step. One `index.html` with
-inline CSS/JS and hash routing (`#/b/<brand>/<series>/<model>`, variant
-pages at `#/b/<brand>/<series>/<model>/v/<code>`).
+Plain HTML/CSS/JS — no framework, no build step. `index.html` keeps the
+early `<head>` prefetch inline, loads `styles.css`, and boots native ES
+modules under `js/` (`<script type="module">`). Hash routing is unchanged
+(`#/b/<brand>/<series>/<model>`, variant pages at
+`#/b/<brand>/<series>/<model>/v/<code>`).
 
 > Search engines are intentionally blocked: `robots.txt` disallows all
 > crawlers and the page carries noindex meta tags. Do not "fix" this.
@@ -60,6 +62,8 @@ series list) can be edited directly in `data/<brand>.json` — run
 - `scripts/validate_data.py` — flags models filed under the wrong brand
   (name-prefix rules, e.g. "Galaxy …" outside Samsung) and lists model
   slugs that collide across brands.
+- `scripts/test_search.js` — search ranking regression tests; imports
+  `js/search.js` directly.
 - `scripts/mirror_images.py` — downloads hotlinked photos into
   `photos/remote/`, converts to WebP and rewrites the JSON srcs (already
   run for all 1,179 E-GSM Tool images, with the owner's permission).
