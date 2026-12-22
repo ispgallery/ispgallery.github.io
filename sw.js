@@ -8,7 +8,7 @@
    - Explicit "Save for offline" writes to "ispg-saved", which is never
      evicted here and is left alone across version bumps. Fetches tagged
      X-ISPG-Save skip the runtime caches so a save is stored once. */
-var VERSION = "ispg-v7";
+var VERSION = "ispg-v8";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
@@ -19,6 +19,18 @@ var PRECACHE = [
   "./index.html",
   "./404.html",
   "./manifest.webmanifest",
+  "./styles.css",
+  "./js/state.js",
+  "./js/hooks.js",
+  "./js/util.js",
+  "./js/storage.js",
+  "./js/data.js",
+  "./js/search.js",
+  "./js/routes.js",
+  "./js/lightbox.js",
+  "./js/offline.js",
+  "./js/views.js",
+  "./js/app.js",
   "./assets/favicon.svg",
   "./assets/favicon.ico",
   "./assets/favicon-32.png",
