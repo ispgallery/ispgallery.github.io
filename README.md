@@ -57,6 +57,25 @@ Small data corrections (e.g. removing a mis-filed model from a brand's
 series list) can be edited directly in `data/<brand>.json` — run
 `scripts/validate_data.py` afterwards.
 
+## Password gate (Cloudflare Pages)
+
+The live technician site can be locked with Cloudflare Pages Functions
+(`functions/_middleware.js`). GitHub Pages cannot run this middleware.
+
+In the Cloudflare dashboard: **Workers & Pages → your Pages project →
+Settings → Variables and Secrets**. Add these for Production (and Preview
+if you use preview deployments), then redeploy:
+
+| Name | Required | Purpose |
+| --- | --- | --- |
+| `SITE_PASSWORD` | yes | Shared technician password. If it is missing, the site returns HTTP 503 and stays closed. |
+| `AUTH_SECRET` | no | HMAC signing key for the `ispg_auth` session cookie. If omitted, a signing key is derived from `SITE_PASSWORD`. |
+| `SESSION_DAYS` | no | Session lifetime in days. Defaults to 30. |
+
+Store `SITE_PASSWORD` and `AUTH_SECRET` as encrypted secrets. Do not commit
+them to git. After a successful login the browser keeps an HttpOnly cookie
+for the configured session length; **POST `/__auth/logout`** clears it.
+
 ## Scripts
 
 - `scripts/validate_data.py` — flags models filed under the wrong brand
@@ -64,6 +83,8 @@ series list) can be edited directly in `data/<brand>.json` — run
   slugs that collide across brands.
 - `scripts/test_search.js` — search ranking regression tests; imports
   `js/search.js` directly.
+- `scripts/test_auth.js` — password-gate tests for
+  `functions/_middleware.js` (`node scripts/test_auth.js`).
 - `scripts/mirror_images.py` — downloads hotlinked photos into
   `photos/remote/`, converts to WebP and rewrites the JSON srcs (already
   run for all 1,179 E-GSM Tool images, with the owner's permission).
